@@ -1,0 +1,1448 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-11-26T17:34:35.681Z",
+  "comp": ".impeccable/mocks/agro-integrated/approved-case.png",
+  "warnings": [
+    "region console: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region aerial-field: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region grounding: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1792,
+    "height": 833
+  },
+  "aspect": 2.1513,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#2f3c2a",
+      "coverage": 0.4451
+    },
+    {
+      "hex": "#ebe5d1",
+      "coverage": 0.4355
+    },
+    {
+      "hex": "#59651f",
+      "coverage": 0.0567
+    },
+    {
+      "hex": "#505a36",
+      "coverage": 0.039
+    },
+    {
+      "hex": "#bac284",
+      "coverage": 0.0237
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0667,
+      "strength": 0.9399
+    },
+    {
+      "y": 0.1667,
+      "strength": 0.2489
+    },
+    {
+      "y": 0.2667,
+      "strength": 0.3747
+    },
+    {
+      "y": 0.3667,
+      "strength": 0.2464
+    },
+    {
+      "y": 0.4333,
+      "strength": 0.2117
+    },
+    {
+      "y": 0.5,
+      "strength": 0.5359
+    },
+    {
+      "y": 0.55,
+      "strength": 0.2356
+    },
+    {
+      "y": 0.7,
+      "strength": 0.2862
+    },
+    {
+      "y": 0.75,
+      "strength": 0.2081
+    },
+    {
+      "y": 0.7833,
+      "strength": 0.7551
+    },
+    {
+      "y": 0.8167,
+      "strength": 0.352
+    },
+    {
+      "y": 0.9333,
+      "strength": 0.2348
+    }
+  ],
+  "regions": [
+    {
+      "id": "landscape",
+      "kind": "plate",
+      "note": "Forest sky with oak branch at top left, tractor in harvested field at bottom left; standalone background without UI",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1792,
+        "h": 833
+      },
+      "aspect": 2.1513,
+      "palette": [
+        {
+          "hex": "#2f3c2a",
+          "coverage": 0.4451
+        },
+        {
+          "hex": "#ebe5d1",
+          "coverage": 0.4355
+        },
+        {
+          "hex": "#59651f",
+          "coverage": 0.0567
+        },
+        {
+          "hex": "#505a36",
+          "coverage": 0.039
+        },
+        {
+          "hex": "#bac284",
+          "coverage": 0.0237
+        }
+      ],
+      "detail": {
+        "energy": 27.2948
+      },
+      "medium": "raster",
+      "plate": "public/images/agro-landscape.webp",
+      "text": null,
+      "productionSource": "assets/plates/landscape.png"
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "note": "Анализ телеметрии.",
+      "grid": null,
+      "box": {
+        "x": 0.0753,
+        "y": 0.2101,
+        "w": 0.1786,
+        "h": 0.1224
+      },
+      "px": {
+        "x": 135,
+        "y": 175,
+        "w": 320,
+        "h": 102
+      },
+      "aspect": 3.1373,
+      "palette": [
+        {
+          "hex": "#293828",
+          "coverage": 0.7383
+        },
+        {
+          "hex": "#f6f6ec",
+          "coverage": 0.2065
+        },
+        {
+          "hex": "#a0a696",
+          "coverage": 0.0345
+        },
+        {
+          "hex": "#6d7666",
+          "coverage": 0.0177
+        },
+        {
+          "hex": "#282828",
+          "coverage": 0.003
+        }
+      ],
+      "detail": {
+        "energy": 46.3612
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 19,
+          "capHeightPx": 33.7,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.6372,
+          "advTall": 0.592,
+          "advX": null,
+          "gap": 0.1393,
+          "xRatio": null,
+          "stemW": 0.2278,
+          "contrast": 1.0898,
+          "serif": null,
+          "densTall": 0.5955,
+          "densX": null,
+          "weight": 0.5955
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold",
+        "chosen": {
+          "family": "Afacad",
+          "weight": 700,
+          "fontSizePx": 48,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "55d01fc91fea"
+        }
+      }
+    },
+    {
+      "id": "description",
+      "kind": "text",
+      "note": "Existing factual agriculture project description",
+      "grid": null,
+      "box": {
+        "x": 0.0753,
+        "y": 0.3577,
+        "w": 0.1897,
+        "h": 0.102
+      },
+      "px": {
+        "x": 135,
+        "y": 298,
+        "w": 340,
+        "h": 85
+      },
+      "aspect": 4,
+      "palette": [
+        {
+          "hex": "#2c3928",
+          "coverage": 0.8136
+        },
+        {
+          "hex": "#eff1ec",
+          "coverage": 0.0764
+        },
+        {
+          "hex": "#869183",
+          "coverage": 0.0457
+        },
+        {
+          "hex": "#bbc0b5",
+          "coverage": 0.0442
+        },
+        {
+          "hex": "#65695c",
+          "coverage": 0.0202
+        }
+      ],
+      "detail": {
+        "energy": 59.2916
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 94,
+          "capHeightPx": 11,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6741,
+          "advTall": 0.8759,
+          "advX": 0.6659,
+          "gap": 0.0762,
+          "xRatio": 0.7251,
+          "stemW": 0.1842,
+          "contrast": 1.0755,
+          "serif": 0.3745,
+          "densTall": 0.5888,
+          "densX": 0.6085,
+          "weight": 0.5888
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "case-action",
+      "kind": "control",
+      "note": "Разобрать кейс button",
+      "grid": null,
+      "box": {
+        "x": 0.0753,
+        "y": 0.4886,
+        "w": 0.1105,
+        "h": 0.0612
+      },
+      "px": {
+        "x": 135,
+        "y": 407,
+        "w": 198,
+        "h": 51
+      },
+      "aspect": 3.8824,
+      "palette": [
+        {
+          "hex": "#d8e669",
+          "coverage": 0.8339
+        },
+        {
+          "hex": "#293926",
+          "coverage": 0.1036
+        },
+        {
+          "hex": "#7e8e47",
+          "coverage": 0.025
+        },
+        {
+          "hex": "#4d5c31",
+          "coverage": 0.0232
+        },
+        {
+          "hex": "#bbc465",
+          "coverage": 0.0143
+        }
+      ],
+      "detail": {
+        "energy": 21.9869
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "console",
+      "kind": "chrome",
+      "note": "Warm ivory console frame with 28px rounded corners",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.2818,
+        "y": 0.0732,
+        "w": 0.6445,
+        "h": 0.7191
+      },
+      "px": {
+        "x": 505,
+        "y": 61,
+        "w": 1155,
+        "h": 599
+      },
+      "aspect": 1.9282,
+      "palette": [
+        {
+          "hex": "#ebe5d1",
+          "coverage": 0.8369
+        },
+        {
+          "hex": "#596723",
+          "coverage": 0.0877
+        },
+        {
+          "hex": "#b7c082",
+          "coverage": 0.0508
+        },
+        {
+          "hex": "#37451c",
+          "coverage": 0.0128
+        },
+        {
+          "hex": "#a8ae95",
+          "coverage": 0.0118
+        }
+      ],
+      "detail": {
+        "energy": 18.1375
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "console-title",
+      "kind": "text",
+      "note": "Трактор Т-04",
+      "grid": null,
+      "box": {
+        "x": 0.3041,
+        "y": 0.1008,
+        "w": 0.1256,
+        "h": 0.03
+      },
+      "px": {
+        "x": 545,
+        "y": 84,
+        "w": 225,
+        "h": 25
+      },
+      "aspect": 9,
+      "palette": [
+        {
+          "hex": "#d8d7b9",
+          "coverage": 0.7911
+        },
+        {
+          "hex": "#2b3822",
+          "coverage": 0.1022
+        },
+        {
+          "hex": "#a0a687",
+          "coverage": 0.0667
+        },
+        {
+          "hex": "#606d4f",
+          "coverage": 0.04
+        }
+      ],
+      "detail": {
+        "energy": 42.804
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 17.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6861,
+          "advTall": 0.4717,
+          "advX": 1.3437,
+          "gap": 0.0858,
+          "xRatio": 0.7287,
+          "stemW": 0.1977,
+          "contrast": 1.1725,
+          "serif": null,
+          "densTall": 0.6949,
+          "densX": 0.6738,
+          "weight": 0.6949
+        },
+        "widthClass": "wide",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "shift",
+      "kind": "text",
+      "note": "Смена 08:00–08:47",
+      "grid": null,
+      "box": {
+        "x": 0.8186,
+        "y": 0.1008,
+        "w": 0.0893,
+        "h": 0.024
+      },
+      "px": {
+        "x": 1467,
+        "y": 84,
+        "w": 160,
+        "h": 20
+      },
+      "aspect": 8,
+      "palette": [
+        {
+          "hex": "#d9d8bb",
+          "coverage": 0.746
+        },
+        {
+          "hex": "#636e50",
+          "coverage": 0.1005
+        },
+        {
+          "hex": "#2d381f",
+          "coverage": 0.0979
+        },
+        {
+          "hex": "#8b9278",
+          "coverage": 0.0291
+        },
+        {
+          "hex": "#aab695",
+          "coverage": 0.0265
+        }
+      ],
+      "detail": {
+        "energy": 47.0193
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 11.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.729,
+          "advTall": 0.7582,
+          "advX": 0.6707,
+          "gap": 0.1166,
+          "xRatio": 0.7212,
+          "stemW": 0.1886,
+          "contrast": 1.0353,
+          "serif": null,
+          "densTall": 0.5168,
+          "densX": 0.6064,
+          "weight": 0.5168
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "parcels",
+      "kind": "chrome",
+      "note": "Two flat olive map parcel shapes with native labels",
+      "grid": null,
+      "box": {
+        "x": 0.3041,
+        "y": 0.1705,
+        "w": 0.2483,
+        "h": 0.09
+      },
+      "px": {
+        "x": 545,
+        "y": 142,
+        "w": 445,
+        "h": 75
+      },
+      "aspect": 5.9333,
+      "palette": [
+        {
+          "hex": "#b6bf80",
+          "coverage": 0.8951
+        },
+        {
+          "hex": "#dad9b7",
+          "coverage": 0.0856
+        },
+        {
+          "hex": "#40502a",
+          "coverage": 0.014
+        },
+        {
+          "hex": "#838e5e",
+          "coverage": 0.0048
+        },
+        {
+          "hex": "#283828",
+          "coverage": 0.0005
+        }
+      ],
+      "detail": {
+        "energy": 7.7047
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "aerial-field",
+      "kind": "image",
+      "note": "Straight-down photograph of a rectangular green crop field; route is native overlay",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.3041,
+        "y": 0.2689,
+        "w": 0.2472,
+        "h": 0.2197
+      },
+      "px": {
+        "x": 545,
+        "y": 224,
+        "w": 443,
+        "h": 183
+      },
+      "aspect": 2.4208,
+      "palette": [
+        {
+          "hex": "#5a6823",
+          "coverage": 0.7353
+        },
+        {
+          "hex": "#3e4a1c",
+          "coverage": 0.1058
+        },
+        {
+          "hex": "#878a52",
+          "coverage": 0.0561
+        },
+        {
+          "hex": "#d5a242",
+          "coverage": 0.0539
+        },
+        {
+          "hex": "#c6c9ab",
+          "coverage": 0.0489
+        }
+      ],
+      "detail": {
+        "energy": 35.0594
+      },
+      "medium": "raster",
+      "plate": "public/images/agro-aerial-field.webp",
+      "text": null,
+      "productionSource": "assets/plates/aerial-field.png"
+    },
+    {
+      "id": "route",
+      "kind": "control",
+      "note": "White geometric zigzag route and current tractor point over field",
+      "grid": null,
+      "box": {
+        "x": 0.3175,
+        "y": 0.2929,
+        "w": 0.2081,
+        "h": 0.1309
+      },
+      "px": {
+        "x": 569,
+        "y": 244,
+        "w": 373,
+        "h": 109
+      },
+      "aspect": 3.422,
+      "palette": [
+        {
+          "hex": "#5a6823",
+          "coverage": 0.8206
+        },
+        {
+          "hex": "#f8f8f6",
+          "coverage": 0.1027
+        },
+        {
+          "hex": "#465120",
+          "coverage": 0.0608
+        },
+        {
+          "hex": "#27381b",
+          "coverage": 0.01
+        },
+        {
+          "hex": "#7d8045",
+          "coverage": 0.006
+        }
+      ],
+      "detail": {
+        "energy": 33.4735
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "map-caption",
+      "kind": "text",
+      "note": "Map caption, selected time and synchronization help",
+      "grid": null,
+      "box": {
+        "x": 0.3041,
+        "y": 0.509,
+        "w": 0.2506,
+        "h": 0.0504
+      },
+      "px": {
+        "x": 545,
+        "y": 424,
+        "w": 449,
+        "h": 42
+      },
+      "aspect": 10.6905,
+      "palette": [
+        {
+          "hex": "#f0e8d7",
+          "coverage": 0.8871
+        },
+        {
+          "hex": "#b2b4a0",
+          "coverage": 0.0344
+        },
+        {
+          "hex": "#3a4230",
+          "coverage": 0.0325
+        },
+        {
+          "hex": "#878b75",
+          "coverage": 0.0252
+        },
+        {
+          "hex": "#5e6a4f",
+          "coverage": 0.0208
+        }
+      ],
+      "detail": {
+        "energy": 34.9049
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 56,
+          "capHeightPx": 10.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6899,
+          "advTall": 0.7745,
+          "advX": 0.6899,
+          "gap": 0.0986,
+          "xRatio": 0.714,
+          "stemW": 0.1885,
+          "contrast": 1.1169,
+          "serif": 0.5746,
+          "densTall": 0.6077,
+          "densX": 0.5566,
+          "weight": 0.6077
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "chart-title",
+      "kind": "text",
+      "note": "Температура двигателя",
+      "grid": null,
+      "box": {
+        "x": 0.5737,
+        "y": 0.1657,
+        "w": 0.1953,
+        "h": 0.0276
+      },
+      "px": {
+        "x": 1028,
+        "y": 138,
+        "w": 350,
+        "h": 23
+      },
+      "aspect": 15.2174,
+      "palette": [
+        {
+          "hex": "#f7edde",
+          "coverage": 0.8214
+        },
+        {
+          "hex": "#232f1a",
+          "coverage": 0.0779
+        },
+        {
+          "hex": "#4d5743",
+          "coverage": 0.0357
+        },
+        {
+          "hex": "#99a18e",
+          "coverage": 0.0335
+        },
+        {
+          "hex": "#c9cbb9",
+          "coverage": 0.0314
+        }
+      ],
+      "detail": {
+        "energy": 62.7727
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 17,
+          "capHeightPx": 14.1,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6746,
+          "advTall": 0.4438,
+          "advX": 0.6746,
+          "gap": 0.071,
+          "xRatio": 0.7282,
+          "stemW": 0.1938,
+          "contrast": 1.1319,
+          "serif": null,
+          "densTall": 0.7147,
+          "densX": 0.6686,
+          "weight": 0.7147
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "chart",
+      "kind": "control",
+      "note": "Native temperature chart, axis labels and golden anomaly interval",
+      "grid": null,
+      "box": {
+        "x": 0.5737,
+        "y": 0.2113,
+        "w": 0.3348,
+        "h": 0.2449
+      },
+      "px": {
+        "x": 1028,
+        "y": 176,
+        "w": 600,
+        "h": 204
+      },
+      "aspect": 2.9412,
+      "palette": [
+        {
+          "hex": "#f0e8d7",
+          "coverage": 0.9701
+        },
+        {
+          "hex": "#425328",
+          "coverage": 0.0126
+        },
+        {
+          "hex": "#e5daae",
+          "coverage": 0.0075
+        },
+        {
+          "hex": "#bac1a3",
+          "coverage": 0.0064
+        },
+        {
+          "hex": "#999f7f",
+          "coverage": 0.0034
+        }
+      ],
+      "detail": {
+        "energy": 10.6282
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "time-controls",
+      "kind": "control",
+      "note": "Manual replay, olive time slider and selected time",
+      "grid": null,
+      "box": {
+        "x": 0.5737,
+        "y": 0.4766,
+        "w": 0.3343,
+        "h": 0.0324
+      },
+      "px": {
+        "x": 1028,
+        "y": 397,
+        "w": 599,
+        "h": 27
+      },
+      "aspect": 22.1852,
+      "palette": [
+        {
+          "hex": "#eee9da",
+          "coverage": 0.7922
+        },
+        {
+          "hex": "#485929",
+          "coverage": 0.161
+        },
+        {
+          "hex": "#c6c5c1",
+          "coverage": 0.0274
+        },
+        {
+          "hex": "#c5d5ba",
+          "coverage": 0.0103
+        },
+        {
+          "hex": "#a1a98d",
+          "coverage": 0.0091
+        }
+      ],
+      "detail": {
+        "energy": 42.0329
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "readouts",
+      "kind": "text",
+      "note": "Three synchronized telemetry values with smaller labels",
+      "grid": null,
+      "box": {
+        "x": 0.5737,
+        "y": 0.545,
+        "w": 0.3348,
+        "h": 0.0504
+      },
+      "px": {
+        "x": 1028,
+        "y": 454,
+        "w": 600,
+        "h": 42
+      },
+      "aspect": 14.2857,
+      "palette": [
+        {
+          "hex": "#f1e9d8",
+          "coverage": 0.8819
+        },
+        {
+          "hex": "#4f5941",
+          "coverage": 0.0397
+        },
+        {
+          "hex": "#1f2e19",
+          "coverage": 0.0296
+        },
+        {
+          "hex": "#adb19c",
+          "coverage": 0.0278
+        },
+        {
+          "hex": "#7e866d",
+          "coverage": 0.0209
+        }
+      ],
+      "detail": {
+        "energy": 37.2113
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 17,
+          "capHeightPx": 17.9,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.6702,
+          "advTall": 0.6702,
+          "advX": null,
+          "gap": 0.1396,
+          "xRatio": null,
+          "stemW": 0.1814,
+          "contrast": 1.0389,
+          "serif": null,
+          "densTall": 0.5203,
+          "densX": null,
+          "weight": 0.5203
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "scenarios",
+      "kind": "control",
+      "note": "Штатная работа and Рост температуры buttons",
+      "grid": null,
+      "box": {
+        "x": 0.3041,
+        "y": 0.6218,
+        "w": 0.2009,
+        "h": 0.0288
+      },
+      "px": {
+        "x": 545,
+        "y": 518,
+        "w": 360,
+        "h": 24
+      },
+      "aspect": 15,
+      "palette": [
+        {
+          "hex": "#f3ebd9",
+          "coverage": 0.8631
+        },
+        {
+          "hex": "#aab598",
+          "coverage": 0.0805
+        },
+        {
+          "hex": "#677055",
+          "coverage": 0.0345
+        },
+        {
+          "hex": "#243519",
+          "coverage": 0.0188
+        },
+        {
+          "hex": "#436338",
+          "coverage": 0.0031
+        }
+      ],
+      "detail": {
+        "energy": 58.3958
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "assessment",
+      "kind": "text",
+      "note": "Current synthetic shift assessment on pale olive background",
+      "grid": null,
+      "box": {
+        "x": 0.3041,
+        "y": 0.6639,
+        "w": 0.6032,
+        "h": 0.0576
+      },
+      "px": {
+        "x": 545,
+        "y": 553,
+        "w": 1081,
+        "h": 48
+      },
+      "aspect": 22.5208,
+      "palette": [
+        {
+          "hex": "#dadbbc",
+          "coverage": 0.9281
+        },
+        {
+          "hex": "#a9b38e",
+          "coverage": 0.0254
+        },
+        {
+          "hex": "#52603e",
+          "coverage": 0.025
+        },
+        {
+          "hex": "#7c8760",
+          "coverage": 0.0156
+        },
+        {
+          "hex": "#303d19",
+          "coverage": 0.0059
+        }
+      ],
+      "detail": {
+        "energy": 15.0659
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 69,
+          "capHeightPx": 11.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6718,
+          "advTall": 0.701,
+          "advX": 0.6718,
+          "gap": 0.0876,
+          "xRatio": 0.7218,
+          "stemW": 0.1871,
+          "contrast": 1.1118,
+          "serif": 0.313,
+          "densTall": 0.5849,
+          "densX": 0.6095,
+          "weight": 0.5849
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "demo-footer",
+      "kind": "text",
+      "note": "Демо · синтетическая телеметрия и схема поля",
+      "grid": null,
+      "box": {
+        "x": 0.3041,
+        "y": 0.7527,
+        "w": 0.2511,
+        "h": 0.0216
+      },
+      "px": {
+        "x": 545,
+        "y": 627,
+        "w": 450,
+        "h": 18
+      },
+      "aspect": 25,
+      "palette": [
+        {
+          "hex": "#e8e7cd",
+          "coverage": 0.9
+        },
+        {
+          "hex": "#8f8f7c",
+          "coverage": 0.0378
+        },
+        {
+          "hex": "#646c51",
+          "coverage": 0.0378
+        },
+        {
+          "hex": "#b0b397",
+          "coverage": 0.0233
+        },
+        {
+          "hex": "#384828",
+          "coverage": 0.0011
+        }
+      ],
+      "detail": {
+        "energy": 31.3194
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 26,
+          "capHeightPx": 10.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.676,
+          "advTall": null,
+          "advX": 0.676,
+          "gap": 0.0644,
+          "xRatio": 0.7243,
+          "stemW": 0.1827,
+          "contrast": 1.1276,
+          "serif": null,
+          "densTall": null,
+          "densX": 0.5994,
+          "weight": 0.5994
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "leaf-shadow",
+      "kind": "texture",
+      "note": "Very subtle semi-transparent oak leaf shadows over upper left console",
+      "grid": null,
+      "box": {
+        "x": 0.2818,
+        "y": 0.0732,
+        "w": 0.3627,
+        "h": 0.2401
+      },
+      "px": {
+        "x": 505,
+        "y": 61,
+        "w": 650,
+        "h": 200
+      },
+      "aspect": 3.25,
+      "palette": [
+        {
+          "hex": "#e8e3cc",
+          "coverage": 0.6427
+        },
+        {
+          "hex": "#b6c081",
+          "coverage": 0.2491
+        },
+        {
+          "hex": "#5e6b27",
+          "coverage": 0.0817
+        },
+        {
+          "hex": "#afb4a2",
+          "coverage": 0.0138
+        },
+        {
+          "hex": "#25331d",
+          "coverage": 0.0127
+        }
+      ],
+      "detail": {
+        "energy": 19.1068
+      },
+      "medium": "raster",
+      "plate": "public/images/agro-leaf-shadow.webp",
+      "text": null,
+      "productionSource": "assets/plates/leaf-shadow.png"
+    },
+    {
+      "id": "grounding",
+      "kind": "plate",
+      "note": "Transparent low strip of grass and soil at console base",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.2511,
+        "y": 0.7995,
+        "w": 0.7087,
+        "h": 0.048
+      },
+      "px": {
+        "x": 450,
+        "y": 666,
+        "w": 1270,
+        "h": 40
+      },
+      "aspect": 31.75,
+      "palette": [
+        {
+          "hex": "#333024",
+          "coverage": 0.4985
+        },
+        {
+          "hex": "#474822",
+          "coverage": 0.2564
+        },
+        {
+          "hex": "#686923",
+          "coverage": 0.1329
+        },
+        {
+          "hex": "#8a8629",
+          "coverage": 0.0604
+        },
+        {
+          "hex": "#745931",
+          "coverage": 0.0518
+        }
+      ],
+      "detail": {
+        "energy": 36.2576
+      },
+      "medium": "raster",
+      "plate": "public/images/agro-grounding.webp",
+      "text": null,
+      "productionSource": "assets/plates/grounding.png"
+    },
+    {
+      "id": "proof-title",
+      "kind": "text",
+      "note": "Анализ режимов",
+      "grid": null,
+      "box": {
+        "x": 0.1323,
+        "y": 0.9028,
+        "w": 0.2232,
+        "h": 0.0336
+      },
+      "px": {
+        "x": 237,
+        "y": 752,
+        "w": 400,
+        "h": 28
+      },
+      "aspect": 14.2857,
+      "palette": [
+        {
+          "hex": "#363a27",
+          "coverage": 0.8247
+        },
+        {
+          "hex": "#f4f4ef",
+          "coverage": 0.1369
+        },
+        {
+          "hex": "#b9c0ab",
+          "coverage": 0.0211
+        },
+        {
+          "hex": "#797a69",
+          "coverage": 0.0098
+        },
+        {
+          "hex": "#909a7d",
+          "coverage": 0.0075
+        }
+      ],
+      "detail": {
+        "energy": 66.1297
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 12,
+          "capHeightPx": 20.2,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6942,
+          "advTall": 0.9421,
+          "advX": 0.6942,
+          "gap": 0.0992,
+          "xRatio": 0.7393,
+          "stemW": 0.1957,
+          "contrast": 1.151,
+          "serif": 1.0014,
+          "densTall": 0.4486,
+          "densX": 0.6252,
+          "weight": 0.4486
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "proof-label",
+      "kind": "text",
+      "note": "по показаниям датчиков трактора",
+      "grid": null,
+      "box": {
+        "x": 0.1323,
+        "y": 0.9484,
+        "w": 0.2232,
+        "h": 0.0216
+      },
+      "px": {
+        "x": 237,
+        "y": 790,
+        "w": 400,
+        "h": 18
+      },
+      "aspect": 22.2222,
+      "palette": [
+        {
+          "hex": "#2e3928",
+          "coverage": 0.8317
+        },
+        {
+          "hex": "#b5bc9f",
+          "coverage": 0.0973
+        },
+        {
+          "hex": "#838c70",
+          "coverage": 0.0374
+        },
+        {
+          "hex": "#485a3e",
+          "coverage": 0.0187
+        },
+        {
+          "hex": "#646858",
+          "coverage": 0.015
+        }
+      ],
+      "detail": {
+        "energy": 37.5231
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 28,
+          "capHeightPx": 7.5,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.8313,
+          "advTall": 0.8313,
+          "advX": null,
+          "gap": 0.133,
+          "xRatio": null,
+          "stemW": 0.2635,
+          "contrast": 1.1388,
+          "serif": 0.3078,
+          "densTall": 0.6662,
+          "densX": null,
+          "weight": 0.6662
+        },
+        "widthClass": "wide",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "contribution",
+      "kind": "text",
+      "note": "Qualified contribution to features and ensemble of models",
+      "grid": null,
+      "box": {
+        "x": 0.6574,
+        "y": 0.9172,
+        "w": 0.2121,
+        "h": 0.042
+      },
+      "px": {
+        "x": 1178,
+        "y": 764,
+        "w": 380,
+        "h": 35
+      },
+      "aspect": 10.8571,
+      "palette": [
+        {
+          "hex": "#293928",
+          "coverage": 0.7662
+        },
+        {
+          "hex": "#b8bea2",
+          "coverage": 0.1332
+        },
+        {
+          "hex": "#707f5f",
+          "coverage": 0.044
+        },
+        {
+          "hex": "#8d907b",
+          "coverage": 0.0313
+        },
+        {
+          "hex": "#56604b",
+          "coverage": 0.0253
+        }
+      ],
+      "detail": {
+        "energy": 49.2393
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 54,
+          "capHeightPx": 10.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6951,
+          "advTall": 0.7227,
+          "advX": 0.662,
+          "gap": 0.0652,
+          "xRatio": 0.7544,
+          "stemW": 0.1949,
+          "contrast": 1.114,
+          "serif": null,
+          "densTall": 0.5686,
+          "densX": 0.6297,
+          "weight": 0.5686
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1440 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-11-26T18:37:19.084Z",
+  "comp": ".impeccable/mocks/feedback-integrated/signals-desk.png",
+  "warnings": [
+    "region console: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region review-feed: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region feedback-paper: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1659,
+    "height": 948
+  },
+  "aspect": 1.75,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#f8f4e6",
+      "coverage": 0.469
+    },
+    {
+      "hex": "#f3d1c2",
+      "coverage": 0.4115
+    },
+    {
+      "hex": "#d2a994",
+      "coverage": 0.0648
+    },
+    {
+      "hex": "#c5856f",
+      "coverage": 0.0312
+    },
+    {
+      "hex": "#ba634d",
+      "coverage": 0.0234
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0959,
+      "strength": 0.2203
+    },
+    {
+      "y": 0.137,
+      "strength": 0.2514
+    },
+    {
+      "y": 0.2329,
+      "strength": 0.7373
+    },
+    {
+      "y": 0.3973,
+      "strength": 0.4365
+    },
+    {
+      "y": 0.4795,
+      "strength": 0.3774
+    },
+    {
+      "y": 0.6164,
+      "strength": 0.3823
+    },
+    {
+      "y": 0.6712,
+      "strength": 0.3612
+    },
+    {
+      "y": 0.7945,
+      "strength": 0.4499
+    },
+    {
+      "y": 0.8904,
+      "strength": 0.2464
+    }
+  ],
+  "regions": [
+    {
+      "id": "feedback-scene",
+      "kind": "plate",
+      "note": "Warm peach photographic paper ground with folded coral and ivory message strips outside the upper-right and lower-right console edges",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1659,
+        "h": 948
+      },
+      "aspect": 1.75,
+      "palette": [
+        {
+          "hex": "#f8f4e6",
+          "coverage": 0.469
+        },
+        {
+          "hex": "#f3d1c2",
+          "coverage": 0.4115
+        },
+        {
+          "hex": "#d2a994",
+          "coverage": 0.0648
+        },
+        {
+          "hex": "#c5856f",
+          "coverage": 0.0312
+        },
+        {
+          "hex": "#ba634d",
+          "coverage": 0.0234
+        }
+      ],
+      "detail": {
+        "energy": 20.0294
+      },
+      "medium": "raster",
+      "plate": "public/images/feedback-scene.webp",
+      "text": null,
+      "productionSource": "assets/plates/feedback-scene.png"
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "note": "Анализ отзывов.",
+      "grid": null,
+      "box": {
+        "x": 0.0319,
+        "y": 0.2743,
+        "w": 0.1808,
+        "h": 0.1266
+      },
+      "px": {
+        "x": 53,
+        "y": 260,
+        "w": 300,
+        "h": 120
+      },
+      "aspect": 2.5,
+      "palette": [
+        {
+          "hex": "#f6d7c9",
+          "coverage": 0.7483
+        },
+        {
+          "hex": "#442b25",
+          "coverage": 0.1954
+        },
+        {
+          "hex": "#6f544c",
+          "coverage": 0.0225
+        },
+        {
+          "hex": "#b59c91",
+          "coverage": 0.0213
+        },
+        {
+          "hex": "#887163",
+          "coverage": 0.0125
+        }
+      ],
+      "detail": {
+        "energy": 36.6146
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 14,
+          "capHeightPx": 40.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7247,
+          "advTall": 0.8322,
+          "advX": 0.6593,
+          "gap": 0.1148,
+          "xRatio": 0.7146,
+          "stemW": 0.1826,
+          "contrast": 1.037,
+          "serif": null,
+          "densTall": 0.5713,
+          "densX": 0.5705,
+          "weight": 0.5713
+        },
+        "widthClass": "normal",
+        "weightClass": "bold",
+        "chosen": {
+          "family": "K2D",
+          "weight": 700,
+          "fontSizePx": 57,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "202d9f69c094"
+        }
+      }
+    },
+    {
+      "id": "description",
+      "kind": "text",
+      "note": "Original factual review-analysis case description",
+      "grid": null,
+      "box": {
+        "x": 0.0319,
+        "y": 0.4325,
+        "w": 0.182,
+        "h": 0.0759
+      },
+      "px": {
+        "x": 53,
+        "y": 410,
+        "w": 302,
+        "h": 72
+      },
+      "aspect": 4.1944,
+      "palette": [
+        {
+          "hex": "#f5d8c9",
+          "coverage": 0.8008
+        },
+        {
+          "hex": "#a88e83",
+          "coverage": 0.0878
+        },
+        {
+          "hex": "#6e534c",
+          "coverage": 0.0754
+        },
+        {
+          "hex": "#472f26",
+          "coverage": 0.019
+        },
+        {
+          "hex": "#f7f7e9",
+          "coverage": 0.017
+        }
+      ],
+      "detail": {
+        "energy": 55.3085
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 86,
+          "capHeightPx": 11,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.6369,
+          "advTall": 0.7293,
+          "advX": null,
+          "gap": 0.1019,
+          "xRatio": null,
+          "stemW": 0.1807,
+          "contrast": 1.0518,
+          "serif": 0.8088,
+          "densTall": 0.559,
+          "densX": null,
+          "weight": 0.559
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "case-action",
+      "kind": "control",
+      "note": "Разобрать кейс button",
+      "grid": null,
+      "box": {
+        "x": 0.0319,
+        "y": 0.538,
+        "w": 0.1459,
+        "h": 0.0643
+      },
+      "px": {
+        "x": 53,
+        "y": 510,
+        "w": 242,
+        "h": 61
+      },
+      "aspect": 3.9672,
+      "palette": [
+        {
+          "hex": "#d9e86a",
+          "coverage": 0.8678
+        },
+        {
+          "hex": "#e8d89b",
+          "coverage": 0.0551
+        },
+        {
+          "hex": "#98964d",
+          "coverage": 0.0288
+        },
+        {
+          "hex": "#575029",
+          "coverage": 0.0288
+        },
+        {
+          "hex": "#34281b",
+          "coverage": 0.0196
+        }
+      ],
+      "detail": {
+        "energy": 19.0716
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "console",
+      "kind": "chrome",
+      "note": "Large warm ivory console frame with rounded corners",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.2285,
+        "y": 0.0907,
+        "w": 0.7028,
+        "h": 0.6983
+      },
+      "px": {
+        "x": 379,
+        "y": 86,
+        "w": 1166,
+        "h": 662
+      },
+      "aspect": 1.7613,
+      "palette": [
+        {
+          "hex": "#f8f3e5",
+          "coverage": 0.9213
+        },
+        {
+          "hex": "#517b75",
+          "coverage": 0.0228
+        },
+        {
+          "hex": "#bfa790",
+          "coverage": 0.0214
+        },
+        {
+          "hex": "#ba5b46",
+          "coverage": 0.0177
+        },
+        {
+          "hex": "#e6cec8",
+          "coverage": 0.0168
+        }
+      ],
+      "detail": {
+        "energy": 20.3204
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "console-title",
+      "kind": "text",
+      "note": "Отзывы о продуктах",
+      "grid": null,
+      "box": {
+        "x": 0.2477,
+        "y": 0.1139,
+        "w": 0.2411,
+        "h": 0.0327
+      },
+      "px": {
+        "x": 411,
+        "y": 108,
+        "w": 400,
+        "h": 31
+      },
+      "aspect": 12.9032,
+      "palette": [
+        {
+          "hex": "#f7e7d8",
+          "coverage": 0.834
+        },
+        {
+          "hex": "#432922",
+          "coverage": 0.083
+        },
+        {
+          "hex": "#9d827a",
+          "coverage": 0.0408
+        },
+        {
+          "hex": "#6d554b",
+          "coverage": 0.0231
+        },
+        {
+          "hex": "#ceb9b1",
+          "coverage": 0.019
+        }
+      ],
+      "detail": {
+        "energy": 59.4515
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 19.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6275,
+          "advTall": 0.922,
+          "advX": 0.6147,
+          "gap": 0.0768,
+          "xRatio": 0.755,
+          "stemW": 0.1787,
+          "contrast": 1.1629,
+          "serif": null,
+          "densTall": 0.4801,
+          "densX": 0.5853,
+          "weight": 0.4801
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "product-select",
+      "kind": "control",
+      "note": "Bank product selector, Дебетовая карта",
+      "grid": null,
+      "box": {
+        "x": 0.7673,
+        "y": 0.1055,
+        "w": 0.1453,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 1273,
+        "y": 100,
+        "w": 241,
+        "h": 43
+      },
+      "aspect": 5.6047,
+      "palette": [
+        {
+          "hex": "#f8f7ea",
+          "coverage": 0.785
+        },
+        {
+          "hex": "#eccfc4",
+          "coverage": 0.165
+        },
+        {
+          "hex": "#b7aba0",
+          "coverage": 0.0267
+        },
+        {
+          "hex": "#76645c",
+          "coverage": 0.0142
+        },
+        {
+          "hex": "#372419",
+          "coverage": 0.0092
+        }
+      ],
+      "detail": {
+        "energy": 25.7699
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "review-count",
+      "kind": "text",
+      "note": "12 учебных отзывов",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.1857,
+        "w": 0.1688,
+        "h": 0.0222
+      },
+      "px": {
+        "x": 412,
+        "y": 176,
+        "w": 280,
+        "h": 21
+      },
+      "aspect": 13.3333,
+      "palette": [
+        {
+          "hex": "#f7f6e9",
+          "coverage": 0.8884
+        },
+        {
+          "hex": "#60473c",
+          "coverage": 0.0703
+        },
+        {
+          "hex": "#8b7869",
+          "coverage": 0.0168
+        },
+        {
+          "hex": "#d4c8c1",
+          "coverage": 0.0138
+        },
+        {
+          "hex": "#af9a96",
+          "coverage": 0.0107
+        }
+      ],
+      "detail": {
+        "energy": 45.0924
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 18,
+          "capHeightPx": 13.1,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5704,
+          "advTall": 0.6464,
+          "advX": 0.5704,
+          "gap": 0.076,
+          "xRatio": 0.7415,
+          "stemW": 0.16,
+          "contrast": 1.0748,
+          "serif": null,
+          "densTall": 0.5523,
+          "densX": 0.5351,
+          "weight": 0.5523
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "distribution",
+      "kind": "control",
+      "note": "Three proportional sentiment segments",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.2162,
+        "w": 0.6643,
+        "h": 0.0116
+      },
+      "px": {
+        "x": 412,
+        "y": 205,
+        "w": 1102,
+        "h": 11
+      },
+      "aspect": 100.1818,
+      "palette": [
+        {
+          "hex": "#4f7a73",
+          "coverage": 0.3202
+        },
+        {
+          "hex": "#b85843",
+          "coverage": 0.2264
+        },
+        {
+          "hex": "#b8a688",
+          "coverage": 0.1978
+        },
+        {
+          "hex": "#e8d0c3",
+          "coverage": 0.1387
+        },
+        {
+          "hex": "#cbd9ca",
+          "coverage": 0.1169
+        }
+      ],
+      "detail": {
+        "energy": 14.7361
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "sentiment-filters",
+      "kind": "control",
+      "note": "All, positive, negative and neutral sentiment filters with counts",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.2468,
+        "w": 0.4521,
+        "h": 0.0274
+      },
+      "px": {
+        "x": 412,
+        "y": 234,
+        "w": 750,
+        "h": 26
+      },
+      "aspect": 28.8462,
+      "palette": [
+        {
+          "hex": "#f8f7e9",
+          "coverage": 0.9042
+        },
+        {
+          "hex": "#6d554d",
+          "coverage": 0.0452
+        },
+        {
+          "hex": "#aa9c8c",
+          "coverage": 0.0307
+        },
+        {
+          "hex": "#d7c8c1",
+          "coverage": 0.0117
+        },
+        {
+          "hex": "#452c24",
+          "coverage": 0.0081
+        }
+      ],
+      "detail": {
+        "energy": 28.4085
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "topics-title",
+      "kind": "text",
+      "note": "Темы отзывов",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.3006,
+        "w": 0.211,
+        "h": 0.0264
+      },
+      "px": {
+        "x": 412,
+        "y": 285,
+        "w": 350,
+        "h": 25
+      },
+      "aspect": 14,
+      "palette": [
+        {
+          "hex": "#f8f7e9",
+          "coverage": 0.8965
+        },
+        {
+          "hex": "#3d231d",
+          "coverage": 0.0408
+        },
+        {
+          "hex": "#cfc0ba",
+          "coverage": 0.0304
+        },
+        {
+          "hex": "#a9968c",
+          "coverage": 0.0161
+        },
+        {
+          "hex": "#6d564b",
+          "coverage": 0.0161
+        }
+      ],
+      "detail": {
+        "energy": 38.1295
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 12,
+          "capHeightPx": 15.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6011,
+          "advTall": 0.1624,
+          "advX": 0.6173,
+          "gap": 0.0975,
+          "xRatio": 0.731,
+          "stemW": 0.1791,
+          "contrast": 1.1414,
+          "serif": 0.4103,
+          "densTall": 0.9011,
+          "densX": 0.6376,
+          "weight": 0.9011
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "topics",
+      "kind": "control",
+      "note": "Three semantic topic buttons, counts and proportional bars",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.3376,
+        "w": 0.2556,
+        "h": 0.2089
+      },
+      "px": {
+        "x": 412,
+        "y": 320,
+        "w": 424,
+        "h": 198
+      },
+      "aspect": 2.1414,
+      "palette": [
+        {
+          "hex": "#f8f7e7",
+          "coverage": 0.6467
+        },
+        {
+          "hex": "#f7d8c8",
+          "coverage": 0.2642
+        },
+        {
+          "hex": "#558278",
+          "coverage": 0.0371
+        },
+        {
+          "hex": "#be6449",
+          "coverage": 0.0277
+        },
+        {
+          "hex": "#c5a895",
+          "coverage": 0.0242
+        }
+      ],
+      "detail": {
+        "energy": 20.2793
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "weekly-title",
+      "kind": "text",
+      "note": "Динамика по неделям",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.5665,
+        "w": 0.223,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 412,
+        "y": 537,
+        "w": 370,
+        "h": 24
+      },
+      "aspect": 15.4167,
+      "palette": [
+        {
+          "hex": "#f8f7e8",
+          "coverage": 0.884
+        },
+        {
+          "hex": "#d1c4bc",
+          "coverage": 0.0366
+        },
+        {
+          "hex": "#846c67",
+          "coverage": 0.0305
+        },
+        {
+          "hex": "#a6958c",
+          "coverage": 0.0254
+        },
+        {
+          "hex": "#4b3530",
+          "coverage": 0.0234
+        }
+      ],
+      "detail": {
+        "energy": 41.8014
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 17,
+          "capHeightPx": 12.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6436,
+          "advTall": null,
+          "advX": 0.6436,
+          "gap": 0.0901,
+          "xRatio": 0.715,
+          "stemW": 0.1757,
+          "contrast": 1.0521,
+          "serif": 0.6494,
+          "densTall": null,
+          "densX": 0.6331,
+          "weight": 0.6331
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "weekly-chart",
+      "kind": "control",
+      "note": "Four weekly stacked bars and week labels",
+      "grid": null,
+      "box": {
+        "x": 0.2483,
+        "y": 0.6086,
+        "w": 0.2568,
+        "h": 0.0939
+      },
+      "px": {
+        "x": 412,
+        "y": 577,
+        "w": 426,
+        "h": 89
+      },
+      "aspect": 4.7865,
+      "palette": [
+        {
+          "hex": "#f5f4e7",
+          "coverage": 0.3554
+        },
+        {
+          "hex": "#577a76",
+          "coverage": 0.2641
+        },
+        {
+          "hex": "#b85a48",
+          "coverage": 0.194
+        },
+        {
+          "hex": "#c2aa8c",
+          "coverage": 0.1644
+        },
+        {
+          "hex": "#cd8470",
+          "coverage": 0.0221
+        }
+      ],
+      "detail": {
+        "energy": 17.1937
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "reviews-title",
+      "kind": "text",
+      "note": "Приложение",
+      "grid": null,
+      "box": {
+        "x": 0.5341,
+        "y": 0.3006,
+        "w": 0.1808,
+        "h": 0.0274
+      },
+      "px": {
+        "x": 886,
+        "y": 285,
+        "w": 300,
+        "h": 26
+      },
+      "aspect": 11.5385,
+      "palette": [
+        {
+          "hex": "#f8f7e9",
+          "coverage": 0.8898
+        },
+        {
+          "hex": "#816f62",
+          "coverage": 0.0356
+        },
+        {
+          "hex": "#432626",
+          "coverage": 0.0276
+        },
+        {
+          "hex": "#ab9890",
+          "coverage": 0.0241
+        },
+        {
+          "hex": "#d9cdc5",
+          "coverage": 0.023
+        }
+      ],
+      "detail": {
+        "energy": 43.6291
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 11,
+          "capHeightPx": 16,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6883,
+          "advTall": 0.1877,
+          "advX": 0.6883,
+          "gap": 0.0939,
+          "xRatio": 0.7427,
+          "stemW": 0.1841,
+          "contrast": 1.1221,
+          "serif": 0.7237,
+          "densTall": 0.8683,
+          "densX": 0.6242,
+          "weight": 0.8683
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "visible-count",
+      "kind": "text",
+      "note": "Current visible review count, 4 of 4",
+      "grid": null,
+      "box": {
+        "x": 0.8831,
+        "y": 0.3027,
+        "w": 0.0301,
+        "h": 0.0211
+      },
+      "px": {
+        "x": 1465,
+        "y": 287,
+        "w": 50,
+        "h": 20
+      },
+      "aspect": 2.5,
+      "palette": [
+        {
+          "hex": "#f8f6eb",
+          "coverage": 0.8067
+        },
+        {
+          "hex": "#886b62",
+          "coverage": 0.084
+        },
+        {
+          "hex": "#b69a8d",
+          "coverage": 0.0588
+        },
+        {
+          "hex": "#e0d4c8",
+          "coverage": 0.0336
+        },
+        {
+          "hex": "#503830",
+          "coverage": 0.0168
+        }
+      ],
+      "detail": {
+        "energy": 13.1117
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 4,
+          "capHeightPx": 9.4,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": null,
+          "advTall": null,
+          "advX": null,
+          "gap": 0.494,
+          "xRatio": null,
+          "stemW": 0.2024,
+          "contrast": 0.9859,
+          "serif": null,
+          "densTall": null,
+          "densX": null,
+          "weight": null
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "topic-description",
+      "kind": "text",
+      "note": "Скорость работы, вход и удобство ежедневных действий.",
+      "grid": null,
+      "box": {
+        "x": 0.5341,
+        "y": 0.3354,
+        "w": 0.3797,
+        "h": 0.0264
+      },
+      "px": {
+        "x": 886,
+        "y": 318,
+        "w": 630,
+        "h": 25
+      },
+      "aspect": 25.2,
+      "palette": [
+        {
+          "hex": "#f8f7e9",
+          "coverage": 0.8804
+        },
+        {
+          "hex": "#d5c9bf",
+          "coverage": 0.0434
+        },
+        {
+          "hex": "#7b6258",
+          "coverage": 0.0418
+        },
+        {
+          "hex": "#ae9a90",
+          "coverage": 0.0312
+        },
+        {
+          "hex": "#533b35",
+          "coverage": 0.0032
+        }
+      ],
+      "detail": {
+        "energy": 34.7682
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 39,
+          "capHeightPx": 12.8,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5848,
+          "advTall": 0.7797,
+          "advX": 0.5458,
+          "gap": 0.078,
+          "xRatio": 0.6864,
+          "stemW": 0.1665,
+          "contrast": 1.0411,
+          "serif": null,
+          "densTall": 0.4034,
+          "densX": 0.5762,
+          "weight": 0.4034
+        },
+        "widthClass": "condensed",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "review-feed",
+      "kind": "control",
+      "note": "Four actual authored example quotes with tone labels, source weeks and IDs",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.5341,
+        "y": 0.384,
+        "w": 0.3797,
+        "h": 0.2838
+      },
+      "px": {
+        "x": 886,
+        "y": 364,
+        "w": 630,
+        "h": 269
+      },
+      "aspect": 2.342,
+      "palette": [
+        {
+          "hex": "#f7f5e8",
+          "coverage": 0.9197
+        },
+        {
+          "hex": "#412b24",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#6e5850",
+          "coverage": 0.0206
+        },
+        {
+          "hex": "#c9b9b1",
+          "coverage": 0.0195
+        },
+        {
+          "hex": "#9c887f",
+          "coverage": 0.0172
+        }
+      ],
+      "detail": {
+        "energy": 25.643
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "demo-footer",
+      "kind": "text",
+      "note": "Демо · отзывы написаны для примера и не принадлежат реальным клиентам",
+      "grid": null,
+      "box": {
+        "x": 0.2477,
+        "y": 0.7542,
+        "w": 0.6631,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 411,
+        "y": 715,
+        "w": 1100,
+        "h": 24
+      },
+      "aspect": 45.8333,
+      "palette": [
+        {
+          "hex": "#f8ede7",
+          "coverage": 0.918
+        },
+        {
+          "hex": "#d9c9bc",
+          "coverage": 0.0328
+        },
+        {
+          "hex": "#a59186",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#7a5e52",
+          "coverage": 0.0242
+        }
+      ],
+      "detail": {
+        "energy": 25.2785
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 59,
+          "capHeightPx": 10.8,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6818,
+          "advTall": null,
+          "advX": 0.6818,
+          "gap": 0.093,
+          "xRatio": 0.7893,
+          "stemW": 0.1815,
+          "contrast": 1.1486,
+          "serif": 1.0687,
+          "densTall": null,
+          "densX": 0.5829,
+          "weight": 0.5829
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "feedback-paper",
+      "kind": "texture",
+      "note": "Clean warm ivory paper surface below the last quote, without text or other ink",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.6932,
+        "y": 0.6951,
+        "w": 0.217,
+        "h": 0.0264
+      },
+      "px": {
+        "x": 1150,
+        "y": 659,
+        "w": 360,
+        "h": 25
+      },
+      "aspect": 14.4,
+      "palette": [
+        {
+          "hex": "#f8eee8",
+          "coverage": 1
+        }
+      ],
+      "detail": {
+        "energy": 1.0084
+      },
+      "medium": "raster",
+      "plate": "public/images/feedback-paper.webp",
+      "text": null,
+      "productionSource": "assets/plates/feedback-paper.png"
+    },
+    {
+      "id": "award-title",
+      "kind": "text",
+      "note": "Award result title: 1st place",
+      "grid": null,
+      "box": {
+        "x": 0.0319,
+        "y": 0.8766,
+        "w": 0.2592,
+        "h": 0.0401
+      },
+      "px": {
+        "x": 53,
+        "y": 831,
+        "w": 430,
+        "h": 38
+      },
+      "aspect": 11.3158,
+      "palette": [
+        {
+          "hex": "#f6d6c8",
+          "coverage": 0.9057
+        },
+        {
+          "hex": "#422a24",
+          "coverage": 0.0686
+        },
+        {
+          "hex": "#b1928c",
+          "coverage": 0.0145
+        },
+        {
+          "hex": "#6e554d",
+          "coverage": 0.008
+        },
+        {
+          "hex": "#8b7868",
+          "coverage": 0.0032
+        }
+      ],
+      "detail": {
+        "energy": 31.9114
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 7,
+          "capHeightPx": 27.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6909,
+          "advTall": 0.1818,
+          "advX": 0.6909,
+          "gap": 0.0909,
+          "xRatio": 0.7655,
+          "stemW": 0.1663,
+          "contrast": 1.1156,
+          "serif": null,
+          "densTall": 0.8801,
+          "densX": 0.5849,
+          "weight": 0.8801
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "award-label",
+      "kind": "text",
+      "note": "«Лидеры цифровой трансформации», 2025",
+      "grid": null,
+      "box": {
+        "x": 0.0319,
+        "y": 0.923,
+        "w": 0.3014,
+        "h": 0.0243
+      },
+      "px": {
+        "x": 53,
+        "y": 875,
+        "w": 500,
+        "h": 23
+      },
+      "aspect": 21.7391,
+      "palette": [
+        {
+          "hex": "#f5d6c8",
+          "coverage": 0.8447
+        },
+        {
+          "hex": "#6c5147",
+          "coverage": 0.0638
+        },
+        {
+          "hex": "#c0a49a",
+          "coverage": 0.0405
+        },
+        {
+          "hex": "#987b72",
+          "coverage": 0.0263
+        },
+        {
+          "hex": "#f7f4e9",
+          "coverage": 0.0248
+        }
+      ],
+      "detail": {
+        "energy": 38.4368
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 34,
+          "capHeightPx": 12.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6415,
+          "advTall": 0.6683,
+          "advX": 0.6415,
+          "gap": 0.0802,
+          "xRatio": 0.7457,
+          "stemW": 0.1486,
+          "contrast": 1.0008,
+          "serif": 0.4094,
+          "densTall": 0.4628,
+          "densX": 0.5545,
+          "weight": 0.4628
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "contribution",
+      "kind": "text",
+      "note": "Original qualified team contribution mentioning Газпромбанк",
+      "grid": null,
+      "box": {
+        "x": 0.3677,
+        "y": 0.8861,
+        "w": 0.3315,
+        "h": 0.0506
+      },
+      "px": {
+        "x": 610,
+        "y": 840,
+        "w": 550,
+        "h": 48
+      },
+      "aspect": 11.4583,
+      "palette": [
+        {
+          "hex": "#f3d2c3",
+          "coverage": 0.829
+        },
+        {
+          "hex": "#bca297",
+          "coverage": 0.0729
+        },
+        {
+          "hex": "#533a32",
+          "coverage": 0.0488
+        },
+        {
+          "hex": "#83685e",
+          "coverage": 0.0323
+        },
+        {
+          "hex": "#f8f5ed",
+          "coverage": 0.0169
+        }
+      ],
+      "detail": {
+        "energy": 42.4142
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 73,
+          "capHeightPx": 13.3,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6113,
+          "advTall": 0.6706,
+          "advX": 0.6113,
+          "gap": 0.0764,
+          "xRatio": 0.7427,
+          "stemW": 0.1609,
+          "contrast": 1.0738,
+          "serif": 0.4532,
+          "densTall": 0.5289,
+          "densX": 0.5685,
+          "weight": 0.5289
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    }
+  ]
+}

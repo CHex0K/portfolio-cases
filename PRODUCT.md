@@ -1,0 +1,51 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+Delegated by the user: a local website using HTML, JavaScript, CSS, or a suitable framework. Use Vite with native HTML/CSS/JavaScript, GSAP, and Lenis. No server, login, database, or external deployment is required.
+
+## Users
+
+Visitors exploring Alexander Zelentsov's AI and data projects. Hiring managers and potential collaborators are an inferred audience, not a confirmed exclusive target.
+
+## Product Purpose
+
+Present real project cases as an immersive website. Scrolling should move visitors smoothly through projects, each with a specific visual scene and an understandable challenge, contribution, and result.
+
+## Capabilities and Constraints
+
+- Build locally in the current repository. Do not register or publish a hosted site.
+- Provide scroll driven case exploration, case details, and access to all 47 source cases.
+- The user delegated visual direction and technology choices and requested a distinctive, contemporary, professional result.
+- Preserve team contribution wording and distinguish implemented results from estimates and hypothetical scenarios.
+- Generated scenes and sample interactive data are illustrations, not screenshots or evidence of actual deployments.
+- The user selected the exact Archive Desk composition `.impeccable/mocks/knowledge-integrated/archive-desk.png` for the knowledge chapter on 27 November 2026. The authored «Контекст» screens retain library → source document → search order, starting at Archive. Three text controls, an HTML synthetic-source excerpt, native enlargement and the working prototype remain available. Eligible desktop scrolling reverses or advances the story; phones, short viewports and reduced motion retain manual states. Mobile captures remain scrollable. There is no timer or live model; original case proof follows the local story without changing its meaning.
+- The separate knowledge prototype retains its features; compact desktop styling and fresh desktop/mobile browser captures support the approved composition. It uses six synthetic documents, three collections, a global demo role, year/name filters, prepared answers and source navigation. It invokes no LLM, backend or authentication; restricted-item states are UI examples, and all synthetic data is public.
+- The other four featured chapters retain working local demonstrations: a tractor replay over 48 synthetic telemetry samples with a synchronized field route; product/topic/sentiment exploration of 36 authored reviews; four generated wildlife samples with prepared event labels and optional annotations; and a three-provider payout simulator with validation, availability/limit checks, failover, synthetic limit debits, history and reset. These demonstrations use case-specific layouts and chapter color families. They invoke no wildlife classifier or payment service.
+- The video-analysis chapter switches between the full Apple “Don’t Blink” video and a 17.5-second NASA excerpt, both with original audio and extracted frames. Apple has authored RU/EN scene descriptions grounded in a Gemini video analysis and checked frames; NASA has official English captions and a prepared Russian translation. Each example has 11 labeled features including brand, advertised object and key benefits. An ellipsis reveals all features. Switching examples stops the previous audio. These are prepared examples, not live analysis or a claim of working with Apple/NASA.
+- The user-approved future-graphite scene places this live demo in a TV and portrait tablet connected by amber cable. Two graphite screen-faced robots brace the tablet; a third takes notes before the TV. Native asynchronous kaomoji express effort, strength, thought and insight. Expressions have a pause control, stop offscreen/hidden, and default to static for reduced motion. At <=900px the devices stack; the warm cream analysis remains fixed across themes. The existing manual playback, 5% volume, case facts and one NDA disclosure remain.
+
+## Evidence on Hand
+
+- `Все кейсы.docx`: 47 case descriptions with challenge, work, and result.
+- `резюме_Зеленцов_Александр_Вадимович.pdf`: supplied by the user to establish identity, role, experience, and contacts.
+- Name: Александр Зеленцов. Role: Team Lead AI Engineer / Senior AI Engineer.
+- Contact: alexzele2206@gmail.com. GitHub: https://github.com/CHex0K/Portfolio.
+- Resume reports 4+ years of experience, current work at Media Direction Group since September 2024, and hackathon awards.
+- Not all source cases are deployed products. The resume also describes team hackathon work and expert case development.
+- The nonvideo datasets are synthetic teaching examples in `src/data/demo-data.js`; they contain no working documents or customer records. The knowledge preparation script copies its six documents into the public mock's `data.js`. The wildlife atlas is generated. Interface screenshots in `artifacts/` capture actual local UIs; the three `product-knowledge-*.png` files are real browser captures of the authored prototype, not corporate screenshots. Generated concepts in `.impeccable/mocks/` remain internal design guidance.
+
+## Product Principles
+
+- Use descriptive project and screen names. Avoid advertising slogans, rhetorical headings and redundant supporting lines; preserve factual results and qualifications.
+
+- Let visitors understand a project's meaning before asking them to read its technical detail.
+- Keep the original evidence and qualifications visible in project details.
+- Make every project findable without requiring a complete scroll tour.
+- Preserve normal keyboard, touch, and reduced motion navigation.

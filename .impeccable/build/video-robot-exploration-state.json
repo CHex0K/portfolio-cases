@@ -1,0 +1,106 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-11-27T06:26:51.225Z",
+  "comp": null,
+  "direction": "c96ee18f",
+  "breakpoint": "1920x1200",
+  "artifact": null,
+  "phase": "comps",
+  "phases": {
+    "comps": {
+      "status": "open",
+      "openedAt": "2026-11-27T06:26:51.225Z",
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-11-27T06:29:10.403Z",
+          "text": "Video case: user-pinned TV + tablet in robot viewers hand + physical cable. Three compositional probes retain copper material identity: side-viewer, over-shoulder, analysis-hands. Conversation images current section and user sketch are references via built-in image tool. No comp selected or page code changed."
+        },
+        {
+          "at": "2026-11-27T06:38:48.163Z",
+          "text": "User refined analysis-hands: remove large hand, add two small cute chibi robots supporting lower tablet corners. Built-in GPT Image edit saved as .impeccable/mocks/video-robot/two-chibi.png with exact prompt and sidecar. No final comp approval or website code changes; latest revision recorded in concepts.json."
+        },
+        {
+          "at": "2026-11-27T06:45:16.909Z",
+          "text": "User requested third chibi in front of TV taking notes on its own tablet, realistic materials. Three built-in GPT Image edits saved as note-left, note-centre, note-right.png with exact prompt sidecars and provenance. Original two tablet supporters retained; no comp approval or page implementation changes. Latest group: note-variants.json."
+        },
+        {
+          "at": "2026-11-27T06:55:51.101Z",
+          "text": "User selected note-centre composition but rejected original character design. Four GPT Image edits compare matte appliances, retro instruments, dark ceramic robots and textile robotics. Layout selected only; character family and final concept remain unapproved. Exact prompts and sources: video-robot/robot-style-variants.json. No website implementation changes."
+        },
+        {
+          "at": "2026-11-27T07:00:36.177Z",
+          "text": "User clarified FUTURISTIC robots with actual screen faces displaying kaomoji, rejecting retro direction. Three GPT Image edits: future-pearl, future-graphite, future-lilac. TV/tablet/cable note-centre composition retained. All character variants unapproved; no website code changed. Prompts and provenance in future-robot-variants.json."
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "plates": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "hero": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "sections": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "motion": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "responsive": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "review": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": null
+}

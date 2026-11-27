@@ -1,0 +1,1051 @@
+---
+name: "Александр Зеленцов · AI Engineer"
+description: "Applied AI made tangible through material dioramas and readable project evidence."
+colors:
+  payments-gallery-scene-ground: '#e1edf2'
+  payments-gallery-ink: '#203c4a'
+  payments-gallery-muted: '#4e6978'
+  payments-gallery-accent: '#276c72'
+  payments-gallery-frame-line: '#f8fcfd'
+  payments-gallery-selection: '#c9e5e4'
+  payments-gallery-dialog-header: '#edf4f6'
+  payments-gallery-dialog-line: '#cadce4'
+  payments-gallery-scrollbar: '#a3becb'
+  payments-gallery-scrollbar-track: '#e9f1f5'
+  payments-gallery-line: rgb(76 110 128 / 25%)
+  payments-gallery-proof-line: rgb(76 110 128 / 30%)
+  payments-gallery-scene-fade: rgb(225 237 242 / 65%)
+  payments-gallery-frame-shadow: rgb(34 66 80 / 18%)
+  payments-gallery-frame-shadow-mobile: rgb(34 66 80 / 16%)
+  payments-gallery-dialog-shadow: rgb(10 34 45 / 35%)
+  payments-gallery-backdrop: rgb(15 38 49 / 75%)
+  payments-product-ground: '#eef4f6'
+  payments-product-canvas: '#f6f9fa'
+  payments-product-paper: '#fff'
+  payments-product-ink: '#233f4d'
+  payments-product-muted: '#546c7a'
+  payments-product-sidebar: '#173946'
+  payments-product-sidebar-ink: '#e2edf1'
+  payments-product-sidebar-muted: '#a5bdc6'
+  payments-product-brand-mark: '#b9d9d8'
+  payments-product-navigation-hover: '#214957'
+  payments-product-navigation-current: '#2c5664'
+  payments-product-avatar: '#c3dedf'
+  payments-product-avatar-ink: '#244d55'
+  payments-product-topbar-line: '#dce6ea'
+  payments-product-breadcrumb: '#a6bac3'
+  payments-product-environment: '#3c8278'
+  payments-product-scrollbar: '#b9ccd5'
+  payments-product-scenario-ground: '#e8f0f3'
+  payments-product-scenario-ink: '#1d636c'
+  payments-product-primary: '#236b72'
+  payments-product-primary-hover: '#19545b'
+  payments-product-secondary-line: '#c4d7df'
+  payments-product-secondary-ink: '#315966'
+  payments-product-line: '#d9e5e9'
+  payments-product-field-line: '#bfd0d8'
+  payments-product-draft-ink: '#8a6132'
+  payments-product-good-ink: '#286458'
+  payments-product-good-ground: '#e5f2ec'
+  payments-product-warn-ink: '#855e31'
+  payments-product-warn-ground: '#f6eddc'
+  payments-product-route: '#39857f'
+  payments-product-route-alternative: '#d1dfe5'
+  payments-product-source-line: '#c9dbe2'
+  payments-product-source-ground: '#f0f6f8'
+  payments-product-provider-selected-line: '#63a69d'
+  payments-product-provider-selected: '#eef8f5'
+  payments-product-provider-unavailable: '#f5f6f6'
+  payments-product-provider-mark: '#e7eff2'
+  payments-product-provider-selected-mark: '#cee9e1'
+  payments-product-provider-mark-ink: '#276b5f'
+  payments-product-priority: '#718994'
+  payments-product-amount: '#2e5260'
+  payments-product-capacity-ground: '#e3ecef'
+  payments-product-capacity: '#8caeb9'
+  payments-product-capacity-selected: '#5f9f91'
+  payments-product-legend-line: '#e4ecef'
+  payments-product-legend-alternative: '#c5d7df'
+  payments-product-inspector: '#eaf1f4'
+  payments-product-inspector-line: '#d7e4e9'
+  payments-product-decision-line: '#cfdfe5'
+  payments-product-decision-ink: '#306c70'
+  payments-product-trace-line: '#bdcfd8'
+  payments-product-trace-ink: '#667f8d'
+  payments-product-trace-selected: '#d4eae3'
+  payments-product-trace-selected-ink: '#2d7768'
+  payments-product-trace-selected-line: '#9ac2b8'
+  payments-product-note-line: '#cfdee5'
+  payments-product-notice-line: '#bddbd1'
+  payments-product-notice-ground: '#edf7f2'
+  payments-product-error-ink: '#913e2c'
+  payments-product-error-line: '#e3c4bb'
+  payments-product-error-ground: '#fff1eb'
+  payments-product-table-line: '#e0e9ed'
+  payments-product-ledger-selected: '#edf6f6'
+  payments-product-operation-link: '#256976'
+  payments-product-operation-time: '#637c89'
+  payments-product-provider-letter: '#e9f0f3'
+  payments-product-neutral-label: '#e7eff3'
+  payments-product-focus: '#246c74'
+  payments-product-selection: '#c6e4e0'
+  payments-product-selection-ink: '#183d44'
+  payments-product-scenario-shadow: rgb(27 68 81 / 8%)
+  ground: "#f3f4f0"
+  ink: "#202720"
+  muted: "#5b625a"
+  line: "#ced1c9"
+  accent: "#dce77e"
+  surface: "#e8ebe1"
+  header: "rgb(243 244 240 / 92%)"
+  blue-ground: "#e3ebf3"
+  blue-ink: "#243442"
+  blue-muted: "#4e6171"
+  sage-ground: "#e3e9d9"
+  sage-ink: "#243127"
+  sage-muted: "#50604b"
+  peach-ground: "#f1dfd5"
+  peach-ink: "#3f2b27"
+  peach-muted: "#745449"
+  ice-ground: "#dfeaf0"
+  ice-ink: "#233a44"
+  ice-muted: "#4c6570"
+  ground-dark: "#1c2421"
+  ink-dark: "#eef1e7"
+  muted-dark: "#b6beb1"
+  line-dark: "#47524a"
+  surface-dark: "#26332b"
+  header-dark: "rgb(28 36 33 / 94%)"
+  blue-ground-dark: "#253746"
+  blue-ink-dark: "#e9eef3"
+  blue-muted-dark: "#b8c7d2"
+  sage-ground-dark: "#2c392a"
+  sage-ink-dark: "#eef2e3"
+  sage-muted-dark: "#becab3"
+  peach-ground-dark: "#49332c"
+  peach-ink-dark: "#f4e6dd"
+  peach-muted-dark: "#dbc0ae"
+  ice-ground-dark: "#243a43"
+  ice-ink-dark: "#e5eef1"
+  ice-muted-dark: "#b7cbd1"
+  copper-ground: "#a8422b"
+  copper-ink: "#fff6ed"
+  copper-muted: "#ffeadf"
+  forest-ground: "#172c24"
+  forest-ink: "#f0f2e4"
+  forest-muted: "#c1cdba"
+  focus: "#6e7b27"
+  solid-hover: "#46513b"
+  scene-control-ink: "#263024"
+  scene-control-hover: "#e6eeab"
+  analysis-ground: "#f8e9db"
+  analysis-ink: "#352e29"
+  analysis-muted: "#715d50"
+  analysis-line: "#dcc7b7"
+  analysis-accent: "#a5432b"
+  analysis-selected: "#eed2c0"
+  analysis-hover: "#f2ddce"
+  analysis-header: "#f0d9ca"
+  analysis-footer: "#efddd0"
+  analysis-scrollbar: "#ac8270"
+  analysis-ground-dark: "#2d2521"
+  analysis-ink-dark: "#f2e7dd"
+  analysis-muted-dark: "#cbb4a3"
+  analysis-line-dark: "#514036"
+  analysis-accent-dark: "#dfaa8e"
+  analysis-selected-dark: "#4d3329"
+  analysis-hover-dark: "#382b25"
+  analysis-header-dark: "#3c2b24"
+  analysis-footer-dark: "#3a2922"
+  analysis-scrollbar-dark: "#97735e"
+  analysis-media-ground: "#0c0d0d"
+  graphite-scene-ground: "#a13d27"
+  graphite-face: "#e9f4f6"
+  graphite-tv-ink: "#f3f2ed"
+  graphite-tv-muted: "#d0c8bf"
+  graphite-video-ground: "#080909"
+  analysis-shadow: "rgb(49 27 18 / 22%)"
+  knowledge-product-sidebar: "#203746"
+  knowledge-product-canvas: "#f9faf9"
+  knowledge-product-inspector: "#eaf1f5"
+  knowledge-product-ink: "#263e4d"
+  knowledge-product-muted: "#526b79"
+  knowledge-product-accent: "#2c6576"
+  knowledge-product-line: "#d8e2e7"
+  knowledge-product-selected: "#deebf1"
+  knowledge-product-source-selected: "#e2edf3"
+  knowledge-product-paper: "#fff"
+  knowledge-product-focus: "#548397"
+  knowledge-desk-ground: "#253741"
+  knowledge-desk-ink: "#f0f1ed"
+  knowledge-desk-muted: "#c2cdd2"
+  knowledge-desk-line: "rgb(204 218 224 / 38%)"
+  knowledge-desk-zoom: "#edf3f5"
+  living-archive-ink: "#293d49"
+  living-archive-muted: "#52616a"
+  living-archive-line: "#c6c5b9"
+  agro-scene-ground: "#283b29"
+  agro-scene-ink: "#f5f5e9"
+  agro-scene-muted: "#e0e4c8"
+  agro-console-ground: "#f1efdf"
+  agro-console-surface: "#dfe2bd"
+  agro-console-ink: "#2d3b23"
+  agro-console-muted: "#4e5c3e"
+  agro-console-line: "#cdd0b3"
+  agro-console-accent: "#4c602e"
+  agro-console-selected: "#e1e6c4"
+  agro-map-frame: "#d9ddba"
+  agro-parcel-one: "#adb982"
+  agro-parcel-two: "#c4c999"
+  agro-map-ink: "#2f4025"
+  agro-map-label: "#fffdec"
+  agro-route: "#f5f8eb"
+  agro-tractor: "#4b6135"
+  agro-tractor-outline: "#faffec"
+  agro-anomaly: "#e5c572"
+  agro-assessment: "#dce1bc"
+  agro-track: "#d5d8c3"
+  agro-track-line: "#b7bca0"
+  feedback-scene-ground: "#f2d3c2"
+  feedback-scene-ink: "#432c24"
+  feedback-scene-muted: "#6c4d40"
+  feedback-console-ground: "#fff9f2"
+  feedback-console-surface: "#fae9de"
+  feedback-console-ink: "#432c24"
+  feedback-console-muted: "#765747"
+  feedback-console-line: "#e7c5b1"
+  feedback-console-accent: "#80543e"
+  feedback-console-selected: "#f4d6c4"
+  feedback-positive: "#517f75"
+  feedback-negative: "#ba5b43"
+  feedback-neutral: "#b59b83"
+  feedback-tone-positive: "#3e675d"
+  feedback-tone-negative: "#9b4936"
+  feedback-tone-neutral: "#735e4f"
+  feedback-console-border: "#fff0e4"
+  feedback-focus: "#845c41"
+  feedback-selection: "#e8ba9f"
+  feedback-scrollbar: "#c8a18a"
+  feedback-field-ground: "#fff7ee"
+  feedback-field-line: "#dfbba7"
+  feedback-header: "rgb(250 233 222 / 68%)"
+  feedback-footer: "rgb(250 233 222 / 45%)"
+  feedback-topic-hover: "rgb(244 214 196 / 55%)"
+  feedback-console-shadow: "rgb(98 56 32 / 20%)"
+  feedback-proof-line: "rgb(106 69 48 / 32%)"
+typography:
+  payments-headline:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: clamp(38px,3.2vw,74px)
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: -.04em
+  payments-headline-tablet:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 46px
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: -.04em
+  payments-headline-mobile:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 39px
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: -.04em
+  payments-description:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: clamp(15px,.98vw,20px)
+    fontWeight: 400
+    lineHeight: 1.55
+  payments-gallery-body:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 14px
+    fontWeight: 400
+  payments-gallery-tab-mobile:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 13px
+    fontWeight: 400
+  payments-gallery-caption:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 17px
+    fontWeight: 600
+    letterSpacing: -.02em
+  payments-gallery-caption-mobile:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 16px
+    fontWeight: 600
+    letterSpacing: -.02em
+  payments-gallery-note:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.6
+  payments-gallery-note-mobile:
+    fontFamily: Manrope Variable, sans-serif
+    fontSize: 11px
+    fontWeight: 400
+    lineHeight: 1.6
+  payments-product-body:
+    fontFamily: Manrope, sans-serif
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-heading:
+    fontFamily: Manrope, sans-serif
+    fontSize: 27px
+    fontWeight: 650
+    lineHeight: 1.3
+    letterSpacing: -.025em
+  payments-product-heading-mobile:
+    fontFamily: Manrope, sans-serif
+    fontSize: 23px
+    fontWeight: 650
+    lineHeight: 1.3
+    letterSpacing: -.025em
+  payments-product-section:
+    fontFamily: Manrope, sans-serif
+    fontSize: 17px
+    fontWeight: 650
+    lineHeight: 1.5
+    letterSpacing: -.025em
+  payments-product-label:
+    fontFamily: Manrope, sans-serif
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-control:
+    fontFamily: Manrope, sans-serif
+    fontSize: 12px
+    fontWeight: 600
+    lineHeight: 1.5
+  payments-product-control-mobile:
+    fontFamily: Manrope, sans-serif
+    fontSize: 11px
+    fontWeight: 600
+    lineHeight: 1.5
+  payments-product-meta:
+    fontFamily: Manrope, sans-serif
+    fontSize: 11px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-status:
+    fontFamily: Manrope, sans-serif
+    fontSize: 11px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-footer:
+    fontFamily: Manrope, sans-serif
+    fontSize: 10px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-footer-mobile:
+    fontFamily: Manrope, sans-serif
+    fontSize: 9px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-amount:
+    fontFamily: Manrope, sans-serif
+    fontSize: 16px
+    fontWeight: 400
+    lineHeight: 1.5
+  payments-product-provider:
+    fontFamily: Manrope, sans-serif
+    fontSize: 13px
+    fontWeight: 600
+    lineHeight: 1.5
+  feedback-headline:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(42px, 3.44vw, 78px)"
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: "-.04em"
+  feedback-description:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(14px, .965vw, 20px)"
+    fontWeight: 400
+    lineHeight: 1.5
+  feedback-headline-tablet:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "46px"
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: "-.04em"
+  feedback-headline-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "39px"
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: "-.04em"
+  feedback-body:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(14px, .965vw, 18px)"
+    fontWeight: 400
+    lineHeight: 1.5
+  feedback-console-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(20px, 1.57vw, 30px)"
+    fontWeight: 650
+    lineHeight: 1.4
+    letterSpacing: "-.015em"
+  feedback-select:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(14px, .965vw, 18px)"
+    fontWeight: 400
+    lineHeight: 1.3
+  feedback-section-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(17px, 1.205vw, 23px)"
+    fontWeight: 650
+    lineHeight: 1.4
+    letterSpacing: "-.015em"
+  feedback-topic:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(15px, 1.085vw, 20px)"
+    fontWeight: 550
+    lineHeight: 1.3
+  feedback-dynamics-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(14px, .965vw, 18px)"
+    fontWeight: 650
+    letterSpacing: "-.015em"
+  feedback-metadata:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(12px, .844vw, 16px)"
+    fontWeight: 400
+    lineHeight: 1.5
+  agro-headline:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(36px, 2.68vw, 68px)"
+    fontWeight: 650
+    lineHeight: 1.08
+    letterSpacing: "-.04em"
+  agro-description:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(13px, .9vw, 20px)"
+    fontWeight: 400
+    lineHeight: 1.45
+  agro-body:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(13px, .84vw, 18px)"
+    fontWeight: 400
+    lineHeight: 1.5
+  agro-console-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(20px, 1.3vw, 28px)"
+    fontWeight: 700
+    lineHeight: 1.4
+    letterSpacing: "-.015em"
+  agro-chart-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(16px, 1.05vw, 22px)"
+    fontWeight: 650
+    lineHeight: 1.5
+    letterSpacing: "-.015em"
+  agro-value:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(19px, 1.35vw, 28px)"
+    fontWeight: 650
+    lineHeight: 1.3
+    letterSpacing: "-.035em"
+  agro-metadata:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(11px, .725vw, 15px)"
+    fontWeight: 400
+    lineHeight: 1.5
+  living-archive-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(10.5px, .756vw, 12px)"
+    fontWeight: 650
+    lineHeight: 1.5
+  living-archive-excerpt:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "12.5px"
+    fontWeight: 400
+    lineHeight: 1.8
+  living-archive-meta:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "10.5px"
+    fontWeight: 400
+    lineHeight: 1.65
+  knowledge-desk-heading:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(32px, 2.52vw, 56px)"
+    fontWeight: 700
+    lineHeight: 1.12
+    letterSpacing: "-.035em"
+  knowledge-desk-description:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(14px, 1.009vw, 18px)"
+    fontWeight: 400
+    lineHeight: 1.6
+  knowledge-desk-tab:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "13px"
+    fontWeight: 600
+    lineHeight: 1.6
+  knowledge-desk-tab-detail:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "10px"
+    fontWeight: 400
+    lineHeight: 1.5
+  knowledge-product-heading:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "27px"
+    fontWeight: 650
+    lineHeight: 1.4
+    letterSpacing: "-.035em"
+  knowledge-product-body:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: 1.65
+  knowledge-product-answer:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "15px"
+    fontWeight: 400
+    lineHeight: 1.95
+  knowledge-product-meta:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "11px"
+    fontWeight: 400
+    lineHeight: 1.65
+  knowledge-product-support:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "12px"
+    fontWeight: 400
+    lineHeight: 1.65
+  analysis-heading:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(36px, 2.8vw, 48px)"
+    fontWeight: 500
+    lineHeight: 1.1
+    letterSpacing: "-.035em"
+  analysis-description:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "15px"
+    fontWeight: 400
+    lineHeight: 1.5
+  analysis-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(15px, 1.7cqw, 23px)"
+    fontWeight: 550
+    letterSpacing: "-.02em"
+  analysis-body:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(12px, 1.02cqw, 14px)"
+    fontWeight: 400
+    lineHeight: 1.65
+  analysis-summary:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "12px"
+    fontWeight: 400
+    lineHeight: 1.55
+  analysis-label:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "11px"
+    fontWeight: 400
+  analysis-meta:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "10px"
+    fontWeight: 400
+  graphite-face:
+    fontFamily: "Segoe UI, sans-serif"
+    fontSize: "clamp(11px, 1.4cqw, 20px)"
+    fontWeight: 550
+    lineHeight: 1
+    letterSpacing: "-.02em"
+  display:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(3.6rem, 5.65vw, 5.9rem)"
+    fontWeight: 650
+    lineHeight: 1.06
+    letterSpacing: "-.04em"
+  headline:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(3.4rem, 5.1vw, 5.25rem)"
+    fontWeight: 650
+    lineHeight: 1.06
+    letterSpacing: "-.04em"
+  title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(28px, 3.5vw, 44px)"
+    fontWeight: 650
+    lineHeight: 1.15
+    letterSpacing: "-.04em"
+  body:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.6
+  label:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "13px"
+    fontWeight: 400
+  button:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "16px"
+    fontWeight: 650
+    lineHeight: 1.2
+  project-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(16px, 1.7vw, 22px)"
+    fontWeight: 550
+    lineHeight: 1.4
+    letterSpacing: "-.025em"
+rounded:
+  payments-gallery-frame: 12px
+  payments-gallery-frame-mobile: 9px
+  payments-gallery-dialog: 10px
+  payments-gallery-dialog-mobile: 8px
+  payments-product-panel: 7px
+  payments-product-node: 6px
+  payments-product-control: 5px
+  payments-product-mark: 4px
+  feedback-console: "18px"
+  feedback-console-mobile: "15px"
+  feedback-field: "6px"
+  feedback-topic: "5px"
+  agro-console: "28px"
+  agro-console-mobile: "20px"
+  agro-map: "7px"
+  agro-assessment: "4px"
+  analysis-frame: "3px"
+  analysis-cue: "3px"
+  analysis-media: "3px"
+  graphite-tv: "2px"
+  graphite-tablet: "1.5cqw"
+  graphite-tablet-mobile: "16px"
+  sm: "8px"
+  control-small: "9px"
+  toast: "10px"
+  md: "12px"
+  card: "16px"
+  switch: "20px"
+  round: "50%"
+spacing:
+  knowledge-desk-column-gap: "18px"
+  payments-chapter-gap: clamp(26px,2.4vw,58px)
+  payments-product-inset: 28px
+  payments-product-inset-tablet: 22px
+  payments-product-inset-mobile: 20px 16px
+  payments-product-panel-gap: 20px
+  payments-gallery-tabs-gap: 27px
+  feedback-inset: "clamp(22px, 1.93vw, 46px)"
+  feedback-chapter-gap: "clamp(20px, 1.6vw, 40px)"
+  feedback-analysis-gap: "clamp(20px, 1.45vw, 34px)"
+  agro-inset: "clamp(20px, 2.23vw, 56px)"
+  agro-chapter-gap: "clamp(28px, 2.45vw, 62px)"
+  agro-instrument-gap: "clamp(22px, 1.9vw, 48px)"
+  xs: "4px"
+  sm: "8px"
+  control: "12px"
+  md: "16px"
+  lg: "20px"
+  xl: "24px"
+  section-detail: "30px"
+  wide: "40px"
+  gutter: "clamp(24px, 3.8vw, 64px)"
+components:
+  knowledge-desk-screen:
+    backgroundColor: "{colors.knowledge-product-canvas}"
+    textColor: "{colors.knowledge-product-ink}"
+    rounded: "{rounded.toast}"
+    padding: "0"
+    width: "86.2%"
+  knowledge-desk-tab:
+    backgroundColor: "transparent"
+    textColor: "{colors.knowledge-desk-muted}"
+    typography: "{typography.knowledge-desk-tab}"
+    rounded: "0"
+    padding: "10px 0 5px"
+  knowledge-desk-tab-selected:
+    textColor: "{colors.knowledge-desk-ink}"
+    typography: "{typography.knowledge-desk-tab}"
+  knowledge-desk-source:
+    textColor: "{colors.living-archive-ink}"
+    typography: "{typography.living-archive-excerpt}"
+    rounded: "0"
+    padding: "70px 29px 34px 43px"
+  payments-gallery-frame:
+    backgroundColor: '{colors.payments-product-canvas}'
+    textColor: '{colors.payments-gallery-ink}'
+    rounded: '{rounded.payments-gallery-frame}'
+    padding: '0'
+    width: 100%
+  payments-gallery-tab:
+    backgroundColor: transparent
+    textColor: '{colors.payments-gallery-muted}'
+    typography: '{typography.payments-gallery-body}'
+    padding: 6px 0 12px
+  payments-gallery-tab-selected:
+    textColor: '{colors.payments-gallery-ink}'
+  payments-product-primary:
+    backgroundColor: '{colors.payments-product-primary}'
+    textColor: '{colors.payments-product-paper}'
+    typography: '{typography.payments-product-control}'
+    rounded: '{rounded.payments-product-control}'
+    padding: 10px 16px
+  payments-product-primary-hover:
+    backgroundColor: '{colors.payments-product-primary-hover}'
+  payments-product-field:
+    backgroundColor: transparent
+    textColor: '{colors.payments-product-ink}'
+    typography: '{typography.payments-product-amount}'
+    rounded: '0'
+    padding: 7px 10px
+    width: 135px
+    height: 38px
+  payments-product-panel:
+    backgroundColor: '{colors.payments-product-paper}'
+    textColor: '{colors.payments-product-ink}'
+    rounded: '{rounded.payments-product-panel}'
+  payments-product-provider-selected:
+    backgroundColor: '{colors.payments-product-provider-selected}'
+    textColor: '{colors.payments-product-ink}'
+    rounded: '{rounded.payments-product-node}'
+    padding: 12px
+  payments-product-navigation-current:
+    backgroundColor: '{colors.payments-product-navigation-current}'
+    textColor: '{colors.payments-product-paper}'
+    typography: '{typography.payments-product-label}'
+    rounded: '{rounded.payments-product-control}'
+    padding: 10px 9px
+  feedback-console:
+    backgroundColor: "{colors.feedback-console-ground}"
+    textColor: "{colors.feedback-console-ink}"
+    typography: "{typography.feedback-body}"
+    rounded: "{rounded.feedback-console}"
+    padding: "0"
+  feedback-product-select:
+    backgroundColor: "{colors.feedback-field-ground}"
+    textColor: "{colors.feedback-console-ink}"
+    typography: "{typography.feedback-select}"
+    rounded: "{rounded.feedback-field}"
+    padding: "8px 32px 8px 14px"
+    width: "clamp(180px, 14.53vw, 290px)"
+  feedback-topic-selected:
+    backgroundColor: "{colors.feedback-console-selected}"
+    textColor: "{colors.feedback-console-ink}"
+    typography: "{typography.feedback-topic}"
+    rounded: "{rounded.feedback-topic}"
+    padding: "clamp(9px, .72vw, 16px) 10px"
+  agro-console:
+    backgroundColor: "{colors.agro-console-ground}"
+    textColor: "{colors.agro-console-ink}"
+    typography: "{typography.agro-body}"
+    rounded: "{rounded.agro-console}"
+    padding: "0"
+  agro-assessment:
+    backgroundColor: "{colors.agro-assessment}"
+    textColor: "{colors.agro-console-ink}"
+    typography: "{typography.agro-body}"
+    rounded: "{rounded.agro-assessment}"
+    padding: "clamp(10px, .725vw, 18px) 16px"
+  button-solid:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.ground}"
+    typography: "{typography.button}"
+    rounded: "{rounded.md}"
+    padding: "14px 25px"
+  button-solid-hover:
+    backgroundColor: "{colors.solid-hover}"
+    textColor: "#f3f4f0"
+  button-outline:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    typography: "{typography.button}"
+    rounded: "{rounded.md}"
+    padding: "14px 25px"
+  button-small:
+    rounded: "{rounded.control-small}"
+    padding: "10px 18px"
+  button-scene:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.scene-control-ink}"
+    typography: "{typography.button}"
+    rounded: "{rounded.md}"
+    padding: "14px 25px"
+  button-scene-hover:
+    backgroundColor: "{colors.scene-control-hover}"
+  search-field:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    rounded: "0"
+    padding: "8px 0"
+  category-filter:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    padding: "9px 0"
+  project-row:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    padding: "20px 0"
+    width: "100%"
+  project-row-hover:
+    backgroundColor: "{colors.surface}"
+  case-demo-action:
+    backgroundColor: "#416b83"
+    textColor: "#fff"
+    rounded: "5px"
+    padding: "9px 17px"
+  scene-nav:
+    backgroundColor: "{colors.ground}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.md}"
+    padding: "7px"
+  scene-nav-current:
+    backgroundColor: "{colors.accent}"
+    textColor: "#202720"
+    rounded: "{rounded.sm}"
+    padding: "10px 13px"
+  case-dialog:
+    backgroundColor: "{colors.ground}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.card}"
+    padding: "0"
+    width: "min(850px, calc(100% - 40px))"
+---
+
+# Design System: Александр Зеленцов · AI Engineer
+
+## Overview
+
+**Creative North Star: "The Material Diorama Exhibition"**
+
+Applied AI becomes tangible through material scenes, large readable Cyrillic type, and open layouts. Soft silver and deep ink establish a quiet editorial frame; olive marks actions and selected states. Each project has its own explicit colored atmosphere, as requested by the user, while controls and reading conventions stay consistent.
+
+Depth comes chiefly from illustrated objects and overlapping scenes rather than a grid of elevated cards. Visitors can explore a chapter, inspect an illustrative mechanism, read the original case, or find any of the 47 cases directly. This document records the finished implementation. Most generated mockups remain references within user-delegated visual direction. The agriculture and knowledge chapters each have an explicitly user-approved composition, recorded in their scoped sections below; those approvals do not extend to other chapters.
+
+**Key Characteristics:**
+
+- Material dioramas beside concise, evidence-led project text.
+- One Cyrillic-capable variable sans family with a 16px reading base.
+- Silver, ink, and olive controls across distinct thematic chapter grounds.
+- Open editorial grids and thin rules, with limited floating elevation.
+- Viewport-aware scroll choreography with native touch and reduced-motion paths.
+
+## Colors
+
+Silver neutrals and olive actions support thematic color fields. The frontmatter is the normative inventory of implemented values.
+
+### Primary
+
+- **Olive highlight** (`accent`): chapter actions, selected scene navigation, text selection, detection labels, and the contact ground. It remains unchanged between themes.
+- **Olive focus** (`focus`): the visible keyboard outline, darker than the pale action fill.
+
+### Secondary
+
+- **Copper** (`copper-*`): the video's warm, saturated field with pale text.
+- **Cool blue** (`blue-*`): retained incumbent family. The knowledge chapter now uses the fixed dark Archive Desk roles (`knowledge-desk-*`), with blue ink, metadata and rules on its physical source sheet (`living-archive-*`). Its authored product keeps the fixed light `knowledge-product-*` palette.
+- **Sage** (`sage-*`): the retained incumbent palette family; the current agriculture chapter uses the scoped `agro-*` scene and console values.
+- **Agriculture ivory and olive** (`agro-*`): the photographic forest scene, fixed warm ivory console, field parcels, chart, range and assessment. These scoped pairs remain the same in both site themes.
+- **Peach** (`peach-*`): the retained incumbent palette family; the current feedback chapter uses the scoped `feedback-*` scene and console values.
+- **Feedback peach and ivory** (`feedback-*`): folded paper scenery, cocoa text, the ivory review workspace and its muted teal/brick/taupe sentiment roles. The scene and console retain these values in both site themes; darker tone labels identify quotations without relying on color alone.
+- **Forest** (`forest-*`): wildlife, a deep atmospheric field with pale text.
+- **Ice** (`ice-*`): retained incumbent family. The payment gallery uses fixed-light `payments-gallery-*` roles; its disclosure simulator retains the original light/dark instrument overrides.
+- **Payment ice, navy and teal** (`payments-gallery-*`, `payments-product-*`): fixed ice scene/gallery controls and a separate fixed-light product, with fine blue rules and explicit text-backed status states.
+
+### Neutral
+
+- **Silver ground** (`ground`) and **deep ink** (`ink`): the reading canvas and primary text.
+- **Quiet ink** (`muted`): supporting text; **silver rule** (`line`): dividers; **soft surface** (`surface`): subtle hover and secondary areas.
+- **Translucent silver header** (`header`): fixed navigation above moving content.
+- The `*-dark` entries are alternate values applied to the same CSS variables, not a simultaneous second palette. A saved explicit theme wins over the system preference. Copper, forest and the scoped agriculture, feedback, knowledge desk/product and payment gallery/product scenes keep their fixed chapter colors in both themes. The payment disclosure simulator retains its existing light/dark instrument pairs.
+- Scene ground, foreground, and muted text travel together. Scene actions share olive and `scene-control-ink`; hover states use their recorded variants.
+
+**The Shared Controls Rule.** Change the chapter atmosphere through scene tokens; retain the shared control geometry and readable foreground pairs.
+
+## Typography
+
+**Display Font:** Manrope Variable, with sans-serif fallback.  
+**Body Font:** Manrope Variable, with sans-serif fallback.  
+**Character:** One locally bundled variable family, including Cyrillic, gives headings and body text the same clear, contemporary voice. Weight and scale establish hierarchy; there is no separate decorative or monospace family.
+
+### Hierarchy
+
+- **Display:** the hero role in frontmatter. Balanced lines and tight tracking establish the entry view. On phones it becomes `clamp(2.7rem, 10.3vw, 4rem)`; at the smallest width it is (2.55rem).
+- **Headline:** the chapter role in frontmatter. On phones it becomes `clamp(2.65rem, 10vw, 3.6rem)`. Short desktop viewports receive a smaller display scale before reading text is compressed.
+- **Title:** case dialog headings. Catalog rows have a quieter `project-title` role.
+- **Body:** the base role in frontmatter. Chapter descriptions are larger (18px; 16px on smaller layouts); case paragraphs retain the base size with generous leading (1.85). Personal prose is limited to (65ch).
+- **Label:** metadata and compact controls, generally (12–14px). Selected filters gain weight (750) and an underline. Telemetry and result counts use tabular numbers.
+- **Button:** the shared action role in frontmatter. Compact actions use (14px); the mobile header action uses (12px).
+
+**The Reading First Rule.** Keep a 16px body base and reduce display scale before compressing readable case content.
+
+## Layout
+
+The canvas is open and editorial. Content is centered at a maximum width (1400px), with fluid side gutters from `spacing.gutter`. Large sections use responsive vertical space (`clamp(80px, 10vw, 150px)`); mobile sections use (70px). The hero combines copy with oversized artwork and a three-part preview strip. Desktop chapters use two columns (`.95fr 1.05fr`) and a proof row spanning both columns.
+
+The fixed header is (80px), becomes (72px) at widths up to (900px), and (68px) at widths up to (640px). The middle breakpoint condenses identity to its monogram. On phones, copy precedes artwork; the preview retains three short text links while thumbnails and secondary lines are hidden. Chapters, catalog, about, and case details simplify to vertical reading. Catalog rows become a title/domain stack with a compact action column. Mobile gutters are (22px), then (18px) at widths up to (360px).
+
+The optional global chapter stacking requires width at least (901px), height at least (700px), reduced motion off, and **every chapter's measured height to fit the viewport**, with the implementation's (2px) tolerance. A local archive scene disables that global stacking path to avoid nested pins. Eligible global chapters otherwise overlap as the next scene enters. The Archive Desk owns its separate bounded sticky region, described below; short laptop and mobile layouts preserve normal vertical flow. The scene navigation is visible and interactive only while the showcase is active **and** global pinning is eligible; when hidden it is inert. Resizing re-evaluates fit.
+
+Where enabled, desktop scrolling uses Lenis (lerp .095). Pinned transitions gently scale outgoing content (.965), lower opacity (.28), and lift it (-22px), with scrubbed artwork drift. Anchors retain real chapter positions. Reduced motion disables pinning, smooth-wheel enhancement, intro animation, and hover transforms; reduced transparency removes header and backdrop blur. Ordinary links, focus, and native touch scrolling remain the foundation.
+
+Hero and chapter images use responsive WebP sources at (640w), (1024w), and (1536w), with intrinsic dimensions. The hero is prioritized; chapter images are lazy loaded and decoded asynchronously. Preserve descriptive alternative text and the intended containment or wildlife crop when adapting layouts.
+
+## Elevation & Depth
+
+The page is flat at rest. Illustration supplies material depth, thin rules organize evidence, and chapter overlap supplies temporal depth. The fixed header has a translucent ground and blur (16px), without a card shadow. Scene navigation and the native case dialog have specific structural shadows; the dialog backdrop dims and blurs the page (6px).
+
+### Shadow Vocabulary
+
+- **Scene navigation:** `0 8px 35px rgb(25 36 24 / 14%)` — the floating wayfinding rail.
+- **Case dialog:** `0 25px 100px rgb(15 24 18 / 30%)` — separation for the modal top layer.
+
+**The Selective Elevation Rule.** Use floating shadows for scene navigation and the native case dialog; keep the main page open and flat.
+
+## Shapes
+
+Main controls use gently rounded corners (12px). Compact buttons use (9px); mobile controls and scene-nav links use (8px). The desktop dialog uses (16px) and the toast (10px). The live instruments and knowledge/payment galleries use their scoped control and content geometry below. Catalog search and catalog rows remain square and open. Dividers are generally (1px); selected filters use a (2px) bottom rule.
+
+Case dioramas can extend beyond their nominal column behind a framed instrument inside a clipped chapter. The wildlife sample viewport has modest rounded corners (6px) within its forest instrument. This scene composition does not require every future surface to adopt an image frame.
+
+## Components
+
+### Buttons
+
+Clear actions with consistent geometry. Main actions have padding (14px 25px), minimum height (54px), and the shared radius. Chapter actions have minimum height (52px). Compact actions have padding (10px 18px) and minimum height (42px). Mobile hero and chapter actions use minimum height (49px); the mobile header action uses (38px).
+
+- **Solid:** theme-aware ink on ground reversed for contrast; hover uses the recorded olive-dark variant and light text.
+- **Outline:** transparent with a current-color stroke; hover uses a subtle current-color mix (8%).
+- **Scene:** olive with fixed dark text, identifiable across chapter atmospheres.
+- Hover lifts actions (-3px); active returns them to rest. Background and text transition (.25s); transform uses (.3s) and the shared easing. Focus has a visible outline (3px) with offset (5px). Reduced motion removes the lift.
+
+### Inputs / Fields
+
+Catalog search is a wide transparent field over a single ink rule, without an enclosing box. Its fluid type (`clamp(17px, 2vw, 24px)`) returns to (16px) on mobile; minimum height is (48px). Placeholder text is muted. Focus remains outlined, and an accessible label names the search.
+
+### Chips
+
+Category filters are quiet text buttons. Selection combines a bottom rule, heavier text, and `aria-pressed`. Filters wrap, with smaller type on mobile. The case instruments use their own scoped source, topic and event selection treatments below.
+
+### Cards / Containers
+
+The main page uses open areas and divider-separated rows. The featured cases have framed native instruments with case-specific information layouts, tonal selection and thin rules. Their geometry supports document reading, telemetry, review analysis, camera events or payment routing; it does not imply a page-wide card grid.
+
+### Navigation
+
+The fixed header holds identity, primary anchors, theme control, and contact. Links reduce opacity on hover. The skip link appears on focus and moves both viewport and keyboard focus to the main content. Theme selection persists when storage is available.
+
+The floating scene rail uses a neutral ground and olive active chapter, with `aria-current="step"`. Its availability follows actual pinning eligibility, not width alone. Native anchors and the compact header remain the mobile wayfinding.
+
+### Catalog
+
+All 47 cases remain accessible through full-width rows. Search matches title, domain, technologies, challenge, and work; category and query combine. Incremental pagination reveals (8) matches at a time, resets after query/category changes, and focuses the first newly revealed result. Counts are announced politely; empty results offer a reset. Hover adds a surface fill without elevation.
+
+### Case Dialog
+
+Details use a native modal `dialog` with case hashes, Escape, a close action, backdrop dismissal, browser history, and focus return. Smooth scrolling pauses while it is open. A sticky bar keeps the close control available while case text scrolls inside.
+
+The panel has maximum width (850px), reading padding (42px 55px 45px), and viewport-limited height. Mobile padding becomes (28px 24px) with smaller margins. Task, contribution, result, technologies, and estimate notes retain their hierarchy and source qualifications.
+
+### Video Analysis Workspace
+
+The approved future-graphite composition is implemented as a copper studio: a wide physical TV, portrait tablet and continuous amber cable, with two graphite robots supporting the tablet and a third taking notes before the TV. Independently generated production plates, true alpha screen holes and separate robot bodies surround native HTML video, analysis and kaomoji. The floor has pooled light and soft contact shadows; translucent film crosses above and at lower left. Exact prompts and source provenance are in .impeccable/mocks/video-robot/production-assets.json. Concept-composition pixels are not shipped as the UI.
+
+The tablet remains warm cream in both themes. Current analysis colors are the analysis-ground/ink/muted/line/accent/selected/hover/scrollbar and analysis-media-ground frontmatter roles; graphite-* records the OLED, TV and scoped scene colors. Earlier analysis dark/header/footer tokens are retained as historical vocabulary and are not active in this scene. Native TV corners are 2px, media/cue/frame corners 3px, tablet corners 1.5cqw (16px stacked), and the ellipsis is 21px. Focus uses a 2px copper outline with 3px offset. The charcoal TV uses the existing olive selected-source underline. There is no black alpha mask in the current film treatment.
+
+The chapter uses a copy column beside an apparatus with 1332/710 aspect ratio. At <=1100px the introduction stacks above the wide apparatus; at <=900px TV and tablet stack, using separately registered device plates. The tablet is at most 420px wide and retains a 540px reading area. TV safe-screen insets follow the production atlas proportions with max-width:none. At 901-1600px tablet chrome compacts while scene text stays 12px; stacked scene text is 14px. Current-cue revelation scrolls only the transcript panel, accounting for its sticky language toolbar and retaining neighboring context.
+
+Three OLED faces use native Segoe UI kaomoji over the photographed black-glass screens. Supporters independently cycle calm, effort, strength and relief; the note-taker cycles attention, thought, insight and writing. Staggered timers produce asynchronous changes with a 160ms opacity transition; no apparatus/body animation or render loop is used. A visible control pauses expressions. Timers stop offscreen, on document hiding and pagehide; reduced motion defaults to static faces, with explicit opt-in and no fade.
+
+Real Apple/NASA footage, original audio, RU/EN prepared scene descriptions/captions, extracted frames and 11 demo features remain native. Scene buttons seek and play; keyframes and evidence timecodes seek without starting playback. Example switches stop the old source and preserve the face controller. Initial volume is 5%, playback is manual, and there are no video subtitle overlays or source/JSON export actions. The original case title, proof (40-50 features), contribution and NDA disclosure remain; the NDA text appears once in the proof row. These are prepared demo materials and do not claim Apple/NASA as clients or live model execution.
+
+### Knowledge Product Gallery
+
+The user approved the exact Archive Desk composition `.impeccable/mocks/knowledge-integrated/archive-desk.png` on (2026-11-27). A thin slate-blue bookcloth folio, brass clip and layered ivory margins frame a large straight product screen. A clipped source sheet sits below the compact left introduction. This is a scoped extension of the Material Diorama Exhibition, superseding the earlier archival crescent. The tactile slate-blue ground, pale chapter text and controls stay dark in either site theme; product pixels retain their fixed light palette. The approved comp guides composition; shipping UI pixels come from the authored «Контекст» prototype.
+
+The product uses its existing navy navigation rail, near-white reading canvas and pale blue inspector, with self-hosted Manrope Cyrillic/Latin and fine blue rules. Its `knowledge-product-*` tokens remain scoped to this prototype. Desktop anatomy keeps the sidebar (208px) and search inspector (354px); at widths up to (1100px) these become (180px and 300px), and at (760px) navigation becomes a top strip with stacked reading regions. A compact desktop rule for heights up to (900px) fits the source preview and six library rows at the capture viewport (1280×760), without changing the product's information or features. Product typography keeps the existing roles; compact answer leading is (1.8) instead of the base (1.95). The exact audience-excerpt sentence «Проверяйте гипотезу на целевом сегменте.» is highlighted in both the source sheet and source inspector.
+
+Knowledge-specific chapter type is recorded in the `knowledge-desk-*` roles. The source sheet uses `living-archive-*` ink, metadata, rules and type, plus the shared `accent` highlight. Its ivory and bookcloth colors are raster materials, not invented CSS palette swatches. The source title stays on one line; the escaped excerpt and citation are native HTML over the independent paper raster. On desktop the sheet width is `clamp(250px, 25.5%, 355px)`, left is `calc(-24.5% - 14px)` and its top is at least (46%) of the folio, with measured clearance below the introduction. Extra flow padding reserves its overhang. The text plane follows the paper at (-5deg); Fragment adds a small translation (5px, -7px). The source stays visible beside the product in all phases. Its paragraph uses (12.5px / 1.8), becoming (13px) at widths up to (900px).
+
+The chapter container caps at (2000px) and (92%) width; desktop columns are `minmax(220px, .23fr) minmax(0, 1fr)` with an (18px) gap. The scene retains its folio aspect ratio (1.6553). The complete desktop capture sits at top (6.5%), left (5.8%) and width (86.2%), with restrained corners from the existing (10px) slot. Material depth and contact shadows are painted into the independently generated folio, foreground brass clip and source-paper rasters; no additional screen or sheet box-shadow is used. Above (900px), the independent clip layer keeps its full front face and contact shadow in front of the product, clear of native controls. Its responsive top offset adds (12–20px) below the folio-relative position to clear the shared header while staying in the blank center of the product topbar; smaller widths retain the clip already present in the raster border frame. At widths up to (1100px), the chapter stacks and the source sheet enters normal flow below the screen. At (900px) and below, a real mobile capture replaces the desktop one inside a scrollable region, with a raster border-image made from the same folio. The frame height is `min(620px, 80svh)` and the source sheet follows the gallery. All original mobile product content remains reachable; Answer starts below the product navigation.
+
+Fine vertical desk rules separate the actions from the tabs above (1200px), and the contribution from the proof title above (1100px). The desktop contribution keeps the existing body size (16px), a width `clamp(380px, 31vw, 650px)` and measured left inset, placing its text near x1017 in the (1586px) capture. Stacked layouts remove this divider and fixed measure and use (14px) supporting text.
+
+Three text tabs select Архив → Фрагмент → Ответ (library → document → search), starting at Archive. A pale (2px) top rule and text contrast identify selection; ArrowLeft/ArrowRight/Home/End retain roving tab focus. Scoped focus is the shared lime outline (2px, offset 5px); hover underlines the label. Native enlargement retains previous/next, Escape/backdrop close, focus return and smooth-scroll stop/start. The dialog uses the existing (12px / 8px mobile) shape slots, a fixed light ground, shadow `0 24px 70px rgb(9 21 30 / 36%)`, and backdrop `rgb(13 28 39 / 78%)`. Enlarged desktop captures retain a minimum width (1100px) for contained phone panning.
+
+Local sticky scrolling requires width at least (1101px), height at least (720px), reduced motion off, and the taller measured gallery/source-sheet/copy plus (48px) fitting within viewport height minus (80px). Fit is rechecked after fonts, image load and resize. Eligible normal scrolling reversibly maps to three phases within `calc(240svh + 180px)` of chapter space, below the header (sticky top 80px). A manual choice persists until scrolling resumes by (36px); any open dialog freezes progression. The proof remains outside the sticky frame. Short viewports, phones and reduced motion retain ordinary flow and manual states. There is no timer or wheel interception. Paper drift spans (24px); its transform transition is (800ms), screen opacity (450ms) and selected-rule transition (450ms). Reduced motion removes scoped transitions and screen fades.
+
+Six native browser PNGs document the three product views at desktop (1280×760, DPR 2; 2560×1520 pixels) and mobile (390×880, DPR 2; full-page heights vary). Twelve shipping WebPs comprise three full desktop captures, three (1440w), three (640w) and three mobile captures. The main screen loads eagerly with synchronous decoding; folio, foreground clip and paper are lazy. Independent material sources are `assets/plates/knowledge-folio.png` (1613×975), `knowledge-source-paper.png` (1134×1387) and `knowledge-clip.png` (1821×864), with exact prompts in `.impeccable/mocks/knowledge-integrated/`. The current desktop folio uses `knowledge-folio-clean-prompt.txt` to remove its baked brass, leaving the separate foreground clip as the single clip. The original (1614×975) folio is retained as `assets/plates/knowledge-folio-border.png` with `knowledge-folio-prompt.txt` for the phone border, where the foreground layer is hidden. The two shipping folio WebPs deliberately differ. The tiny approved ground sample is mirror-tiled into the (60×80) desk texture. Shipping rasters carry embedded and sidecar provenance. The old `living-archive*.webp` sculpture is retired; raw history remains.
+
+The linked prototype retains six synthetic documents, three collections, local prepared-text retrieval, role/year/name/collection filtering, citations and document navigation. Restriction states demonstrate UI filtering only: all synthetic data ships publicly, with no authentication, backend or live model. Capture evidence is independent of the generated composition and makes no corporate deployment claim. The factual case proof and contribution retain their original meaning.
+
+### Agriculture Telemetry Console
+
+The user approved `.impeccable/mocks/agro-integrated/concept.png` for near-identical implementation on 2026-11-26. This is a scoped replacement of the earlier agriculture diorama. Dark forest sky, sunlit oak leaves, harvested wheat and a tractor surround a native warm ivory telemetry console. The shared portfolio header retains its existing design. The console, scene and olive foreground pairs stay fixed in both site themes; `src/agro-demo.css` overrides the earlier agriculture values in `src/case-demos.css`. The `agro-*` frontmatter tokens describe this finished surface without changing the other chapter families.
+
+The desktop chapter occupies (85%, maximum 2280px), with copy and console columns (`.22fr .78fr`) and the scoped fluid gap. The console body places the photo map and chart in columns (`.426fr .574fr`). The console has broad rounded corners from `rounded.agro-console`, a pale inset bevel and a structural landscape shadow recorded in `extensions.agroIntegrated`. A separately generated, semi-transparent leaf shadow lies behind the semantic content (opacity .28; .23 on phones); an alpha grass strip grounds the console. At widths up to (1100px), copy precedes the console in ordinary flow with (32px) outer gutters and (26px) insets. At (640px) and below, outer gutters become (16px), insets (18px), the console uses its mobile radius, and the map precedes the chart. The phone headline is (39px); console text is (13px), with scoped metadata and numeric value overrides. No fixed console height clips the content.
+
+The aerial field is an independently generated photograph; parcel labels, the route, tractor marker, temperature chart, cursor, range and readings are native HTML/SVG. The range, “Штатная работа” (sample 17), “Рост температуры” (sample 32) and explicit replay synchronize all 48 synthetic records. Initial sample 30 yields (08:30, 91 °C, 1824 об/мин, 73%) from the dataset. The amber interval marks minutes (30–36). Replay advances every (220ms) and stops on manual seeking, scenario choice, chapter exit or document hiding. Scenario selection exposes `aria-pressed`; the range exposes its time and temperature, the assessment is a status region, and keyboard focus retains the local olive outline. The assessment flags an episode for review without diagnosing a failure. The synthetic-data footer, original case action, contribution and outcome qualifications remain visible.
+
+Five independent raster layers ship as `public/images/agro-landscape.webp` (with a 1200w derivative), the native portrait `agro-landscape-mobile.webp` (1024×1536), `agro-aerial-field.webp`, `agro-leaf-shadow.webp` and `agro-grounding.webp`. The portrait is selected at widths up to (640px) to retain photographic detail over the tall phone chapter; the earlier 720w landscape derivative is retired. Their PNG plates are in `assets/plates/`; exact prompts are in `.impeccable/mocks/agro-integrated/`, including `mobile-landscape-prompt.txt`. They contain scenery, field photography or shadows, never baked interface controls. The approved concept is a design reference and is not a shipping raster or evidence of deployment. Current native UI captures are `.impeccable/review/desktop.png`, `mobile.png` and the width-specific `agro-*.png`; `.impeccable/review/agro-qa.json` records interaction and layout checks. Finish-review status is recorded separately from these implementation checks.
+
+### Feedback Review Analysis Desk
+
+The user requested the same integrated design process as agriculture. Signals Desk (`.impeccable/mocks/feedback-integrated/signals-desk.png`) was selected from three compositions within delegated visual scope, recorded in the adjacent `signals-desk.json`; this is not explicit user approval of its pixels. This scoped extension retains the portfolio world and original feedback case. Folded coral and ivory message strips frame a broad, straight-on ivory workspace over warm peach paper, with fine grain beneath semantic content. `src/feedback-demo.css` supplies the effective scene and console roles in both site themes, superseding the earlier feedback overrides in `src/case-demos.css`. The shared header retains its own theme behavior.
+
+The desktop chapter uses (90%, maximum 2280px), starts at (3.2%) from the left, and divides copy and workspace into (`.205fr .795fr`) columns with `spacing.feedback-chapter-gap`. The console has a fluid height (`clamp(560px, 39.9vw, 850px)`), its scoped radius, a fine pale border and a warm structural shadow recorded in `extensions.feedbackIntegrated`. Its header and overview span the width. Topics and weekly bars occupy (`.395fr`) beside the (`.605fr`) quotation column. The `feedback-*` type roles record the fluid reading scale; quote paragraphs use the body size with leading (1.5). A feedback-specific rule matches the shared explicit-dark selector's specificity and is loaded later, preserving `color-scheme: light` for the console and native product menu in either theme. Visible focus uses the scoped field and focus roles. Selected topics have a peach fill; selected sentiment uses an underline, weight and `aria-pressed`. Sentiment text labels accompany the three colors.
+
+At (1101–1300px), the chapter becomes (94%) wide with (`.22fr .78fr`) columns, a (43px) headline and (600px) console. At widths up to (1100px), copy precedes the (680px) workspace in one chapter column, with (32px) outer gutters, (26px) insets and (46px) headline. At (640px) and below, outer gutters become (16px), insets (18px), the headline (39px), and console text (14px). The select fills its row, topics/weekly bars precede quotations, and content returns to natural document height. The workspace uses its phone radius and the proof follows beneath it. The portrait scenery is bounded at (1400px) and fades into the peach ground, preserving detail without stretching across the entire long reading layout.
+
+The native product selector, three topic buttons and all/positive/negative/neutral controls operate over the existing 36 authored reviews across three products and four weeks. Initial selection is Debit Card → Application → All: 12 product records (5 positive, 4 negative, 3 neutral) and four application quotations. Counts, sentiment segments and weekly bars derive from records, including where their lengths differ from the generated reference. Topic and sentiment filter quotations; the product overview remains a product-wide distribution. Empty combinations explain how to recover. The quotation region announces updates politely, focus returns to the activated filter, and the original case dialog remains available. The footer states that the reviews were written for the example and do not belong to real clients. The original first-place result in “Лидеры цифровой трансформации”, 2025, and the qualified “В составе команды” contribution concerning Газпромбанк remain unchanged.
+
+Three independently generated rasters ship: `public/images/feedback-scene.webp` (1659×948), `feedback-scene-mobile.webp` (1024×1536) and `feedback-paper.webp` (1254×1254). The first two contain only the peach physical-paper environment; the third repeats beneath the workspace at (600px), opacity (.36). The phone portrait is selected at widths up to (640px). Exact generation prompts and manifest are `.impeccable/mocks/feedback-integrated/*-asset-prompt.txt` and `assets.json`; PNG source plates are `assets/plates/feedback-*.png`. Shipping sidecars retain their prompts. The concept never ships as an interface: text, selectors, filters, quotations and data plots remain native HTML/CSS. Native captures are `.impeccable/review/feedback-{1659,1440,2534,768,390,320}.png`, with current desktop/phone aliases in `artifacts/case-feedback-*.png`. Behavior checks and independent finish-review status are recorded separately.
+
+### Payments Product Gallery
+
+The payments chapter follows the code-led [payment direction contract](.impeccable/surface-briefs/payments-product.md) within the incumbent Material Diorama Exhibition. The user requested realistic interface screenshots and stronger case design; there is no user-approved pixel comp. Brushed silver branching channels and one restrained teal inset frame a dominant straight-on capture of the authored “Маршруты” product. The chapter, gallery controls and captured product retain their fixed pale ice/light colors in either portfolio theme. The shared header retains its own theme behavior. `src/payment-gallery.css` supplies effective chapter/gallery roles; `public/mockups/payments/product.css` separately supplies the fixed-light Operate prototype. The legacy simulator under “Попробовать маршрутизацию” keeps its existing light/dark instrument roles from `src/case-demos.css`.
+
+The chapter uses width `min(2300px, 92%)`, columns (`.205fr .795fr`) and `spacing.payments-chapter-gap`. Between (1101px and 1300px) it uses (94%), (`.22fr .78fr`) and a (26px) gap. Copy precedes the screen at widths up to (1100px), with (32px) outer gutters; at (640px) and below gutters become (16px), the headline is (39px), and proof/contribution flow below the gallery. There is no timer or scroll-driven gallery state. The wide decorative scene uses cover framing; the separate phone portrait is selected at (640px), bounded at (1400px), then fades into the chapter ground.
+
+Three text tabs select “Маршрут”, “Резерв” and “Операции”, with a thin teal lower rule, `aria-selected`, roving tabindex and ArrowLeft/ArrowRight/Home/End support. A single neutral title and “Увеличить” follow the screen. The prototype link follows the selected view. Native enlargement uses `showModal()`, previous/next and arrow keys, Escape/backdrop/close dismissal, pauses smooth scrolling, and restores focus to the original trigger or the selected tab if switching screens replaced that trigger. The dialog scrolls its body within the viewport. The gallery frame uses (12px; 9px phone) corners and its diffuse source shadow; the dialog uses (10px; 8px phone), with source shadows/backdrop recorded in `extensions.paymentsProduct`. A native disclosure keeps the original working amount/availability/failover/limit/history/reset simulator available. Its state is independent of the linked prototype.
+
+The product uses self-hosted Cyrillic/Latin Manrope, a navy navigation rail, near-white working canvas, pale blue inspector, teal actions and selected route, and fine rules. `payments-product-*` frontmatter tokens record actual palette/states separately from the gallery. Typography is a (14px, line-height 1.5) base, (27px; 23px phone) page heading, (17px) section heading, (12px; 11px phone) actions and contextual metadata in the actual (9–12px) range. Numeric fields use tabular figures. Product panels use (7px) corners, routing nodes (6px), actions/navigation (5px), and status/mark shapes (4px). Most depth is tonal; only the selected scenario has a small ambient shadow. Focus is a (2px) teal outline with (3px) offset. Status text accompanies state colors.
+
+Desktop product layout uses a (180px) rail, (60px) top bar, (28px) workspace inset and (`1fr 260px`) routing/journal columns. The product shell stays one viewport high with a scrollable workspace and a persistent demonstration footer. At widths up to (1100px), the rail is (150px), inset (22px), routing and operation regions stack, the redundant decision panel is hidden, and operation details follow the complete ledger. At (700px) and below navigation becomes a top strip, workspace inset is (20px 16px), and ledger cells compact while retaining complete statuses; provider settings may scroll within their table. SVG connectors are derived from actual node bounds and the board accommodates provider heights, so paths reach their providers after reflow.
+
+All data is synthetic. A (12,500 ₽) request initially selects A with (20,000 ₽) remaining; reserve makes A unavailable and selects B with (80,000 ₽). C has (5,000 ₽). The six seeded operations total (30,000 / 20,000 / 5,000 ₽) for A/B/C and reconcile to daily budgets (50,000 / 100,000 / 10,000 ₽) and those remaining balances. The first available provider in A → B → C order with sufficient remaining limit is eligible. Only a checked integer amount from (100 to 100,000 ₽) enables a local demo payout; editing it disables execution until rechecked. A demo execution debits its synthetic limit and adds a ledger record; availability, operation detail and reset are working states. Refresh recreates seed state. No backend, bank logo, customer record or payment service is involved. Gallery/product labels identify a concept with demonstration data; the product footer states that money is not transferred. Original proof/contribution still come unchanged from the project fields.
+
+The gallery uses twelve actual Chrome captures of three native views at four DPR-2 viewport profiles: desktop (1280×920), tablet (768×1024), phone (390×1040) and compact phone (320×1080). PNG sources are `artifacts/product-payments-{routing,reserve,operations}{,-tablet,-mobile,-compact}.png`. Eighteen WebPs ship under `public/images/payment-product-*`: desktop (2560w) plus (1280w/640w) derivatives, tablet (1536w), phone (780w) and compact phone (640w). The picture selects compact at (360px), phone at (640px), tablet at (1100px), then desktop with `sizes="(max-width:1100px) 100vw, 74vw"`. Initial routing is lazy/async; manually selected screens and enlargement use eager/async loading. These are authored-interface captures, not commercial-system screenshots or generated UI pixels.
+
+GPT Image supplies only `public/images/payments-scene.webp` (1659×948) and the independent portrait `payments-scene-mobile.webp` (1024×1536). Their PNG plates, exact UTF-8 prompts and `assets.json` manifest are in `.impeccable/mocks/payments-product/`; product-image sidecars bind the native capture origin. No generated raster contains product text, controls, diagrams or data. Current chapter captures are `.impeccable/review/payments-{1792,1440,2534,768,390,320}.png`, with current `artifacts/case-payments-desktop.png` and `case-payments-mobile.png` aliases. QA, initial review/correction verdict and documentation remain separate records in `.impeccable/review/`.
+
+### Case Demo Instruments
+
+Four native instruments remain available. Agriculture follows the approved console above; feedback follows the scoped fixed warm review desk above; wildlife stays deep forest in both site themes. The original payment simulator is contained in the gallery disclosure and retains its legacy light/dark palette. `src/case-demos.css` owns shared instrument roles and `extensions.caseDemos` records defaults, with agriculture/feedback superseded by scoped stylesheets. The payment gallery and separate product follow `extensions.paymentsProduct`; wildlife retains its generated sample atlas.
+
+Wildlife and the preserved payment simulator share a quiet frame (12px), fine rules, a modest structural shadow (`0 18px 50px rgb(29 47 38 / 14%)`) and Manrope. Header titles are (16px, weight 600), the base is (14px, line-height 1.6), and metadata generally uses (11px). Inputs, selects and solid actions have small corners (5px), while media use (6px). Primary demo actions use the local accent and a coordinated foreground, minimum height (40px; 44px on phones), and a restrained brightness hover. Text actions use underlines. Keyboard focus is visible in the local accent (2px, offset 3px); selected events and providers use tonal fill with programmatic state. Agriculture and feedback retain the scoped geometry and states described above.
+
+The wildlife chapter and legacy payment-instrument layout pair case copy with the wider instrument (`.64fr 1.65fr`, gap 36px). At widths up to (1100px), the instrument follows the copy across the chapter width. At (640px) and below, internal columns become vertical and reading regions return to document flow. These instruments use content-led minimum heights. Telemetry charts, field routes and payout routes are native SVG geometry. Mobile payout providers become a readable vertical sequence without the route connectors.
+
+- **Telemetry:** the photo field map, native route, synchronized chart and values follow the scoped Agriculture Telemetry Console above.
+- **Reviews:** product selection, computed sentiment/topic/weekly distributions and example quotations follow the scoped Feedback Review Analysis Desk above.
+- **Wildlife:** the forest viewport, four event choices and a compact time strip expose stag, fox, empty-frame and boar atlas samples. Selection changes the crop, prepared species label and bounding box; annotation can be hidden. The empty sample creates no animal event. The visible disclosure identifies generated imagery and prepared annotations; no live classifier is invoked.
+- **Preserved payment simulator:** an amount field, availability checkboxes, a source-to-provider route, decision text and a compact audit log expose the local routing simulation. Three sample providers are checked in order for availability and remaining limit; only a valid amount with an eligible route enables execution. A demo execution debits the synthetic limit and records its chosen provider. Failover, invalid/no-route states and reset are working states. The availability hint explains the checkboxes, and the footer states that no money moves.
+
+Each instrument retains its chapter case action, original contribution and outcome qualifications, and a visible demonstration disclosure. Generated concept images for feedback, wildlife and payments remain internal visual guidance under delegated scope. Agriculture has the explicit composition approval described above. Current feedback captures are in `artifacts/case-feedback-*.png` and `.impeccable/review/`; current agriculture captures are in `.impeccable/review/`. Current payment chapter captures are `artifacts/case-payments-desktop.png` and `case-payments-mobile.png`; the earlier `case-payments-failover.png` shows the legacy simulator. Other `artifacts/case-*.png` captures retain their earlier state. Prepared data and generated media explain mechanisms without claiming deployed measurements.
+
+## Do's and Don'ts
+
+### Do:
+
+- Do use the light or dark token family as a complete foreground, ground, muted, and rule set.
+- Do preserve the six thematic atmospheres and the shared olive chapter action.
+- Do keep the 47 original case texts and their contribution and estimate qualifications readable in detail views.
+- Do label generated scenes, sample values, and interactive diagrams as illustrations.
+- Do keep chapter navigation conditional on actual pinning eligibility and preserve native vertical scrolling when chapters do not fit.
+- Do retain visible focus, keyboard and touch access, reduced motion, and responsive WebP variants.
+
+### Don't:
+
+- Don't present generated imagery or sample demo values as deployment evidence or measured outcomes.
+- Don't pin a chapter sequence unless every chapter fits the current viewport and reduced motion is off.
+- Don't turn catalog rows and page sections into a uniform grid of elevated cards.
+- Don't claim generated reference mockups are user-approved without explicit approval evidence; the agriculture and Archive Desk comps are recorded scoped exceptions.
+- Don't substitute a display-only font that loses Cyrillic or reduce case body text to fit a scene.
+
+## Interface copy
+
+Use plain project/task names and direct navigation labels. Marketing slogans and rhetorical headings are not part of the portfolio voice. The knowledge and payment galleries each have a single neutral screen-name caption and enlargement action; no secondary promotional paragraph. Payment disclosures identify the synthetic interface and absence of real transfers. Factual results, source examples and qualifications retain their meaning.

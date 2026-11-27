@@ -1,0 +1,39 @@
+import '@fontsource-variable/manrope';
+import 'lenis/dist/lenis.css';
+import './styles.css';
+import { renderChapters } from './render.js';
+import { initMotion } from './motion.js';
+import { initCatalog } from './catalog.js';
+import { initCaseDialog } from './dialog.js';
+import { initDemos } from './demos.js';
+import { initVideoDemo } from './video-demo.js';
+
+renderChapters();
+const motion = initMotion();
+initCaseDialog(motion);
+initCatalog();
+initDemos(motion);
+initVideoDemo();
+document.querySelector('#year').textContent = new Date().getFullYear();
+
+const themeToggle = document.querySelector('.theme-toggle');
+const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => document.documentElement.dataset.theme
+  ? document.documentElement.dataset.theme === 'dark'
+  : systemTheme.matches;
+
+function updateThemeControl() {
+  themeToggle.textContent = isDark() ? 'Светлая' : 'Тёмная';
+  themeToggle.setAttribute('aria-label', `${themeToggle.textContent} тема`);
+  themeToggle.title = isDark() ? 'Включить светлую тему' : 'Включить тёмную тему';
+  document.querySelector('meta[name="theme-color"]').content = isDark() ? '#1c2421' : '#f3f4f0';
+}
+
+themeToggle.addEventListener('click', () => {
+  const theme = isDark() ? 'light' : 'dark';
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem('portfolio-theme', theme); } catch { /* Theme works without persistence. */ }
+  updateThemeControl();
+});
+systemTheme.addEventListener('change', updateThemeControl);
+updateThemeControl();

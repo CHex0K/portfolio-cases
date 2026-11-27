@@ -1,0 +1,1095 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-11-27T05:30:42.643Z",
+  "comp": ".impeccable/mocks/knowledge-integrated/archive-desk.png",
+  "warnings": [
+    "region site-header: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region folio: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region product-screen: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region source-paper: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1586,
+    "height": 992
+  },
+  "aspect": 1.5988,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#253741",
+      "coverage": 0.5122
+    },
+    {
+      "hex": "#f0f0ef",
+      "coverage": 0.3875
+    },
+    {
+      "hex": "#52636e",
+      "coverage": 0.0533
+    },
+    {
+      "hex": "#c5bdb2",
+      "coverage": 0.0271
+    },
+    {
+      "hex": "#8b939d",
+      "coverage": 0.0198
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0375,
+      "strength": 0.2626
+    },
+    {
+      "y": 0.0625,
+      "strength": 0.4344
+    },
+    {
+      "y": 0.1125,
+      "strength": 0.6905
+    },
+    {
+      "y": 0.1875,
+      "strength": 0.2061
+    },
+    {
+      "y": 0.2625,
+      "strength": 0.2433
+    },
+    {
+      "y": 0.7375,
+      "strength": 1
+    },
+    {
+      "y": 0.7625,
+      "strength": 0.3481
+    },
+    {
+      "y": 0.95,
+      "strength": 0.2274
+    }
+  ],
+  "regions": [
+    {
+      "id": "desk-ground",
+      "kind": "texture",
+      "note": "Slate-blue archival bookcloth ground, subtle fine weave; clean material patch",
+      "grid": null,
+      "box": {
+        "x": 0.005,
+        "y": 0.7863,
+        "w": 0.0189,
+        "h": 0.0403
+      },
+      "px": {
+        "x": 8,
+        "y": 780,
+        "w": 30,
+        "h": 40
+      },
+      "aspect": 0.75,
+      "palette": [
+        {
+          "hex": "#283847",
+          "coverage": 1
+        }
+      ],
+      "detail": {
+        "energy": 0.5997
+      },
+      "medium": "raster",
+      "plate": "public/images/knowledge-desk-ground.webp",
+      "text": null,
+      "productionSource": "assets/plates/knowledge-desk-ground.png"
+    },
+    {
+      "id": "site-header",
+      "kind": "chrome",
+      "note": "Existing shared site navigation, unchanged",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.0615
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1586,
+        "h": 61
+      },
+      "aspect": 26,
+      "palette": [
+        {
+          "hex": "#182828",
+          "coverage": 0.9659
+        },
+        {
+          "hex": "#151522",
+          "coverage": 0.0104
+        },
+        {
+          "hex": "#f1f1f1",
+          "coverage": 0.0085
+        },
+        {
+          "hex": "#525a5b",
+          "coverage": 0.0084
+        },
+        {
+          "hex": "#848787",
+          "coverage": 0.0067
+        }
+      ],
+      "detail": {
+        "energy": 13.8573
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "folio",
+      "kind": "plate",
+      "note": "Thin blue-gray cloth archival folio with ivory inner margins, brass clip at top center and paper layers beyond right/bottom; no UI lettering",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.2207,
+        "y": 0.0625,
+        "w": 0.7629,
+        "h": 0.7369
+      },
+      "px": {
+        "x": 350,
+        "y": 62,
+        "w": 1210,
+        "h": 731
+      },
+      "aspect": 1.6553,
+      "palette": [
+        {
+          "hex": "#f2f3f3",
+          "coverage": 0.6308
+        },
+        {
+          "hex": "#344555",
+          "coverage": 0.1509
+        },
+        {
+          "hex": "#1f3939",
+          "coverage": 0.0945
+        },
+        {
+          "hex": "#182535",
+          "coverage": 0.0698
+        },
+        {
+          "hex": "#5e6c76",
+          "coverage": 0.054
+        }
+      ],
+      "detail": {
+        "energy": 26.8867
+      },
+      "medium": "raster",
+      "plate": "public/images/knowledge-folio.webp",
+      "text": null,
+      "productionSource": "assets/plates/knowledge-folio.png"
+    },
+    {
+      "id": "product-screen",
+      "kind": "image",
+      "note": "Actual native capture of authored Контекст search screen with two citations and source preview; keep product as a readable artifact",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.2648,
+        "y": 0.1139,
+        "w": 0.6545,
+        "h": 0.6159
+      },
+      "px": {
+        "x": 420,
+        "y": 113,
+        "w": 1038,
+        "h": 611
+      },
+      "aspect": 1.6989,
+      "palette": [
+        {
+          "hex": "#f2f3f3",
+          "coverage": 0.8116
+        },
+        {
+          "hex": "#193838",
+          "coverage": 0.0787
+        },
+        {
+          "hex": "#192a3a",
+          "coverage": 0.0676
+        },
+        {
+          "hex": "#b5c0c8",
+          "coverage": 0.0243
+        },
+        {
+          "hex": "#788490",
+          "coverage": 0.0178
+        }
+      ],
+      "detail": {
+        "energy": 18.5101
+      },
+      "medium": "raster",
+      "plate": "public/images/knowledge-product-search.webp",
+      "text": null,
+      "productionSource": "artifacts/product-knowledge-search.png"
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "note": "Поиск по документам.",
+      "grid": null,
+      "box": {
+        "x": 0.0422,
+        "y": 0.1129,
+        "w": 0.1828,
+        "h": 0.0897
+      },
+      "px": {
+        "x": 67,
+        "y": 112,
+        "w": 290,
+        "h": 89
+      },
+      "aspect": 3.2584,
+      "palette": [
+        {
+          "hex": "#283845",
+          "coverage": 0.7602
+        },
+        {
+          "hex": "#eeeff1",
+          "coverage": 0.1751
+        },
+        {
+          "hex": "#adb3bb",
+          "coverage": 0.0265
+        },
+        {
+          "hex": "#535f68",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#77848a",
+          "coverage": 0.0151
+        }
+      ],
+      "detail": {
+        "energy": 49.0758
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 18,
+          "capHeightPx": 28,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7559,
+          "advTall": 0.8849,
+          "advX": 0.6772,
+          "gap": 0.1235,
+          "xRatio": 0.6846,
+          "stemW": 0.1992,
+          "contrast": 1.083,
+          "serif": 0.8656,
+          "densTall": 0.6052,
+          "densX": 0.5355,
+          "weight": 0.6052
+        },
+        "widthClass": "normal",
+        "weightClass": "bold",
+        "chosen": {
+          "family": "Space Grotesk",
+          "weight": 700,
+          "fontSizePx": 40,
+          "source": "catalog",
+          "estimatedSize": true,
+          "stamp": "3c759385bd9d"
+        }
+      }
+    },
+    {
+      "id": "description",
+      "kind": "text",
+      "note": "Поиск по сотням корпоративных презентаций. С учётом прав доступа, языка и актуальности.",
+      "grid": null,
+      "box": {
+        "x": 0.0441,
+        "y": 0.2329,
+        "w": 0.1709,
+        "h": 0.0665
+      },
+      "px": {
+        "x": 70,
+        "y": 231,
+        "w": 271,
+        "h": 66
+      },
+      "aspect": 4.1061,
+      "palette": [
+        {
+          "hex": "#283845",
+          "coverage": 0.785
+        },
+        {
+          "hex": "#e4eaed",
+          "coverage": 0.089
+        },
+        {
+          "hex": "#57626b",
+          "coverage": 0.055
+        },
+        {
+          "hex": "#afb8be",
+          "coverage": 0.0401
+        },
+        {
+          "hex": "#808a94",
+          "coverage": 0.0309
+        }
+      ],
+      "detail": {
+        "energy": 73.9457
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 72,
+          "capHeightPx": 11.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.67,
+          "advTall": 0.7842,
+          "advX": 0.67,
+          "gap": 0.106,
+          "xRatio": 0.7598,
+          "stemW": 0.1618,
+          "contrast": 1.0141,
+          "serif": 0.3537,
+          "densTall": 0.5541,
+          "densX": 0.5141,
+          "weight": 0.5541
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "case-action",
+      "kind": "control",
+      "note": "Разобрать кейс",
+      "grid": null,
+      "box": {
+        "x": 0.0441,
+        "y": 0.3256,
+        "w": 0.1324,
+        "h": 0.0504
+      },
+      "px": {
+        "x": 70,
+        "y": 323,
+        "w": 210,
+        "h": 50
+      },
+      "aspect": 4.2,
+      "palette": [
+        {
+          "hex": "#dae879",
+          "coverage": 0.8353
+        },
+        {
+          "hex": "#a7b36e",
+          "coverage": 0.0849
+        },
+        {
+          "hex": "#778357",
+          "coverage": 0.03
+        },
+        {
+          "hex": "#2c3c31",
+          "coverage": 0.0266
+        },
+        {
+          "hex": "#cfd584",
+          "coverage": 0.0232
+        }
+      ],
+      "detail": {
+        "energy": 22.9476
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "source-paper",
+      "kind": "plate",
+      "note": "Ivory source sheet with subtly irregular paper edge and brass binder clip at upper-left; no text",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.0328,
+        "y": 0.4103,
+        "w": 0.1885,
+        "h": 0.369
+      },
+      "px": {
+        "x": 52,
+        "y": 407,
+        "w": 299,
+        "h": 366
+      },
+      "aspect": 0.8169,
+      "palette": [
+        {
+          "hex": "#e5ddd2",
+          "coverage": 0.6313
+        },
+        {
+          "hex": "#2b3b47",
+          "coverage": 0.2905
+        },
+        {
+          "hex": "#aaa7a3",
+          "coverage": 0.0296
+        },
+        {
+          "hex": "#e1e686",
+          "coverage": 0.0277
+        },
+        {
+          "hex": "#1c1e29",
+          "coverage": 0.0209
+        }
+      ],
+      "detail": {
+        "energy": 26.7899
+      },
+      "medium": "raster",
+      "plate": "public/images/knowledge-source-paper.webp",
+      "text": null,
+      "productionSource": "assets/plates/knowledge-source-paper.png"
+    },
+    {
+      "id": "paper-heading",
+      "kind": "text",
+      "note": "Исследование аудитории; слайд 12",
+      "grid": null,
+      "box": {
+        "x": 0.0542,
+        "y": 0.4839,
+        "w": 0.1255,
+        "h": 0.0323
+      },
+      "px": {
+        "x": 86,
+        "y": 480,
+        "w": 199,
+        "h": 32
+      },
+      "aspect": 6.2188,
+      "palette": [
+        {
+          "hex": "#e6dfd4",
+          "coverage": 0.8774
+        },
+        {
+          "hex": "#b3b2b2",
+          "coverage": 0.0474
+        },
+        {
+          "hex": "#3e4a4c",
+          "coverage": 0.0306
+        },
+        {
+          "hex": "#252e3a",
+          "coverage": 0.0237
+        },
+        {
+          "hex": "#83898c",
+          "coverage": 0.0209
+        }
+      ],
+      "detail": {
+        "energy": 30.7737
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 7,
+          "capHeightPx": 19.9,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": null,
+          "advTall": null,
+          "advX": null,
+          "gap": 0.0627,
+          "xRatio": null,
+          "stemW": 0.1206,
+          "contrast": 1.0058,
+          "serif": null,
+          "densTall": null,
+          "densX": null,
+          "weight": null
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "paper-quote",
+      "kind": "text",
+      "note": "Existing synthetic audience excerpt, with lime highlight on the final sentence",
+      "grid": null,
+      "box": {
+        "x": 0.0599,
+        "y": 0.5353,
+        "w": 0.1375,
+        "h": 0.125
+      },
+      "px": {
+        "x": 95,
+        "y": 531,
+        "w": 218,
+        "h": 124
+      },
+      "aspect": 1.7581,
+      "palette": [
+        {
+          "hex": "#e8e0d7",
+          "coverage": 0.7671
+        },
+        {
+          "hex": "#e1e586",
+          "coverage": 0.1293
+        },
+        {
+          "hex": "#87888a",
+          "coverage": 0.0397
+        },
+        {
+          "hex": "#3d4047",
+          "coverage": 0.0336
+        },
+        {
+          "hex": "#5a5e63",
+          "coverage": 0.0303
+        }
+      ],
+      "detail": {
+        "energy": 38.7747
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "paper-citation",
+      "kind": "text",
+      "note": "Источник: Исследование аудитории.pptx [2]",
+      "grid": null,
+      "box": {
+        "x": 0.0687,
+        "y": 0.6825,
+        "w": 0.1293,
+        "h": 0.0433
+      },
+      "px": {
+        "x": 109,
+        "y": 677,
+        "w": 205,
+        "h": 43
+      },
+      "aspect": 4.7674,
+      "palette": [
+        {
+          "hex": "#e8dfd5",
+          "coverage": 0.9237
+        },
+        {
+          "hex": "#929292",
+          "coverage": 0.0531
+        },
+        {
+          "hex": "#b6b6ad",
+          "coverage": 0.0203
+        },
+        {
+          "hex": "#63686d",
+          "coverage": 0.0029
+        }
+      ],
+      "detail": {
+        "energy": 15.5651
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 9,
+          "capHeightPx": 10.4,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.3343,
+          "advTall": 0.3343,
+          "advX": null,
+          "gap": 0.0841,
+          "xRatio": null,
+          "stemW": 0.2101,
+          "contrast": 1.2003,
+          "serif": 0.9346,
+          "densTall": 0.5808,
+          "densX": null,
+          "weight": 0.5808
+        },
+        "widthClass": "compressed",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "story-tabs",
+      "kind": "control",
+      "note": "Архив, Фрагмент, Ответ and short factual labels",
+      "grid": null,
+      "box": {
+        "x": 0.2327,
+        "y": 0.8085,
+        "w": 0.3979,
+        "h": 0.0433
+      },
+      "px": {
+        "x": 369,
+        "y": 802,
+        "w": 631,
+        "h": 43
+      },
+      "aspect": 14.6744,
+      "palette": [
+        {
+          "hex": "#293949",
+          "coverage": 0.8377
+        },
+        {
+          "hex": "#294444",
+          "coverage": 0.0797
+        },
+        {
+          "hex": "#8d9ba5",
+          "coverage": 0.0327
+        },
+        {
+          "hex": "#5a6670",
+          "coverage": 0.0273
+        },
+        {
+          "hex": "#eef3f4",
+          "coverage": 0.0225
+        }
+      ],
+      "detail": {
+        "energy": 23.0664
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "enlarge-action",
+      "kind": "control",
+      "note": "Увеличить экран",
+      "grid": null,
+      "box": {
+        "x": 0.7352,
+        "y": 0.8226,
+        "w": 0.0757,
+        "h": 0.0262
+      },
+      "px": {
+        "x": 1166,
+        "y": 816,
+        "w": 120,
+        "h": 26
+      },
+      "aspect": 4.6154,
+      "palette": [
+        {
+          "hex": "#273846",
+          "coverage": 0.7781
+        },
+        {
+          "hex": "#a6b1b6",
+          "coverage": 0.0983
+        },
+        {
+          "hex": "#6e7a81",
+          "coverage": 0.0562
+        },
+        {
+          "hex": "#e0e6e9",
+          "coverage": 0.0534
+        },
+        {
+          "hex": "#485b68",
+          "coverage": 0.014
+        }
+      ],
+      "detail": {
+        "energy": 39.3898
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "prototype-action",
+      "kind": "control",
+      "note": "Открыть макет",
+      "grid": null,
+      "box": {
+        "x": 0.8512,
+        "y": 0.8226,
+        "w": 0.0757,
+        "h": 0.0262
+      },
+      "px": {
+        "x": 1350,
+        "y": 816,
+        "w": 120,
+        "h": 26
+      },
+      "aspect": 4.6154,
+      "palette": [
+        {
+          "hex": "#273847",
+          "coverage": 0.8083
+        },
+        {
+          "hex": "#dce3e7",
+          "coverage": 0.0806
+        },
+        {
+          "hex": "#9da4af",
+          "coverage": 0.0583
+        },
+        {
+          "hex": "#656e77",
+          "coverage": 0.0444
+        },
+        {
+          "hex": "#0d1323",
+          "coverage": 0.0083
+        }
+      ],
+      "detail": {
+        "energy": 36.5632
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "disclosure",
+      "kind": "text",
+      "note": "Концепт интерфейса · демонстрационные материалы",
+      "grid": null,
+      "box": {
+        "x": 0.2327,
+        "y": 0.87,
+        "w": 0.2226,
+        "h": 0.0161
+      },
+      "px": {
+        "x": 369,
+        "y": 863,
+        "w": 353,
+        "h": 16
+      },
+      "aspect": 22.0625,
+      "palette": [
+        {
+          "hex": "#273848",
+          "coverage": 0.7411
+        },
+        {
+          "hex": "#5f6d7b",
+          "coverage": 0.1081
+        },
+        {
+          "hex": "#94a1a9",
+          "coverage": 0.0825
+        },
+        {
+          "hex": "#264141",
+          "coverage": 0.0583
+        },
+        {
+          "hex": "#081623",
+          "coverage": 0.01
+        }
+      ],
+      "detail": {
+        "energy": 48.4437
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 13,
+          "capHeightPx": 8.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 1.3731,
+          "advTall": null,
+          "advX": 1.3731,
+          "gap": 0.0584,
+          "xRatio": 0.8124,
+          "stemW": 0.2354,
+          "contrast": 1.1775,
+          "serif": null,
+          "densTall": null,
+          "densX": 0.6449,
+          "weight": 0.6449
+        },
+        "widthClass": "wide",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "proof-title",
+      "kind": "text",
+      "note": "Время поиска",
+      "grid": null,
+      "box": {
+        "x": 0.0378,
+        "y": 0.9234,
+        "w": 0.1828,
+        "h": 0.0323
+      },
+      "px": {
+        "x": 60,
+        "y": 916,
+        "w": 290,
+        "h": 32
+      },
+      "aspect": 9.0625,
+      "palette": [
+        {
+          "hex": "#253643",
+          "coverage": 0.6623
+        },
+        {
+          "hex": "#f1f1f2",
+          "coverage": 0.19
+        },
+        {
+          "hex": "#808891",
+          "coverage": 0.0828
+        },
+        {
+          "hex": "#43535f",
+          "coverage": 0.0423
+        },
+        {
+          "hex": "#c0c5cd",
+          "coverage": 0.0226
+        }
+      ],
+      "detail": {
+        "energy": 76.0488
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 11,
+          "capHeightPx": 26.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6981,
+          "advTall": 0.7925,
+          "advX": 0.6792,
+          "gap": 0.0755,
+          "xRatio": 0.7547,
+          "stemW": 0.1679,
+          "contrast": 1.1387,
+          "serif": null,
+          "densTall": 0.5972,
+          "densX": 0.5515,
+          "weight": 0.5972
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "proof-label",
+      "kind": "text",
+      "note": "сократилось с часов до минут",
+      "grid": null,
+      "box": {
+        "x": 0.0391,
+        "y": 0.9667,
+        "w": 0.2081,
+        "h": 0.0181
+      },
+      "px": {
+        "x": 62,
+        "y": 959,
+        "w": 330,
+        "h": 18
+      },
+      "aspect": 18.3333,
+      "palette": [
+        {
+          "hex": "#273744",
+          "coverage": 0.7876
+        },
+        {
+          "hex": "#d9dfe4",
+          "coverage": 0.0961
+        },
+        {
+          "hex": "#9da4ad",
+          "coverage": 0.0667
+        },
+        {
+          "hex": "#545d69",
+          "coverage": 0.0248
+        },
+        {
+          "hex": "#757f87",
+          "coverage": 0.0248
+        }
+      ],
+      "detail": {
+        "energy": 64.2847
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 27,
+          "capHeightPx": 9,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.8518,
+          "advTall": 0.8518,
+          "advX": null,
+          "gap": 0.1111,
+          "xRatio": null,
+          "stemW": 0.2214,
+          "contrast": 1.0787,
+          "serif": 0.2316,
+          "densTall": 0.5404,
+          "densX": null,
+          "weight": 0.5404
+        },
+        "widthClass": "wide",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "contribution",
+      "kind": "text",
+      "note": "От извлечения текста и OCR до поиска, ранжирования и оценки качества ответов.",
+      "grid": null,
+      "box": {
+        "x": 0.6412,
+        "y": 0.9304,
+        "w": 0.2856,
+        "h": 0.0373
+      },
+      "px": {
+        "x": 1017,
+        "y": 923,
+        "w": 453,
+        "h": 37
+      },
+      "aspect": 12.2432,
+      "palette": [
+        {
+          "hex": "#273746",
+          "coverage": 0.8025
+        },
+        {
+          "hex": "#c9d0d7",
+          "coverage": 0.1182
+        },
+        {
+          "hex": "#6d7985",
+          "coverage": 0.029
+        },
+        {
+          "hex": "#415458",
+          "coverage": 0.0275
+        },
+        {
+          "hex": "#9ca5af",
+          "coverage": 0.0228
+        }
+      ],
+      "detail": {
+        "energy": 47.2218
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 64,
+          "capHeightPx": 9.9,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.6745,
+          "advTall": 0.8733,
+          "advX": null,
+          "gap": 0.1191,
+          "xRatio": null,
+          "stemW": 0.1821,
+          "contrast": 1.0442,
+          "serif": 1.0593,
+          "densTall": 0.5548,
+          "densX": null,
+          "weight": 0.5548
+        },
+        "widthClass": "wide",
+        "weightClass": "medium"
+      }
+    }
+  ]
+}

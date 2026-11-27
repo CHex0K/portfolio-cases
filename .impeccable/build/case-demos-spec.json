@@ -1,0 +1,13 @@
+{
+  "scope": "Five nonvideo featured portfolio cases; preserve original project evidence, video behavior and the incumbent material-diorama world.",
+  "referenceStatus": "Internal ImageGen composition references under delegated design scope; no user-approved exact comp or production screenshot claim.",
+  "shared": {"font": "Manrope Variable", "radius": "12px", "body": "14px desktop / 15px mobile", "metadata": "11px", "breakpoints": [640, 1100], "dataDisclosure": "Visible synthetic/generated demo labels"},
+  "cases": {
+    "knowledge": {"reference": ".impeccable/mocks/case-demos/knowledge.png", "source": "case-02", "anatomy": "Search, role/year, extractive answer with citations, source ledger and inline document preview", "data": "6 synthetic documents; one restricted to demo lead role"},
+    "agro": {"reference": ".impeccable/mocks/case-demos/agro.png", "source": "case-15", "anatomy": "Geometric field route beside temperature graph, time slider, sensor ledger, scenarios and manual replay", "data": "48 synthetic samples; anomaly is an episode for review, not a diagnosed failure"},
+    "feedback": {"reference": ".impeccable/mocks/case-demos/feedback.png", "source": "case-09", "anatomy": "Product/sentiment selection, topic ranking, weekly stacked bars and individual review quotes", "data": "36 authored reviews over3 products and4 sample weeks; totals calculated from records"},
+    "wildlife": {"reference": ".impeccable/mocks/case-demos/wildlife.png", "source": "case-27", "anatomy": "Large photo atlas sample, species bounds, four observations, timeline and annotation toggle", "data": "Generated stag/fox/boar/empty samples; three animal episodes and one non-event, no live model"},
+    "payments": {"reference": ".impeccable/mocks/case-demos/payments.png", "source": "case-46", "anatomy": "Amount, availability, route graph, provider ledger, constraint explanation, demo payout audit and reset", "data": "Three synthetic providers; integer amount100–100000 RUB; local remaining-limit mutation, no real payment"}
+  },
+  "intentionalAdaptations": ["Use the incumbent portfolio's compact control typography rather than oversized generated headings", "Replace arbitrary concept counts and percentages with actual curated dataset totals", "Remove decorative icons and nested panels in favor of the incumbent sparse reading layout", "Collapse diagrams into readable ledgers and vertical reading order on mobile"]
+}

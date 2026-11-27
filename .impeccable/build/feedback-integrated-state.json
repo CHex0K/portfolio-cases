@@ -1,0 +1,285 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-11-26T18:33:43.881Z",
+  "comp": ".impeccable/mocks/feedback-integrated/signals-desk.png",
+  "direction": null,
+  "breakpoint": "1659x948",
+  "artifact": null,
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-11-26T18:33:43.881Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:33:43.881Z",
+      "closedAt": "2026-11-26T18:37:20.533Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "23 regions, 2 plates, 13 text regions measured",
+        "at": "2026-11-26T18:37:20.533Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:37:20.533Z",
+      "closedAt": "2026-11-26T18:40:59.694Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "2/2 plates",
+        "at": "2026-11-26T18:40:59.694Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:40:59.694Z",
+      "closedAt": "2026-11-26T18:50:04.739Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 87% (match)",
+        "score": 0.8675,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "A:/Projects/Other/portfolio/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "award-label drift 63%",
+          "console-title drift 66%",
+          "contribution drift 67%"
+        ],
+        "worstIds": [
+          "award-label",
+          "console-title",
+          "contribution"
+        ],
+        "worstCrops": [
+          {
+            "id": "award-label",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6337,
+              "structure": 0.8259,
+              "color": 0.6279,
+              "colorIntersection": 0.321,
+              "paletteMatch": 0.7931,
+              "detail": 0.1585,
+              "detailRaw": 0.2367,
+              "detailAdded": 0.1563,
+              "bands": 0.4
+            },
+            "file": ".impeccable/review/diff/hero/regions/award-label.png"
+          },
+          {
+            "id": "console-title",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6598,
+              "structure": 0.7768,
+              "color": 0.4524,
+              "colorIntersection": 0.0354,
+              "paletteMatch": 0.677,
+              "detail": 0.6107,
+              "detailRaw": 0.6575,
+              "detailAdded": 0.0938,
+              "bands": 0.6667
+            },
+            "file": ".impeccable/review/diff/hero/regions/console-title.png"
+          },
+          {
+            "id": "contribution",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.666,
+              "structure": 0.8297,
+              "color": 0.5107,
+              "colorIntersection": 0.1662,
+              "paletteMatch": 0.6962,
+              "detail": 0.53,
+              "detailRaw": 0.6082,
+              "detailAdded": 0.1563,
+              "bands": 0.44
+            },
+            "file": ".impeccable/review/diff/hero/regions/contribution.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 5 readings:",
+          "  text weekly-title: letter-spacing is wider than the comp's (gap 0.136 vs 0.090 of the cap height); set letter-spacing to close it by about 1px",
+          "  text review-count: ink is #a85a2a in the build, #60473c in the comp; use the comp's colour",
+          "  text reviews-title: ink is #482929 in the build, #816f62 in the comp; use the comp's colour",
+          "  text visible-count: ink is #482828 in the build, #886b62 in the comp; use the comp's colour",
+          "  control weekly-chart: its rule sits 1px into the box in the comp and 61px in the build (+60px), so the strip is taller than the comp's; match the height, not only the position"
+        ],
+        "regionVerdicts": {
+          "feedback-scene": "match",
+          "headline": "drift",
+          "description": "drift",
+          "case-action": "drift",
+          "console": "match",
+          "console-title": "drift",
+          "product-select": "match",
+          "review-count": "drift",
+          "distribution": "match",
+          "sentiment-filters": "match",
+          "topics-title": "match",
+          "topics": "drift",
+          "weekly-title": "match",
+          "weekly-chart": "match",
+          "reviews-title": "match",
+          "visible-count": "drift",
+          "topic-description": "drift",
+          "review-feed": "drift",
+          "demo-footer": "match",
+          "feedback-paper": "match",
+          "award-title": "drift",
+          "award-label": "drift",
+          "contribution": "drift"
+        },
+        "at": "2026-11-26T18:50:04.739Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text contribution: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "text topic-description: the face renders 25% heavier than the comp's (ink density 0.50 vs 0.40); drop a weight step or use the ranked face": 1,
+        "text review-count: ink is #a4d4e8 in the build, #60473c in the comp; use the comp's colour": 1,
+        "text reviews-title: ink is #482929 in the build, #816f62 in the comp; use the comp's colour": 3,
+        "text visible-count: ink is #482828 in the build, #886b62 in the comp; use the comp's colour": 3,
+        "text contribution: its first line starts 15px lower than in the comp (18px vs 3px into the region box); the spacing above it is too large": 1,
+        "control distribution: its rule sits 1px into the box in the comp and 7px in the build (+6px), so the strip is taller than the comp's; match the height, not only the position": 1,
+        "text weekly-title: letter-spacing is wider than the comp's (gap 0.136 vs 0.090 of the cap height); set letter-spacing to close it by about 1px": 2,
+        "text review-count: ink is #a85a2a in the build, #60473c in the comp; use the comp's colour": 2,
+        "control weekly-chart: its rule sits 1px into the box in the comp and 61px in the build (+60px), so the strip is taller than the comp's; match the height, not only the position": 2
+      },
+      "records": 2,
+      "history": [
+        {
+          "at": "2026-11-26T18:50:04.739Z",
+          "score": 0.8675,
+          "worstIds": [
+            "award-label",
+            "console-title",
+            "contribution"
+          ],
+          "regionVerdicts": {
+            "feedback-scene": "match",
+            "headline": "drift",
+            "description": "drift",
+            "case-action": "drift",
+            "console": "match",
+            "console-title": "drift",
+            "product-select": "match",
+            "review-count": "drift",
+            "distribution": "match",
+            "sentiment-filters": "match",
+            "topics-title": "match",
+            "topics": "drift",
+            "weekly-title": "match",
+            "weekly-chart": "match",
+            "reviews-title": "match",
+            "visible-count": "drift",
+            "topic-description": "drift",
+            "review-feed": "drift",
+            "demo-footer": "match",
+            "feedback-paper": "match",
+            "award-title": "drift",
+            "award-label": "drift",
+            "contribution": "drift"
+          },
+          "artifactHash": "32c87adfcd19"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:50:04.739Z",
+      "closedAt": "2026-11-26T18:50:22.066Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-11-26T18:50:22.066Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:50:22.066Z",
+      "closedAt": "2026-11-26T18:50:22.200Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-11-26T18:50:22.200Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:50:22.200Z",
+      "closedAt": "2026-11-26T18:55:22.312Z",
+      "attempts": 3,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 80% (match)",
+        "score": 0.8031,
+        "sideBySide": "A:/Projects/Other/portfolio/.impeccable/review/diff/desktop/side-by-side.png",
+        "at": "2026-11-26T18:55:22.312Z"
+      },
+      "forced": null
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-11-26T18:55:22.312Z",
+      "closedAt": "2026-11-26T19:06:09.132Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-11-26T19:06:09.132Z",
+    "phaseAtFinish": "review"
+  },
+  "plates": {
+    "feedback-scene": {
+      "status": "ok",
+      "score": 0.6125,
+      "size": "2688x1536"
+    },
+    "feedback-paper": {
+      "status": "ok",
+      "score": 0.8933,
+      "size": "1254x1254"
+    }
+  }
+}

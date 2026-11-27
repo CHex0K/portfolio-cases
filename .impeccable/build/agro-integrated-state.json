@@ -1,0 +1,285 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-11-26T17:34:35.537Z",
+  "comp": ".impeccable/mocks/agro-integrated/approved-case.png",
+  "direction": null,
+  "breakpoint": "1792x833",
+  "artifact": null,
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-11-26T17:34:35.537Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:34:35.537Z",
+      "closedAt": "2026-11-26T17:34:37.146Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "23 regions, 4 plates, 12 text regions measured",
+        "at": "2026-11-26T17:34:37.146Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:34:37.146Z",
+      "closedAt": "2026-11-26T17:34:37.531Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "4/4 plates",
+        "at": "2026-11-26T17:34:37.531Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:34:37.531Z",
+      "closedAt": "2026-11-26T17:36:02.917Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 80% (drift)",
+        "score": 0.7973,
+        "verdict": "drift",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "A:/Projects/Other/portfolio/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "demo-footer drift 61%",
+          "console-title drift 62%",
+          "headline drift 62%"
+        ],
+        "worstIds": [
+          "demo-footer",
+          "console-title",
+          "headline"
+        ],
+        "worstCrops": [
+          {
+            "id": "demo-footer",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6144,
+              "structure": 0.7439,
+              "color": 0.5466,
+              "colorIntersection": 0.2059,
+              "paletteMatch": 0.73,
+              "detail": 0.5672,
+              "detailRaw": 0.7599,
+              "detailAdded": 0.3854,
+              "bands": 0.2071
+            },
+            "file": ".impeccable/review/diff/hero/regions/demo-footer.png"
+          },
+          {
+            "id": "console-title",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6204,
+              "structure": 0.6086,
+              "color": 0.4796,
+              "colorIntersection": 0.1718,
+              "paletteMatch": 0.6454,
+              "detail": 0.695,
+              "detailRaw": 0.7835,
+              "detailAdded": 0.1771,
+              "bands": 0.92
+            },
+            "file": ".impeccable/review/diff/hero/regions/console-title.png"
+          },
+          {
+            "id": "headline",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6219,
+              "structure": 0.476,
+              "color": 0.9051,
+              "colorIntersection": 0.806,
+              "paletteMatch": 0.9584,
+              "detail": 0.5252,
+              "detailRaw": 0.6034,
+              "detailAdded": 0.1563,
+              "bands": 0.7889
+            },
+            "file": ".impeccable/review/diff/hero/regions/headline.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 2 readings:",
+          "  text map-caption: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+          "  text contribution: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape"
+        ],
+        "regionVerdicts": {
+          "landscape": "drift",
+          "headline": "drift",
+          "description": "drift",
+          "case-action": "drift",
+          "console": "drift",
+          "console-title": "drift",
+          "shift": "drift",
+          "parcels": "drift",
+          "aerial-field": "drift",
+          "route": "drift",
+          "map-caption": "drift",
+          "chart-title": "drift",
+          "chart": "drift",
+          "time-controls": "drift",
+          "readouts": "drift",
+          "scenarios": "match",
+          "assessment": "drift",
+          "demo-footer": "drift",
+          "leaf-shadow": "drift",
+          "grounding": "drift",
+          "proof-title": "drift",
+          "proof-label": "drift",
+          "contribution": "drift"
+        },
+        "at": "2026-11-26T17:36:02.917Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text demo-footer: cap height 6.1px in the build, 10.4px in the comp (-41%); set font-size so the cap height renders at 10.4px": 1,
+        "text map-caption: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 3,
+        "text contribution: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 2
+      },
+      "records": 2,
+      "history": [
+        {
+          "at": "2026-11-26T17:36:02.917Z",
+          "score": 0.7973,
+          "worstIds": [
+            "demo-footer",
+            "console-title",
+            "headline"
+          ],
+          "regionVerdicts": {
+            "landscape": "drift",
+            "headline": "drift",
+            "description": "drift",
+            "case-action": "drift",
+            "console": "drift",
+            "console-title": "drift",
+            "shift": "drift",
+            "parcels": "drift",
+            "aerial-field": "drift",
+            "route": "drift",
+            "map-caption": "drift",
+            "chart-title": "drift",
+            "chart": "drift",
+            "time-controls": "drift",
+            "readouts": "drift",
+            "scenarios": "match",
+            "assessment": "drift",
+            "demo-footer": "drift",
+            "leaf-shadow": "drift",
+            "grounding": "drift",
+            "proof-title": "drift",
+            "proof-label": "drift",
+            "contribution": "drift"
+          },
+          "artifactHash": "32c87adfcd19"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:36:02.917Z",
+      "closedAt": "2026-11-26T17:36:02.998Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-11-26T17:36:02.998Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:36:02.998Z",
+      "closedAt": "2026-11-26T17:36:03.077Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-11-26T17:36:03.077Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:36:03.077Z",
+      "closedAt": "2026-11-26T17:44:24.035Z",
+      "attempts": 3,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 82% (match)",
+        "score": 0.8168,
+        "sideBySide": "A:/Projects/Other/portfolio/.impeccable/review/diff/desktop/side-by-side.png",
+        "at": "2026-11-26T17:44:24.035Z"
+      },
+      "forced": null
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-11-26T17:44:24.035Z",
+      "closedAt": "2026-11-26T18:00:29.732Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-11-26T18:00:29.732Z",
+    "phaseAtFinish": "review"
+  },
+  "plates": {
+    "landscape": {
+      "status": "ok",
+      "score": 0.6518,
+      "size": "3072x1505"
+    },
+    "aerial-field": {
+      "status": "ok",
+      "score": 0.6053,
+      "size": "1774x887"
+    },
+    "leaf-shadow": {
+      "status": "ok",
+      "score": 0.8853,
+      "size": "2172x724"
+    },
+    "grounding": {
+      "status": "ok",
+      "score": 0.6949,
+      "size": "2170x115"
+    }
+  }
+}

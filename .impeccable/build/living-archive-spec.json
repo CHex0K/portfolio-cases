@@ -1,0 +1,103 @@
+{
+  "surface": "Living Archive knowledge chapter",
+  "authority": {
+    "verbalConcept": "User selected Живой архив from five proposed directions",
+    "implementation": "Code-led extension of incumbent material-diorama portfolio",
+    "internalReference": ".impeccable/mocks/living-archive/concept.png",
+    "imageCompApproved": false
+  },
+  "sources": [
+    "src/knowledge-gallery.js",
+    "src/knowledge-gallery.css",
+    "src/render.js",
+    "src/motion.js"
+  ],
+  "assets": {
+    "sculpture": {
+      "files": [
+        "public/images/living-archive.webp",
+        "public/images/living-archive-1024.webp",
+        "public/images/living-archive-640.webp"
+      ],
+      "nativeSource": ".impeccable/mocks/living-archive/archive-sculpture.png",
+      "prompt": ".impeccable/mocks/living-archive/asset-prompt.txt",
+      "alpha": "Native RGBA, transparent extrema 0–254; alpha retained in responsive WebP encoding"
+    },
+    "screens": [
+      {
+        "id": "library",
+        "file": "public/images/knowledge-product-library.webp",
+        "origin": "Actual browser screenshot of authored prototype with synthetic educational data"
+      },
+      {
+        "id": "document",
+        "file": "public/images/knowledge-product-document.webp",
+        "origin": "Actual browser screenshot of authored prototype with synthetic educational data"
+      },
+      {
+        "id": "search",
+        "file": "public/images/knowledge-product-search.webp",
+        "origin": "Actual browser screenshot of authored prototype with synthetic educational data"
+      }
+    ]
+  },
+  "anatomy": [
+    "Existing case copy and action on left",
+    "Transparent tactile paper crescent behind straight product screen",
+    "One foreground source sheet using the authored audience excerpt",
+    "Three text story controls: Архив → Фрагмент → Ответ",
+    "Full-size native dialog and separate prototype link",
+    "Original case proof after the sticky scene"
+  ],
+  "interaction": {
+    "desktop": "Width >=1101px, height >=720px, reduced motion off, and entire frame fits viewport minus80px. Otherwise ordinary vertical flow with manual states; screenshot width is never capped by viewport height.",
+    "mobileAndReducedMotion": "At <=1100px, one-column view with source paper below full image; manual states and no sticky progression.",
+    "manualOverride": "Retained until at least 36px of resumed scroll",
+    "modal": "Scene progression paused; native Escape/backdrop/close, previous/next, focus return and Lenis stop/start",
+    "autoplay": false
+  },
+  "intentionalReferenceAdaptations": [
+    "No invented eyebrow from generated concept",
+    "Existing exact case/proof copy retained",
+    "No enclosing screenshot card or thumbnail rail",
+    "Different screenshot states follow actual source sequence",
+    "Adaptive scene scale and manual mobile presentation"
+  ],
+  "preserved": [
+    "All 47 source cases and qualifications",
+    "Separate product prototype and three actual screenshot pixels",
+    "Other four instruments",
+    "Video manual playback, initial volume 5%, no subtitle overlays"
+  ],
+  "validation": {
+    "checks": ".impeccable/review/living-archive-checks.json",
+    "accessibility": ".impeccable/review/living-archive-accessibility.json",
+    "detector": ".impeccable/review/living-archive-detector.json",
+    "finishReview": ".impeccable/review/living-archive-finish-review.md",
+    "verdict": {
+      "file": ".impeccable/review/living-archive-verdict.md",
+      "disposition": "ship",
+      "scope": "All three listed fixes resolved; scoped verdict, not a fresh whole-surface audit"
+    },
+    "finalChecks": {
+      "passed": 117,
+      "failed": 0,
+      "runtimeErrors": 0,
+      "shippingRasters": 62,
+      "missingRasterProvenance": 0
+    }
+  },
+  "readabilityResize": {
+    "request": "Screenshot must be readable without enlargement; increase its size",
+    "viewport": [
+      1728,
+      900
+    ],
+    "beforeWidth": 601.796875,
+    "afterWidth": 1086.734375,
+    "fullImageAspect": "36:25, uncropped",
+    "paperOverlap": 0,
+    "evidence": ".impeccable/review/archive-size-checks.json",
+    "review": ".impeccable/review/archive-size-finish-review.md"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "id": "apple",
+  "shortLabel": "Apple",
+  "title": "Don’t Blink",
+  "author": "Apple",
+  "year": 2016,
+  "sourceUploader": "Song Lyricz",
+  "sourceUrl": "https://www.youtube.com/watch?v=jk6sz25OZgw",
+  "videoUrl": "https://www.youtube.com/watch?v=jk6sz25OZgw",
+  "media": "/media/apple-dont-blink.mp4",
+  "poster": "/media/apple-poster.webp",
+  "duration": 118.909388,
+  "width": 640,
+  "height": 360,
+  "sizeBytes": 4940074,
+  "transcriptKind": "scenes",
+  "tracks": {
+    "ru": "/media/apple-ru.vtt",
+    "en": "/media/apple-en.vtt"
+  },
+  "method": "Видео со звуком проанализировано Gemini через OpenRouter; основные сцены сверены по исходным кадрам. Таймкоды сцен округлены; RU/EN — авторское описание, не дословная расшифровка речи.",
+  "provenance": "Реальный ролик Apple. Разбор Gemini, сцены сверены по кадрам; RU/EN — описание сцен. Анализ подготовлен заранее, на сайте не запускается.",
+  "analysis": {
+    "model": "google/gemini-3-flash-preview",
+    "videoAccess": "YES",
+    "generationId": "gen-1795695613-N1KXVH7SUcnM9ZjsmJs2",
+    "costUsd": 0.009654,
+    "promptTokens": 11341,
+    "completionTokens": 1328
+  },
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.5,
+      "ru": "Быстрая типографика и обратный отсчёт задают темп обзору презентации.",
+      "en": "Rapid typography and a countdown introduce the event recap."
+    },
+    {
+      "start": 7.5,
+      "end": 19,
+      "ru": "Музыкальный эпизод в автомобиле сменяется кадрами презентации.",
+      "en": "A musical car sequence cuts to the product presentation."
+    },
+    {
+      "start": 19,
+      "end": 32,
+      "ru": "iPhone 7: крупные планы корпуса, чёрная отделка и контакт с водой.",
+      "en": "iPhone 7: close-ups of the body, black finishes and water."
+    },
+    {
+      "start": 32,
+      "end": 40,
+      "ru": "Монтаж переключается между цветами корпуса, чипом, динамиками и дисплеем.",
+      "en": "The montage moves through finishes, the chip, speakers and display."
+    },
+    {
+      "start": 40,
+      "end": 58,
+      "ru": "Камера: оптика, съёмка при слабом свете и две камеры iPhone 7 Plus.",
+      "en": "Camera optics, low-light imagery and the dual camera of iPhone 7 Plus."
+    },
+    {
+      "start": 58,
+      "end": 64,
+      "ru": "Переход от разъёма для наушников к беспроводному сценарию.",
+      "en": "The headphone-jack sequence leads into wireless listening."
+    },
+    {
+      "start": 64,
+      "end": 73,
+      "ru": "AirPods: наушники и зарядный кейс на светлом фоне.",
+      "en": "AirPods and their charging case appear against a light background."
+    },
+    {
+      "start": 73,
+      "end": 94,
+      "ru": "Apple Watch Series 2: вода, плавание, GPS и спортивная версия Nike.",
+      "en": "Apple Watch Series 2: water, swimming, GPS and the Nike sports edition."
+    },
+    {
+      "start": 94,
+      "end": 104,
+      "ru": "Эпизод у доски объясняет единицу яркости экрана.",
+      "en": "A classroom interlude explains the unit of display brightness."
+    },
+    {
+      "start": 104,
+      "end": 118.9,
+      "ru": "Ускоренный список характеристик, финальный жест с микрофоном и логотип Apple.",
+      "en": "A fast feature list, a microphone-drop ending and the Apple logo."
+    }
+  ],
+  "frames": [
+    {
+      "time": 22,
+      "label": "iPhone 7",
+      "file": "apple-frame-1.webp"
+    },
+    {
+      "time": 67,
+      "label": "AirPods",
+      "file": "apple-frame-2.webp"
+    },
+    {
+      "time": 81,
+      "label": "Apple Watch Series 2",
+      "file": "apple-frame-3.webp"
+    },
+    {
+      "time": 91,
+      "label": "Apple Watch Nike",
+      "file": "apple-frame-4.webp"
+    }
+  ],
+  "features": [
+    {
+      "id": "brand",
+      "label": "Бренд",
+      "value": "Apple",
+      "basis": "Устройства бренда и финальный логотип Apple.",
+      "type": "observation",
+      "time": 118.3
+    },
+    {
+      "id": "advertised_object",
+      "label": "Рекламный объект",
+      "value": "iPhone 7 · AirPods · Apple Watch Series 2",
+      "basis": "Все три продуктовые линии показаны в отдельных частях ролика.",
+      "type": "observation",
+      "time": 22
+    },
+    {
+      "id": "key_benefits",
+      "label": "Ключевые преимущества",
+      "value": "Камера · защита от воды · свобода без проводов",
+      "basis": "Рекламные акценты: камера iPhone и съёмка при слабом свете; вода и плавание с Watch; беспроводные AirPods. Это сообщения ролика, не независимая проверка свойств.",
+      "type": "interpretation",
+      "time": 42
+    },
+    {
+      "id": "theme",
+      "label": "Тематика",
+      "value": "Потребительская электроника",
+      "basis": "Смартфон, беспроводные наушники и умные часы.",
+      "type": "interpretation",
+      "time": 66
+    },
+    {
+      "id": "language",
+      "label": "Язык",
+      "value": "Преимущественно английский",
+      "basis": "Экранный текст и короткие речевые фрагменты на английском; есть другие языковые вставки.",
+      "type": "observation",
+      "time": 12
+    },
+    {
+      "id": "format",
+      "label": "Формат",
+      "value": "Рекламный обзор презентации",
+      "basis": "Несколько продуктовых анонсов собраны в один короткий монтаж.",
+      "type": "interpretation",
+      "time": 19
+    },
+    {
+      "id": "objects",
+      "label": "Объекты в кадре",
+      "value": "Гаджеты, люди, автомобиль, сцена",
+      "basis": "Автомобиль в начале, затем выступление и продуктовые крупные планы.",
+      "type": "observation",
+      "time": 10
+    },
+    {
+      "id": "editing",
+      "label": "Монтаж",
+      "value": "Быстрые склейки и кинетическая типографика",
+      "basis": "Короткие планы сменяются текстом в ритм музыки.",
+      "type": "observation",
+      "time": 32
+    },
+    {
+      "id": "audio",
+      "label": "Звук",
+      "value": "Ритмичная музыка, эффекты, фрагменты речи",
+      "basis": "Оригинальная дорожка содержит музыкальный ритм и речевые вставки.",
+      "type": "observation",
+      "time": 10
+    },
+    {
+      "id": "message",
+      "label": "Ключевая идея",
+      "value": "Главные новинки за пару минут",
+      "basis": "Плотная последовательность анонсов создаёт ощущение большого объёма обновлений.",
+      "type": "interpretation",
+      "time": 104
+    },
+    {
+      "id": "cta",
+      "label": "Призыв к действию",
+      "value": "Удержать внимание до финала",
+      "basis": "Название и вступление предлагают следить за быстрым монтажом. Явного призыва купить в подготовленном разборе не выявлено.",
+      "type": "interpretation",
+      "time": 0
+    }
+  ]
+}

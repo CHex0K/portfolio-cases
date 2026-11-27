@@ -1,0 +1,1083 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-11-27T07:20:01.872Z",
+  "comp": ".impeccable/mocks/video-robot/future-graphite.png",
+  "warnings": [
+    "region film-ribbon: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region case-action: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region video-options: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region video-picture: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region keyframes: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region keyframes: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region tablet-tabs: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region tablet-scenes: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region note-face: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region left-face: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region right-face: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region tv-active-surface: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region tv-active-surface: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region tablet-active-surface: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region tablet-active-surface: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1717,
+    "height": 916
+  },
+  "aspect": 1.8745,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#a13822",
+      "coverage": 0.5126
+    },
+    {
+      "hex": "#0c0b0b",
+      "coverage": 0.2566
+    },
+    {
+      "hex": "#f6e4d3",
+      "coverage": 0.148
+    },
+    {
+      "hex": "#6e2a17",
+      "coverage": 0.0487
+    },
+    {
+      "hex": "#36271f",
+      "coverage": 0.0341
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.1176,
+      "strength": 0.4628
+    },
+    {
+      "y": 0.5735,
+      "strength": 0.9271
+    },
+    {
+      "y": 0.6471,
+      "strength": 0.3413
+    },
+    {
+      "y": 0.6765,
+      "strength": 0.4907
+    },
+    {
+      "y": 0.7059,
+      "strength": 0.2422
+    },
+    {
+      "y": 0.8235,
+      "strength": 0.2287
+    }
+  ],
+  "regions": [
+    {
+      "id": "film-ribbon",
+      "kind": "plate",
+      "note": "Translucent amber physical film ribbon curling behind the devices over the copper page ground. Existing authored alpha film asset, bleeding at viewport edges.",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.8788
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 1717,
+        "h": 805
+      },
+      "aspect": 2.1329,
+      "palette": [
+        {
+          "hex": "#a23922",
+          "coverage": 0.4475
+        },
+        {
+          "hex": "#0c0b0b",
+          "coverage": 0.292
+        },
+        {
+          "hex": "#f7e4d3",
+          "coverage": 0.1663
+        },
+        {
+          "hex": "#6e2a17",
+          "coverage": 0.0554
+        },
+        {
+          "hex": "#36271f",
+          "coverage": 0.0388
+        }
+      ],
+      "detail": {
+        "energy": 28.5065
+      },
+      "medium": "raster",
+      "plate": "public/images/video-film-ribbon.png",
+      "text": null
+    },
+    {
+      "id": "apparatus",
+      "kind": "plate",
+      "note": "Physical TV/tablet open-screen hardware and U-shaped amber cable, with three separately generated graphite robot cutouts at their approved positions. Native media, analysis and OLED typography are separate live layers.",
+      "grid": null,
+      "box": {
+        "x": 0.1945,
+        "y": 0.0961,
+        "w": 0.7758,
+        "h": 0.7838
+      },
+      "px": {
+        "x": 334,
+        "y": 88,
+        "w": 1332,
+        "h": 718
+      },
+      "aspect": 1.8552,
+      "palette": [
+        {
+          "hex": "#0b0b0a",
+          "coverage": 0.435
+        },
+        {
+          "hex": "#f7e5d5",
+          "coverage": 0.2318
+        },
+        {
+          "hex": "#a63a20",
+          "coverage": 0.2041
+        },
+        {
+          "hex": "#822f1b",
+          "coverage": 0.0856
+        },
+        {
+          "hex": "#362923",
+          "coverage": 0.0434
+        }
+      ],
+      "detail": {
+        "energy": 29.6473
+      },
+      "medium": "raster",
+      "plate": "public/images/video-graphite-hardware-open.png",
+      "text": null,
+      "compositeParts": [
+        "public/images/video-graphite-note.png",
+        "public/images/video-graphite-helper-left.png",
+        "public/images/video-graphite-helper-right.png"
+      ]
+    },
+    {
+      "id": "case-title",
+      "kind": "text",
+      "note": "Three-line white Manrope heading at left; keep original case title.",
+      "grid": null,
+      "box": {
+        "x": 0.028,
+        "y": 0.2009,
+        "w": 0.1543,
+        "h": 0.1583
+      },
+      "px": {
+        "x": 48,
+        "y": 184,
+        "w": 265,
+        "h": 145
+      },
+      "aspect": 1.8276,
+      "palette": [
+        {
+          "hex": "#a43827",
+          "coverage": 0.7593
+        },
+        {
+          "hex": "#f8e7d8",
+          "coverage": 0.1644
+        },
+        {
+          "hex": "#e1b5a2",
+          "coverage": 0.0385
+        },
+        {
+          "hex": "#c6816d",
+          "coverage": 0.0237
+        },
+        {
+          "hex": "#af593e",
+          "coverage": 0.014
+        }
+      ],
+      "detail": {
+        "energy": 34.3489
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "Анализ рекламных видео."
+    },
+    {
+      "id": "case-description",
+      "kind": "text",
+      "note": "Original three-line case description in pale warm white.",
+      "grid": null,
+      "box": {
+        "x": 0.0285,
+        "y": 0.3919,
+        "w": 0.1573,
+        "h": 0.0731
+      },
+      "px": {
+        "x": 49,
+        "y": 359,
+        "w": 270,
+        "h": 67
+      },
+      "aspect": 4.0299,
+      "palette": [
+        {
+          "hex": "#a03622",
+          "coverage": 0.8055
+        },
+        {
+          "hex": "#eed3c5",
+          "coverage": 0.0785
+        },
+        {
+          "hex": "#d69f90",
+          "coverage": 0.0658
+        },
+        {
+          "hex": "#ba6c58",
+          "coverage": 0.0463
+        },
+        {
+          "hex": "#f8f8ec",
+          "coverage": 0.0039
+        }
+      ],
+      "detail": {
+        "energy": 59.9982
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "Собираю аудио, текст и визуальные сигналы в единую систему анализа рекламных роликов."
+    },
+    {
+      "id": "case-action",
+      "kind": "control",
+      "note": "Pale lime rounded action with plus, opens original case details.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.028,
+        "y": 0.4913,
+        "w": 0.1206,
+        "h": 0.059
+      },
+      "px": {
+        "x": 48,
+        "y": 450,
+        "w": 207,
+        "h": 54
+      },
+      "aspect": 3.8333,
+      "palette": [
+        {
+          "hex": "#d9e877",
+          "coverage": 0.8869
+        },
+        {
+          "hex": "#995627",
+          "coverage": 0.0528
+        },
+        {
+          "hex": "#5d632e",
+          "coverage": 0.0226
+        },
+        {
+          "hex": "#d0c56b",
+          "coverage": 0.0209
+        },
+        {
+          "hex": "#3e4122",
+          "coverage": 0.0168
+        }
+      ],
+      "detail": {
+        "energy": 22.5309
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "Разобрать кейс"
+    },
+    {
+      "id": "tv-title",
+      "kind": "text",
+      "note": "Video title in the dark TV top band.",
+      "grid": null,
+      "box": {
+        "x": 0.2178,
+        "y": 0.155,
+        "w": 0.1136,
+        "h": 0.0306
+      },
+      "px": {
+        "x": 374,
+        "y": 142,
+        "w": 195,
+        "h": 28
+      },
+      "aspect": 6.9643,
+      "palette": [
+        {
+          "hex": "#0b0b0b",
+          "coverage": 0.8795
+        },
+        {
+          "hex": "#f1f1f2",
+          "coverage": 0.0423
+        },
+        {
+          "hex": "#b3b5b5",
+          "coverage": 0.0376
+        },
+        {
+          "hex": "#606060",
+          "coverage": 0.0219
+        },
+        {
+          "hex": "#878787",
+          "coverage": 0.0188
+        }
+      ],
+      "detail": {
+        "energy": 40.8549
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "Don’t Blink"
+    },
+    {
+      "id": "video-options",
+      "kind": "control",
+      "note": "Apple 01:58 and NASA 00:17 native choices in TV top band with lime active underline.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.5265,
+        "y": 0.1528,
+        "w": 0.1176,
+        "h": 0.0382
+      },
+      "px": {
+        "x": 904,
+        "y": 140,
+        "w": 202,
+        "h": 35
+      },
+      "aspect": 5.7714,
+      "palette": [
+        {
+          "hex": "#0d0c0a",
+          "coverage": 0.8822
+        },
+        {
+          "hex": "#6e7638",
+          "coverage": 0.0371
+        },
+        {
+          "hex": "#c2b4a4",
+          "coverage": 0.0346
+        },
+        {
+          "hex": "#55504b",
+          "coverage": 0.0243
+        },
+        {
+          "hex": "#7a7370",
+          "coverage": 0.0218
+        }
+      ],
+      "detail": {
+        "energy": 38.6417
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "video-picture",
+      "kind": "control",
+      "note": "Native HTML video element with working playback controls and authentic Apple or NASA media.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.219,
+        "y": 0.1987,
+        "w": 0.4275,
+        "h": 0.3581
+      },
+      "px": {
+        "x": 376,
+        "y": 182,
+        "w": 734,
+        "h": 328
+      },
+      "aspect": 2.2378,
+      "palette": [
+        {
+          "hex": "#080808",
+          "coverage": 0.9637
+        },
+        {
+          "hex": "#6c6b6b",
+          "coverage": 0.024
+        },
+        {
+          "hex": "#a3a3a3",
+          "coverage": 0.0052
+        },
+        {
+          "hex": "#e8e8e8",
+          "coverage": 0.0039
+        },
+        {
+          "hex": "#3f3f3f",
+          "coverage": 0.0032
+        }
+      ],
+      "detail": {
+        "energy": 11.0539
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "keyframes",
+      "kind": "control",
+      "note": "Warm cream keyframe band below video, four clickable native captured frames and times.",
+      "grid": null,
+      "codeDrawn": true,
+      "container": true,
+      "box": {
+        "x": 0.2068,
+        "y": 0.5688,
+        "w": 0.4508,
+        "h": 0.1168
+      },
+      "px": {
+        "x": 355,
+        "y": 521,
+        "w": 774,
+        "h": 107
+      },
+      "aspect": 7.2336,
+      "palette": [
+        {
+          "hex": "#f5e6d8",
+          "coverage": 0.5565
+        },
+        {
+          "hex": "#1a1a18",
+          "coverage": 0.2345
+        },
+        {
+          "hex": "#c7ccd4",
+          "coverage": 0.0865
+        },
+        {
+          "hex": "#6b6763",
+          "coverage": 0.0647
+        },
+        {
+          "hex": "#423934",
+          "coverage": 0.0578
+        }
+      ],
+      "detail": {
+        "energy": 41.5937
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "tablet-tabs",
+      "kind": "control",
+      "note": "Native Description/Features tabs and RU EN language controls in warm-cream tablet screen.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.6931,
+        "y": 0.1572,
+        "w": 0.2003,
+        "h": 0.0535
+      },
+      "px": {
+        "x": 1190,
+        "y": 144,
+        "w": 344,
+        "h": 49
+      },
+      "aspect": 7.0204,
+      "palette": [
+        {
+          "hex": "#f7e5d5",
+          "coverage": 0.9347
+        },
+        {
+          "hex": "#9f978e",
+          "coverage": 0.0202
+        },
+        {
+          "hex": "#b33718",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#c5bdaf",
+          "coverage": 0.0161
+        },
+        {
+          "hex": "#494742",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 23.3503
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "tablet-scenes",
+      "kind": "control",
+      "note": "Readable timestamped scene cues in a contained scroll area, peach selection.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.6931,
+        "y": 0.2216,
+        "w": 0.2027,
+        "h": 0.2249
+      },
+      "px": {
+        "x": 1190,
+        "y": 203,
+        "w": 348,
+        "h": 206
+      },
+      "aspect": 1.6893,
+      "palette": [
+        {
+          "hex": "#f7e2d0",
+          "coverage": 0.9052
+        },
+        {
+          "hex": "#433c39",
+          "coverage": 0.0298
+        },
+        {
+          "hex": "#c7baae",
+          "coverage": 0.0227
+        },
+        {
+          "hex": "#70665e",
+          "coverage": 0.0214
+        },
+        {
+          "hex": "#9c948a",
+          "coverage": 0.0208
+        }
+      ],
+      "detail": {
+        "energy": 29.5553
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "tablet-summary",
+      "kind": "text",
+      "note": "Brand Apple, advertised objects and key benefits with three-dot More link in cream tablet.",
+      "grid": null,
+      "box": {
+        "x": 0.6966,
+        "y": 0.4782,
+        "w": 0.1945,
+        "h": 0.1092
+      },
+      "px": {
+        "x": 1196,
+        "y": 438,
+        "w": 334,
+        "h": 100
+      },
+      "aspect": 3.34,
+      "palette": [
+        {
+          "hex": "#f7e7d8",
+          "coverage": 0.912
+        },
+        {
+          "hex": "#aaa096",
+          "coverage": 0.0509
+        },
+        {
+          "hex": "#4d4846",
+          "coverage": 0.0193
+        },
+        {
+          "hex": "#68685b",
+          "coverage": 0.0103
+        },
+        {
+          "hex": "#817675",
+          "coverage": 0.0074
+        }
+      ],
+      "detail": {
+        "energy": 28.7192
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "note-face",
+      "kind": "chrome",
+      "note": "Noninteractive decorative OLED output with typographic kaomoji. User explicitly requested changing expressions; it is not a button or an analysis control. Physical head is part of generated robot artwork.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.2784,
+        "y": 0.679,
+        "w": 0.0437,
+        "h": 0.0677
+      },
+      "px": {
+        "x": 478,
+        "y": 622,
+        "w": 75,
+        "h": 62
+      },
+      "aspect": 1.2097,
+      "palette": [
+        {
+          "hex": "#120c09",
+          "coverage": 0.5041
+        },
+        {
+          "hex": "#36241d",
+          "coverage": 0.3394
+        },
+        {
+          "hex": "#554d45",
+          "coverage": 0.0569
+        },
+        {
+          "hex": "#814e39",
+          "coverage": 0.0528
+        },
+        {
+          "hex": "#8a807d",
+          "coverage": 0.0467
+        }
+      ],
+      "detail": {
+        "energy": 8.0436
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "left-face",
+      "kind": "chrome",
+      "note": "Noninteractive decorative OLED output with typographic kaomoji. User explicitly requested changing expressions; it is not a button or an analysis control. Physical head is part of generated robot artwork.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.6372,
+        "y": 0.6376,
+        "w": 0.0472,
+        "h": 0.0622
+      },
+      "px": {
+        "x": 1094,
+        "y": 584,
+        "w": 81,
+        "h": 57
+      },
+      "aspect": 1.4211,
+      "palette": [
+        {
+          "hex": "#100f0e",
+          "coverage": 0.5361
+        },
+        {
+          "hex": "#3b2e26",
+          "coverage": 0.2227
+        },
+        {
+          "hex": "#6f6662",
+          "coverage": 0.1649
+        },
+        {
+          "hex": "#958b80",
+          "coverage": 0.0392
+        },
+        {
+          "hex": "#ecf2f1",
+          "coverage": 0.0371
+        }
+      ],
+      "detail": {
+        "energy": 13.3978
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "right-face",
+      "kind": "chrome",
+      "note": "Noninteractive decorative OLED output with typographic kaomoji. User explicitly requested changing expressions; it is not a button or an analysis control. Physical head is part of generated robot artwork.",
+      "grid": null,
+      "codeDrawn": true,
+      "box": {
+        "x": 0.9039,
+        "y": 0.6354,
+        "w": 0.0472,
+        "h": 0.0622
+      },
+      "px": {
+        "x": 1552,
+        "y": 582,
+        "w": 81,
+        "h": 57
+      },
+      "aspect": 1.4211,
+      "palette": [
+        {
+          "hex": "#0f0f0e",
+          "coverage": 0.654
+        },
+        {
+          "hex": "#332823",
+          "coverage": 0.1667
+        },
+        {
+          "hex": "#766c66",
+          "coverage": 0.097
+        },
+        {
+          "hex": "#efece9",
+          "coverage": 0.0464
+        },
+        {
+          "hex": "#b5afab",
+          "coverage": 0.0359
+        }
+      ],
+      "detail": {
+        "energy": 14.949
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "proof-count",
+      "kind": "text",
+      "note": "Original numeric project proof.",
+      "grid": null,
+      "box": {
+        "x": 0.0285,
+        "y": 0.9083,
+        "w": 0.0646,
+        "h": 0.0393
+      },
+      "px": {
+        "x": 49,
+        "y": 832,
+        "w": 111,
+        "h": 36
+      },
+      "aspect": 3.0833,
+      "palette": [
+        {
+          "hex": "#9e3924",
+          "coverage": 0.7027
+        },
+        {
+          "hex": "#f8f7f7",
+          "coverage": 0.1441
+        },
+        {
+          "hex": "#bf7866",
+          "coverage": 0.0631
+        },
+        {
+          "hex": "#edd1c7",
+          "coverage": 0.0586
+        },
+        {
+          "hex": "#d19e91",
+          "coverage": 0.0315
+        }
+      ],
+      "detail": {
+        "energy": 25.1781
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "40–50"
+    },
+    {
+      "id": "proof-label",
+      "kind": "text",
+      "note": "Original proof label.",
+      "grid": null,
+      "box": {
+        "x": 0.0285,
+        "y": 0.9487,
+        "w": 0.1596,
+        "h": 0.0218
+      },
+      "px": {
+        "x": 49,
+        "y": 869,
+        "w": 274,
+        "h": 20
+      },
+      "aspect": 13.7,
+      "palette": [
+        {
+          "hex": "#993520",
+          "coverage": 0.868
+        },
+        {
+          "hex": "#b86c58",
+          "coverage": 0.0621
+        },
+        {
+          "hex": "#eac9bb",
+          "coverage": 0.0481
+        },
+        {
+          "hex": "#d39b8d",
+          "coverage": 0.0217
+        }
+      ],
+      "detail": {
+        "energy": 57.5507
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "бизнес-признаков из одного ролика"
+    },
+    {
+      "id": "nda",
+      "kind": "text",
+      "note": "Original NDA explanation in factual footer; no source or JSON links.",
+      "grid": null,
+      "box": {
+        "x": 0.2638,
+        "y": 0.9279,
+        "w": 0.4438,
+        "h": 0.0306
+      },
+      "px": {
+        "x": 453,
+        "y": 850,
+        "w": 762,
+        "h": 28
+      },
+      "aspect": 27.2143,
+      "palette": [
+        {
+          "hex": "#a13720",
+          "coverage": 0.8467
+        },
+        {
+          "hex": "#bc6a57",
+          "coverage": 0.059
+        },
+        {
+          "hex": "#e8c6b8",
+          "coverage": 0.0424
+        },
+        {
+          "hex": "#d49885",
+          "coverage": 0.04
+        },
+        {
+          "hex": "#f8e9e2",
+          "coverage": 0.0119
+        }
+      ],
+      "detail": {
+        "energy": 32.8186
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "Из-за подписанного NDA в демо используются другие ролики и признаки. Они показывают принцип работы решения."
+    },
+    {
+      "id": "contribution",
+      "kind": "text",
+      "note": "Original contribution at footer right.",
+      "grid": null,
+      "box": {
+        "x": 0.7705,
+        "y": 0.9116,
+        "w": 0.191,
+        "h": 0.0524
+      },
+      "px": {
+        "x": 1323,
+        "y": 835,
+        "w": 328,
+        "h": 48
+      },
+      "aspect": 6.8333,
+      "palette": [
+        {
+          "hex": "#9d371e",
+          "coverage": 0.8363
+        },
+        {
+          "hex": "#deb6a8",
+          "coverage": 0.0559
+        },
+        {
+          "hex": "#c17d6b",
+          "coverage": 0.0525
+        },
+        {
+          "hex": "#ae5941",
+          "coverage": 0.0291
+        },
+        {
+          "hex": "#f1e2d7",
+          "coverage": 0.0262
+        }
+      ],
+      "detail": {
+        "energy": 42.2384
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": "Спроектировал, разработал и внедрил микросервис в рабочий контур."
+    },
+    {
+      "id": "tv-active-surface",
+      "kind": "control",
+      "note": "Native screen surface containing the working video player, source options and interactive keyframe strip. Uniform dark UI with a warm cream native keyframe band.",
+      "grid": null,
+      "codeDrawn": true,
+      "container": true,
+      "box": {
+        "x": 0.2062,
+        "y": 0.131,
+        "w": 0.452,
+        "h": 0.5524
+      },
+      "px": {
+        "x": 354,
+        "y": 120,
+        "w": 776,
+        "h": 506
+      },
+      "aspect": 1.5336,
+      "palette": [
+        {
+          "hex": "#0a0a0a",
+          "coverage": 0.8274
+        },
+        {
+          "hex": "#f5e5d7",
+          "coverage": 0.112
+        },
+        {
+          "hex": "#6f6b6a",
+          "coverage": 0.024
+        },
+        {
+          "hex": "#c9ccd3",
+          "coverage": 0.0193
+        },
+        {
+          "hex": "#3c3731",
+          "coverage": 0.0173
+        }
+      ],
+      "detail": {
+        "energy": 19.6281
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "tablet-active-surface",
+      "kind": "control",
+      "note": "Native warm cream analysis screen containing functional tabs, language selection, timestamped scene controls and summary data.",
+      "grid": null,
+      "codeDrawn": true,
+      "container": true,
+      "box": {
+        "x": 0.6878,
+        "y": 0.1332,
+        "w": 0.2137,
+        "h": 0.5207
+      },
+      "px": {
+        "x": 1181,
+        "y": 122,
+        "w": 367,
+        "h": 477
+      },
+      "aspect": 0.7694,
+      "palette": [
+        {
+          "hex": "#f7e4d3",
+          "coverage": 0.9307
+        },
+        {
+          "hex": "#aaa196",
+          "coverage": 0.0338
+        },
+        {
+          "hex": "#423b39",
+          "coverage": 0.0165
+        },
+        {
+          "hex": "#716760",
+          "coverage": 0.0146
+        },
+        {
+          "hex": "#181414",
+          "coverage": 0.0043
+        }
+      ],
+      "detail": {
+        "energy": 20.3598
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    }
+  ]
+}

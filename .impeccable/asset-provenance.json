@@ -1,0 +1,32 @@
+[
+  {
+    "asset": "public/images/hero.webp",
+    "origin": "OpenAI built-in image generation",
+    "prompt": "Extract and recreate ONLY the spectacular sculpture artwork from the right of this website concept as a standalone premium high resolution 3D asset. A floating miniature mossy rocky island with one lush deciduous tree, dark stones and tiny organic plants, encircled by a broad highly polished folded chrome ribbon in an elegant organic looping curve. Subtle olive-green telemetry tick marks on one ribbon segment. Precisely preserve this material, lighting, shape, viewpoint and gorgeous realism. No website, absolutely no letters, no UI, no labels, no text, no ground plane. Isolate whole complete sculpture centered with room around every edge. Landscape aspect 3:2, extremely high quality rendered details. Transparent background, keep natural soft contact shadow with alpha.",
+    "reference": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-eec2afd2-510d-4f11-82dc-a7435cef37fe.png"
+  },
+  {
+    "asset": "public/images/film.webp",
+    "origin": "OpenAI built-in image generation",
+    "prompt": "Recreate ONLY the gorgeous sculptural film strip from this screenshot as a standalone high resolution asset. The entire twisting perforated chrome and black photographic film ribbon, with cinematic advertising frames featuring an automobile at night, a woman listening to music, and a mountain hiker, floating diagonally upward. Same gorgeous burnt-orange metallic studio reflections. ABSOLUTELY NO WEBSITE, NO TEXT, NO HEADINGS, NO BUTTONS, NO DIAGRAM, NO UI. Isolate full complete film strip with margins, landscape 3:2, premium photorealistic product render. Transparent background, native alpha, subtle shadow preserved. This image will sit on a rust orange #ac472f background.",
+    "reference": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-d9d58500-146f-4ece-91d1-4cb60053e89b.png"
+  },
+  {
+    "asset": "public/images/farm.webp",
+    "origin": "OpenAI built-in image generation",
+    "prompt": "Extract and recreate ONLY the farm diorama artwork from this website screenshot, standalone high resolution premium 3D asset. Full miniature rectangular organic soil island in isometric perspective with highly detailed green tractor, wheat rows, lush moss, rocks and one beautiful leafy tree. Thin reflective chrome data ribbon curves organically across and around the land. Preserve material realism, composition, tree, tractor, lighting and perspective. No webpage, no text, no letters, no buttons, no chart, no UI at all. Isolate entire complete diorama centered with generous margins, landscape 3:2. TRANSPARENT background, native alpha, soft natural shadow.",
+    "reference": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-db632c98-e7a0-4361-8da8-f107ec79ee83.png"
+  },
+  {
+    "asset": "public/images/paper.webp",
+    "origin": "OpenAI built-in image generation",
+    "prompt": "Create a spectacular photorealistic physical sculpture for a high-end AI engineer portfolio about semantic corporate document search. Several pristine white paper sheets with icy-blue edges elegantly float as a continuous sculptural spiral or helix; each sheet has subtle embossed geometric abstract lines representing structure, absolutely no readable words or letters, no logos. One olive green slender chrome ribbon threads through and connects the sheets. Tactile white paper, soft blue studio light, premium international design agency art direction. Entire object isolated centered with generous margin, landscape 3:2, native transparent background with soft shadow. No text, no UI, no website mockup, no frame, no glow.",
+    "reference": null
+  },
+  {
+    "asset": "public/images/forest.webp",
+    "origin": "OpenAI built-in image generation",
+    "prompt": "Create one stunning cinematic wildlife camera-trap inspired editorial photograph for a high-end AI engineer portfolio. A single European red deer stag standing quietly in a lush northern forest at dawn, deer positioned near center-right, mossy forest floor, layered dark fern fronds, tall dark pine trunks, delicate mist with a small shaft of natural morning light. Rich deep forest green #182d26 shadows, natural golden brown deer, botanical detail, extremely realistic and elegant. Slightly wide composition 3:2, environment fills complete frame. No text, no UI, no camera HUD, no bounding boxes, no logos, no typography, no watermark, no dramatic fantasy glow. Opaque photographic image.",
+    "reference": null
+  }
+]

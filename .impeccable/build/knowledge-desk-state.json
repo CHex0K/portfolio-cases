@@ -1,0 +1,328 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-11-27T05:28:55.385Z",
+  "comp": ".impeccable/mocks/knowledge-integrated/archive-desk.png",
+  "direction": null,
+  "breakpoint": "1586x992",
+  "artifact": null,
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-11-27T05:28:55.385Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:28:55.385Z",
+      "closedAt": "2026-11-27T05:30:57.585Z",
+      "attempts": 3,
+      "notes": [
+        {
+          "at": "2026-11-27T05:30:57.536Z",
+          "text": "Font rank fallback lacks resolvable browser and suggests a face without required Cyrillic. Existing user-pinned Manrope identity takes precedence; retain Manrope at measured 28px cap / approximately40px headline, weight700. No chosen font metadata manually altered."
+        }
+      ],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "18 regions, 4 plates, 9 text regions measured",
+        "at": "2026-11-27T05:30:57.585Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:30:57.585Z",
+      "closedAt": "2026-11-27T05:33:31.410Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "4/4 plates",
+        "at": "2026-11-27T05:33:31.410Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:33:31.410Z",
+      "closedAt": "2026-11-27T05:42:39.771Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 80% (drift)",
+        "score": 0.7953,
+        "verdict": "drift",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "A:/Projects/Other/portfolio/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "paper-quote drift 57%",
+          "headline drift 60%",
+          "proof-title drift 61%"
+        ],
+        "worstIds": [
+          "paper-quote",
+          "headline",
+          "proof-title"
+        ],
+        "worstCrops": [
+          {
+            "id": "paper-quote",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.5726,
+              "structure": 0.5315,
+              "color": 0.7541,
+              "colorIntersection": 0.6301,
+              "paletteMatch": 0.8208,
+              "detail": 0.5222,
+              "detailRaw": 0.5483,
+              "detailAdded": 0.0521,
+              "bands": 0.4
+            },
+            "file": ".impeccable/review/diff/hero/regions/paper-quote.png"
+          },
+          {
+            "id": "headline",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.595,
+              "structure": 0.5123,
+              "color": 0.7295,
+              "colorIntersection": 0.5704,
+              "paletteMatch": 0.8151,
+              "detail": 0.5096,
+              "detailRaw": 0.5877,
+              "detailAdded": 0.1563,
+              "bands": 0.8
+            },
+            "file": ".impeccable/review/diff/hero/regions/headline.png"
+          },
+          {
+            "id": "proof-title",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6109,
+              "structure": 0.6451,
+              "color": 0.7236,
+              "colorIntersection": 0.5957,
+              "paletteMatch": 0.7925,
+              "detail": 0.4761,
+              "detailRaw": 0.5647,
+              "detailAdded": 0.1771,
+              "bands": 0.36
+            },
+            "file": ".impeccable/review/diff/hero/regions/proof-title.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 4 readings:",
+          "  text description: letter-spacing is wider than the comp's (gap 0.163 vs 0.106 of the cap height); set letter-spacing to close it by about 1px",
+          "  text paper-citation: cap height 14.6px in the build, 10.4px in the comp (+40%); set font-size so the cap height renders at 10.4px",
+          "  text paper-heading: ink is #e6d1a2 in the build, #3e4a4c in the comp; use the comp's colour",
+          "  text disclosure: ink is #a1c4b0 in the build, #5f6d7b in the comp; use the comp's colour"
+        ],
+        "regionVerdicts": {
+          "desk-ground": "match",
+          "site-header": "drift",
+          "folio": "drift",
+          "product-screen": "drift",
+          "headline": "drift",
+          "description": "drift",
+          "case-action": "drift",
+          "source-paper": "drift",
+          "paper-heading": "drift",
+          "paper-quote": "drift",
+          "paper-citation": "drift",
+          "story-tabs": "drift",
+          "enlarge-action": "drift",
+          "prototype-action": "drift",
+          "disclosure": "match",
+          "proof-title": "drift",
+          "proof-label": "drift",
+          "contribution": "drift"
+        },
+        "at": "2026-11-27T05:42:39.771Z"
+      },
+      "forced": null,
+      "records": 2,
+      "readingsSeen": {
+        "text description: cap height 4.6px in the build, 11.5px in the comp (-60%); set font-size so the cap height renders at 11.5px": 1,
+        "text paper-citation: cap height 7.3px in the build, 10.4px in the comp (-30%); set font-size so the cap height renders at 10.4px": 1,
+        "text headline: 1 line in the build, 2 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "text description: 2 lines in the build, 3 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "text paper-heading: ink is #c38a56 in the build, #3e4a4c in the comp; use the comp's colour": 1,
+        "text disclosure: ink is #b0b9be in the build, #5f6d7b in the comp; use the comp's colour": 1,
+        "text proof-label: ink is #283848 in the build, #d9dfe4 in the comp; use the comp's colour": 1,
+        "control case-action: its rule sits 1px into the box in the comp and 20px in the build (+19px), so the strip is taller than the comp's; match the height, not only the position": 1,
+        "text description: letter-spacing is wider than the comp's (gap 0.163 vs 0.106 of the cap height); set letter-spacing to close it by about 1px": 2,
+        "text paper-heading: ink is #9ac2cc in the build, #3e4a4c in the comp; use the comp's colour": 1,
+        "text disclosure: ink is #aeb3bd in the build, #5f6d7b in the comp; use the comp's colour": 1,
+        "text paper-citation: cap height 14.6px in the build, 10.4px in the comp (+40%); set font-size so the cap height renders at 10.4px": 1,
+        "text paper-heading: ink is #e6d1a2 in the build, #3e4a4c in the comp; use the comp's colour": 1,
+        "text disclosure: ink is #a1c4b0 in the build, #5f6d7b in the comp; use the comp's colour": 1
+      },
+      "history": [
+        {
+          "at": "2026-11-27T05:40:50.192Z",
+          "score": 0.7765,
+          "worstIds": [
+            "paper-heading",
+            "paper-quote",
+            "headline"
+          ],
+          "regionVerdicts": {
+            "desk-ground": "match",
+            "site-header": "drift",
+            "folio": "drift",
+            "product-screen": "drift",
+            "headline": "drift",
+            "description": "drift",
+            "case-action": "drift",
+            "source-paper": "drift",
+            "paper-heading": "missing",
+            "paper-quote": "drift",
+            "paper-citation": "drift",
+            "story-tabs": "drift",
+            "enlarge-action": "drift",
+            "prototype-action": "drift",
+            "disclosure": "missing",
+            "proof-title": "drift",
+            "proof-label": "drift",
+            "contribution": "drift"
+          },
+          "artifactHash": "32c87adfcd19"
+        },
+        {
+          "at": "2026-11-27T05:42:39.771Z",
+          "score": 0.7953,
+          "worstIds": [
+            "paper-quote",
+            "headline",
+            "proof-title"
+          ],
+          "regionVerdicts": {
+            "desk-ground": "match",
+            "site-header": "drift",
+            "folio": "drift",
+            "product-screen": "drift",
+            "headline": "drift",
+            "description": "drift",
+            "case-action": "drift",
+            "source-paper": "drift",
+            "paper-heading": "drift",
+            "paper-quote": "drift",
+            "paper-citation": "drift",
+            "story-tabs": "drift",
+            "enlarge-action": "drift",
+            "prototype-action": "drift",
+            "disclosure": "match",
+            "proof-title": "drift",
+            "proof-label": "drift",
+            "contribution": "drift"
+          },
+          "artifactHash": "32c87adfcd19"
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:42:39.771Z",
+      "closedAt": "2026-11-27T05:44:02.543Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-11-27T05:44:02.543Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:44:02.543Z",
+      "closedAt": "2026-11-27T05:44:02.620Z",
+      "attempts": 1,
+      "notes": [
+        {
+          "at": "2026-11-27T05:44:02.587Z",
+          "text": "Existing reversible archive→fragment→answer story retained. A coordinated source-sheet movement and quote highlight carry the material; manual choices persist until actual scroll. No autoplay. Sticky top spacing keeps brass clip visible under shared header."
+        }
+      ],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-11-27T05:44:02.620Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:44:02.620Z",
+      "closedAt": "2026-11-27T05:54:07.534Z",
+      "attempts": 5,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 81% (match)",
+        "score": 0.8097,
+        "sideBySide": "A:/Projects/Other/portfolio/.impeccable/review/diff/desktop/side-by-side.png",
+        "at": "2026-11-27T05:54:07.534Z"
+      },
+      "forced": null
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-11-27T05:54:07.534Z",
+      "closedAt": "2026-11-27T06:13:12.372Z",
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "ship",
+    "at": "2026-11-27T06:13:12.372Z",
+    "phaseAtFinish": "review"
+  },
+  "plates": {
+    "desk-ground": {
+      "status": "ok",
+      "score": 0.9975,
+      "size": "60x80"
+    },
+    "folio": {
+      "status": "ok",
+      "score": 0.5078,
+      "size": "1614x975"
+    },
+    "product-screen": {
+      "status": "ok",
+      "score": 0.6722,
+      "size": "2880x1680"
+    },
+    "source-paper": {
+      "status": "ok",
+      "score": 0.5339,
+      "size": "1134x1387"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "prompt": "Use case: photorealistic-natural. Asset type: aerial field photographic map backplate, wide 2.4:1. Input image is design reference: recreate ONLY the green aerial field photograph within the console's left map. Strictly vertical bird's-eye drone photograph of one rectangular mature green crop field with fine parallel planted rows, trees and a thin dirt lane at its borders, narrow golden harvested field along far right. Frame the green main field almost edge to edge. Natural warm sunlight, olive/sage/dark green, sharp detail at interface scale, straightforward agricultural mapping photo. NO overlaid route, lines, circles, markers, labels, words, borders, other UI or text. Route will be drawn with native SVG. No perspective horizon. This is a standalone production image, not the overall webpage.\n",
+  "createdAt": "2026-11-26T17:56:26.568Z"
+}
