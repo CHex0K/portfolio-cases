@@ -1,4 +1,1 @@
-{
-  "prompt": "Origin: Native local Chrome/Playwright screenshots of the authored Контекст mock product, captured by tools/capture_knowledge_product.mjs. Desktop viewport1280×760 at DPR2; mobile viewport390×880 at DPR2 with full-page capture. Six synthetic documents and illustrative chart data; not corporate documents or a production deployment. Gallery WebPs are downscaled derivatives without enlargement. Captures refreshed for the user-approved Archive Desk composition on 2026-11-27.\n",
-  "createdAt": "2026-11-27T05:54:50.245Z"
-}
+{"method": "Actual local Chrome screenshot of authored HTML/CSS/JS product; no generated UI pixels.", "source": "artifacts/product-knowledge-library.png", "view": "library", "mobile": false, "content": "14 supplied PDF reports; real covers and selected page renders. Original PDFs are not published.", "dimensions": [640, 380]}

@@ -3253,10 +3253,13 @@
         }
       },
       "evidence": {
-        "source": "src/data/demo-data.js: knowledgeDocuments audience.excerpt",
-        "highlightedPhrase": "Проверяйте гипотезу на целевом сегменте.",
-        "citation": "[2]",
-        "rendering": "Escaped exact excerpt in HTML over independent paper; same sentence highlighted in authored inspector. No generated interface text.",
+        "source": "src/knowledge-gallery.js: screens[].note; src/data/knowledge-documents.json: ttech/sber",
+        "phases": {
+          "library": "Company information distributed across hundreds of documents and presentations.",
+          "document": "Complex diagrams, tables and charts recognized and translated into simple searchable text.",
+          "search": "Free-form question with prepared answer; lists [1] Т-Технологии, стр. 6 and [2] Сбер, стр. 11, matching the prototype source order."
+        },
+        "rendering": "Escaped native explanations over independent paper, updated by every tab/keyboard/scroll/zoom-navigation activation. Three notes occupy one CSS grid cell to reserve stable height; inactive notes use visibility:hidden and aria-hidden. Source names/page metadata come from the same demo dataset as the displayed answer. No generated interface text.",
         "geometry": "width clamp(250px,25.5%,355px), left calc(-24.5% - 14px), top max(46%,measured intro clearance), padding70px29px34px43px; text plane rotate(-5deg). <=1100px in flow; <=900px width min(300px,94%), padding68px30px40px.",
         "clearance": "At>=1101px source clears chapter-copy bottom by24px; extra flow padding reserves overhang plus42px."
       },
@@ -3327,9 +3330,12 @@
         "public/mockups/knowledge/index.html",
         "public/mockups/knowledge/product.js",
         "public/mockups/knowledge/product.css",
-        "public/mockups/knowledge/data.js"
+        "public/mockups/knowledge/data.js",
+        "src/data/knowledge-documents.json",
+        "assets/knowledge-documents.json",
+        "assets/knowledge-document-provenance.json"
       ],
-      "preparation": "tools/prepare_knowledge_product.mjs copies six synthetic documents, Cyrillic/Latin Manrope subsets and the font license. Vite copies the public mock into dist/mockups/knowledge during npm run build.",
+      "preparation": "tools/prepare_knowledge_documents.py renders 42 WebPs from 14 local PDFs using assets/knowledge-documents.json; prepare_knowledge_product.mjs copies the source metadata/fonts; capture_knowledge_product.mjs plus encode_knowledge_screens.py create six native captures and twelve gallery variants. Original PDFs remain in ignored кейсы през/ and are never published.",
       "prototype": "/mockups/knowledge/index.html#search",
       "routes": [
         "search",
@@ -3357,11 +3363,11 @@
         "documentCanvas": "#e6edf1",
         "quoteGround": "#dbe9f0",
         "quoteInk": "#314e5d",
-        "chartBars": [
-          "#34778c",
-          "#6e9fb5",
-          "#b5cfdb"
-        ]
+        "pdfFileIcon": "#a24e48",
+        "pdfBadge": "#9c4944",
+        "pdfBadgeLine": "#e7d8d6",
+        "extractionIndicator": "#4e8979",
+        "extractionTableCurrent": "#e6eef1"
       },
       "typography": {
         "heading": "{typography.knowledge-product-heading}",
@@ -3371,17 +3377,17 @@
         "support": "{typography.knowledge-product-support}",
         "sourceTitles": "13px, weight 600",
         "answerHeading": "18px, weight 600",
-        "functionalMinimum": "11px across product viewport sizes",
+        "functionalMinimum": "Primary controls and body at least11px; dense extraction-table metadata9-10px; decorative PDF badge7px.",
         "explanatoryAndDisclosure": "12px including mobile footer",
         "fonts": "Self-hosted Manrope variable Cyrillic/Latin WOFF2 subsets in public/mockups/knowledge/fonts; LICENSE.txt is included.",
-        "compactDesktop": "width>=1101px,height<=900px:answer leading1.8 and compact spacing fit full source preview and6library rows at1280x760."
+        "compactDesktop": "width>=1101px,height<=900px: compact source/cover spacing at1280x760; full library remains scrollable."
       },
       "layout": {
         "sidebar": "208px; 180px at widths up to 1100px",
         "searchInspector": "354px; 300px at widths up to 1100px",
-        "documentColumns": "140px minmax(0, 1fr) 302px",
+        "documentColumns": "minmax(0,1fr) 302px; 270px inspector at <=1100px; single column at <=760px",
         "mobileBreakpoint": "760px",
-        "mobile": "Top navigation strip and stacked reading/inspector regions; related-source rail is hidden in document view."
+        "mobile": "Top navigation and stacked page/extraction regions; related original-page thumbnails remain as a horizontal group under the main page."
       },
       "controls": {
         "corners": "5px inputs, selects and primary actions; 4px source/library selection",
@@ -3390,10 +3396,9 @@
         "selection": "Current navigation uses tonal blue; library collection uses underline; source buttons use pale blue with aria-pressed state"
       },
       "depth": {
-        "slidePaper": "0 6px 16px rgb(39 66 84 / 5%)",
-        "philosophy": "Tonal reading canvas and inspector; paper alone has small ambient separation."
+        "philosophy": "Flat native interface with tonal canvas/inspector; original PDF page pixels supply their own visual depth, without fake slide reconstruction."
       },
-      "behavior": "Six synthetic documents in three collections. Prepared local search and source inspection, library name/year/collection filtering, source-document view and a global demo role. No LLM, backend or authentication. Restricted-item states illustrate UI filtering; all data ships publicly.",
+      "behavior": "14 actual PDF reports in three collections; real cover/page previews, prepared source-grounded summaries, library title/topic/year/collection filters, original document images and demo role filtering. Exact complex slide is T-Technologies page6. No model/backend/authentication; restrictions are illustrative client UI states.",
       "gallery": {
         "source": "src/knowledge-gallery.js",
         "stylesheet": "src/knowledge-gallery.css",
@@ -3435,7 +3440,7 @@
         ],
         "captionDescriptionVisible": false
       },
-      "provenance": "Six fresh actual browser captures after compact desktop styling and exact source mark. No corporate-system capture/generated comp pixels. Legacy knowledge-product/concept.png remains internal history."
+      "provenance": "Six fresh actual Chrome captures with real pages from the supplied reports. assets/knowledge-document-provenance.json records source filenames, SHA-256 and exact PDF pages for42 shipping source images. Original PDFs not published. Existing generated folio/paper materials are unchanged."
     },
     "caseDemos": {
       "sources": [
@@ -3657,7 +3662,7 @@
         "mobile": "Natural height and vertical internal columns; reading regions return to document flow. Payout route connectors are hidden while provider status remains visible."
       },
       "anatomy": {
-        "knowledge": "Archive Desk around fresh authored product captures,library/document/search,text tabs,exact HTML source excerpt,native enlargement and real mobile scrolling. See livingArchive/knowledgeProduct;inline instrument retired.",
+        "knowledge": "Archive Desk around authored product captures,library/document/search,text tabs,phase-specific native paper explanations and two answer sources,native enlargement and real mobile scrolling. See livingArchive/knowledgeProduct;inline instrument retired.",
         "agro": "Generated aerial field beneath native parcel labels, synchronized SVG route/tractor, temperature graph and data readings. Slider, normal/rising-temperature presets and explicit replay over 48 synthetic samples. See agroIntegrated; no diagnosed fault claim.",
         "feedback": "Native three-product selector, record-derived sentiment distribution, topic drilldown, four weekly bars and matching quotations over 36 authored reviews, in the scoped folded-paper scene. See feedbackIntegrated.",
         "wildlife": "Generated four-sample atlas, observation list and time strip; prepared labels and bounding boxes for stag, fox and boar; empty frame creates no animal event. Annotation toggle; no live classifier.",

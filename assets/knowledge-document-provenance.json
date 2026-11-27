@@ -1,0 +1,506 @@
+[
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Т-Технологии_Q3'2026_Результаты.pdf",
+    "sourceSha256": "fdbee3735ea8045a9234b4e33f55327d36c808b19a7731c3e194970ea094d1b7",
+    "pdfPage": 1,
+    "publisher": "Т-Технологии",
+    "asset": "ttech-cover.webp",
+    "dimensions": [
+      480,
+      271
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Т-Технологии_Q3'2026_Результаты.pdf",
+    "sourceSha256": "fdbee3735ea8045a9234b4e33f55327d36c808b19a7731c3e194970ea094d1b7",
+    "pdfPage": 6,
+    "publisher": "Т-Технологии",
+    "asset": "ttech-slide.webp",
+    "dimensions": [
+      2000,
+      1128
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Т-Технологии_Q3'2026_Результаты.pdf",
+    "sourceSha256": "fdbee3735ea8045a9234b4e33f55327d36c808b19a7731c3e194970ea094d1b7",
+    "pdfPage": 6,
+    "publisher": "Т-Технологии",
+    "asset": "ttech-thumb.webp",
+    "dimensions": [
+      480,
+      271
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Sber_Q3’2026_Результаты.pdf",
+    "sourceSha256": "a0429c1af753efc3ec076ebebdb2ea56b204d975d8d07d11e9e5c7b38c039bec",
+    "pdfPage": 1,
+    "publisher": "Сбер",
+    "asset": "sber-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Sber_Q3’2026_Результаты.pdf",
+    "sourceSha256": "a0429c1af753efc3ec076ebebdb2ea56b204d975d8d07d11e9e5c7b38c039bec",
+    "pdfPage": 11,
+    "publisher": "Сбер",
+    "asset": "sber-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Sber_Q3’2026_Результаты.pdf",
+    "sourceSha256": "a0429c1af753efc3ec076ebebdb2ea56b204d975d8d07d11e9e5c7b38c039bec",
+    "pdfPage": 11,
+    "publisher": "Сбер",
+    "asset": "sber-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Yandex_Q3’2026_Результаты.pdf",
+    "sourceSha256": "8b807ad0ed1513a975d3c7c203113e062ba0ecaea368430a6f2460b54bc19fea",
+    "pdfPage": 1,
+    "publisher": "Яндекс",
+    "asset": "yandex-cover.webp",
+    "dimensions": [
+      480,
+      271
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Yandex_Q3’2026_Результаты.pdf",
+    "sourceSha256": "8b807ad0ed1513a975d3c7c203113e062ba0ecaea368430a6f2460b54bc19fea",
+    "pdfPage": 4,
+    "publisher": "Яндекс",
+    "asset": "yandex-slide.webp",
+    "dimensions": [
+      2000,
+      1126
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Yandex_Q3’2026_Результаты.pdf",
+    "sourceSha256": "8b807ad0ed1513a975d3c7c203113e062ba0ecaea368430a6f2460b54bc19fea",
+    "pdfPage": 4,
+    "publisher": "Яндекс",
+    "asset": "yandex-thumb.webp",
+    "dimensions": [
+      480,
+      271
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Ozon_Q3'2026_Результаты.pdf",
+    "sourceSha256": "0672fb432e76b10c12241e0999cccea4ff80a2167475eac26857dc2b9c29f591",
+    "pdfPage": 1,
+    "publisher": "Ozon",
+    "asset": "ozon-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Ozon_Q3'2026_Результаты.pdf",
+    "sourceSha256": "0672fb432e76b10c12241e0999cccea4ff80a2167475eac26857dc2b9c29f591",
+    "pdfPage": 4,
+    "publisher": "Ozon",
+    "asset": "ozon-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Ozon_Q3'2026_Результаты.pdf",
+    "sourceSha256": "0672fb432e76b10c12241e0999cccea4ff80a2167475eac26857dc2b9c29f591",
+    "pdfPage": 4,
+    "publisher": "Ozon",
+    "asset": "ozon-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "X5_Q3'2026_Результаты.pdf",
+    "sourceSha256": "299c642753b8a3bfe1cb9560999c35fa7d2cb0c6f66dfa6a7dbe3a4017dcb01b",
+    "pdfPage": 1,
+    "publisher": "X5",
+    "asset": "x5-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "X5_Q3'2026_Результаты.pdf",
+    "sourceSha256": "299c642753b8a3bfe1cb9560999c35fa7d2cb0c6f66dfa6a7dbe3a4017dcb01b",
+    "pdfPage": 3,
+    "publisher": "X5",
+    "asset": "x5-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "X5_Q3'2026_Результаты.pdf",
+    "sourceSha256": "299c642753b8a3bfe1cb9560999c35fa7d2cb0c6f66dfa6a7dbe3a4017dcb01b",
+    "pdfPage": 3,
+    "publisher": "X5",
+    "asset": "x5-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "VK_Q3’2026_Результаты.pdf",
+    "sourceSha256": "9287a15c0ea4dc03c74c42f8a3dd710267cca60601a93440170936cde7c2e544",
+    "pdfPage": 1,
+    "publisher": "VK",
+    "asset": "vk-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "VK_Q3’2026_Результаты.pdf",
+    "sourceSha256": "9287a15c0ea4dc03c74c42f8a3dd710267cca60601a93440170936cde7c2e544",
+    "pdfPage": 4,
+    "publisher": "VK",
+    "asset": "vk-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "VK_Q3’2026_Результаты.pdf",
+    "sourceSha256": "9287a15c0ea4dc03c74c42f8a3dd710267cca60601a93440170936cde7c2e544",
+    "pdfPage": 4,
+    "publisher": "VK",
+    "asset": "vk-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Kearney_Global Cities Report_2026 (32 pgs).pdf",
+    "sourceSha256": "ce2cae5dbeb3d5338243db0c9905760a80b5eda4126da128ec2cd6d510e9c92a",
+    "pdfPage": 1,
+    "publisher": "Kearney",
+    "asset": "kearney-cover.webp",
+    "dimensions": [
+      326,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Kearney_Global Cities Report_2026 (32 pgs).pdf",
+    "sourceSha256": "ce2cae5dbeb3d5338243db0c9905760a80b5eda4126da128ec2cd6d510e9c92a",
+    "pdfPage": 8,
+    "publisher": "Kearney",
+    "asset": "kearney-slide.webp",
+    "dimensions": [
+      1358,
+      2000
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Kearney_Global Cities Report_2026 (32 pgs).pdf",
+    "sourceSha256": "ce2cae5dbeb3d5338243db0c9905760a80b5eda4126da128ec2cd6d510e9c92a",
+    "pdfPage": 8,
+    "publisher": "Kearney",
+    "asset": "kearney-thumb.webp",
+    "dimensions": [
+      326,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Goldman Sachs_Global Music Report_2026 (38 pgs).pdf",
+    "sourceSha256": "4bd168559271a02238d0bc775e0d227426d7eb077372875ef156bd630e5006a7",
+    "pdfPage": 1,
+    "publisher": "Goldman Sachs",
+    "asset": "goldman-cover.webp",
+    "dimensions": [
+      371,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Goldman Sachs_Global Music Report_2026 (38 pgs).pdf",
+    "sourceSha256": "4bd168559271a02238d0bc775e0d227426d7eb077372875ef156bd630e5006a7",
+    "pdfPage": 8,
+    "publisher": "Goldman Sachs",
+    "asset": "goldman-slide.webp",
+    "dimensions": [
+      1546,
+      2000
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Goldman Sachs_Global Music Report_2026 (38 pgs).pdf",
+    "sourceSha256": "4bd168559271a02238d0bc775e0d227426d7eb077372875ef156bd630e5006a7",
+    "pdfPage": 8,
+    "publisher": "Goldman Sachs",
+    "asset": "goldman-thumb.webp",
+    "dimensions": [
+      371,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "100plus_Долголетие_как_бизнес_2026_70_стр.pdf",
+    "sourceSha256": "017b6550570af93d2b1f95d900acedc8ee146e5690823d7c339ec49579d61454",
+    "pdfPage": 1,
+    "publisher": "100plus",
+    "asset": "longevity-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "100plus_Долголетие_как_бизнес_2026_70_стр.pdf",
+    "sourceSha256": "017b6550570af93d2b1f95d900acedc8ee146e5690823d7c339ec49579d61454",
+    "pdfPage": 6,
+    "publisher": "100plus",
+    "asset": "longevity-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "100plus_Долголетие_как_бизнес_2026_70_стр.pdf",
+    "sourceSha256": "017b6550570af93d2b1f95d900acedc8ee146e5690823d7c339ec49579d61454",
+    "pdfPage": 6,
+    "publisher": "100plus",
+    "asset": "longevity-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "СберУниверситет_Горизонт_2031_31_стр.pdf",
+    "sourceSha256": "9059631cf0824bc7dafe9b6513422b0ac5b28a4b5feb72e7316515d3fe142445",
+    "pdfPage": 1,
+    "publisher": "СберУниверситет",
+    "asset": "sberuniversity-cover.webp",
+    "dimensions": [
+      340,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "СберУниверситет_Горизонт_2031_31_стр.pdf",
+    "sourceSha256": "9059631cf0824bc7dafe9b6513422b0ac5b28a4b5feb72e7316515d3fe142445",
+    "pdfPage": 3,
+    "publisher": "СберУниверситет",
+    "asset": "sberuniversity-slide.webp",
+    "dimensions": [
+      1415,
+      2000
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "СберУниверситет_Горизонт_2031_31_стр.pdf",
+    "sourceSha256": "9059631cf0824bc7dafe9b6513422b0ac5b28a4b5feb72e7316515d3fe142445",
+    "pdfPage": 3,
+    "publisher": "СберУниверситет",
+    "asset": "sberuniversity-thumb.webp",
+    "dimensions": [
+      340,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Total_Energy Outlook_2026-2060 (32 pgs).pdf",
+    "sourceSha256": "b2c917857c456b5e1458209124844f0c114d5ed69f5c0626e9058578b42600d4",
+    "pdfPage": 1,
+    "publisher": "TotalEnergies",
+    "asset": "energy-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Total_Energy Outlook_2026-2060 (32 pgs).pdf",
+    "sourceSha256": "b2c917857c456b5e1458209124844f0c114d5ed69f5c0626e9058578b42600d4",
+    "pdfPage": 6,
+    "publisher": "TotalEnergies",
+    "asset": "energy-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Total_Energy Outlook_2026-2060 (32 pgs).pdf",
+    "sourceSha256": "b2c917857c456b5e1458209124844f0c114d5ed69f5c0626e9058578b42600d4",
+    "pdfPage": 6,
+    "publisher": "TotalEnergies",
+    "asset": "energy-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Yum Brands_2027 Food Trends Report (19 pgs).pdf",
+    "sourceSha256": "3b1ef275ff33fcfe9a4eaf0ce9a850bf86b7149dd7a4a469f92bd3c64497734c",
+    "pdfPage": 1,
+    "publisher": "Yum! Brands",
+    "asset": "yum-cover.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Yum Brands_2027 Food Trends Report (19 pgs).pdf",
+    "sourceSha256": "3b1ef275ff33fcfe9a4eaf0ce9a850bf86b7149dd7a4a469f92bd3c64497734c",
+    "pdfPage": 6,
+    "publisher": "Yum! Brands",
+    "asset": "yum-slide.webp",
+    "dimensions": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Yum Brands_2027 Food Trends Report (19 pgs).pdf",
+    "sourceSha256": "3b1ef275ff33fcfe9a4eaf0ce9a850bf86b7149dd7a4a469f92bd3c64497734c",
+    "pdfPage": 6,
+    "publisher": "Yum! Brands",
+    "asset": "yum-thumb.webp",
+    "dimensions": [
+      480,
+      270
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "McKinsey on Investing_#12_Nov2026 (219 pgs).pdf",
+    "sourceSha256": "d6cb396373eec332ce644dcbf25069d0e85460d5627d87eb13ffae91518b19d3",
+    "pdfPage": 1,
+    "publisher": "McKinsey",
+    "asset": "mckinsey-cover.webp",
+    "dimensions": [
+      371,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "McKinsey on Investing_#12_Nov2026 (219 pgs).pdf",
+    "sourceSha256": "d6cb396373eec332ce644dcbf25069d0e85460d5627d87eb13ffae91518b19d3",
+    "pdfPage": 9,
+    "publisher": "McKinsey",
+    "asset": "mckinsey-slide.webp",
+    "dimensions": [
+      1546,
+      2000
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "McKinsey on Investing_#12_Nov2026 (219 pgs).pdf",
+    "sourceSha256": "d6cb396373eec332ce644dcbf25069d0e85460d5627d87eb13ffae91518b19d3",
+    "pdfPage": 9,
+    "publisher": "McKinsey",
+    "asset": "mckinsey-thumb.webp",
+    "dimensions": [
+      371,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Мобилити_Кикшеринг_в_РФ_9М2026_26_стр.pdf",
+    "sourceSha256": "8a11f60ce10b0651db11223bfcf2b1e4888f6844a24ebced13392d2d353db244",
+    "pdfPage": 1,
+    "publisher": "Мобилити",
+    "asset": "mobility-cover.webp",
+    "dimensions": [
+      340,
+      480
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Мобилити_Кикшеринг_в_РФ_9М2026_26_стр.pdf",
+    "sourceSha256": "8a11f60ce10b0651db11223bfcf2b1e4888f6844a24ebced13392d2d353db244",
+    "pdfPage": 3,
+    "publisher": "Мобилити",
+    "asset": "mobility-slide.webp",
+    "dimensions": [
+      1474,
+      2000
+    ]
+  },
+  {
+    "method": "Actual PDF page rendered with PyMuPDF; no generated pixels or reconstructed charts.",
+    "source": "Мобилити_Кикшеринг_в_РФ_9М2026_26_стр.pdf",
+    "sourceSha256": "8a11f60ce10b0651db11223bfcf2b1e4888f6844a24ebced13392d2d353db244",
+    "pdfPage": 3,
+    "publisher": "Мобилити",
+    "asset": "mobility-thumb.webp",
+    "dimensions": [
+      354,
+      480
+    ]
+  }
+]

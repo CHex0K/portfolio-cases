@@ -1,20 +1,40 @@
 import './knowledge-gallery.css';
-import { knowledgeDocuments } from './data/demo-data.js';
+import knowledgeDocuments from './data/knowledge-documents.json';
 import { escapeHtml } from './utils.js';
 
 const screens = [
-  { id: 'library', image: '/images/knowledge-product-library.webp', label: 'Архив', detail: 'Материалы команды', title: 'Библиотека документов', description: 'Документы с фильтрами по коллекции и году.' },
-  { id: 'document', image: '/images/knowledge-product-document.webp', label: 'Фрагмент', detail: 'Найденный источник', title: 'Просмотр документа', description: 'Документ, извлечённый фрагмент и сведения об источнике.' },
-  { id: 'search', image: '/images/knowledge-product-search.webp', label: 'Ответ', detail: 'С цитатами', title: 'Результаты поиска', description: 'Ответ на вопрос со ссылками на найденные документы.' },
+  {
+    id: 'library', image: '/images/knowledge-product-library.webp', label: 'Архив', detail: 'Материалы команды', title: 'Библиотека документов', description: 'Документы с фильтрами по коллекции и году.',
+    note: { title: 'Материалы компании', text: 'В компании накоплены сотни документов и презентаций. Исследования, отчёты и инструкции хранятся в разных файлах и коллекциях.', highlight: 'сотни документов и презентаций', detail: 'Документы · презентации · отчёты' },
+  },
+  {
+    id: 'document', image: '/images/knowledge-product-document.webp', label: 'Фрагмент', detail: 'Найденный источник', title: 'Просмотр документа', description: 'Документ, извлечённый фрагмент и сведения об источнике.',
+    note: { title: 'Сложные слайды', text: 'Слайды могут содержать сложные схемы, таблицы и графики. Система распознаёт их и переводит содержимое в простой текст.', highlight: 'переводит содержимое в простой текст', detail: 'Схемы · таблицы · графики' },
+  },
+  {
+    id: 'search', image: '/images/knowledge-product-search.webp', label: 'Ответ', detail: 'С цитатами', title: 'Результаты поиска', description: 'Ответ на вопрос со ссылками на найденные документы.',
+    note: { title: 'Ответ на вопрос', text: 'Вопрос можно задать в свободной форме. Система сформулирует ответ по материалам компании и покажет источники.', highlight: 'в свободной форме', sources: ['ttech', 'sber'] },
+  },
 ];
 const source = (screen, size = '') => size ? screen.image.replace('.webp', `-${size}.webp`) : screen.image;
 const sourceSet = screen => `${source(screen, 640)} 640w, ${source(screen, 1440)} 1440w, ${source(screen)} 2560w`;
 
+function renderExplanation(screen, index) {
+  const { note } = screen;
+  const text = escapeHtml(note.text).replace(escapeHtml(note.highlight), `<mark>${escapeHtml(note.highlight)}</mark>`);
+  const references = note.sources?.map((id, position) => {
+    const document = knowledgeDocuments.find(item => item.id === id);
+    return `<li><span>[${position + 1}]</span><span>${escapeHtml(document.publisher)}<small>${escapeHtml(document.page)} · ${escapeHtml(document.slideTitle)}</small></span></li>`;
+  }).join('');
+  return `<div class="archive-paper-note" data-knowledge-note="${index}" data-active="${index === 0}" aria-hidden="${index !== 0}">
+    <div class="archive-paper-source"><h3>${escapeHtml(note.title)}</h3><span>0${index + 1} / 03</span></div>
+    <p>${text}</p>
+    ${references ? `<div class="archive-paper-citation archive-paper-references"><span>Источники в демо</span><ul>${references}</ul></div>` : `<div class="archive-paper-citation"><span>${escapeHtml(note.detail)}</span></div>`}
+  </div>`;
+}
+
 export function renderKnowledgeGallery() {
   const first = screens[0];
-  const document = knowledgeDocuments.find(item => item.id === 'audience');
-  const phrase = 'Проверяйте гипотезу на целевом сегменте.';
-  const quote = escapeHtml(document.excerpt).replace(phrase, `<mark>${phrase}</mark>`);
   return `<section class="knowledge-gallery" id="demo-knowledge" data-archive-phase="0" aria-label="Живой архив: от документов к ответу">
     <h3 class="visually-hidden" id="knowledge-screen-title">${first.title}</h3>
     <div class="archive-scene knowledge-screen-panel" id="knowledge-screen-panel" role="tabpanel" aria-labelledby="knowledge-screen-tab-0">
@@ -23,9 +43,9 @@ export function renderKnowledgeGallery() {
       <div class="knowledge-screen-viewport">
         <button type="button" class="knowledge-screenshot" data-enlarge-knowledge aria-label="Увеличить: ${first.title}"><picture><source id="knowledge-mobile-source" media="(max-width: 900px)" srcset="/images/knowledge-product-${first.id}-mobile.webp" /><img id="knowledge-main-screen" src="${source(first, 1440)}" srcset="${sourceSet(first)}" sizes="(max-width:1100px) 90vw, 65vw" alt="Макет продукта «Контекст»: ${first.description}" width="1280" height="760" loading="eager" decoding="sync" /></picture></button>
       </div>
-      <article class="archive-evidence-sheet" aria-label="Фрагмент учебного документа">
+      <article class="archive-evidence-sheet" aria-label="Архив: пояснение работы системы">
         <img class="archive-paper-material" src="/images/knowledge-source-paper.webp" alt="" aria-hidden="true" width="1134" height="1387" loading="lazy" />
-        <div class="archive-paper-content"><div class="archive-paper-source"><h3>${escapeHtml(document.title.replace('.pptx', ''))}</h3><span>${escapeHtml(document.page)}</span></div><p>${quote}</p><div class="archive-paper-citation"><span>Источник: ${escapeHtml(document.title)}</span><span>[2]</span></div></div>
+        <div class="archive-paper-content">${screens.map(renderExplanation).join('')}</div>
       </article>
     </div>
     <div class="knowledge-gallery-footer">
@@ -73,6 +93,12 @@ export function initKnowledgeGallery(motion) {
     requestAnimationFrame(positionScreenshot);
     mainImage.alt = `Макет продукта «Контекст»: ${screen.description}`;
     gallery.querySelector('#knowledge-screen-title').textContent = screen.title;
+    gallery.querySelector('.archive-evidence-sheet').setAttribute('aria-label', `${screen.label}: пояснение работы системы`);
+    gallery.querySelectorAll('[data-knowledge-note]').forEach(note => {
+      const active = Number(note.dataset.knowledgeNote) === selected;
+      note.dataset.active = String(active);
+      note.setAttribute('aria-hidden', String(!active));
+    });
     gallery.querySelector('.knowledge-screenshot').setAttribute('aria-label', `Увеличить: ${screen.title}`);
     gallery.querySelector('#knowledge-screen-panel').setAttribute('aria-labelledby', `knowledge-screen-tab-${selected}`);
     gallery.querySelectorAll('[data-knowledge-screen]').forEach((button, index) => {
