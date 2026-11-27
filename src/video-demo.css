@@ -19,6 +19,9 @@
 .chapter.chapter-video .chapter-proof .video-disclosure { max-width: none; font-size: 14px; padding-top: 18px; }
 .chapter.chapter-video .chapter-proof > p:last-child { max-width: 340px; }
 .chapter.chapter-video .chapter-copy, .chapter.chapter-video .chapter-proof { position: relative; z-index: 2; }
+@media (min-width: 1101px) {
+  .chapter.chapter-video .chapter-inner { align-content: center; }
+}
 .analysis-stage { position: relative; isolation: isolate; }
 /* Center full-bleed scenery on the viewport rather than the narrower device column. */
 .analysis-stage::before { content: ''; position: absolute; z-index: -2; width: calc(100vw + 4px); height: clamp(180px, 18vw, 330px); left: calc(50% - var(--video-scene-offset)); top: 78%; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 24%), transparent 42%), url('/images/video-studio-ground.png') center top / auto 400%; mask-image: linear-gradient(transparent, #000 5%, #000 65%, transparent); pointer-events: none; }
