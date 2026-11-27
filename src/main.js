@@ -5,6 +5,7 @@ import './case-slots.css';
 import './banner-city.css';
 import './palette-fan.css';
 import './llm-editor.css';
+import './marketplace-gallery.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
 import { initCatalog } from './catalog.js';
@@ -14,6 +15,7 @@ import { initVideoDemo } from './video-demo.js';
 import { initBannerCity } from './banner-city.js';
 import { initPaletteFan } from './palette-fan.js';
 import { initLlmEditor } from './llm-editor.js';
+import { initMarketplace } from './marketplace-gallery.js';
 
 renderChapters();
 const motion = initMotion();
@@ -24,6 +26,7 @@ initVideoDemo();
 initBannerCity();
 initPaletteFan();
 initLlmEditor();
+initMarketplace(motion);
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const themeToggle = document.querySelector('.theme-toggle');

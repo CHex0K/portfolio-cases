@@ -3,6 +3,7 @@ import { escapeHtml } from './utils.js';
 import { renderBannerCity } from './banner-city.js';
 import { renderPaletteFan } from './palette-fan.js';
 import { renderLlmEditor } from './llm-editor.js';
+import { renderMarketplace } from './marketplace-gallery.js';
 
 const slots = [
   {
@@ -52,7 +53,7 @@ const slots = [
 });
 
 const arrow = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const caseRenderers = { 'case-03': renderBannerCity, 'case-04': renderPaletteFan, 'case-07': renderLlmEditor };
+const caseRenderers = { 'case-03': renderBannerCity, 'case-04': renderPaletteFan, 'case-07': renderLlmEditor, 'case-12': renderMarketplace };
 
 export function renderCaseSlots() {
   return `<section class="case-slots" id="marketing-slots" aria-labelledby="marketing-slots-title">

@@ -1,0 +1,68 @@
+.chapter.marketplace {
+  --scene-ground: #dce6ed;
+  --scene-ink: #233e4a;
+  --scene-accent: #dce77e;
+  --market-height: max(720px, 100svh);
+  --market-world-width: min(100vw, calc((var(--market-height) - 70px) * 1671 / 870));
+  --market-world-height: calc(var(--market-world-width) * 941 / 1671);
+  position: relative;
+  height: var(--market-height);
+  min-height: 0;
+  padding: 0;
+  color: var(--scene-ink);
+  background: var(--scene-ground);
+  color-scheme: light;
+}
+.marketplace-world { position: absolute; left: 0; top: calc((var(--market-height) - var(--market-world-height)) / 2); width: var(--market-world-width); height: var(--market-world-height); }
+.marketplace-scenery, .marketplace-scenery img { display: block; width: 100%; height: 100%; max-width: none; }
+.marketplace-scenery { mask-image: linear-gradient(90deg, #000 99%, transparent); }
+.marketplace-copy { position: absolute; z-index: 2; left: var(--gutter); top: 17%; width: min(calc(var(--market-world-width) * .23), 390px); }
+.marketplace-copy h3 { margin: 0 0 25px; font-size: clamp(29px, 2.25vw, 39px); line-height: 1.2; font-weight: 650; letter-spacing: -.025em; text-wrap: balance; }
+.marketplace-copy > p { margin-bottom: 27px; font-size: clamp(14px, 1.05vw, 18px); line-height: 1.55; }
+.marketplace-copy .button-scene { min-height: 50px; padding: 12px 23px; gap: 21px; font-size: 15px; }
+.marketplace-copy svg { width: 20px; height: 20px; }
+.marketplace-screen { position: absolute; left: calc(540 / 1671 * 100%); top: calc(198 / 941 * 100%); width: calc(1005 / 1671 * 100%); height: calc(643 / 941 * 100%); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #8196a3 #f0f3f5; border-radius: 5px; background: #fff; }
+.marketplace-enlarge { display: block; width: 100%; padding: 0; border: 0; background: #fff; cursor: zoom-in; }
+.marketplace-screen picture, .marketplace-screen img { display: block; width: 100%; height: auto; max-width: none; }
+.marketplace-tabs { position: absolute; left: calc(540 / 1671 * 100%); top: calc(855 / 941 * 100%); width: calc(1005 / 1671 * 100%); display: flex; gap: 8px; padding: 0 12px; border-radius: 4px; background: #ece6dc; }
+.marketplace-tabs button { flex: 1; min-height: 42px; padding: 8px 15px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #40596a; font: inherit; font-size: 14px; font-weight: 550; cursor: pointer; }
+.marketplace-tabs button:hover { background: #f5eee4; }
+.marketplace-tabs [aria-selected='true'] { color: #8b431d; border-bottom-color: #b45c2e; background: #f7e7d5; font-weight: 650; }
+.marketplace :focus-visible { outline: 2px solid #a65329; outline-offset: 3px; }
+.marketplace-screen:focus-visible { outline-offset: -3px; }
+.marketplace ::selection { background: #f1d5bd; color: #233e4a; }
+.marketplace-lightbox { width: min(1400px, 97vw); max-width: none; max-height: 94svh; padding: 0; border: 0; border-radius: 8px; background: #fff; color: #233e4a; overflow: auto; scrollbar-width: thin; scrollbar-color: #8196a3 #f0f3f5; }
+.marketplace-lightbox::backdrop { background: #152b36cc; }
+.marketplace-lightbox > header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 10px 18px; background: #edf2f5; }
+.marketplace-lightbox h4 { margin: 0; font-size: 17px; font-weight: 600; }
+.marketplace-lightbox header button { min-height: 44px; padding: 8px 12px; border: 0; background: transparent; font: inherit; font-size: 14px; cursor: pointer; }
+.marketplace-lightbox-body picture, .marketplace-lightbox-body img { display: block; width: 100%; height: auto; }
+@media (max-width:1100px), (max-aspect-ratio:4/3), (max-height:650px) {
+  .chapter.marketplace { height: auto; }
+  .marketplace-copy { position: relative; top: auto; left: auto; width: auto; max-width: 790px; padding: 90px var(--gutter) 20px; }
+  .marketplace-copy h3 { max-width: 700px; font-size: 39px; }
+  .marketplace-copy > p { max-width: 620px; font-size: 18px; }
+  .marketplace-world { position: relative; left: auto; top: auto; width: min(100%, 820px); height: auto; aspect-ratio: 887 / 1774; margin-inline: auto; }
+  .marketplace-scenery { mask-image: linear-gradient(transparent, #000 4%); }
+  .marketplace-screen { left: calc(38 / 887 * 100%); top: calc(496 / 1774 * 100%); width: calc(811 / 887 * 100%); height: calc(1163 / 1774 * 100%); border-radius: 5px; }
+  .marketplace-tabs { left: calc(38 / 887 * 100%); top: calc(1677 / 1774 * 100%); width: calc(811 / 887 * 100%); padding-inline: 0; }
+}
+@media (max-width:640px) {
+  .marketplace-copy { padding-bottom: 16px; }
+  .marketplace-copy h3 { margin-bottom: 22px; font-size: 31px; }
+  .marketplace-copy > p { margin-bottom: 26px; font-size: 16px; }
+  .marketplace-copy .button-scene { min-height: 50px; padding: 12px 21px; font-size: 14px; }
+  .marketplace-tabs { top: calc(1668 / 1774 * 100%); gap: 0; }
+  .marketplace-tabs button { min-height: 44px; padding: 8px 7px; font-size: 13px; }
+  .marketplace-lightbox { width: 97vw; }
+  .marketplace-lightbox > header { padding: 8px 12px; gap: 12px; }
+  .marketplace-lightbox h4 { font-size: 14px; }
+  .marketplace-lightbox header button { font-size: 13px; }
+}
+/* Crop the secondary props on short stacked viewports; retain the screenshot's scale. */
+@media (min-width:641px) and (max-width:1100px) and (max-height:900px), (min-width:641px) and (max-height:650px) {
+  .marketplace-world { aspect-ratio: 887 / 1394; overflow: clip; }
+  .marketplace-scenery { position: absolute; top: calc(-380 / 1394 * 100%); left: 0; height: calc(1774 / 1394 * 100%); mask-image: none; }
+  .marketplace-screen { top: calc(116 / 1394 * 100%); height: calc(1163 / 1394 * 100%); }
+  .marketplace-tabs { top: calc(1297 / 1394 * 100%); }
+}

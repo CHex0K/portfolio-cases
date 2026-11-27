@@ -1,0 +1,415 @@
+{
+  "generator": "built-in GPT Image",
+  "direction": "assistant-selected within delegated scope; not user approved",
+  "references": [
+    {
+      "key": "concept",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-f600edaa-01df-4905-acaf-2a83ffe3c0a5.png",
+      "prompt": "Use case: ui-mockup. Design ONE complete high-fidelity desktop case section for the established Russian portfolio of AI engineer Александр Зеленцов, landscape1672x941. Reference1 shows the current case title/content and icy palette, reference2 demonstrates the portfolio's material-diorama craft and native Cyrillic Manrope-like typography. It is a LOCAL CASE addition, not a portfolio redesign.\nOriginal heading on left, verbatim: \"Аналитика товаров и создание контента для маркетплейсов\". Copy: \"В составе команды разработал сервис для анализа товаров, сравнения с рынком и подготовки контента.\" Shared citron CTA \"Разобрать кейс\". Preserve compact existing header name/navigation; no new eyebrow/kicker.\nUser requires realistic interface screenshots with a loaded marketplace product card, product analytics, market analytics, what distinguishes it from others and specific improvements. Three selectable screen labels beneath the main display: \"Товар\", \"Рынок\", \"Контент\". No extra enlarge/open buttons in the composition. Actual native prototype screenshots will be captured later.\nART DIRECTION: PRODUCT UNBOXING WORKBENCH. Cool pale blue-gray tabletop with a large open rigid shipping tray and sculpted light-gray molded packaging, viewed nearly overhead. A charcoal urban laptop backpack with restrained burnt-orange zip pull sits on the lower-left tabletop beside a folded cream packing slip, secondary to the interface. The screen is a huge completely FLAT RECTANGULAR nearly front-facing white seller workspace fitted inside the shipping tray at right, like the precise contents of a product analysis kit. Make it about x=520..1620, y=140..825 on1672x941, ratio~1080:680. Thin cool metal/white frame, realistic cardboard fibers, unobtrusive shadows; no extreme perspective, no futuristic console gadget, no robot or magnifier, no busy warehouse, no neon or decorative cables. Left heading/copy occupy top-left quiet wall/table area; the backpack anchors the lower-left. Readable software first, tactile unboxing materials around it. All objects correctly rest on the same tabletop. Keep complete scene inside laptop viewport.\nSHOW SCREEN 'ТОВАР' in the display. Authored seller app called \"Полка\". Narrow purposeful sidebar and white content canvas; slate-blue text, very light gray-blue dividers, small muted orange accents. Mature real seller tool, compact deliberate Manrope UI type, no giant ornamental dashboard tiles or generic gradients. Header/breadcrumb \"Товары / Рюкзаки\", period \"01–30 октября\". Loaded item \"Рюкзак Nord 20\", SKU \"MP-2048\", price \"4 290 ₽\", rating \"4,7\". Large product photo of same charcoal backpack, 20л, laptop15.6 inches,680г, warranty24months. Product analytics values: \"Заказы 312\", \"Выкупы 286\", \"Выручка 1,23 млн ₽\", conversion \"2,5%\". Simple orders chart with real axes and dates. Difference from market: \"На 16% легче\", \"Гарантия 24 мес. против 12\". Actionable improvements visible: \"Добавить фото внутреннего отделения\", \"Указать диагональ ноутбука в названии\", \"Объяснить разницу в цене\". Market median \"3 490 ₽\", current item \"+23% к медиане\". Avoid repeating same number in multiple ornamental cards. Main interface is large enough to read unzoomed.\nOther states will use the same UI: market screen has price/orders scatter plot and12-product comparison table; content screen has original/improved listing title and source/context-background product image. Do not compress those into tiny inset screenshots now.\nSTRICT: no captions saying demo/mock/sample/synthetic/conditional data, no disclaimers or qualifiers in any language, no extra slogans, no fabricated real-world client/outcome claims. Do not call language models for answers; this image is art direction only. No watermark, unrelated brand logos or new site navigation. Produce one finished case concept, not a multi-variant board.",
+      "file": ".impeccable/mocks/marketplace-workbench/concept.png",
+      "sourceSha256": "99815eebb42d3c0080fb08290e68d1cc02457307c358031f6cf6e3fdf249629c"
+    },
+    {
+      "key": "ui-concept",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-db66ff90-fa8a-43f6-b2db-7a87350cc473.png",
+      "prompt": "Use case: ui-mockup. Create ONE finished desktop screenshot of a realistic Russian seller analytics web app,1080x720 primary screen, no browser chrome, straight flat view, high readability. Product name \"Полка\". Existing portfolio typography is Manrope; use restrained compact native Cyrillic Manrope, not a generic futuristic dashboard. White canvas, pale icy blue-gray dividers/nav, slate-blue text, small burnt-orange data accent, orange-brown comparison labels. Mature B2B seller workspace with thin rules and editorial alignment, very modest corner radii. No dark neon, gradients, giant KPI card grid, floating ornament, busy unnecessary navigation. All text/controls will be natively implemented.\nA compact left sidebar132px contains app name, three real nav states \"Товар\", \"Рынок\", \"Контент\", active Товар; a quieter product workspace caption \"Каталог\" and item \"Рюкзак Nord 20\". Main topbar \"Товары / Рюкзаки\" and date \"01–30 октября\". Main heading \"Рюкзак Nord 20\" then compact \"MP-2048\". This loaded product card and its analytics must be immediately legible.\nUnder heading a left product column240px: large studio image charcoal urban laptop backpack with burnt-orange zip pull on pale clean background, price \"4 290 ₽\", rating \"4,7\", native specs20л, laptop15.6inches, weight680г, warranty24месяца. Current listing title \"Рюкзак городской20л, чёрный\". One source photo.\nRight analysis area~640px contains a simple horizontal inline KPI band separated by thin rules, no tiles: \"Заказы312\", \"Выкупы286\", \"Выручка1,23млн₽\", \"Конверсия2,5%\". A restrained orange orders chart for30days with real axes and date ticks1,10,20,30окт. Chart data is illustrative local content but do NOT label it as demo. Below chart, two adjacent clean text groups:\n\"Отличия от рынка\": \"На16% легче:680г против810г\", \"Гарантия24мес. против12\", \"Цена на23% выше медианы3 490₽\".\n\"Что улучшить\": three numbered concrete actionable rows \"Добавить фото внутреннего отделения\", \"Указать диагональ ноутбука в названии\", \"Объяснить разницу в цене\".\nFit all content inside1080x720 with readable UI type~14px, main title28px, primary photo~240x290. All numbers align, no loremipsum or microscopic text. A small link/button \"К подготовке контента\" can be near improvements, but no unrelated controls or fake live update/generation buttons.\nThe same app will have market screen (12-product price/orders scatter and native comparison table) and content screen (original/improved title+description, same product image with context background). Show ONLY primary Товар screen, not a montage of all screens.\nNo demo/mock/synthetic/conditional-data captions or disclaimers, no fabricated real-world client or performance proof, no watermark. This is locally authored content for an actual prototype screenshot to be captured after implementation, so prioritize plausible product UX and coherent data.",
+      "file": ".impeccable/mocks/marketplace-workbench/ui-concept.png",
+      "sourceSha256": "c3c289c086997a626799945c9a8e42a0b78095f1990d0ed6eebc117b59e0a7e6"
+    }
+  ],
+  "assets": [
+    {
+      "key": "desktop",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-ddca3602-3906-4448-8df3-de19ed682aa7.png",
+      "prompt": "Edit the reference into a production background plate, preserving the full landscape1671x941 camera/layout EXACTLY. Preserve the cool icy blue-gray tabletop, open cardboard shipping tray, molded pale-gray packing insert, thin metal/white flat rectangular screen frame, charcoal backpack at lower left with orange zipper pull, cream packing slip and realistic soft contact shadows. Remove the entire site header and all left heading/copy/CTA, replacing with quiet matching tabletop. Remove absolutely ALL software UI from the screen including text, icons, product photo, metrics, chart, panels, navigation and bottom tabs. The full screen interior must be ONE empty flat PURE WHITE rectangle, ready for a real prototype screenshot overlay. Its four corners remain approximately (538,198),(1544,198),(1544,839),(538,839). Do not subdivide or add glare across the white rectangle; no perspective change, keep nearly exact frontal rectangle. The native three-state selector will also be overlaid as real HTML. Keep packing-slip product text only if physically on paper: product Nord20 and warranty24months, no website copy. No mock/demo/conditional-data labels or watermarks. Do not add objects. Full-bleed same blue-gray textured ground around the tray. Single finished landscape production plate.",
+      "plate": "assets/plates/marketplace-desktop.png",
+      "sourceSha256": "89bf8947b1fb8606902e2fa4a23b9fec483eed61f5ebb2245175e1eabb864345",
+      "sha256": "2083b06aba11a7e2aa79bfd67a7e52a8254f888cc696c2c6edf7922e7dbd3687",
+      "outputs": [
+        {
+          "file": "public/images/marketplace-desktop.webp",
+          "width": 1671,
+          "height": 941,
+          "bytes": 210442,
+          "sha256": "86e055de1cdd8ad70f77903f67113701dc31db4ba8ab0d6fe94db590b7ceeb0b"
+        },
+        {
+          "file": "public/images/marketplace-desktop-1200.webp",
+          "width": 1200,
+          "height": 676,
+          "bytes": 102080,
+          "sha256": "85ceaf7a2e388045715d34f8d3a5c229518b896bcddbc13186b688d52a008dbe"
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-4a88c10b-a88d-43e4-a970-ecc2ac172642.png",
+      "prompt": "Edit the referenced portrait packing-tray background, preserve its photorealistic blue-gray tabletop, charcoal backpack/orange zip pull and cream paper in the upper area, kraft carton/molded gray insert and white-metal frame. WIDEN THE WHITE READING FACE substantially: it must run from x=4% to96% of the portrait canvas, i.e. approx x=35..852 on887px wide. Keep it tall from y=25% to94%, approx y=443..1668 on1774px high. This is a phone readability requirement. Achieve this by extending/cropping the outer carton and molded insert BEYOND both canvas edges; do NOT shrink the inner white face to fit the entire cardboard box. Only narrow bands of the packing insert remain visible at the sides. Preserve a thin consistent silver/white frame with parallel vertical sides. Front-facing white rectangle, no perspective or glare, completely blank continuous pure white with no text/icons/software UI. Keep contact shadows and real materials; no extra props or captions. Single portrait1:2 image, same style as reference.",
+      "plate": "assets/plates/marketplace-mobile.png",
+      "sourceSha256": "a5ad2e5e10debc3100fd81944174dc29642ec7d3558cc589479233fa80a17949",
+      "sha256": "f778ee15083e53512c2d41853b39bf29e66f6d09fd4cc4c1346cc0078ca2c52c",
+      "outputs": [
+        {
+          "file": "public/images/marketplace-mobile.webp",
+          "width": 887,
+          "height": 1774,
+          "bytes": 153948,
+          "sha256": "9624beda69210c676fb96e80fb7575ef219bc05c777d93b628a79bd84c53f865"
+        },
+        {
+          "file": "public/images/marketplace-mobile-640.webp",
+          "width": 640,
+          "height": 1280,
+          "bytes": 76304,
+          "sha256": "a7bbd71dea596e44cb4041c197a656f5f8d789cf192b0187ad1c3d56d18ad227"
+        }
+      ]
+    },
+    {
+      "key": "product",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-92a77d38-b7af-468e-98c8-cbc9cf2530a5.png",
+      "prompt": "Create a single professional ecommerce product photograph of the EXACT charcoal urban backpack shown in the reference. Match its plain black/graphite woven fabric, rounded rectangular20L shape, one vertical front-pocket zip with a short muted orange fabric zipper pull, top carry handle and padded shoulder straps. No new logo, no readable brand lettering, no extra bright colors, no different backpack geometry. Front three-quarter view, bag completely visible and upright, subtle realistic fabric/zip construction and correct soft contact shadow on a clean very pale cool-gray seamless studio background. It is a20L laptop backpack, understated contemporary consumer item, not tactical, not leather. Portrait4:5 framing with good image padding, product occupies80%height. Output ONLY one studio product photo, not a web UI, not a montage, no text/metrics/label/watermark.",
+      "plate": "assets/plates/marketplace-product.png",
+      "sourceSha256": "b653f6b6f454fa391856fd1fd7dad7fd9e854fa30fe9a7f554074914828e72a3",
+      "sha256": "6628d921c744b200e2e69d7f2c029c81459089c2764f78c18f5cd7bcae099e82",
+      "outputs": [
+        {
+          "file": "public/images/marketplace-product.webp",
+          "width": 1000,
+          "height": 1250,
+          "bytes": 291688,
+          "sha256": "aaf77990c13302631ccf544a9de677d8e8da378b4e2d1216012f17d570026e0c"
+        }
+      ]
+    },
+    {
+      "key": "context",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-d5004474-546f-4af1-977c-7a0b388c992a.png",
+      "prompt": "Edit the referenced exact product photo, preserving the backpack itself precisely: same charcoal woven fabric, geometry, front seam/front pocket, orange zipper pull, handles/straps, camera angle, size/proportions and sharp product detail. Change ONLY the surrounding background and supporting surface. Set this same upright backpack on a pale concrete bench beside a contemporary city office facade, softly defocused glass/stone architecture and subtle street greenery behind. Clean calm morning daylight, neutral cool tones, believable perspective, physically correct contact shadow and lighting. No person, no new accessories, no laptop or other object inside/outside the bag, no added logo or wording. Maintain the same portrait4:5 framing and product scale around80%height. Commercial marketplace lifestyle product photo, realistic materials, not a pasted collage, not neon or cinematic fantasy. No captions, labels, demo/conditional-data notice or watermark.",
+      "plate": "assets/plates/marketplace-context.png",
+      "sourceSha256": "7d7a33ff5c5d70107244e7413de643f6d3ee297be1cf87a975207d5811cf241a",
+      "sha256": "d9977fc27d76599b2d2ef2170546c5bd8e3dccb794cad098fd736ec219207b31",
+      "outputs": [
+        {
+          "file": "public/images/marketplace-context.webp",
+          "width": 1000,
+          "height": 1250,
+          "bytes": 380712,
+          "sha256": "551c3be161effdc8085b387534075f782497d2eef5eb5aeadd607bc73a3041bc"
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "view": "product",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1080,
+        "height": 686
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#product",
+      "file": "artifacts/marketplace-product.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#product, viewport 1080x686, DPR2, profile desktop. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "8fca9498a89f004b3d1c2715b016b98d453579db1e01c2cce94d545c60f74427",
+      "pixelWidth": 2160,
+      "pixelHeight": 1372,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-product.webp",
+          "width": 2160,
+          "height": 1372,
+          "bytes": 204630,
+          "sha256": "6e32590f3085d633c204d62b3f4db49e2624c84790287323a98d07371e718db6"
+        },
+        {
+          "file": "public/images/marketplace-screen-product-1280.webp",
+          "width": 1280,
+          "height": 813,
+          "bytes": 91652,
+          "sha256": "771c4ec0e5999008acfff1f256f2a2ceec045dafa71d82f32b3cf2e00b64718e"
+        }
+      ]
+    },
+    {
+      "view": "market",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1080,
+        "height": 686
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
+      "file": "artifacts/marketplace-market.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 1080x686, DPR2, profile desktop. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "3ea9219df4ead53f1ca78fec5f2968a74899e94963e1b884d48fcdd1b3d925fa",
+      "pixelWidth": 2160,
+      "pixelHeight": 1372,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-market.webp",
+          "width": 2160,
+          "height": 1372,
+          "bytes": 140092,
+          "sha256": "54504f91a35debda4424ef828695b0fe3be04a7bc73b859520365535298bfac3"
+        },
+        {
+          "file": "public/images/marketplace-screen-market-1280.webp",
+          "width": 1280,
+          "height": 813,
+          "bytes": 75080,
+          "sha256": "5bc4c9125ac51c169305d6a73a13d1e8a68d55f2c8e27b1928f2c335f3b06831"
+        }
+      ]
+    },
+    {
+      "view": "content",
+      "profile": "desktop",
+      "viewport": {
+        "width": 1080,
+        "height": 686
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#content",
+      "file": "artifacts/marketplace-content.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#content, viewport 1080x686, DPR2, profile desktop. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "01f57be85103e6f07b355c09591fa7e17bbb51ef903929e011916c782385c50d",
+      "pixelWidth": 2160,
+      "pixelHeight": 1372,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-content.webp",
+          "width": 2160,
+          "height": 1372,
+          "bytes": 300812,
+          "sha256": "769e71343558790354ee61578f2cea2087cdb002c8b2a8a37214722c4f8ee51b"
+        },
+        {
+          "file": "public/images/marketplace-screen-content-1280.webp",
+          "width": 1280,
+          "height": 813,
+          "bytes": 127630,
+          "sha256": "b83fb6aa6ab77b14677336f72f9adbcf7888df931bc05c68976ebbaf462ea9a1"
+        }
+      ]
+    },
+    {
+      "view": "product",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#product",
+      "file": "artifacts/marketplace-product-tablet.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#product, viewport 768x900, DPR2, profile tablet. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "36f07ea2ca6e8bb2229f27ba9c73a495f3789e3c88d007c2166e27aa1d11288f",
+      "pixelWidth": 1536,
+      "pixelHeight": 1800,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-product-tablet.webp",
+          "width": 1536,
+          "height": 1800,
+          "bytes": 176218,
+          "sha256": "317c457fd70fb265bd8da3099c119dd42ec126156c912c27f8f725af853c2b82"
+        }
+      ]
+    },
+    {
+      "view": "market",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
+      "file": "artifacts/marketplace-market-tablet.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 768x900, DPR2, profile tablet. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "9f212a4891186940392bc597fa3ef58f25c6bac5b7c567989220313fc2cc6b0e",
+      "pixelWidth": 1536,
+      "pixelHeight": 1800,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-market-tablet.webp",
+          "width": 1536,
+          "height": 1800,
+          "bytes": 143410,
+          "sha256": "388e8ed704046a6cea5d694ca1e9cbcf74994fabecdeb0926babf2289dcbd98b"
+        }
+      ]
+    },
+    {
+      "view": "content",
+      "profile": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#content",
+      "file": "artifacts/marketplace-content-tablet.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#content, viewport 768x900, DPR2, profile tablet. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "e1256e28d2c70bc1ccb1b1cb02c5cd70c4cfb0159359903ba8528b5a8dde3195",
+      "pixelWidth": 1536,
+      "pixelHeight": 1800,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-content-tablet.webp",
+          "width": 1536,
+          "height": 1800,
+          "bytes": 231126,
+          "sha256": "438636126e71ef678af077418041e98500f35b594dc2d734e12d3a121146cad1"
+        }
+      ]
+    },
+    {
+      "view": "product",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#product",
+      "file": "artifacts/marketplace-product-mobile.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#product, viewport 390x844, DPR2, profile mobile. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "2a090ac15a745ac3e257c2ef4ed387a59c5585ef971a907fd1d9c3efa8d6f4d2",
+      "pixelWidth": 780,
+      "pixelHeight": 3266,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-product-mobile.webp",
+          "width": 780,
+          "height": 3266,
+          "bytes": 201498,
+          "sha256": "a43fba23a86fc91784f376542d8a3ad378e4c7466193206407f652be36058a23"
+        }
+      ]
+    },
+    {
+      "view": "market",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
+      "file": "artifacts/marketplace-market-mobile.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 390x844, DPR2, profile mobile. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "4a9ae4ac7aff41f189aa076874a94ee45de72a49576d4e839aca869526774695",
+      "pixelWidth": 780,
+      "pixelHeight": 2242,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-market-mobile.webp",
+          "width": 780,
+          "height": 2242,
+          "bytes": 120546,
+          "sha256": "219169118685d55b98530cdf0ad53fd68e28613ca84fa42757cfd128e3458c8d"
+        }
+      ]
+    },
+    {
+      "view": "content",
+      "profile": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#content",
+      "file": "artifacts/marketplace-content-mobile.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#content, viewport 390x844, DPR2, profile mobile. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "31c2b74be4965b5118f3646aab6b54eb27bbec1b4a668ee4afb16004b809c658",
+      "pixelWidth": 780,
+      "pixelHeight": 2576,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-content-mobile.webp",
+          "width": 780,
+          "height": 2576,
+          "bytes": 263692,
+          "sha256": "853b490c5eea48277058e07ebde599c35c9fccf12102d3dc6d1b93a3ee554340"
+        }
+      ]
+    },
+    {
+      "view": "product",
+      "profile": "compact",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#product",
+      "file": "artifacts/marketplace-product-compact.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#product, viewport 320x900, DPR2, profile compact. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "9c28823c7b6a70360ae92b4fba33772f5340764591125893d72a09f706027c9a",
+      "pixelWidth": 640,
+      "pixelHeight": 3274,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-product-compact.webp",
+          "width": 640,
+          "height": 3274,
+          "bytes": 198556,
+          "sha256": "663d5e0cd659e87057e4c11064a78ad3d19301a97d91318798144e7fe4898b06"
+        }
+      ]
+    },
+    {
+      "view": "market",
+      "profile": "compact",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
+      "file": "artifacts/marketplace-market-compact.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 320x900, DPR2, profile compact. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "e02a68f2a5cb9afe6b5327990a854a07ae1f885a9a2fb4bb50fd145c57d36673",
+      "pixelWidth": 640,
+      "pixelHeight": 2214,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-market-compact.webp",
+          "width": 640,
+          "height": 2214,
+          "bytes": 117212,
+          "sha256": "8f200c70f84ca83e786c7afeaf716c060eb0d0ceef14156d670e9dc1740894b0"
+        }
+      ]
+    },
+    {
+      "view": "content",
+      "profile": "compact",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "dpr": 2,
+      "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#content",
+      "file": "artifacts/marketplace-content-compact.png",
+      "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#content, viewport 320x900, DPR2, profile compact. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
+      "sha256": "f46394a8790781f9df819777e512029eb189a592b6b4a90d3955b6c05eb55166",
+      "pixelWidth": 640,
+      "pixelHeight": 2762,
+      "outputs": [
+        {
+          "file": "public/images/marketplace-screen-content-compact.webp",
+          "width": 640,
+          "height": 2762,
+          "bytes": 232812,
+          "sha256": "5d351304ac528ded308b1bdc0042af2fde7dcd318e8d1eb0e82afe0291faa350"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>Полка — аналитика карточки товара</title>
+  <link rel="stylesheet" href="./product.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Разделы кабинета">
+      <a class="brand" href="#product">Полка</a>
+      <nav id="navigation" aria-label="Аналитика товара"></nav>
+      <div class="catalog-label">Каталог</div>
+      <a class="catalog-item" href="#product">Рюкзак Nord 20</a>
+      <p class="sidebar-foot">Сумки и рюкзаки</p>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><span>Товары <span class="crumb-separator">/</span> Рюкзаки</span><span class="period">01–30 октября</span></header>
+      <main id="content"></main>
+    </div>
+  </div>
+  <p class="sr-only" role="status" aria-live="polite" id="status"></p>
+  <script type="module" src="./product.js"></script>
+</body>
+</html>

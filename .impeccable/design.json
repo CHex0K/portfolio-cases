@@ -3,6 +3,20 @@
   "generatedAt": "2026-11-27T14:20:26.485Z",
   "title": "Design System: Александр Зеленцов · AI Engineer",
   "extensions": {
+    "marketplaceWorkbench": {
+      "scope": "case-12 / #marketplace-analytics and public/mockups/marketplace only; incumbent entries preserved",
+      "authority": "Assistant-selected Product Unboxing Workbench within delegated visual scope. No user-approved pixels. ui-concept controls native screen arrangement.",
+      "sources": ["src/marketplace-gallery.js", "src/marketplace-gallery.css", "public/mockups/marketplace/product.css", "public/mockups/marketplace/product.js", "public/mockups/marketplace/data.js"],
+      "colors": {"sceneGround":"#dce6ed","sceneInk":"#233e4a","productInk":"#172d40","muted":"#536c80","line":"#d6e0e7","accent":"#b84c18","selected":"#fbede4","galleryTabGround":"#ece6dc","gallerySelected":"#f7e7d5","focus":"#a65329","backdrop":"#152b36cc"},
+      "typography": {"family":"Manrope with bundled Cyrillic and Latin","sceneTitle":"clamp(29px, 2.25vw, 39px), 650, 1.2, -.025em; stacked 39px, phone 31px","nativeTitle":"27px, 720, 1.2, -.025em; phone 25px","nativeBody":"14px / 1.45","functionalFloor":"12px","metrics":"23px desktop, 25px phone"},
+      "layout": {"desktopPlate":[1671,941],"desktopAperture":[540,198,1005,643],"portraitPlate":[887,1774],"portraitAperture":[38,496,811,1163],"stacked":"max-width:1100px, max-aspect-ratio:4/3, or max-height:650px","shortStackedCrop":"380 source pixels; preserve native width; 641–1100px with height <=900px, or width >=641px with height <=650px","nativeBreakpoints":[900,640],"captureBreakpoints":[1100,640,360],"radii":"4–8px; frame 5px; dialog 8px"},
+      "rules": ["The Unboxing Rule: material carton and backpack surround the dominant native screenshot.","The Registered Reading Face Rule: preserve frame registration and native reading scale; phone captures scroll inside the frame.","The Captured Interface Rule: all shipped software lettering is native browser output, controlled by the UI-detail reference."],
+      "behavior": ["Three native gallery tabs; arrows/Home/End", "Enlargement, Escape and focus return", "No autoplay or automatic page movement", "Standalone product/market/content routes, market selection, clipboard success/error and prepared-image download", "No provider, marketplace, backend or account calls"],
+      "copy": "No on-page demo/mock/conditional-data qualifiers, including ARIA/tooltips, by explicit user instruction. Internal provenance is retained. Original source dialog keeps team/prototype attribution and qualified estimate.",
+      "provenance": {"manifest":"assets/marketplace-workbench.json","references":2,"generatedProductionAssets":4,"generatedWebpDerivatives":6,"nativeCaptures":12,"screenshotWebpDerivatives":15,"rasterProvenanceScan":{"count":39,"missing":0}},
+      "verification": {"galleryChecks":201,"profiles":[1671,1366,1440,2432,390,320,768,1100],"functionalChecks":18,"runtimeErrors":0,"arithmetic":"passed","build":"passed after final scoped fix","detector":"one pass; functional 10px warnings corrected to 12px and native captures refreshed; no second pass","finish":"Full review found F1 at 1100x800; scoped verdict resolved F1 and returned ship for the scored fix only","f1":{"screenTop":468.734375,"visibleScreenHeight":331.265625,"nativeWidth":749.734375}},
+      "notCanonized": "Pre-existing global documentation drift is outside this extension. No generated lettering, local-data outcome claim or user approval is inferred."
+    },
     "llmEditor": {
       "scope": "case-07 / #marketing-llm only; incumbent system preserved",
       "source": ["src/llm-editor.css", "src/llm-editor.js", "src/data/llm-editor-data.js"],

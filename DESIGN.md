@@ -2,6 +2,16 @@
 name: "Александр Зеленцов · AI Engineer"
 description: "Applied AI made tangible through material dioramas and readable project evidence."
 colors:
+  marketplace-scene-ground: "#dce6ed"
+  marketplace-scene-ink: "#233e4a"
+  marketplace-product-ink: "#172d40"
+  marketplace-product-muted: "#536c80"
+  marketplace-product-line: "#d6e0e7"
+  marketplace-product-accent: "#b84c18"
+  marketplace-product-selected: "#fbede4"
+  marketplace-gallery-tab-ground: "#ece6dc"
+  marketplace-gallery-selected: "#f7e7d5"
+  marketplace-gallery-focus: "#a65329"
   llm-editor-ground: "#303d2d"
   llm-editor-scene-ink: "#f0efe3"
   llm-editor-accent: "#dce77e"
@@ -278,6 +288,22 @@ colors:
   feedback-console-shadow: "rgb(98 56 32 / 20%)"
   feedback-proof-line: "rgb(106 69 48 / 32%)"
 typography:
+  marketplace-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(29px, 2.25vw, 39px)"
+    fontWeight: 650
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  marketplace-product-title:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "27px"
+    fontWeight: 720
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  marketplace-product-body:
+    fontFamily: "Manrope, sans-serif"
+    fontSize: "14px"
+    lineHeight: 1.45
   llm-editor-title:
     fontFamily: "Manrope Variable, sans-serif"
     fontSize: "clamp(30px, 2.65vw, 46px)"
@@ -1166,6 +1192,18 @@ Case dioramas can extend beyond their nominal column behind a framed instrument 
 
 ## Components
 
+### Marketplace Workbench — scoped case-12 extension
+
+**The Unboxing Rule.** In `#marketplace-analytics`, keep the icy tabletop, kraft carton, molded insert, charcoal backpack and thin silver reading face around one dominant native screenshot. This assistant-selected direction extends the incumbent world; neither generated reference is user-approved. The separate UI-detail reference controls the loaded-card-left, analytics-right arrangement inside the frame.
+
+**The Registered Reading Face Rule.** Desktop uses the 1671×941 plate with the aperture at 540/198 and size 1005×643. Stacked layouts use the 887×1774 portrait plate with aperture 38/496 and size 811×1163. At widths 641–1100px with height ≤900px, or short stacked viewports ≤650px tall, crop 380 source pixels of prop-only lead-in without shrinking screenshot width. Phones retain full-page native captures, scrollable inside the reading face. The native app reflows at 900px and 640px; the gallery chooses compact captures at 360px. Screens, native controls and the scene stay light in both themes.
+
+**The Captured Interface Rule.** Three native tabs show Product, Market and Content browser captures of the locally authored «Полка» app. Use Manrope, thin blue-gray rules, slate ink, white canvas and restrained burnt orange. The app's 27px heading becomes 25px on phones; body is 14px, functional labels have a 12px floor, and primary metrics use 23px desktop/25px phone. Keep compact 4–8px corners. Material contact shadows come from photographs; the backdrop is `#152b36cc`. Do not introduce generated software lettering, decorative KPI tiles or fake live controls.
+
+The tabs support arrows, Home/End and focus preservation; screenshot enlargement supports Escape and focus return. No autoplay, timer, model/backend/account call or automatic page movement is part of this surface. Prepared local copy and photography can be copied/downloaded in the standalone app. Image provenance and exact prompts live in `assets/marketplace-workbench.json`.
+
+The user's scoped copy instruction forbids demo/mock/conditional-data qualifiers on this surface, including tooltips and accessible labels; the global illustrative-label guidance below does not apply here. Internal provenance still distinguishes local authored data from historical case evidence. Keep original team/prototype attribution and the qualified 100-card calculation in the source dialog. Local values are not business-outcome proof. See [.impeccable/surface-briefs/marketplace-workbench.md](.impeccable/surface-briefs/marketplace-workbench.md) for the complete surface/evidence contract.
+
 ### Buttons
 
 Clear actions with consistent geometry. Main actions have padding (14px 25px), minimum height (54px), and the shared radius. Chapter actions have minimum height (52px). Compact actions have padding (10px 18px) and minimum height (42px). Mobile hero and chapter actions use minimum height (49px); the mobile header action uses (38px).
@@ -1195,7 +1233,7 @@ The floating scene rail uses a neutral ground and olive active chapter, with `ar
 
 ### Marketing Case Slots
 
-The advertising and marketing group follows the six original featured chapters, before the catalog. Eight plain, rule-separated jump links lead to source-backed cases and the existing case dialog. Its first three cases are City Display, Palette Fan and Editor's Console, giving the site nine finished chapters. The remaining five slots pair copy with a native, dashed-outline area labeled «Место для демо», using the existing blue, peach, sage and ice theme families and shared citron action. Those empty areas introduce no imagery, sample data or final demos. Their two-column desktop layout becomes stacked at the existing tablet breakpoint, then compact on phones; no new motion is added. The scoped typography roles above describe this extension, while its exact composition and source mapping remain in [.impeccable/surface-briefs/marketing-slots.md](.impeccable/surface-briefs/marketing-slots.md).
+The advertising and marketing group follows the six original featured chapters, before the catalog. Eight plain, rule-separated jump links lead to source-backed cases and the existing case dialog. Its first four cases are City Display, Palette Fan, Editor's Console and Marketplace Workbench, giving the site ten finished chapters. The remaining four slots pair copy with a native, dashed-outline area labeled «Место для демо», using the existing blue, peach, sage and ice theme families and shared citron action. Those empty areas introduce no imagery, sample data or final demos. Their two-column desktop layout becomes stacked at the existing tablet breakpoint, then compact on phones; no new motion is added. The scoped typography roles above describe this extension, while its exact composition and source mapping remain in [.impeccable/surface-briefs/marketing-slots.md](.impeccable/surface-briefs/marketing-slots.md).
 
 ### Banner Analysis — City Display
 
