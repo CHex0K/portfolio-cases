@@ -9,8 +9,6 @@ colors:
   marketplace-product-line: "#d6e0e7"
   marketplace-product-accent: "#b84c18"
   marketplace-product-selected: "#fbede4"
-  marketplace-gallery-tab-ground: "#ece6dc"
-  marketplace-gallery-selected: "#f7e7d5"
   marketplace-gallery-focus: "#a65329"
   llm-editor-ground: "#303d2d"
   llm-editor-scene-ink: "#f0efe3"
@@ -1201,6 +1199,8 @@ Case dioramas can extend beyond their nominal column behind a framed instrument 
 **The Captured Interface Rule.** Three native tabs show Product, Market and Content browser captures of the locally authored «Полка» app. Use Manrope, thin blue-gray rules, slate ink, white canvas and restrained burnt orange. The app's 27px heading becomes 25px on phones; body is 14px, functional labels have a 12px floor, and primary metrics use 23px desktop/25px phone. Keep compact 4–8px corners. Material contact shadows come from photographs; the backdrop is `#152b36cc`. Do not introduce generated software lettering, decorative KPI tiles or fake live controls.
 
 The tabs support arrows, Home/End and focus preservation; screenshot enlargement supports Escape and focus return. No autoplay, timer, model/backend/account call or automatic page movement is part of this surface. Prepared local copy and photography can be copied/downloaded in the standalone app. Image provenance and exact prompts live in `assets/marketplace-workbench.json`.
+
+**The Packing Label Rule.** The three gallery controls sit on photographic ivory paper labels inside the molded insert. Use the revised `marketplace-*-tabs` plates and transparent native buttons, without a continuous toolbar or selected fill. Selection uses heavier burnt-orange text and an underline; keyboard focus outlines the text only. Center the 42px desktop/44px phone hit areas on the pictured labels, including at narrow widths, and preserve the screenshot aperture and existing short-viewport crop.
 
 The user's scoped copy instruction forbids demo/mock/conditional-data qualifiers on this surface, including tooltips and accessible labels; the global illustrative-label guidance below does not apply here. Internal provenance still distinguishes local authored data from historical case evidence. Keep original team/prototype attribution and the qualified 100-card calculation in the source dialog. Local values are not business-outcome proof. See [.impeccable/surface-briefs/marketplace-workbench.md](.impeccable/surface-briefs/marketplace-workbench.md) for the complete surface/evidence contract.
 

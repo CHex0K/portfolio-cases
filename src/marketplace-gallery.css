@@ -24,10 +24,12 @@
 .marketplace-screen { position: absolute; left: calc(540 / 1671 * 100%); top: calc(198 / 941 * 100%); width: calc(1005 / 1671 * 100%); height: calc(643 / 941 * 100%); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #8196a3 #f0f3f5; border-radius: 5px; background: #fff; }
 .marketplace-enlarge { display: block; width: 100%; padding: 0; border: 0; background: #fff; cursor: zoom-in; }
 .marketplace-screen picture, .marketplace-screen img { display: block; width: 100%; height: auto; max-width: none; }
-.marketplace-tabs { position: absolute; left: calc(540 / 1671 * 100%); top: calc(855 / 941 * 100%); width: calc(1005 / 1671 * 100%); display: flex; gap: 8px; padding: 0 12px; border-radius: 4px; background: #ece6dc; }
-.marketplace-tabs button { flex: 1; min-height: 42px; padding: 8px 15px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #40596a; font: inherit; font-size: 14px; font-weight: 550; cursor: pointer; }
-.marketplace-tabs button:hover { background: #f5eee4; }
-.marketplace-tabs [aria-selected='true'] { color: #8b431d; border-bottom-color: #b45c2e; background: #f7e7d5; font-weight: 650; }
+.marketplace-tabs { position: absolute; left: calc(602 / 1671 * 100%); top: calc(856 / 941 * 100%); width: calc(891 / 1671 * 100%); height: calc(46 / 941 * 100%); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr); align-items: center; }
+.marketplace-tabs button { height: 100%; min-height: 42px; padding: 0; border: 0; background: transparent; color: #40596a; font: inherit; font-size: 14px; line-height: 1.2; font-weight: 550; cursor: pointer; }
+.marketplace-tabs button:hover { color: #8b431d; }
+.marketplace-tabs [aria-selected='true'] { color: #8b431d; font-weight: 750; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
+.marketplace-tabs button:focus-visible { outline: none; }
+.marketplace-tabs button:focus-visible span { outline: 2px solid #a65329; outline-offset: 3px; border-radius: 2px; }
 .marketplace :focus-visible { outline: 2px solid #a65329; outline-offset: 3px; }
 .marketplace-screen:focus-visible { outline-offset: -3px; }
 .marketplace ::selection { background: #f1d5bd; color: #233e4a; }
@@ -45,15 +47,14 @@
   .marketplace-world { position: relative; left: auto; top: auto; width: min(100%, 820px); height: auto; aspect-ratio: 887 / 1774; margin-inline: auto; }
   .marketplace-scenery { mask-image: linear-gradient(transparent, #000 4%); }
   .marketplace-screen { left: calc(38 / 887 * 100%); top: calc(496 / 1774 * 100%); width: calc(811 / 887 * 100%); height: calc(1163 / 1774 * 100%); border-radius: 5px; }
-  .marketplace-tabs { left: calc(38 / 887 * 100%); top: calc(1677 / 1774 * 100%); width: calc(811 / 887 * 100%); padding-inline: 0; }
+  .marketplace-tabs { left: calc(48 / 887 * 100%); top: calc(1656 / 1774 * 100%); width: calc(792 / 887 * 100%); height: calc(86 / 1774 * 100%); }
 }
 @media (max-width:640px) {
   .marketplace-copy { padding-bottom: 16px; }
   .marketplace-copy h3 { margin-bottom: 22px; font-size: 31px; }
   .marketplace-copy > p { margin-bottom: 26px; font-size: 16px; }
   .marketplace-copy .button-scene { min-height: 50px; padding: 12px 21px; font-size: 14px; }
-  .marketplace-tabs { top: calc(1668 / 1774 * 100%); gap: 0; }
-  .marketplace-tabs button { min-height: 44px; padding: 8px 7px; font-size: 13px; }
+  .marketplace-tabs button { min-height: 44px; font-size: 13px; }
   .marketplace-lightbox { width: 97vw; }
   .marketplace-lightbox > header { padding: 8px 12px; gap: 12px; }
   .marketplace-lightbox h4 { font-size: 14px; }
@@ -64,5 +65,5 @@
   .marketplace-world { aspect-ratio: 887 / 1394; overflow: clip; }
   .marketplace-scenery { position: absolute; top: calc(-380 / 1394 * 100%); left: 0; height: calc(1774 / 1394 * 100%); mask-image: none; }
   .marketplace-screen { top: calc(116 / 1394 * 100%); height: calc(1163 / 1394 * 100%); }
-  .marketplace-tabs { top: calc(1297 / 1394 * 100%); }
+  .marketplace-tabs { top: calc(1276 / 1394 * 100%); height: calc(86 / 1394 * 100%); }
 }

@@ -20,49 +20,51 @@
   "assets": [
     {
       "key": "desktop",
-      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-ddca3602-3906-4448-8df3-de19ed682aa7.png",
-      "prompt": "Edit the reference into a production background plate, preserving the full landscape1671x941 camera/layout EXACTLY. Preserve the cool icy blue-gray tabletop, open cardboard shipping tray, molded pale-gray packing insert, thin metal/white flat rectangular screen frame, charcoal backpack at lower left with orange zipper pull, cream packing slip and realistic soft contact shadows. Remove the entire site header and all left heading/copy/CTA, replacing with quiet matching tabletop. Remove absolutely ALL software UI from the screen including text, icons, product photo, metrics, chart, panels, navigation and bottom tabs. The full screen interior must be ONE empty flat PURE WHITE rectangle, ready for a real prototype screenshot overlay. Its four corners remain approximately (538,198),(1544,198),(1544,839),(538,839). Do not subdivide or add glare across the white rectangle; no perspective change, keep nearly exact frontal rectangle. The native three-state selector will also be overlaid as real HTML. Keep packing-slip product text only if physically on paper: product Nord20 and warranty24months, no website copy. No mock/demo/conditional-data labels or watermarks. Do not add objects. Full-bleed same blue-gray textured ground around the tray. Single finished landscape production plate.",
-      "plate": "assets/plates/marketplace-desktop.png",
-      "sourceSha256": "89bf8947b1fb8606902e2fa4a23b9fec483eed61f5ebb2245175e1eabb864345",
-      "sha256": "2083b06aba11a7e2aa79bfd67a7e52a8254f888cc696c2c6edf7922e7dbd3687",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-19a317a9-be6f-405c-b525-af257b0ac946.png",
+      "prompt": "Edit ONLY the lower packaging strip of this exact1671x941 production plate. Preserve every other pixel as faithfully as possible: the blank white screen at x540..1545,y198..841, its thin silver bezel, kraft carton, molded fiber insert, backpack, paper slip, camera, size and lighting. Integrate THREE physical empty paper-index label holders into the molded insert immediately under the screen, rather than a generic web toolbar. Exact label paper bounds: first x570..845, second905..1180, third1240..1515; all y853..899. Each is a warm ivory matte card with tiny realistic fiber, very shallow debossed seating in the surrounding molded cardboard, restrained natural contact shadow under the lower lip, softly die-cut corners. It should look like three useful packing inventory tabs built into this actual box, contemporary understated material realism. Do NOT add metal gamer controls, bright color fills, icons, text, printed marks, numerals, screws or decorative props. Labels must be completely BLANK so native website button text can be overlaid. No continuous solid toolbar background. Preserve the large blank pure-white screen exactly and do not crop or resize. Same landscape1671x941 output.",
+      "plate": "assets/plates/marketplace-desktop-tabs.png",
+      "outputStem": "marketplace-desktop-tabs",
+      "sourceSha256": "9534cdf8a7cb29fc0f923d3c51a2da1569b4eba569f7eca39b97a3e6d9e542ee",
+      "sha256": "2b4573df91de479d88f63170a40c58a97e99121e894a8fc4fef946c1a4bebef4",
       "outputs": [
         {
-          "file": "public/images/marketplace-desktop.webp",
+          "file": "public/images/marketplace-desktop-tabs.webp",
           "width": 1671,
           "height": 941,
-          "bytes": 210442,
-          "sha256": "86e055de1cdd8ad70f77903f67113701dc31db4ba8ab0d6fe94db590b7ceeb0b"
+          "bytes": 158110,
+          "sha256": "b2fca8a465ec6b64c253d4a261c6f800df1cf1e4669ceca163748d4169776aaf"
         },
         {
-          "file": "public/images/marketplace-desktop-1200.webp",
+          "file": "public/images/marketplace-desktop-tabs-1200.webp",
           "width": 1200,
           "height": 676,
-          "bytes": 102080,
-          "sha256": "85ceaf7a2e388045715d34f8d3a5c229518b896bcddbc13186b688d52a008dbe"
+          "bytes": 83566,
+          "sha256": "c051b695c2f14adc2ecc006276218565c9035782d4e6793f8e9f9c569fb43c03"
         }
       ]
     },
     {
       "key": "mobile",
-      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-4a88c10b-a88d-43e4-a970-ecc2ac172642.png",
-      "prompt": "Edit the referenced portrait packing-tray background, preserve its photorealistic blue-gray tabletop, charcoal backpack/orange zip pull and cream paper in the upper area, kraft carton/molded gray insert and white-metal frame. WIDEN THE WHITE READING FACE substantially: it must run from x=4% to96% of the portrait canvas, i.e. approx x=35..852 on887px wide. Keep it tall from y=25% to94%, approx y=443..1668 on1774px high. This is a phone readability requirement. Achieve this by extending/cropping the outer carton and molded insert BEYOND both canvas edges; do NOT shrink the inner white face to fit the entire cardboard box. Only narrow bands of the packing insert remain visible at the sides. Preserve a thin consistent silver/white frame with parallel vertical sides. Front-facing white rectangle, no perspective or glare, completely blank continuous pure white with no text/icons/software UI. Keep contact shadows and real materials; no extra props or captions. Single portrait1:2 image, same style as reference.",
-      "plate": "assets/plates/marketplace-mobile.png",
-      "sourceSha256": "a5ad2e5e10debc3100fd81944174dc29642ec7d3558cc589479233fa80a17949",
-      "sha256": "f778ee15083e53512c2d41853b39bf29e66f6d09fd4cc4c1346cc0078ca2c52c",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-7442978c-2f8d-457f-a3ef-a64894fb8e60.png",
+      "prompt": "Edit ONLY the bottom packaging band of this exact887x1774 portrait production plate, preserving the current widened blank screen (x38..849,y496..1659), frame, carton, molded insert, bag/paper at top and camera EXACTLY. Add THREE physical blank warm ivory paper-index tabs seated into the molded insert along the lower edge. Exact paper bounds: x58..288, x328..558, x598..828; y1664..1750 for all three. These are naturally integrated empty packing inventory labels: matte fiber card, shallow debossed seating, tiny realistic contact shadow below, softly die-cut corners. They must sit wholly within the lower box band, not cover the white screen. No continuous web toolbar. No text, icons, printed marks, numbers, colored indicators, metal gamer keys or extra props; native live button text will be overlaid. Preserve the blank white screen and all remaining materials/lighting unchanged. Portrait887x1774 output.",
+      "plate": "assets/plates/marketplace-mobile-tabs.png",
+      "outputStem": "marketplace-mobile-tabs",
+      "sourceSha256": "e40b6c9ed11b3f8145c0ac69958c0d3d9fd1bacbde4be8015b891dd7f03f9905",
+      "sha256": "dd3862f72c5dcd58ec43e1fd43236430cf153d657c08b7f000e2d26d95f593de",
       "outputs": [
         {
-          "file": "public/images/marketplace-mobile.webp",
+          "file": "public/images/marketplace-mobile-tabs.webp",
           "width": 887,
           "height": 1774,
-          "bytes": 153948,
-          "sha256": "9624beda69210c676fb96e80fb7575ef219bc05c777d93b628a79bd84c53f865"
+          "bytes": 126888,
+          "sha256": "68d4010db5a6ecc94a59932f0fe3b8b68ecb8faacec754cdd15b3812aa766e15"
         },
         {
-          "file": "public/images/marketplace-mobile-640.webp",
+          "file": "public/images/marketplace-mobile-tabs-640.webp",
           "width": 640,
           "height": 1280,
-          "bytes": 76304,
-          "sha256": "a7bbd71dea596e44cb4041c197a656f5f8d789cf192b0187ad1c3d56d18ad227"
+          "bytes": 66120,
+          "sha256": "d8e57605fdde59d6ebfaea1aa846eb08e360558abf24fb6dabdba7d9bafec344"
         }
       ]
     },
@@ -410,6 +412,62 @@
           "sha256": "5d351304ac528ded308b1bdc0042af2fde7dcd318e8d1eb0e82afe0291faa350"
         }
       ]
+    }
+  ],
+  "history": [
+    {
+      "reason": "Replaced plain gallery strip with physical paper labels at user request",
+      "asset": {
+        "key": "desktop",
+        "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-ddca3602-3906-4448-8df3-de19ed682aa7.png",
+        "prompt": "Edit the reference into a production background plate, preserving the full landscape1671x941 camera/layout EXACTLY. Preserve the cool icy blue-gray tabletop, open cardboard shipping tray, molded pale-gray packing insert, thin metal/white flat rectangular screen frame, charcoal backpack at lower left with orange zipper pull, cream packing slip and realistic soft contact shadows. Remove the entire site header and all left heading/copy/CTA, replacing with quiet matching tabletop. Remove absolutely ALL software UI from the screen including text, icons, product photo, metrics, chart, panels, navigation and bottom tabs. The full screen interior must be ONE empty flat PURE WHITE rectangle, ready for a real prototype screenshot overlay. Its four corners remain approximately (538,198),(1544,198),(1544,839),(538,839). Do not subdivide or add glare across the white rectangle; no perspective change, keep nearly exact frontal rectangle. The native three-state selector will also be overlaid as real HTML. Keep packing-slip product text only if physically on paper: product Nord20 and warranty24months, no website copy. No mock/demo/conditional-data labels or watermarks. Do not add objects. Full-bleed same blue-gray textured ground around the tray. Single finished landscape production plate.",
+        "plate": "assets/plates/marketplace-desktop.png",
+        "sourceSha256": "89bf8947b1fb8606902e2fa4a23b9fec483eed61f5ebb2245175e1eabb864345",
+        "sha256": "2083b06aba11a7e2aa79bfd67a7e52a8254f888cc696c2c6edf7922e7dbd3687",
+        "outputs": [
+          {
+            "file": "public/images/marketplace-desktop.webp",
+            "width": 1671,
+            "height": 941,
+            "bytes": 210442,
+            "sha256": "86e055de1cdd8ad70f77903f67113701dc31db4ba8ab0d6fe94db590b7ceeb0b"
+          },
+          {
+            "file": "public/images/marketplace-desktop-1200.webp",
+            "width": 1200,
+            "height": 676,
+            "bytes": 102080,
+            "sha256": "85ceaf7a2e388045715d34f8d3a5c229518b896bcddbc13186b688d52a008dbe"
+          }
+        ]
+      }
+    },
+    {
+      "reason": "Replaced plain gallery strip with physical paper labels at user request",
+      "asset": {
+        "key": "mobile",
+        "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-4a88c10b-a88d-43e4-a970-ecc2ac172642.png",
+        "prompt": "Edit the referenced portrait packing-tray background, preserve its photorealistic blue-gray tabletop, charcoal backpack/orange zip pull and cream paper in the upper area, kraft carton/molded gray insert and white-metal frame. WIDEN THE WHITE READING FACE substantially: it must run from x=4% to96% of the portrait canvas, i.e. approx x=35..852 on887px wide. Keep it tall from y=25% to94%, approx y=443..1668 on1774px high. This is a phone readability requirement. Achieve this by extending/cropping the outer carton and molded insert BEYOND both canvas edges; do NOT shrink the inner white face to fit the entire cardboard box. Only narrow bands of the packing insert remain visible at the sides. Preserve a thin consistent silver/white frame with parallel vertical sides. Front-facing white rectangle, no perspective or glare, completely blank continuous pure white with no text/icons/software UI. Keep contact shadows and real materials; no extra props or captions. Single portrait1:2 image, same style as reference.",
+        "plate": "assets/plates/marketplace-mobile.png",
+        "sourceSha256": "a5ad2e5e10debc3100fd81944174dc29642ec7d3558cc589479233fa80a17949",
+        "sha256": "f778ee15083e53512c2d41853b39bf29e66f6d09fd4cc4c1346cc0078ca2c52c",
+        "outputs": [
+          {
+            "file": "public/images/marketplace-mobile.webp",
+            "width": 887,
+            "height": 1774,
+            "bytes": 153948,
+            "sha256": "9624beda69210c676fb96e80fb7575ef219bc05c777d93b628a79bd84c53f865"
+          },
+          {
+            "file": "public/images/marketplace-mobile-640.webp",
+            "width": 640,
+            "height": 1280,
+            "bytes": 76304,
+            "sha256": "a7bbd71dea596e44cb4041c197a656f5f8d789cf192b0187ad1c3d56d18ad227"
+          }
+        ]
+      }
     }
   ]
 }

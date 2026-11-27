@@ -31,16 +31,23 @@ def main():
                     f"-{width}" if asset["key"] in {"desktop", "mobile"}
                     and width != image.width else ""
                 )
-                filename = f"marketplace-{asset['key']}{suffix}.webp"
+                stem = asset.get("outputStem", f"marketplace-{asset['key']}")
+                filename = f"{stem}{suffix}.webp"
                 size = (width, round(image.height * width / image.width))
                 encoded = image.resize(size, Image.Resampling.LANCZOS)
                 path = ROOT / "public/images" / filename
                 encoded.save(path, "WEBP", quality=94, method=6)
-                metadata = {
-                    "prompt": asset["prompt"],
-                    "createdAt": datetime.now(timezone.utc).isoformat(),
-                }
-                path.with_suffix(".webp.json").write_text(
+                sidecar = path.with_suffix(".webp.json")
+                metadata = (
+                    json.loads(sidecar.read_text(encoding="utf-8"))
+                    if sidecar.exists() else {}
+                )
+                if metadata.get("prompt") != asset["prompt"]:
+                    metadata = {
+                        "prompt": asset["prompt"],
+                        "createdAt": datetime.now(timezone.utc).isoformat(),
+                    }
+                sidecar.write_text(
                     json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
                     encoding="utf-8",
                 )
