@@ -7,7 +7,7 @@ import { renderFeedbackRain } from './feedback-rain.js';
 function renderVisual(project) {
   const artwork = project.image && !['wildlife', 'knowledge', 'agro'].includes(project.slug) ? `<img class="case-scene-art" src="${project.image}" srcset="${project.image.replace('.webp', '-640.webp')} 640w, ${project.image.replace('.webp', '-1024.webp')} 1024w, ${project.image} 1536w" sizes="(max-width: 640px) 100vw, 65vw" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async" />` : '';
   if (project.slug === 'video') return renderVideoDemo();
-  if (project.slug === 'payments') return `<div class="case-demo-stage case-demo-payments">${renderPaymentGallery()}<details class="payment-simulator"><summary>Попробовать маршрутизацию</summary>${renderDemo('payments')}</details></div>`;
+  if (project.slug === 'payments') return `<div class="case-demo-stage case-demo-payments">${renderPaymentGallery()}</div>`;
   return `<div class="case-demo-stage case-demo-${project.slug}">${artwork}${renderDemo(project.slug)}${project.slug === 'agro' ? '<img class="agro-grounding" src="/images/agro-grounding.webp" alt="" aria-hidden="true" width="2172" height="120" loading="lazy" />' : ''}</div>`;
 }
 
@@ -19,7 +19,7 @@ function renderChapter(project, index) {
     <section class="chapter chapter-${project.slug} ${project.slug !== 'video' ? 'demo-chapter' : ''} tone-${project.tone}" id="${project.slug}" style="--scene: ${index + 1}" aria-labelledby="title-${project.slug}">
       ${project.slug === 'agro' ? '<picture class="agro-landscape" aria-hidden="true"><source media="(max-width: 640px)" srcset="/images/agro-landscape-mobile.webp" /><source media="(max-width: 1200px)" srcset="/images/agro-landscape-1200.webp" /><img src="/images/agro-landscape.webp" width="1792" height="878" alt="" loading="lazy" decoding="async" /></picture>' : ''}
       ${project.slug === 'feedback' ? renderFeedbackRain() : ''}
-      ${project.slug === 'payments' ? '<picture class="payments-scene" aria-hidden="true"><source media="(max-width:640px)" srcset="/images/payments-scene-mobile.webp" /><img src="/images/payments-scene.webp" width="1659" height="948" alt="" loading="lazy" decoding="async" /></picture>' : ''}
+      ${project.slug === 'payments' ? '<picture class="payments-scene" aria-hidden="true"><img src="/images/payment-server-interior.webp" width="1628" height="966" alt="" loading="lazy" decoding="async" /></picture>' : ''}
       <div class="chapter-inner page-width">
         <div class="chapter-copy${project.slug === 'feedback' ? ' feedback-case-card' : ''}">
           ${project.slug === 'feedback' ? '<div class="feedback-case-author"><span class="feedback-case-avatar" aria-hidden="true">АЗ</span><div><strong>Александр Зеленцов</strong><span>Автор кейса</span></div></div>' : ''}

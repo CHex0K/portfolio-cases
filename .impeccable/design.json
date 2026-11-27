@@ -3761,8 +3761,18 @@
         "shadowCorrectionValidation": "32 targeted Chrome checks passed across320/390/768/900/901/1100/1440/1920/2432px: no duplicate robot ellipses, full-width device shadows, containment, ribbon edges, non-intercepting scenery and source/result controls. Enlarged floor-detail captures inspected at2432/1440/390px. Production build passed.",
         "tvFootShadow": {
           "source": "Original alpha from public/images/video-graphite-hardware-open.png (1732x908); no ellipse approximation.",
-          "leftCrop": [50, 679, 123, 94],
-          "rightCrop": [882, 679, 131, 94],
+          "leftCrop": [
+            50,
+            679,
+            123,
+            94
+          ],
+          "rightCrop": [
+            882,
+            679,
+            131,
+            94
+          ],
           "cropFormat": "x,y,width,height in original plate pixels",
           "offset": ".05cqw .16cqw",
           "blur": ".07cqw",
@@ -4216,354 +4226,141 @@
       }
     },
     "paymentsProduct": {
-      "scope": "Code-led payment-only Experience gallery and separate authored Operate prototype within the incumbent ice/Material Diorama Exhibition. Existing header, other chapters, 47 source cases and proof/contribution are preserved.",
-      "authority": "User requested realistic interface screenshots and improved payment-case design. Visual direction delegated; no approved pixel comp or production-system screenshot is claimed.",
-      "brief": ".impeccable/surface-briefs/payments-product.md",
-      "sources": [
-        "src/payment-gallery.js",
-        "src/payment-gallery.css",
-        "public/mockups/payments/index.html",
-        "public/mockups/payments/product.css",
-        "public/mockups/payments/product.js",
-        "src/render.js",
-        "src/demos.js"
-      ],
-      "prototype": "/mockups/payments/index.html#routing",
-      "routes": [
-        "routing",
-        "reserve",
-        "providers",
-        "operations"
-      ],
-      "manifest": ".impeccable/mocks/payments-product/assets.json",
-      "captureTool": "tools/capture_payment_product.mjs",
-      "captureOrigin": ".impeccable/cache/payments-product-origin.txt",
-      "themePolicy": "Fixed pale ice gallery/chapter and fixed-light native product in either portfolio theme. Product explicitly uses color-scheme: light. Shared header keeps its theme. Preserved disclosure simulator retains independent legacy light/dark instrument roles.",
-      "palette": {
-        "payments-gallery-scene-ground": "{colors.payments-gallery-scene-ground}",
-        "payments-gallery-ink": "{colors.payments-gallery-ink}",
-        "payments-gallery-muted": "{colors.payments-gallery-muted}",
-        "payments-gallery-accent": "{colors.payments-gallery-accent}",
-        "payments-gallery-frame-line": "{colors.payments-gallery-frame-line}",
-        "payments-gallery-selection": "{colors.payments-gallery-selection}",
-        "payments-gallery-dialog-header": "{colors.payments-gallery-dialog-header}",
-        "payments-gallery-dialog-line": "{colors.payments-gallery-dialog-line}",
-        "payments-gallery-scrollbar": "{colors.payments-gallery-scrollbar}",
-        "payments-gallery-scrollbar-track": "{colors.payments-gallery-scrollbar-track}",
-        "payments-gallery-line": "{colors.payments-gallery-line}",
-        "payments-gallery-proof-line": "{colors.payments-gallery-proof-line}",
-        "payments-gallery-scene-fade": "{colors.payments-gallery-scene-fade}",
-        "payments-gallery-frame-shadow": "{colors.payments-gallery-frame-shadow}",
-        "payments-gallery-frame-shadow-mobile": "{colors.payments-gallery-frame-shadow-mobile}",
-        "payments-gallery-dialog-shadow": "{colors.payments-gallery-dialog-shadow}",
-        "payments-gallery-backdrop": "{colors.payments-gallery-backdrop}",
-        "payments-product-ground": "{colors.payments-product-ground}",
-        "payments-product-canvas": "{colors.payments-product-canvas}",
-        "payments-product-paper": "{colors.payments-product-paper}",
-        "payments-product-ink": "{colors.payments-product-ink}",
-        "payments-product-muted": "{colors.payments-product-muted}",
-        "payments-product-sidebar": "{colors.payments-product-sidebar}",
-        "payments-product-sidebar-ink": "{colors.payments-product-sidebar-ink}",
-        "payments-product-sidebar-muted": "{colors.payments-product-sidebar-muted}",
-        "payments-product-brand-mark": "{colors.payments-product-brand-mark}",
-        "payments-product-navigation-hover": "{colors.payments-product-navigation-hover}",
-        "payments-product-navigation-current": "{colors.payments-product-navigation-current}",
-        "payments-product-avatar": "{colors.payments-product-avatar}",
-        "payments-product-avatar-ink": "{colors.payments-product-avatar-ink}",
-        "payments-product-topbar-line": "{colors.payments-product-topbar-line}",
-        "payments-product-breadcrumb": "{colors.payments-product-breadcrumb}",
-        "payments-product-environment": "{colors.payments-product-environment}",
-        "payments-product-scrollbar": "{colors.payments-product-scrollbar}",
-        "payments-product-scenario-ground": "{colors.payments-product-scenario-ground}",
-        "payments-product-scenario-ink": "{colors.payments-product-scenario-ink}",
-        "payments-product-primary": "{colors.payments-product-primary}",
-        "payments-product-primary-hover": "{colors.payments-product-primary-hover}",
-        "payments-product-secondary-line": "{colors.payments-product-secondary-line}",
-        "payments-product-secondary-ink": "{colors.payments-product-secondary-ink}",
-        "payments-product-line": "{colors.payments-product-line}",
-        "payments-product-field-line": "{colors.payments-product-field-line}",
-        "payments-product-draft-ink": "{colors.payments-product-draft-ink}",
-        "payments-product-good-ink": "{colors.payments-product-good-ink}",
-        "payments-product-good-ground": "{colors.payments-product-good-ground}",
-        "payments-product-warn-ink": "{colors.payments-product-warn-ink}",
-        "payments-product-warn-ground": "{colors.payments-product-warn-ground}",
-        "payments-product-route": "{colors.payments-product-route}",
-        "payments-product-route-alternative": "{colors.payments-product-route-alternative}",
-        "payments-product-source-line": "{colors.payments-product-source-line}",
-        "payments-product-source-ground": "{colors.payments-product-source-ground}",
-        "payments-product-provider-selected-line": "{colors.payments-product-provider-selected-line}",
-        "payments-product-provider-selected": "{colors.payments-product-provider-selected}",
-        "payments-product-provider-unavailable": "{colors.payments-product-provider-unavailable}",
-        "payments-product-provider-mark": "{colors.payments-product-provider-mark}",
-        "payments-product-provider-selected-mark": "{colors.payments-product-provider-selected-mark}",
-        "payments-product-provider-mark-ink": "{colors.payments-product-provider-mark-ink}",
-        "payments-product-priority": "{colors.payments-product-priority}",
-        "payments-product-amount": "{colors.payments-product-amount}",
-        "payments-product-capacity-ground": "{colors.payments-product-capacity-ground}",
-        "payments-product-capacity": "{colors.payments-product-capacity}",
-        "payments-product-capacity-selected": "{colors.payments-product-capacity-selected}",
-        "payments-product-legend-line": "{colors.payments-product-legend-line}",
-        "payments-product-legend-alternative": "{colors.payments-product-legend-alternative}",
-        "payments-product-inspector": "{colors.payments-product-inspector}",
-        "payments-product-inspector-line": "{colors.payments-product-inspector-line}",
-        "payments-product-decision-line": "{colors.payments-product-decision-line}",
-        "payments-product-decision-ink": "{colors.payments-product-decision-ink}",
-        "payments-product-trace-line": "{colors.payments-product-trace-line}",
-        "payments-product-trace-ink": "{colors.payments-product-trace-ink}",
-        "payments-product-trace-selected": "{colors.payments-product-trace-selected}",
-        "payments-product-trace-selected-ink": "{colors.payments-product-trace-selected-ink}",
-        "payments-product-trace-selected-line": "{colors.payments-product-trace-selected-line}",
-        "payments-product-note-line": "{colors.payments-product-note-line}",
-        "payments-product-notice-line": "{colors.payments-product-notice-line}",
-        "payments-product-notice-ground": "{colors.payments-product-notice-ground}",
-        "payments-product-error-ink": "{colors.payments-product-error-ink}",
-        "payments-product-error-line": "{colors.payments-product-error-line}",
-        "payments-product-error-ground": "{colors.payments-product-error-ground}",
-        "payments-product-table-line": "{colors.payments-product-table-line}",
-        "payments-product-ledger-selected": "{colors.payments-product-ledger-selected}",
-        "payments-product-operation-link": "{colors.payments-product-operation-link}",
-        "payments-product-operation-time": "{colors.payments-product-operation-time}",
-        "payments-product-provider-letter": "{colors.payments-product-provider-letter}",
-        "payments-product-neutral-label": "{colors.payments-product-neutral-label}",
-        "payments-product-focus": "{colors.payments-product-focus}",
-        "payments-product-selection": "{colors.payments-product-selection}",
-        "payments-product-selection-ink": "{colors.payments-product-selection-ink}",
-        "payments-product-scenario-shadow": "{colors.payments-product-scenario-shadow}"
+      "scope": "Full-bleed overhead server case and native payment operator product; replaces the earlier ice/diagram gallery.",
+      "authority": "Explicit user direction: wires/ports across the entire background; desk and isolated-server alternatives rejected. No exact pixel-comp approval claimed.",
+      "brief": ".impeccable/mocks/payments-ops-v2/implementation-brief.md",
+      "concept": ".impeccable/mocks/payments-ops-v2/server-full-bleed.png",
+      "nativeUiConcept": ".impeccable/mocks/payments-ops-v2/interface.png",
+      "provenance": "assets/payment-server-interior.json",
+      "scene": {
+        "file": "public/images/payment-server-interior.webp",
+        "size": [
+          1628,
+          966
+        ],
+        "screen": {
+          "x": 384,
+          "y": 139,
+          "width": 974,
+          "height": 605
+        },
+        "theme": "Fixed graphite server and white operator screenshots in both site themes."
       },
-      "typography": {
-        "payments-headline": "{typography.payments-headline}",
-        "payments-headline-tablet": "{typography.payments-headline-tablet}",
-        "payments-headline-mobile": "{typography.payments-headline-mobile}",
-        "payments-description": "{typography.payments-description}",
-        "payments-gallery-body": "{typography.payments-gallery-body}",
-        "payments-gallery-tab-mobile": "{typography.payments-gallery-tab-mobile}",
-        "payments-gallery-caption": "{typography.payments-gallery-caption}",
-        "payments-gallery-caption-mobile": "{typography.payments-gallery-caption-mobile}",
-        "payments-gallery-note": "{typography.payments-gallery-note}",
-        "payments-gallery-note-mobile": "{typography.payments-gallery-note-mobile}",
-        "payments-product-body": "{typography.payments-product-body}",
-        "payments-product-heading": "{typography.payments-product-heading}",
-        "payments-product-heading-mobile": "{typography.payments-product-heading-mobile}",
-        "payments-product-section": "{typography.payments-product-section}",
-        "payments-product-label": "{typography.payments-product-label}",
-        "payments-product-control": "{typography.payments-product-control}",
-        "payments-product-control-mobile": "{typography.payments-product-control-mobile}",
-        "payments-product-meta": "{typography.payments-product-meta}",
-        "payments-product-status": "{typography.payments-product-status}",
-        "payments-product-footer": "{typography.payments-product-footer}",
-        "payments-product-footer-mobile": "{typography.payments-product-footer-mobile}",
-        "payments-product-amount": "{typography.payments-product-amount}",
-        "payments-product-provider": "{typography.payments-product-provider}"
+      "chapter": {
+        "height": "100svh desktop",
+        "canvas": "Uniform cover coordinates shared by scenery and screenshot",
+        "copy": "Left graphite plate with original title/description/action",
+        "proof": "Compact left technical plate, original wording",
+        "controls": "One strip below the module: three tabs, enlargement and prototype link",
+        "phone": "Normal flow over the wiring; shorter top-cropped preview, full image in native enlargement"
       },
-      "shapes": {
-        "payments-gallery-frame": "{rounded.payments-gallery-frame}",
-        "payments-gallery-frame-mobile": "{rounded.payments-gallery-frame-mobile}",
-        "payments-gallery-dialog": "{rounded.payments-gallery-dialog}",
-        "payments-gallery-dialog-mobile": "{rounded.payments-gallery-dialog-mobile}",
-        "payments-product-panel": "{rounded.payments-product-panel}",
-        "payments-product-node": "{rounded.payments-product-node}",
-        "payments-product-control": "{rounded.payments-product-control}",
-        "payments-product-mark": "{rounded.payments-product-mark}"
-      },
-      "spacing": {
-        "payments-chapter-gap": "{spacing.payments-chapter-gap}",
-        "payments-product-inset": "{spacing.payments-product-inset}",
-        "payments-product-inset-tablet": "{spacing.payments-product-inset-tablet}",
-        "payments-product-inset-mobile": "{spacing.payments-product-inset-mobile}",
-        "payments-product-panel-gap": "{spacing.payments-product-panel-gap}",
-        "payments-gallery-tabs-gap": "{spacing.payments-gallery-tabs-gap}"
-      },
-      "gallery": {
+      "prototype": {
+        "source": "public/mockups/payments/product.js",
+        "data": "public/mockups/payments/data.js",
+        "styles": "public/mockups/payments/product.css",
         "views": [
           "routing",
-          "reserve",
+          "providers",
           "operations"
         ],
-        "labels": [
-          "Маршрут",
-          "Резерв",
-          "Операции"
+        "rail": 54,
+        "topbar": 44,
+        "baseFont": 13,
+        "heading": 22,
+        "colors": {
+          "ground": "#f6f8fa",
+          "paper": "#ffffff",
+          "ink": "#1d2935",
+          "muted": "#76818c",
+          "line": "#d8dfe5",
+          "success": "#23756d",
+          "pending": "#986a1f",
+          "error": "#b24c45"
+        },
+        "behavior": [
+          "Search/status filters",
+          "Pagination",
+          "Transaction and error detail",
+          "Provider availability",
+          "Validated route check",
+          "Local single-provider debit and ledger append",
+          "Reset"
         ],
-        "initialView": "routing",
-        "chapterWidth": "min(2300px, 92%)",
-        "columns": "minmax(0,.205fr) minmax(0,.795fr)",
-        "compactDesktop": "1101–1300px:94%, minmax(0,.22fr) minmax(0,.78fr),26px gap; headline39px.",
-        "stack": "<=1100px:copy precedes gallery,width calc(100% - 64px),headline46px.",
-        "phone": "<=640px:width calc(100% - 32px),headline39px,case description15px; proof follows gallery in normal flow.",
-        "tabs": "Manual lower-rule teal selection,aria-selected,roving tabindex; ArrowLeft/ArrowRight/Home/End. No timer or scroll-driven selection.",
-        "enlargement": "Native showModal; previous/next and arrow keys; native Escape,close,backdrop dismissal; smooth scrolling pauses/resumes. Focus returns to original trigger or selected tab after image-trigger replacement.",
-        "dialogWidth": "min(1600px,96vw); calc(100vw - 16px) at <=640px",
-        "dialogBody": "Scrolls within max-height calc(100svh - 130px); calc(100svh - 90px) on phones; same responsive picture sources.",
-        "frameShadow": "0 22px 50px rgb(34 66 80 / 18%); phone 0 16px 34px rgb(34 66 80 / 16%)",
-        "dialogShadow": "0 28px 90px rgb(10 34 45 / 35%)",
-        "backdrop": "{colors.payments-gallery-backdrop}",
-        "focus": "2px solid #276c72; 5px offset",
-        "loading": "Initial routing lazy/async; selected views and enlarged images eager/async; decorative scenes lazy/async.",
-        "sources": {
-          "compact": "media max-width:360px; -compact.webp,intrinsic320×1080",
-          "phone": "media max-width:640px; -mobile.webp,intrinsic390×1040",
-          "tablet": "media max-width:1100px; -tablet.webp,intrinsic768×1024",
-          "desktop": "2560w main,1280w and640w derivatives,intrinsic1280×920; sizes=(max-width:1100px) 100vw,74vw"
-        },
-        "simulator": "Native disclosure “Попробовать маршрутизацию” retains original working amount,availability,priority/limit checks,fallback,local debit/history/reset and no-money-transfer disclosure. Independent from prototype; retains src/case-demos.css light/dark roles.",
-        "proof": "Original insight,label and contribution render unchanged from project fields."
+        "externalPaymentRequest": false
       },
-      "product": {
-        "font": "Self-hosted Manrope Cyrillic/Latin WOFF2 plus LICENSE.txt in public/mockups/payments/fonts.",
-        "layout": {
-          "shell": "height:100dvh; min-height:620px; rail180px; topbar60px; workspace scrolls; footer stays visible",
-          "workspace": "28px inset; routing/operations minmax(0,1fr) 260px;20px gap",
-          "tablet": "<=1100px and >=701px:rail150px,workspace22px; routing/operations stack; decision panel hidden; operation detail follows ledger.",
-          "phone": "<=700px:top-strip navigation,40px topbar,workspace20px 16px,shell min-height640px; compact ledger retains statuses; provider settings may scroll locally.",
-          "routes": "SVG paths derive actual source/provider bounds after render,fonts and resize; board height accommodates provider stack."
-        },
-        "controls": "Primary40px minimum,10px 16px,5px corners,12px weight600 (11px phones); focus2px teal/3px offset; disabled opacity.45. Edited amount requires recheck.",
-        "depth": "Tonal panels and1px rules; selected scenario shadow0 2px 5px rgb(27 68 81 / 8%).",
-        "data": {
-          "synthetic": true,
-          "seededOperations": 6,
-          "initialAmount": 12500,
-          "priority": [
-            "A",
-            "B",
-            "C"
-          ],
-          "providers": [
-            {
-              "id": "A",
-              "dailyLimit": 50000,
-              "seedLedgerTotal": 30000,
-              "remaining": 20000
-            },
-            {
-              "id": "B",
-              "dailyLimit": 100000,
-              "seedLedgerTotal": 20000,
-              "remaining": 80000
-            },
-            {
-              "id": "C",
-              "dailyLimit": 10000,
-              "seedLedgerTotal": 5000,
-              "remaining": 5000
-            }
-          ]
-        },
-        "behavior": "Integer100–100000 RUB; first available provider with sufficient remaining limit; routing/reserve hash sets A available/unavailable; providers toggles availability; demo payout debits local remaining limit and adds record; operations select detail; reset restores seeds; refresh starts anew. No backend or payment API.",
-        "disclosure": "“Макет для портфолио · демонстрационные данные” and “Деньги не переводятся” in persistent footer; ledger/detail identify conditional records. No bank logos or customer data."
+      "fixtures": {
+        "transactions": 12,
+        "completed": 10,
+        "pending": 1,
+        "declined": 1,
+        "completedRUB": 132700,
+        "limits": [
+          150000,
+          200000,
+          50000
+        ],
+        "available": [
+          96300,
+          135500,
+          35500
+        ],
+        "errors": [
+          "TIMEOUT",
+          "HTTP 503",
+          "PROVIDER_DECLINED"
+        ]
       },
       "captures": {
-        "count": 12,
-        "views": [
-          "routing",
-          "reserve",
-          "operations"
+        "tool": "tools/capture_payment_ops.mjs",
+        "prepare": "tools/prepare_payment_ops.py",
+        "views": 3,
+        "profiles": [
+          [
+            1280,
+            795
+          ],
+          [
+            768,
+            900
+          ],
+          [
+            390,
+            820
+          ],
+          [
+            320,
+            820
+          ]
         ],
         "dpr": 2,
-        "profiles": [
-          {
-            "name": "desktop",
-            "viewport": [
-              1280,
-              920
-            ],
-            "pixels": [
-              2560,
-              1840
-            ],
-            "suffix": ""
-          },
-          {
-            "name": "tablet",
-            "viewport": [
-              768,
-              1024
-            ],
-            "pixels": [
-              1536,
-              2048
-            ],
-            "suffix": "-tablet"
-          },
-          {
-            "name": "phone",
-            "viewport": [
-              390,
-              1040
-            ],
-            "pixels": [
-              780,
-              2080
-            ],
-            "suffix": "-mobile"
-          },
-          {
-            "name": "compact",
-            "viewport": [
-              320,
-              1080
-            ],
-            "pixels": [
-              640,
-              2160
-            ],
-            "suffix": "-compact"
-          }
-        ],
-        "sourcePattern": "artifacts/product-payments-{routing,reserve,operations}{,-tablet,-mobile,-compact}.png",
-        "shippingCount": 18,
-        "shippingPattern": "public/images/payment-product-{routing,reserve,operations}{,-1280,-640,-tablet,-mobile,-compact}.webp"
+        "native": true
       },
-      "assets": [
-        {
-          "name": "wide-scene",
-          "source": ".impeccable/mocks/payments-product/wide-scene.png",
-          "prompt": ".impeccable/mocks/payments-product/wide-scene-prompt.txt",
-          "shipping": "public/images/payments-scene.webp",
-          "nativeSize": [
-            1659,
-            948
-          ],
-          "role": "GPT Image decorative silver channels/ice ground; no UI."
-        },
-        {
-          "name": "phone-scene",
-          "source": ".impeccable/mocks/payments-product/mobile-scene.png",
-          "prompt": ".impeccable/mocks/payments-product/mobile-scene-prompt.txt",
-          "shipping": "public/images/payments-scene-mobile.webp",
-          "nativeSize": [
-            1024,
-            1536
-          ],
-          "role": "Independent GPT Image native portrait; selected<=640px,bounded1400px; no UI."
-        }
+      "verification": {
+        "checks": 59,
+        "widths": [
+          1440,
+          1366,
+          1280,
+          1920,
+          2432,
+          768,
+          390,
+          320
+        ],
+        "browser": "Browser plugin not available; installed local Playwright/Chrome used.",
+        "build": "passed",
+        "coverage": "Conservation of balances, invalid amounts, fallback/unavailable providers, local debit/reset, gallery/zoom/keyboard, legacy disclosure and desktop viewport fit.",
+        "postDisclosureRemoval": "Removal, gallery tab selection and enlargement verified on desktop/mobile without runtime errors; build passed."
+      },
+      "intentionalAdaptations": [
+        "Controls below module rather than above, to clear fixed navigation",
+        "Original proof in the left plate rather than full-width bottom",
+        "Coherent authored transaction figures",
+        "Only working product navigation",
+        "Top-cropped compact phone preview with full enlargement"
       ],
-      "provenance": "Actual authored native HTML/CSS/JS captures supply product pixels. Eighteen WebP sidecars bind exact native-capture origin; two generated-scene sidecars bind exact UTF-8 prompts and native plates. No generated interface raster or commercial deployment evidence.",
-      "evidence": {
-        "captures": [
-          ".impeccable/review/payments-1792.png",
-          ".impeccable/review/payments-1440.png",
-          ".impeccable/review/payments-2534.png",
-          ".impeccable/review/payments-768.png",
-          ".impeccable/review/payments-390.png",
-          ".impeccable/review/payments-320.png"
-        ],
-        "artifactAliases": [
-          "artifacts/case-payments-desktop.png",
-          "artifacts/case-payments-mobile.png"
-        ],
-        "qa": ".impeccable/review/payments-product-qa.json",
-        "captureReport": ".impeccable/review/payments-product-captures.json",
-        "implementationChecks": 51,
-        "layouts": 14,
-        "errors": 0,
-        "detector": ".impeccable/review/payments-product-detector.json",
-        "detectorResult": "Once only:0 primary,71 advisory (48 scoped colors,23 font sizes); source-derived scope documented here. No second detector.",
-        "browser": "Browser plugin unavailable; local Chrome via Playwright. Documenter inspected supplied captures and records,without a separate live browser run.",
-        "finishReview": ".impeccable/review/payments-product-finish-review.md",
-        "reviewStatus": "Initial full review: fix for tablet route/legend containment and clipped ledger statuses. Appended verdict scores both corrections Resolved and returns disposition: ship for these two fixes and inspected regressions, not a new full-surface audit. The initial review is preserved.",
-        "documentation": ".impeccable/review/payments-product-documentation.md"
-      }
+      "legacy": "Earlier concepts/captures are historical. The embedded routing disclosure is removed from the chapter; the standalone operator prototype keeps its route check.",
+      "embeddedSimulator": false
     }
   },
   "components": [

@@ -134,6 +134,7 @@ function initWildlife() {
 
 function initPayments() {
   const root = document.querySelector('#demo-payments');
+  if (!root) return;
   function update() {
     root.querySelector('.payout-board').innerHTML = routingBoard();
     root.querySelector('#payment-decision').textContent = paymentExplanation();

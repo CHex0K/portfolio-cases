@@ -49,3 +49,5 @@ Present real project cases as an immersive website. Scrolling should move visito
 - Keep the original evidence and qualifications visible in project details.
 - Make every project findable without requiring a complete scroll tour.
 - Preserve normal keyboard, touch, and reduced motion navigation.
+
+- Payment revision: the user chose an overhead open-server interior covering the entire case. Native operator screenshots show12 reconciled transactions, provider capacities/errors and local routing. Desktop chapter height is one viewport; gallery/zoom and original case facts remain. The embedded routing disclosure was removed from the overview.

@@ -1,123 +1,101 @@
-const money = value => new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 0 }).format(value);
-const seedProviders = [
-  { id: 'A', limit: 50000, remaining: 20000, available: true },
-  { id: 'B', limit: 100000, remaining: 80000, available: true },
-  { id: 'C', limit: 10000, remaining: 5000, available: true },
-];
-const seedOperations = [
-  { id: 'PO-1041', time: '10:38:24', amount: 7600, provider: 'A', reason: 'Основной маршрут' },
-  { id: 'PO-1040', time: '10:35:12', amount: 17800, provider: 'B', reason: 'Резерв: A недоступен' },
-  { id: 'PO-1039', time: '10:31:46', amount: 5000, provider: 'C', reason: 'Резерв: A и B недоступны' },
-  { id: 'PO-1038', time: '10:24:07', amount: 10400, provider: 'A', reason: 'Основной маршрут' },
-  { id: 'PO-1037', time: '10:19:30', amount: 2200, provider: 'B', reason: 'Резерв: A недоступен' },
-  { id: 'PO-1036', time: '10:12:05', amount: 12000, provider: 'A', reason: 'Основной маршрут' },
-];
-let providers = seedProviders.map(item => ({ ...item }));
-let operations = seedOperations.map(item => ({ ...item }));
-let amount = 12500;
-let selectedOperation = operations[0].id;
+import { createState, incidents, statusLabels, money, escapeHtml as e, selectRoute } from './data.js';
+
+let state = createState();
+let selectedId = 'TX-24867';
+let query = '';
+let status = 'all';
+let pageIndex = 0;
+let checkedAmount = null;
 let notice = '';
-const nextOperationId = () => 'PO-' + (1042 + operations.length - seedOperations.length);
 const workspace = document.querySelector('#workspace');
-let routeFrame = 0;
-function scheduleRoutes() {
-  cancelAnimationFrame(routeFrame);
-  routeFrame = requestAnimationFrame(() => {
-    const board = workspace.querySelector('.route-board');
-    if (!board) return;
-    const nodes = board.querySelector('.provider-nodes');
-    const minimum = Number.parseFloat(getComputedStyle(board).minHeight) || 340;
-    board.style.height = Math.max(minimum, nodes.offsetHeight + 24) + 'px';
-    const bounds = board.getBoundingClientRect();
-    const source = board.querySelector('.source-node').getBoundingClientRect();
-    const startX = source.right - bounds.left;
-    const startY = source.top + source.height / 2 - bounds.top;
-    const svg = board.querySelector('svg');
-    svg.setAttribute('viewBox', `0 0 ${bounds.width} ${bounds.height}`);
-    [...nodes.children].forEach((node, index) => {
-      const target = node.getBoundingClientRect();
-      const endX = target.left - bounds.left;
-      const endY = target.top + target.height / 2 - bounds.top;
-      const middle = (startX + endX) / 2;
-      svg.children[index].setAttribute('d', `M${startX} ${startY} C${middle} ${startY} ${middle} ${endY} ${endX} ${endY}`);
-    });
-  });
+const dialog = document.querySelector('#route-dialog');
+const pageSize = () => innerWidth <= 700 ? 6 : 10;
+const view = () => location.hash.slice(1) || 'routing';
+const badge = (value, label = statusLabels[value]) => `<span class="status ${e(value)}">${e(label)}</span>`;
+const providerStatus = provider => badge(!provider.available ? 'failed' : provider.health === 'degraded' ? 'processing' : 'completed', !provider.available ? 'Отключён' : provider.health === 'degraded' ? 'Нестабилен' : 'Доступен');
+dialog.addEventListener('close', () => document.querySelector('[data-open-route]')?.focus({ preventScroll: true }));
+
+function summary() {
+  const done = state.transactions.filter(item => item.status === 'completed');
+  return `<dl class="summary-strip"><div><dt>Выплачено</dt><dd>${money(done.reduce((sum, item) => sum + item.amount, 0))}</dd></div><div><dt>Успешно</dt><dd class="positive">${done.length}</dd></div><div><dt>В обработке</dt><dd class="pending">${state.transactions.filter(item => item.status === 'processing').length}</dd></div><div><dt>Ошибки</dt><dd class="negative">${state.transactions.filter(item => item.status === 'failed').length}</dd></div></dl>`;
 }
-const checkIcon = '<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m4 9 3 3 7-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-function decision() {
-  const valid = Number.isSafeInteger(amount) && amount >= 100 && amount <= 100000;
-  const rows = providers.map((item, index) => ({ ...item, priority: index + 1, eligible: valid && item.available && item.remaining >= amount, reason: !item.available ? 'Недоступен' : item.remaining < amount ? 'Недостаточно лимита' : 'Лимита достаточно' }));
-  return { valid, rows, selected: rows.find(item => item.eligible) };
+
+function providersStrip() {
+  return `<section class="provider-strip" aria-label="Доступные объёмы провайдеров">${state.providers.map(provider => `<article><div class="provider-heading"><strong>Провайдер ${provider.id}</strong>${providerStatus(provider)}</div><p class="provider-channel">${provider.channel}</p><div class="provider-balance">Доступно <strong>${money(provider.remaining)}</strong><span> из ${money(provider.limit)}</span></div><div class="capacity" aria-label="Доступно ${Math.round(provider.remaining / provider.limit * 100)} процентов"><span style="width:${provider.remaining / provider.limit * 100}%"></span></div><p class="latency">Ответ: ${provider.latency.toLocaleString('ru-RU')} мс <span>${Math.round(provider.remaining / provider.limit * 100)}%</span></p></article>`).join('')}</section>`;
 }
-function heading(title, detail, action = '') {
-  return `<div class="page-heading"><div><h1>${title}</h1><p>${detail}</p></div>${action}</div>`;
+
+function transactionDetail() {
+  const item = state.transactions.find(item => item.id === selectedId) || state.transactions[0];
+  const fallbackReason = item.fallback ? `${e(item.fallback)}${item.fallback.startsWith('TIMEOUT') || item.fallback.startsWith('HTTP') ? ' у A' : ''}` : '';
+  return `<section class="transaction-detail"><h3>Транзакция <span class="mono">${item.id}</span></h3><dl><div><dt>Статус</dt><dd>${badge(item.status)}</dd></div><div><dt>Сумма</dt><dd>${money(item.amount)}</dd></div><div><dt>Провайдер</dt><dd>Провайдер ${item.provider}</dd></div><div><dt>Получатель</dt><dd class="mono">•••• ${item.recipient}</dd></div><div><dt>Маршрут</dt><dd>${item.fallback ? 'A → ' + item.provider : item.provider}</dd></div><div><dt>Время</dt><dd class="mono">${item.time}</dd></div></dl>${item.error ? `<p class="detail-error"><strong>${e(item.error)}</strong><span>${e(item.code)} · Окончательный отказ, повтор не выполняется.</span></p>` : item.fallback ? `<p class="detail-note">${fallbackReason}. Переключение на ${item.provider}, выплата завершена.</p>` : '<p class="detail-note">Маршрут выбран по доступности и остатку объёма.</p>'}</section>`;
 }
-function routingView() {
-  const result = decision();
-  const selected = result.selected;
-  return `${heading('Маршрутизация выплаты', 'Операция ' + nextOperationId() + ' · 26 ноября 2026', '<div class="scenario-switch" role="group" aria-label="Сценарий маршрутизации"><a href="#routing" '+(providers[0].available?'aria-current="true"':'')+'>Основной</a><a href="#reserve" '+(!providers[0].available?'aria-current="true"':'')+'>Резерв</a></div>')}
-    <form class="amount-form"><label for="amount">Сумма выплаты<div><input id="amount" type="number" min="100" max="100000" step="1" value="${amount}" required /><span>₽</span></div></label><button class="primary" type="submit">Проверить маршрут</button><p class="draft-note" hidden>Проверьте новую сумму</p><span class="request-meta">RUB · приоритет A → B → C</span></form>
-    ${!result.valid ? '<p class="notice error" role="alert">Введите целую сумму от 100 до 100 000 ₽.</p>' : ''}
-    ${notice ? '<p class="notice" role="status">'+notice+'</p>' : ''}
-    <div class="routing-layout"><section class="route-panel"><div class="section-heading"><h2>Схема маршрута</h2><span class="status ${selected?'good':'warn'}">${selected?'Маршрут выбран':'Нет маршрута'}</span></div>
-      <div class="route-board"><svg class="route-lines" viewBox="0 0 650 340" preserveAspectRatio="none" aria-hidden="true">${result.rows.map((row,index)=>`<path class="${row.id===selected?.id?'active':''}" d="M180 170 C290 170 285 ${62+index*108} 370 ${62+index*108}"/>`).join('')}</svg>
-        <div class="source-node"><small>Выплата</small><strong>${result.valid?money(amount):'—'}</strong><span>${nextOperationId()}</span></div>
-        <div class="provider-nodes">${result.rows.map(row=>`<div class="provider-node ${row.id===selected?.id?'selected':''} ${!row.available?'unavailable':''}"><div class="provider-title"><span class="provider-mark">${row.id}</span><strong>Провайдер ${row.id}</strong><span class="priority">${row.priority}</span></div><div class="node-details"><span>${row.reason}</span><strong>${money(row.remaining)}</strong></div><div class="capacity" aria-hidden="true"><span style="width:${row.remaining/row.limit*100}%"></span></div></div>`).join('')}</div>
-      </div><div class="route-legend"><span><i></i>Выбранный путь</span><span><i class="muted"></i>Альтернативный путь</span><span>Остаток доступного лимита</span></div>
-    </section><aside class="decision-panel"><h2>Решение</h2><div class="chosen-provider"><small>Провайдер для выплаты</small><strong>${selected?'Провайдер '+selected.id:'Не выбран'}</strong><p>${selected?(selected.id==='A'?'Основной маршрут':'Резервный маршрут'):'Проверьте доступность и лимиты'}</p></div><h3>Проверки по порядку</h3><ol class="decision-trace">${result.rows.map(row=>`<li class="${row.id===selected?.id?'chosen':''}"><span class="trace-marker">${row.id===selected?.id?checkIcon:row.id}</span><div><strong>Провайдер ${row.id}</strong><p>${row.reason}${row.eligible?' · доступен':''}</p></div></li>`).join('')}</ol><div class="decision-note">Выбирается первый доступный провайдер с достаточным остатком лимита.</div></aside></div>
-    <div class="route-result"><div><strong>${selected?'Провайдер '+selected.id+' готов к выплате':'Допустимого маршрута нет'}</strong><span>${selected?'Проверки доступности и лимита пройдены':'Измените сумму или доступность провайдеров'}</span></div><button class="primary" type="button" id="run-payment" ${selected?'':'disabled'}>Провести в демо</button></div>`;
+
+function incidentList() {
+  return `<section class="incident-list"><h2>События провайдеров</h2>${incidents.map(item => `<button type="button" class="incident ${item.level}" data-operation="${item.transaction}" title="${e(item.detail + '. ' + item.outcome)}"><time>${item.time}</time><div><strong>Провайдер ${item.provider}</strong><code>${item.code}</code><small>${item.transaction} · ${item.level === 'error' ? 'Отказ' : 'Резерв → B'}</small></div></button>`).join('')}</section>`;
 }
-function operationsView() {
-  const selected = operations.find(item => item.id === selectedOperation) || operations[0];
-  return `${heading('Операции', '26 ноября 2026 · локальный журнал', '<span class="neutral-label">'+operations.length+' записей</span>')}
-    <div class="operations-layout"><section class="ledger"><div class="ledger-heading"><h2>Журнал выплат</h2><span>Все операции</span></div><table><thead><tr><th>Операция</th><th>Сумма</th><th>Провайдер</th><th>Статус</th></tr></thead><tbody>${operations.map(item=>`<tr class="${item.id===selected.id?'selected':''}"><td><button type="button" data-operation="${item.id}">${item.id}<small>${item.time}</small></button></td><td>${money(item.amount)}</td><td><span class="provider-letter">${item.provider}</span>Провайдер ${item.provider}</td><td><span class="status good">Завершено</span></td></tr>`).join('')}</tbody></table><p class="table-footnote">Пример журнала с подготовленными операциями. Новые демо-выплаты добавляются локально.</p></section>
-    <aside class="operation-detail"><span class="detail-id">${selected.id}</span><h2>${money(selected.amount)}</h2><span class="status good">Завершено в демо</span><dl><div><dt>Провайдер</dt><dd>Провайдер ${selected.provider}</dd></div><div><dt>Время</dt><dd>${selected.time}</dd></div><div><dt>Валюта</dt><dd>RUB</dd></div><div><dt>Основание выбора</dt><dd>${selected.reason}</dd></div></dl><div class="decision-note">Условные записи для демонстрации интерфейса. Реальных переводов нет.</div></aside></div>`;
+
+function ledger() {
+  const filtered = state.transactions.filter(item => (status === 'all' || item.status === status) && `${item.id} ${item.amount} ${item.provider} ${item.recipient}`.toLowerCase().includes(query.toLowerCase()));
+  pageIndex = Math.min(pageIndex, Math.max(0, Math.ceil(filtered.length / pageSize()) - 1));
+  const rows = filtered.slice(pageIndex * pageSize(), (pageIndex + 1) * pageSize());
+  return `<section class="ledger"><div class="ledger-heading"><h2>${view() === 'operations' ? 'История транзакций' : 'Последние транзакции'}</h2><div class="ledger-tools"><label class="search"><span class="visually-hidden">Поиск по ID, сумме или получателю</span><input type="search" id="transaction-search" value="${e(query)}" placeholder="ID, сумма, получатель" /></label><label><span class="visually-hidden">Статус транзакции</span><select id="status-filter">${[['all', 'Все статусы'], ...Object.entries(statusLabels)].map(([id, text]) => `<option value="${id}" ${status === id ? 'selected' : ''}>${text}</option>`).join('')}</select></label></div></div><div class="table-scroll"><table><thead><tr><th>ID</th><th>Время</th><th class="numeric">Сумма</th><th>Провайдер</th><th>Статус</th><th>Маршрут</th></tr></thead><tbody>${rows.map(item => `<tr class="${selectedId === item.id ? 'selected' : ''}" data-status="${item.status}"><td><button class="transaction-id mono" type="button" data-operation="${item.id}">${item.id}</button></td><td class="mono muted">${item.time}</td><td class="numeric amount">${money(item.amount)}</td><td><span class="provider-letter">${item.provider}</span><span class="provider-word">Провайдер ${item.provider}</span></td><td>${badge(item.status)}</td><td class="route-cell">${item.fallback ? `A <span>→</span> ${item.provider}<small>Резерв</small>` : item.provider}</td></tr>`).join('') || '<tr><td colspan="6" class="empty-state">Транзакции не найдены</td></tr>'}</tbody></table></div><footer class="table-footer"><span>${filtered.length ? pageIndex * pageSize() + 1 : 0}–${Math.min((pageIndex + 1) * pageSize(), filtered.length)} из ${filtered.length}</span><div><button type="button" data-page="-1" aria-label="Предыдущая страница" ${pageIndex === 0 ? 'disabled' : ''}>←</button><button type="button" data-page="1" aria-label="Следующая страница" ${(pageIndex + 1) * pageSize() >= filtered.length ? 'disabled' : ''}>→</button></div></footer></section>`;
 }
+
 function providersView() {
-  return `${heading('Провайдеры', 'Доступность и дневные лимиты', '<button class="secondary" id="reset-demo" type="button">Восстановить демо</button>')}
-    <section class="provider-table"><div class="ledger-heading"><h2>Настройки маршрутизации</h2><span>Приоритет задаётся порядком A → B → C</span></div><table><thead><tr><th>Провайдер</th><th>Доступен</th><th>Дневной лимит</th><th>Остаток</th></tr></thead><tbody>${providers.map(item=>`<tr><td><span class="provider-letter">${item.id}</span>Провайдер ${item.id}</td><td><label class="availability"><input type="checkbox" data-available="${item.id}" ${item.available?'checked':''} aria-label="Провайдер ${item.id} доступен" />${item.available?'Доступен':'Отключён'}</label></td><td>${money(item.limit)}</td><td><strong>${money(item.remaining)}</strong></td></tr>`).join('')}</tbody></table><p class="table-footnote">Подготовленные операции согласованы с дневными лимитами. Изменения действуют только в этом макете.</p></section>`;
+  return `${providersStrip()}<div class="operations-grid"><section class="provider-table"><div class="ledger-heading"><h2>Доступность и лимиты</h2><button class="text-button" type="button" id="reset-demo">Сбросить демо</button></div><div class="table-scroll"><table><thead><tr><th>Провайдер</th><th>Состояние</th><th class="numeric">Дневной лимит</th><th class="numeric">Использовано</th><th class="numeric">Доступно</th><th>Маршрут</th></tr></thead><tbody>${state.providers.map(provider => `<tr><td><strong>Провайдер ${provider.id}</strong><small class="cell-note">${provider.channel}</small></td><td><label class="availability"><input type="checkbox" data-available="${provider.id}" ${provider.available ? 'checked' : ''} aria-label="Провайдер ${provider.id} доступен" />${providerStatus(provider)}</label></td><td class="numeric">${money(provider.limit)}</td><td class="numeric">${money(provider.limit - provider.remaining)}</td><td class="numeric positive"><strong>${money(provider.remaining)}</strong></td><td>${provider.id === 'A' ? 'Основной' : 'Резерв'}</td></tr>`).join('')}</tbody></table></div><div class="provider-policy"><h3>Правила переключения</h3><ol><li><strong>Приоритет A → B → C.</strong> Выбирается доступный провайдер с достаточным остатком.</li><li><strong>TIMEOUT / HTTP 503.</strong> Временный сбой допускает переход на резерв.</li><li><strong>PROVIDER_DECLINED.</strong> Окончательный отказ сохраняется без повторной выплаты.</li></ol></div></section><aside class="incident-rail">${incidentList()}${transactionDetail()}</aside></div>`;
 }
+
 function render() {
-  const hash = location.hash.slice(1) || 'routing';
-  document.querySelectorAll('[data-nav]').forEach(link => {
-    const active = link.dataset.nav === (hash==='reserve'?'routing':hash);
-    if(active) link.setAttribute('aria-current','page'); else link.removeAttribute('aria-current');
-  });
-  workspace.innerHTML = hash === 'operations' ? operationsView() : hash === 'providers' ? providersView() : routingView();
-  scheduleRoutes();
+  const current = view();
+  const isProviders = ['providers', 'reserve'].includes(current);
+  document.querySelectorAll('[data-nav]').forEach(link => { if (link.dataset.nav === (isProviders ? 'providers' : current)) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current'); });
+  const title = isProviders ? 'Провайдеры и доступные объёмы' : current === 'operations' ? 'Транзакции' : 'Обзор выплат';
+  workspace.innerHTML = `<div class="page-heading"><div><h1>${title}</h1><span>27 ноября 2026</span></div><button class="primary" type="button" data-open-route>Проверить маршрут</button></div>${notice ? `<p class="notice" role="status">${e(notice)}</p>` : ''}${isProviders ? providersView() : `${summary()}${current !== 'operations' ? providersStrip() : ''}<div class="operations-grid">${ledger()}<aside class="incident-rail">${incidentList()}${transactionDetail()}</aside></div>`}`;
 }
-function applyHash() {
-  const hash=location.hash.slice(1);
-  if(hash==='reserve') providers[0].available=false;
-  if(hash==='routing') providers[0].available=true;
-  notice=''; render(); workspace.scrollTop=0;
+
+function showDecision() {
+  const amount = Number(document.querySelector('#amount').value);
+  const result = selectRoute(amount, state.providers);
+  checkedAmount = result.valid && result.selected ? amount : null;
+  document.querySelector('#route-decision').innerHTML = `<ol class="decision-trace">${result.rows.map(provider => `<li><span class="provider-letter">${provider.id}</span><div><strong>Провайдер ${provider.id}</strong><p>${provider.reason}</p><small>${money(provider.remaining)} доступно</small></div>${provider.id === result.selected?.id ? badge('completed', 'Выбран') : ''}</li>`).join('')}</ol><p class="decision-result">${!result.valid ? 'Введите целую сумму от 100 до 100 000 ₽.' : result.selected ? `Выбран провайдер ${result.selected.id}. Сумма ${money(amount)}.` : 'Нет доступного маршрута с достаточным объёмом.'}</p><button class="primary" type="button" id="run-payment" ${checkedAmount === null ? 'disabled' : ''}>Провести в демо</button>`;
 }
-workspace.addEventListener('submit',event=>{
-  if(!event.target.matches('.amount-form')) return;
-  event.preventDefault(); amount=Number(event.target.querySelector('#amount').value); notice=''; render();
+
+workspace.addEventListener('input', event => {
+  if (event.target.id !== 'transaction-search') return;
+  query = event.target.value; pageIndex = 0; render();
+  document.querySelector('#transaction-search').focus({ preventScroll: true });
 });
-workspace.addEventListener('input',event=>{
-  if(event.target.id!=='amount') return;
-  workspace.querySelector('#run-payment').disabled=true;
-  workspace.querySelector('.draft-note').hidden=false;
+workspace.addEventListener('change', event => {
+  if (event.target.id === 'status-filter') { status = event.target.value; pageIndex = 0; render(); document.querySelector('#status-filter').focus({ preventScroll: true }); }
+  const provider = state.providers.find(provider => provider.id === event.target.dataset.available);
+  if (provider) { provider.available = event.target.checked; render(); document.querySelector(`[data-available="${provider.id}"]`).focus({ preventScroll: true }); }
 });
-workspace.addEventListener('change',event=>{
-  const provider=providers.find(item=>item.id===event.target.dataset.available);
-  if(provider){provider.available=event.target.checked;render();workspace.querySelector('[data-available="'+provider.id+'"]').focus();}
+workspace.addEventListener('click', event => {
+  const operation = event.target.closest('[data-operation]');
+  if (operation) { selectedId = operation.dataset.operation; render(); }
+  const pager = event.target.closest('[data-page]');
+  if (pager) { pageIndex += Number(pager.dataset.page); render(); }
+  if (event.target.closest('[data-open-route]')) { checkedAmount = null; document.querySelector('#route-decision').innerHTML = ''; dialog.showModal(); document.querySelector('#amount').focus(); }
+  if (event.target.closest('#reset-demo')) { state = createState(); notice = ''; render(); }
 });
-workspace.addEventListener('click',event=>{
-  const operation=event.target.closest('[data-operation]');
-  if(operation){selectedOperation=operation.dataset.operation;render();return;}
-  if(event.target.closest('#reset-demo')){providers=seedProviders.map(item=>({...item}));operations=seedOperations.map(item=>({...item}));amount=12500;notice='';render();}
-  if(event.target.closest('#run-payment')){
-    const result=decision();if(!result.selected)return;
-    const provider=providers.find(item=>item.id===result.selected.id);
-    provider.remaining-=amount;
-    operations.unshift({id:nextOperationId(),time:'10:42:00',amount,provider:provider.id,reason:provider.id==='A'?'Основной маршрут':'Резервный маршрут'});
-    notice='Демо-выплата проведена через провайдера '+provider.id+'. Остаток лимита обновлён.';render();
-  }
+document.querySelector('#route-form').addEventListener('submit', event => { event.preventDefault(); showDecision(); });
+document.querySelector('#amount').addEventListener('input', () => { checkedAmount = null; const button = document.querySelector('#run-payment'); if (button) button.disabled = true; });
+dialog.addEventListener('click', event => {
+  if (event.target.closest('[data-close-route]')) dialog.close();
+  if (!event.target.closest('#run-payment') || checkedAmount === null) return;
+  const amount = Number(document.querySelector('#amount').value);
+  const result = selectRoute(amount, state.providers);
+  if (amount !== checkedAmount || !result.selected) { showDecision(); return; }
+  const provider = state.providers.find(provider => provider.id === result.selected.id);
+  provider.remaining -= amount;
+  const id = 'TX-' + (Math.max(...state.transactions.map(item => Number(item.id.slice(3)))) + 1);
+  const skipped = result.rows.slice(0, result.rows.findIndex(row => row.id === provider.id));
+  state.transactions.unshift({ id, time: '14:33:00', amount, provider: provider.id, recipient: '9016', status: 'completed', ...(skipped.length ? { fallback: skipped.map(row => `${row.id}: ${row.reason}`).join('; ') } : {}) });
+  selectedId = id; pageIndex = 0; checkedAmount = null;
+  notice = `${id}: демо-выплата ${money(amount)} проведена через провайдера ${provider.id}. Доступный объём обновлён.`;
+  dialog.close(); render();
 });
-addEventListener('hashchange',applyHash);
-addEventListener('resize',scheduleRoutes);
-document.fonts.ready.then(scheduleRoutes);
-applyHash();
+addEventListener('hashchange', () => { query = ''; status = 'all'; pageIndex = 0; if (view() === 'reserve') state.providers[0].available = false; render(); workspace.scrollTop = 0; });
+matchMedia('(max-width:700px)').addEventListener('change', () => { pageIndex = 0; render(); });
+if (view() === 'reserve') state.providers[0].available = false;
+render();

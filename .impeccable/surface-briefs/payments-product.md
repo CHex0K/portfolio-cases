@@ -1,19 +1,9 @@
-# Payment routes
+# Payment operations and server case
 
-Mode: Experience. Scoped extension of the existing ice chapter; the separate authored product mock is Operate. User explicitly requested realistic interface screenshots and a stronger visual presentation, allowing generated images. Use native product UI captures for crisp text and coherent data; GPT Image supplies only decorative material.
+The user explicitly rejected the dispatch-desk and isolated-server proposals. The active direction is a full-bleed top-down open-server interior, with wires and ports behind the entire case. The native operator window is a processing module through which the routes pass.
 
-## Direction contract
+See ../mocks/payments-ops-v2/implementation-brief.md for native UI/data contracts, ../mocks/payments-ops-v2/concepts.json for exact GPT Image prompts and rejected/active variants, and ../mocks/payments-ops-v2/assets.json for the production plate and registration. No exact pixel approval is claimed. User case facts and all other chapters remain.
 
-THESIS: A large operational product screen makes payment routing understandable; three views show primary routing, failover and operations.
+Desktop height100svh; a uniform source-image canvas aligns both server artwork and native screenshot. Phone/tablet layout flows naturally; phone preview is shorter and full enlargement remains available. Original contribution and insight retain their words in a compact left plate. Three gallery states are overview, providers and transactions. Gallery keyboard navigation and native dialog lifecycle are retained. The chapter no longer renders the routing disclosure; route checks remain in the standalone operator prototype.
 
-OWN-WORLD: Incumbent cold blue family, ink/navy navigation, near-white canvas, restrained teal active route. Brushed silver routing channels frame the screenshot on a quiet ice ground. Existing Manrope and lime case action remain.
-
-STORY: Read the case, switch between the primary route, unavailable-provider fallback and local operation journal. Open the prototype or the preserved simulator to inspect the logic. No payment service is called.
-
-FIRST VIEWPORT: Compact factual copy left, dominant complete screenshot right at about 70% of the viewport. A quiet text control selects each of the three screens. The frame is straight and readable, with physical routing material at outer corners. The original proof follows below.
-
-FORM: Code-led extension under the incumbent material-diorama world, seed c96ee18f. The user prioritizes realistic screens; an authored mock and actual browser captures preserve exact text, data and interaction. This is not a new site identity or a claimed user-approved comp.
-
-FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
-
-Constraints: original case description/proof/contribution unchanged; synthetic provider limits and mock operations clearly labeled. Three-provider selection uses availability, priority and sufficient limit. No invented production metrics, bank logos or real customer records. Desktop captures show the complete product viewport; separate responsive phone captures preserve reading size. Manual gallery selection, keyboard controls, enlargement and reduced-motion support. Existing native simulator stays available in a disclosure. Browser plugin not available; use installed Chrome/Playwright. Other chapters and navigation remain unchanged.
+The linked product is native HTML/CSS/JS with12 authored transactions, derived provider balances, incident codes, search/status filters, pagination, transaction details, availability, validated routing and local demo debit/reset. It invokes no payment service. Three views at four DPR2 profiles are captured with tools/capture_payment_ops.mjs and exported by tools/prepare_payment_ops.py.
