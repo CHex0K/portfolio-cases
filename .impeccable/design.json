@@ -1,8 +1,34 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T08:40:27.118Z",
+  "generatedAt": "2026-11-27T14:20:26.485Z",
   "title": "Design System: Александр Зеленцов · AI Engineer",
   "extensions": {
+    "llmEditor": {
+      "scope": "case-07 / #marketing-llm only; incumbent system preserved",
+      "source": ["src/llm-editor.css", "src/llm-editor.js", "src/data/llm-editor-data.js"],
+      "brief": ".impeccable/surface-briefs/llm-editor.md",
+      "visualAuthority": "Assistant-selected Editor's Console within delegated scope; no explicit user approval",
+      "palette": "Scoped primitives live in DESIGN.md frontmatter as llm-editor-*; photographic sage/ivory and native UI remain fixed across themes. Mask black is coverage, not visible ink.",
+      "breakpoints": [
+        { "name": "portrait", "query": "(max-width: 1100px), (max-aspect-ratio: 4/3)", "behavior": "Normal-flow copy; portrait artwork max 680px; stacked choices; native console scrolling" },
+        { "name": "phone", "query": "(max-width: 640px)", "behavior": "21px console heading; 16px task/answer; 44px footer controls; 320px console scroll preserves text" }
+      ],
+      "projection": {
+        "desktop": { "plate": [1672, 941], "screen": [[624, 250], [1545, 250], [1599, 744], [555, 744]], "nativeSize": [1040, 500] },
+        "portrait": { "plate": [887, 1774], "screen": [[66, 287], [817, 287], [817, 1576], [66, 1576]] }
+      },
+      "focus": { "console": "3px solid var(--editor-green); outline-offset: 3px", "caseAction": "2px solid var(--scene-accent); outline-offset: 4px", "stateChange": "Focus question or result heading with preventScroll; reset internal scrollTop" },
+      "depth": "Generated plate supplies grounded hardware and shadows; no native interface shadow",
+      "motion": "No local timer or animation; native actions advance the session",
+      "rules": [
+        "Keep all six pairs blind until results; names belong only to the personal ranking.",
+        "Preserve native semantic controls over a blank generated face; never replace live UI with a screenshot.",
+        "Do not add on-page demo/mock/conditional-data qualifiers, including accessible labels or tooltips.",
+        "Desktop result rows use 7px vertical padding and footer padding-top 12px; confirmed native bottom clearance is 20px within 500px."
+      ],
+      "verification": { "browserChecks": 409, "profileWidths": [1672, 1366, 1440, 2432, 390, 320, 768, 1100], "runtimeErrors": 0, "remoteCalls": 0, "arithmeticChecks": 3269, "voteCombinations": 729, "randomSessions": 50, "build": "passed", "finish": "Full review found F1 result-footer containment; subsequent scored-fix verdict resolved F1 and returned ship" },
+      "notCanonized": "Pre-existing documentation drift and unrelated sections were not repaired; detector mask-black advisory is not a visible palette token."
+    },
     "colorMeta": {
       "ground": {
         "role": "neutral",
@@ -2846,9 +2872,139 @@
         "role": "neutral",
         "displayName": "Feedback stream stars",
         "scope": "decorative review background"
+      },
+      "banner-city-ground": {
+        "role": "secondary",
+        "displayName": "City slate ground",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-ink": {
+        "role": "neutral",
+        "displayName": "City pale ink",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-heading-ink": {
+        "role": "neutral",
+        "displayName": "City table heading ink",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-muted": {
+        "role": "neutral",
+        "displayName": "City muted disclosure",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-rule": {
+        "role": "neutral",
+        "displayName": "City fine table rule",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-table-header": {
+        "role": "neutral",
+        "displayName": "City table header wash",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-feature-table": {
+        "role": "neutral",
+        "displayName": "City feature table wash",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-variant": {
+        "role": "neutral",
+        "displayName": "City variant key",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-variant-hover": {
+        "role": "neutral",
+        "displayName": "City variant hover",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-selected": {
+        "role": "primary",
+        "displayName": "City selected column and row",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-poster-hover": {
+        "role": "primary",
+        "displayName": "City poster hover outline",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-scrollbar": {
+        "role": "neutral",
+        "displayName": "City panel scrollbar",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "banner-city-selection-ink": {
+        "role": "neutral",
+        "displayName": "City selection ink and scrollbar track",
+        "scope": "City Display case only; fixed in both themes"
+      },
+      "palette-fan-ground": {
+        "role": "secondary",
+        "displayName": "Palette Fan warm graphite ground",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-scene-ink": {
+        "role": "neutral",
+        "displayName": "Palette Fan cream scene ink",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-console-ink": {
+        "role": "neutral",
+        "displayName": "Palette Fan native display ink",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-heading-ink": {
+        "role": "neutral",
+        "displayName": "Palette Fan table heading ink",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-rule": {
+        "role": "neutral",
+        "displayName": "Palette Fan fine table rule",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-tab-rule": {
+        "role": "neutral",
+        "displayName": "Palette Fan phone tab rule",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-selected": {
+        "role": "primary",
+        "displayName": "Palette Fan selected rows",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-scrollbar": {
+        "role": "neutral",
+        "displayName": "Palette Fan panel scrollbar",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
+      },
+      "palette-fan-selection-ink": {
+        "role": "neutral",
+        "displayName": "Palette Fan selection ink and scrollbar track",
+        "scope": "Palette Fan, case-04 only; fixed in both themes"
       }
     },
     "typographyMeta": {
+      "marketing-slots-header": {
+        "displayName": "Marketing Slots Header",
+        "purpose": "Advertising and marketing group heading only."
+      },
+      "marketing-slots-header-mobile": {
+        "displayName": "Marketing Slots Header Mobile",
+        "purpose": "Advertising and marketing group heading at widths up to 640px."
+      },
+      "marketing-slot-title": {
+        "displayName": "Marketing Slot Title",
+        "purpose": "Original source-case titles in temporary marketing slots only."
+      },
+      "marketing-slot-title-tablet": {
+        "displayName": "Marketing Slot Title Tablet",
+        "purpose": "Temporary marketing slot titles at widths up to 900px."
+      },
+      "marketing-slot-title-mobile": {
+        "displayName": "Marketing Slot Title Mobile",
+        "purpose": "Temporary marketing slot titles at widths up to 640px."
+      },
       "display": {
         "displayName": "Display",
         "purpose": "Hero headline."
@@ -3068,6 +3224,70 @@
       "knowledge-desk-tab-detail": {
         "displayName": "Knowledge Desk Tab Detail",
         "purpose": "Scoped Archive Desk/source type; responsive overrides recorded in livingArchive."
+      },
+      "banner-city-title": {
+        "displayName": "City Display Title",
+        "purpose": "Native source-case heading on wide desktop."
+      },
+      "banner-city-title-stacked": {
+        "displayName": "City Display Stacked Title",
+        "purpose": "Heading when portrait scenery follows normal-flow copy."
+      },
+      "banner-city-title-mobile": {
+        "displayName": "City Display Phone Title",
+        "purpose": "Heading at the phone breakpoint."
+      },
+      "banner-city-description": {
+        "displayName": "City Display Description",
+        "purpose": "Short description from the user-selected comp."
+      },
+      "banner-city-console-title": {
+        "displayName": "City Display Console Title",
+        "purpose": "Native comparison heading on desktop and tablet."
+      },
+      "banner-city-console-title-mobile": {
+        "displayName": "City Display Phone Console Title",
+        "purpose": "Compact native comparison heading."
+      },
+      "banner-city-table": {
+        "displayName": "City Display Table Base",
+        "purpose": "Native kiosk table base; local feature and responsive metric sizes are component-specific."
+      },
+      "palette-fan-title": {
+        "displayName": "Palette Fan Title",
+        "purpose": "Original source-case title on wide desktop."
+      },
+      "palette-fan-title-stacked": {
+        "displayName": "Palette Fan Stacked Title",
+        "purpose": "Normal-flow heading before the portrait scene."
+      },
+      "palette-fan-title-mobile": {
+        "displayName": "Palette Fan Phone Title",
+        "purpose": "Source heading at the phone breakpoint."
+      },
+      "palette-fan-description": {
+        "displayName": "Palette Fan Description",
+        "purpose": "Approved short description; stacked and phone sizes remain local component overrides."
+      },
+      "palette-fan-console-title": {
+        "displayName": "Palette Fan Console Title",
+        "purpose": "Native analyst display heading on wide desktop."
+      },
+      "palette-fan-console-title-stacked": {
+        "displayName": "Palette Fan Stacked Console Title",
+        "purpose": "Native heading when panels stack."
+      },
+      "palette-fan-console-title-mobile": {
+        "displayName": "Palette Fan Phone Console Title",
+        "purpose": "Compact native analyst heading."
+      },
+      "palette-fan-table": {
+        "displayName": "Palette Fan Table Base",
+        "purpose": "Native table and control base; HEX and checkbox labels retain local compact sizes."
+      },
+      "palette-fan-table-mobile": {
+        "displayName": "Palette Fan Phone Table Base",
+        "purpose": "Phone table base; smaller table headings and HEX labels are scoped only to this instrument."
       }
     },
     "shadows": [
@@ -3164,6 +3384,41 @@
         "value": "700px"
       }
     ],
+    "marketingSlots": {
+      "scope": "Advertising and marketing group; City Display first case and seven temporary placeholders.",
+      "authority": "User-requested source-backed cases; case-03 now implements the explicitly selected City Display comp. The remaining seven demos are deferred.",
+      "brief": ".impeccable/surface-briefs/marketing-slots.md",
+      "source": "src/case-slots.js",
+      "stylesheet": "src/case-slots.css",
+      "placement": "Inside #showcase after the six featured chapters and before the catalog.",
+      "sourceIds": [
+        "case-03",
+        "case-04",
+        "case-07",
+        "case-12",
+        "case-24",
+        "case-25",
+        "case-26",
+        "case-29"
+      ],
+      "typography": "Scoped marketing-slots-header and marketing-slot-title roles, with responsive variants, are normative in DESIGN.md frontmatter.",
+      "palette": "Seven placeholders retain blue, peach, sage and ice theme families; City Display has fixed scoped slate colors. All retain the shared citron action.",
+      "layout": {
+        "desktop": "Seven placeholders use the open two-column layout, minimum height 62svh and 72px vertical padding; City Display follows extensions.bannerCity.",
+        "tablet": "At <=900px, seven placeholders stack copy and empty area with 56px vertical padding; City Display has its separate <=1100px or portrait layout.",
+        "mobile": "At <=640px, use a single-column jump index, 44px slot padding and compact placeholder."
+      },
+      "placeholder": "Seven native HTML/CSS blank areas labeled ????? ??? ????; case-03 is the completed City Display chapter.",
+      "behavior": "Eight native jump links use existing anchor handling; data-case buttons open original dialogs with existing focus return. City Display adds local A/B and desktop feature selection, without new timers or animation.",
+      "captures": [
+        ".impeccable/review/marketing-slots-index.png",
+        ".impeccable/review/marketing-slots-desktop-light.png",
+        ".impeccable/review/marketing-slots-desktop-dark.png",
+        ".impeccable/review/marketing-slots-mobile-light.png",
+        ".impeccable/review/marketing-slots-mobile-dark.png"
+      ],
+      "verification": "Original placeholder extension: 58 passing checks, zero runtime errors, production build passed and independent ship verdict. Current case-03 evidence is recorded under extensions.bannerCity."
+    },
     "livingArchive": {
       "scope": "Archive Desk, an ordinary knowledge-only extension of Material Diorama Exhibition. Exact comp approved 2026-11-27; supersedes the earlier Living Archive crescent.",
       "brief": ".impeccable/surfaces/src-knowledge-gallery-js.md",
@@ -4374,6 +4629,206 @@
       ],
       "legacy": "Earlier concepts/captures are historical. The embedded routing disclosure is removed from the chapter; the standalone operator prototype keeps its route check.",
       "embeddedSimulator": false
+    },
+    "bannerCity": {
+      "scope": "case-03, #banner-ab-tests only; replaces the first marketing placeholder with a real chapter.",
+      "mode": "Experience",
+      "authority": {
+        "approvedConcept": ".impeccable/mocks/banner-ab-concepts/city-display.png",
+        "selection": "Explicit user choice on 2026-11-27.",
+        "brief": ".impeccable/surface-briefs/banner-city.md",
+        "implementationBrief": ".impeccable/mocks/banner-city/implementation-brief.md"
+      },
+      "sources": [
+        "src/banner-city.js",
+        "src/banner-city.css",
+        "src/case-slots.js",
+        "src/main.js"
+      ],
+      "themePolicy": "Fixed slate scene and native panel colors in both themes; shared header follows visitor theme.",
+      "material": "Two physical advertising lightboxes and a low stone kiosk on slate pavement, with natural tree shadows and contact depth.",
+      "assets": {
+        "generator": "Built-in GPT Image",
+        "manifest": "assets/banner-city.json",
+        "plates": [
+          "assets/plates/banner-city-desktop.png",
+          "assets/plates/banner-city-mobile.png"
+        ],
+        "shipping": [
+          "public/images/banner-city-desktop.webp",
+          "public/images/banner-city-desktop-1200.webp",
+          "public/images/banner-city-mobile.webp",
+          "public/images/banner-city-mobile-640.webp"
+        ],
+        "preparation": "tools/prepare_banner_city.py",
+        "provenance": "Exact prompts embedded in both source PNGs; prompt sidecars accompany four public WebPs. Manifest and preparation script retain sources and checksums.",
+        "metadataCheck": "Scoped embedded-prompt scan: six rasters, zero missing. Final RGB and WebP pixels unchanged by metadata persistence."
+      },
+      "nativeSurface": "Semantic feature/result tables and buttons registered to the empty display with a four-corner CSS matrix; poster hit targets follow their physical planes.",
+      "typography": "Scoped banner-city roles are normative in DESIGN.md frontmatter; no new global display scale.",
+      "layout": {
+        "desktop": "100svh with 740px minimum; 1671×941 scenery follows scene height and clears the fixed header. Copy reserves billboard clearance.",
+        "stackedQuery": "(max-width: 1100px), (max-aspect-ratio: 4/3)",
+        "stacked": "Normal-flow copy above separate 887×1774 portrait scenery, maximum 720px wide; tables stack and equal headline/CTA cells span A/B.",
+        "compact": "Native CSS text retains actual size; the panel scrolls internally when needed, contains scroll chaining and permits keyboard scrolling.",
+        "mask": "Edge coverage blends quiet wall only; black mask stops are geometry, not visible ink."
+      },
+      "shapes": "Small local rounded variant keys; 1px poster hit-area radius follows physical frames and is not a shared shape primitive.",
+      "states": {
+        "variant": "Poster or result A/B button toggles selected variant, corresponding feature column and metric row, with aria-pressed.",
+        "feature": "Desktop row buttons toggle prepared headline/offer/CTA outlines on both posters; phones use plain labels and retain A/B selection.",
+        "accessibility": "Native table headings/captions, visible focus, keyboard activation and a polite live region. Original case dialog and focus return preserved.",
+        "motion": "No new animation or timers."
+      },
+      "dataContract": {
+        "examples": "Fictional prepared campaign: A/B each 12000 impressions; 240/300 clicks derive 2.0%/2.5% CTR.",
+        "limits": "No upload, live model, external ad request, statistical significance calculation or significant-winner claim.",
+        "onPageQualifier": false,
+        "qualifierPolicy": "Explicit user request: remove the qualifier and do not relocate or reintroduce it, including in captions, tooltips or accessible labels."
+      },
+      "evidence": {
+        "qa": ".impeccable/review/banner-city-qa.json",
+        "checks": 110,
+        "profiles": [
+          "1672×941",
+          "1366×768",
+          "1440×900",
+          "2432×1116",
+          "390×844",
+          "320×900",
+          "768×1024",
+          "1100×800"
+        ],
+        "runtimeErrors": 0,
+        "build": "Final production build passed.",
+        "browser": "Browser plugin unavailable; installed Playwright/Chrome.",
+        "finishReview": ".impeccable/review/banner-city-finish-review.md",
+        "disposition": "ship; no material fixes. Fresh independent agent used shipped fallback because the harness exposed no named reviewer.",
+        "fidelity": "Parent compared approved comp and native-size 1672px capture together; fidelity ledger records intentional responsive and native-type adaptations.",
+        "detector": "One pass only; scoped documentation advisories. Black mask is non-visible geometry, fine rule and local poster radius remain scoped, and 24px/40px type roles are recorded.",
+        "captures": [
+          ".impeccable/review/banner-city-1672.png",
+          ".impeccable/review/banner-city-1366.png",
+          ".impeccable/review/banner-city-1440.png",
+          ".impeccable/review/banner-city-2432.png",
+          ".impeccable/review/banner-city-390.png",
+          ".impeccable/review/banner-city-320.png",
+          ".impeccable/review/banner-city-768.png",
+          ".impeccable/review/banner-city-1100.png",
+          ".impeccable/review/banner-city-console.png",
+          ".impeccable/review/banner-city-mobile-world.png",
+          ".impeccable/review/banner-city-selection.png"
+        ]
+      },
+      "notCanonized": "Mask coverage black is not visible ink; surface-specific hit geometry and type sizes do not become global rules. Pre-existing drift outside this scene is not repaired."
+    },
+    "paletteFan": {
+      "scope": "case-04, #banner-colors only; replaces the second marketing placeholder. Eight finished chapters, six remaining marketing placeholders and 47 catalog projects.",
+      "mode": "Experience",
+      "authority": {
+        "approvedConcept": ".impeccable/mocks/banner-color-concepts/color-fan.png",
+        "selection": "Explicit user choice on 2026-11-27.",
+        "brief": ".impeccable/surface-briefs/palette-fan.md",
+        "implementationBrief": ".impeccable/mocks/palette-fan/implementation-brief.md"
+      },
+      "sources": [
+        "src/palette-fan.js",
+        "src/palette-fan.css",
+        "src/data/palette-fan-data.js",
+        "src/surface-projection.js",
+        "src/case-slots.js",
+        "src/main.js"
+      ],
+      "themePolicy": "Fixed warm graphite scene and cream native text in both themes; shared header follows visitor theme.",
+      "material": "Physical fan of printed advertising and companion swatch leaves, brass pivot, cream-framed analyst display, pedestal and contact shadows.",
+      "assets": {
+        "generator": "Built-in GPT Image",
+        "manifest": "assets/palette-fan.json",
+        "plates": [
+          "assets/plates/palette-fan-desktop.png",
+          "assets/plates/palette-fan-mobile.png",
+          "assets/plates/palette-fan-banners.png"
+        ],
+        "shipping": [
+          "public/images/palette-fan-desktop.webp",
+          "public/images/palette-fan-desktop-1200.webp",
+          "public/images/palette-fan-mobile.webp",
+          "public/images/palette-fan-mobile-640.webp",
+          "public/images/palette-fan-banners.webp"
+        ],
+        "preparation": "tools/prepare_palette_fan.py",
+        "provenance": "Exact prompts embedded in three source PNGs; prompt sidecars accompany five public WebPs. Manifest retains source paths, edit history and checksums. The first narrow portrait was corrected; only the widened result ships.",
+        "metadataCheck": "Scoped embedded-prompt scan: eight rasters, zero missing."
+      },
+      "nativeSurface": "Semantic banner/category tables, real HEX-copy buttons, native repeat-placement checkbox and shared selection registered to an empty display through the four-corner projection extracted unchanged from City Display.",
+      "typography": "Scoped palette-fan roles are normative in DESIGN.md frontmatter; native CSS text retains actual size, with a shortened visible supporting-color heading and complete accessible name.",
+      "layout": {
+        "desktop": "100svh with 740px minimum; 1672x941 scenery follows viewport width until height caps it, keeping the complete display visible. Native console is 846x357.",
+        "stackedQuery": "(max-width: 1100px), (max-aspect-ratio: 4/3)",
+        "stacked": "Normal-flow copy above independent 887x1774 portrait scenery, maximum 650px wide; native panels stack.",
+        "phone": "At <=640px, two native tabs expose banners or categories with ARIA tab/panel state, roving focus and ArrowLeft/ArrowRight/Home/End navigation.",
+        "compact": "Contained vertical scrolling only when needed; keyboard scrolling, no horizontal overflow or text reduction through scaling.",
+        "mask": "Narrow edge mask blends quiet background only; black mask stops are coverage geometry, not visible ink. Artwork remains untinted."
+      },
+      "localRoles": {
+        "colors": "palette-fan-* primitives in DESIGN.md apply only to this scene. The two warm translucent rule roles and the table-heading ink record the detector advisories.",
+        "dataColors": "HEX values in src/data/palette-fan-data.js are feature data and must not become global design palette tokens.",
+        "shapes": "5px thumbnail/strip corners and 6px swatches; phone swatches return to 5px. These are local instrument geometry.",
+        "focus": "Shared citron 2px outline with 3px offset; selected thumbnail uses a 1px citron outline, and phone tabs use a 2px selected underline.",
+        "depth": "Physical material and contact shadows come from generated plates; no new floating card shadow vocabulary."
+      },
+      "states": {
+        "selection": "Gallery and category buttons share selected state and aria-pressed; repeat-placement changes preserve it.",
+        "weighting": "Six prepared feature records, two per category; placement-weighted mode versus one vote per feature record, with category shares conserved.",
+        "copy": "Actual HEX is copied and announced on success; clipboard rejection offers the code through the existing notification.",
+        "accessibility": "Semantic captions and row/column headings, visible focus, polite status announcements, keyboard tabs and hidden inactive panels. Original case dialog and focus return preserved.",
+        "motion": "No new animation, timers or page-scroll timer."
+      },
+      "dataContract": {
+        "source": "Prepared local feature records; no new live color extraction service.",
+        "arithmetic": "Category shares total 1 in either mode. First blue share: 0.444 weighted; 0.36 unweighted. Strip widths and accessible palette descriptions use computed values.",
+        "limits": "No new analysis/model/API request, statistical significance calculation, significant-winner claim or business-outcome claim.",
+        "onPageQualifier": false,
+        "qualifierPolicy": "Explicit user preference: do not add, restore or relocate qualifiers about demonstrations, mockups or conditional data into captions, tooltips, accessible labels or other page copy. Prepared-data truth remains internal documentation.",
+        "originalSource": "Original source case and factual estimate qualifications remain unchanged in the existing modal."
+      },
+      "evidence": {
+        "qa": ".impeccable/review/palette-fan-qa.json",
+        "checks": 142,
+        "profiles": [
+          "1672x941",
+          "1366x768",
+          "1440x900",
+          "2432x1116",
+          "390x844",
+          "320x900",
+          "768x1024",
+          "1100x800"
+        ],
+        "runtimeErrors": 0,
+        "coverage": "Share conservation/arithmetic, desktop fit, horizontal overflow, header clearance, selection/weighting persistence, copy success/error, keyboard tabs, source dialog/focus return and City Display projection/qualifier regression.",
+        "build": "Final production build passed.",
+        "browser": "Browser plugin unavailable; installed Playwright/Chrome.",
+        "finishReview": ".impeccable/review/palette-fan-finish-review.md",
+        "disposition": "ship; no material fixes. Fresh independent agent used shipped fallback because the harness exposed no named reviewer.",
+        "fidelity": "Parent compared selected comp and native-size 1672px capture together; the fidelity ledger records responsive and actual-font adaptations.",
+        "detector": "One advisory-only pass. Mask black is geometry; scoped table/tab rules and table-heading ink are documented. No second detector pass.",
+        "captures": [
+          ".impeccable/review/palette-fan-1672.png",
+          ".impeccable/review/palette-fan-1366.png",
+          ".impeccable/review/palette-fan-1440.png",
+          ".impeccable/review/palette-fan-2432.png",
+          ".impeccable/review/palette-fan-390.png",
+          ".impeccable/review/palette-fan-320.png",
+          ".impeccable/review/palette-fan-768.png",
+          ".impeccable/review/palette-fan-1100.png",
+          ".impeccable/review/palette-fan-console.png",
+          ".impeccable/review/palette-fan-mobile-world.png",
+          ".impeccable/review/palette-fan-mobile-categories.png"
+        ],
+        "phoneWorldCapture": "Full phone-world capture uses a 1000px-high viewport to include complete 390px-wide artwork; geometry remains width-based."
+      },
+      "notCanonized": "Mask black is not visible ink. Feature HEX data, compact instrument type and local corner geometry do not become global palette, typography or shape rules. Pre-existing unrelated drift is not repaired."
     }
   },
   "components": [
@@ -4459,7 +4914,7 @@
   ],
   "narrative": {
     "northStar": "The Material Diorama Exhibition",
-    "overview": "Applied AI becomes tangible through material scenes, large readable Cyrillic type, and open layouts. Soft silver and deep ink establish a quiet editorial frame; olive marks actions and selected states. Each project has its own explicit colored atmosphere, as requested by the user, while controls and reading conventions stay consistent.\n\nDepth comes chiefly from illustrated objects and overlapping scenes rather than a grid of elevated cards. Visitors can explore a chapter, inspect an illustrative mechanism, read the original case, or find any of the 47 cases directly. This document records the finished implementation. Most generated mockups remain references within user-delegated visual direction. The agriculture and knowledge chapters each have an explicitly user-approved composition, recorded in their scoped sections below; those approvals do not extend to other chapters.",
+    "overview": "Applied AI becomes tangible through material scenes, large readable Cyrillic type, and open layouts. Soft silver and deep ink establish a quiet editorial frame; olive marks actions and selected states. Each project has its own explicit colored atmosphere, as requested by the user, while controls and reading conventions stay consistent.\n\nDepth comes chiefly from illustrated objects and overlapping scenes rather than a grid of elevated cards. Visitors can explore a chapter, inspect an illustrative mechanism, read the original case, or find any of the 47 cases directly. This document records the finished implementation. Most generated mockups remain references within user-delegated visual direction. The agriculture, knowledge and City Display chapters each have an explicitly user-approved composition, recorded in their scoped sections below; those approvals do not extend to other chapters.",
     "keyCharacteristics": [
       "Material dioramas beside concise, evidence-led project text.",
       "One Cyrillic-capable variable sans family with a 16px reading base.",
@@ -4502,7 +4957,7 @@
       "Don't present generated imagery or sample demo values as deployment evidence or measured outcomes.",
       "Don't pin a chapter sequence unless every chapter fits the current viewport and reduced motion is off.",
       "Don't turn catalog rows and page sections into a uniform grid of elevated cards.",
-      "Don't claim generated reference mockups are user-approved without explicit approval evidence; the agriculture and Archive Desk comps are recorded scoped exceptions.",
+      "Don't claim generated reference mockups are user-approved without explicit approval evidence; the agriculture, Archive Desk and City Display comps are recorded scoped exceptions.",
       "Don't substitute a display-only font that loses Cyrillic or reduce case body text to fit a scene."
     ]
   }

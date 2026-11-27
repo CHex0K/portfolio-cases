@@ -1,12 +1,19 @@
 import '@fontsource-variable/manrope';
 import 'lenis/dist/lenis.css';
 import './styles.css';
+import './case-slots.css';
+import './banner-city.css';
+import './palette-fan.css';
+import './llm-editor.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
 import { initCatalog } from './catalog.js';
 import { initCaseDialog } from './dialog.js';
 import { initDemos } from './demos.js';
 import { initVideoDemo } from './video-demo.js';
+import { initBannerCity } from './banner-city.js';
+import { initPaletteFan } from './palette-fan.js';
+import { initLlmEditor } from './llm-editor.js';
 
 renderChapters();
 const motion = initMotion();
@@ -14,6 +21,9 @@ initCaseDialog(motion);
 initCatalog();
 initDemos(motion);
 initVideoDemo();
+initBannerCity();
+initPaletteFan();
+initLlmEditor();
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const themeToggle = document.querySelector('.theme-toggle');

@@ -2,6 +2,45 @@
 name: "Александр Зеленцов · AI Engineer"
 description: "Applied AI made tangible through material dioramas and readable project evidence."
 colors:
+  llm-editor-ground: "#303d2d"
+  llm-editor-scene-ink: "#f0efe3"
+  llm-editor-accent: "#dce77e"
+  llm-editor-ink: "#263024"
+  llm-editor-muted: "#606350"
+  llm-editor-rule: "#b9b39e"
+  llm-editor-green: "#526744"
+  llm-editor-track: "#cfc7b4"
+  llm-editor-answer-fill: "#fffaf12b"
+  llm-editor-answer-hover: "#f9f9eb"
+  llm-editor-action-hover: "#cedb67"
+  llm-editor-control-rule: "#8c927b"
+  llm-editor-control-hover: "#e2e5ce"
+  llm-editor-disabled-ink: "#797b6b"
+  llm-editor-disabled-rule: "#c5c1af"
+  llm-editor-ranking-rule: "#b9b39e80"
+  llm-editor-scrollbar-track: "#e9e2d1"
+  palette-fan-ground: "#574033"
+  palette-fan-scene-ink: "#f1e8d9"
+  palette-fan-console-ink: "#f2eadf"
+  palette-fan-heading-ink: "#e5dace"
+  palette-fan-rule: "#c5ad942e"
+  palette-fan-tab-rule: "#c5ad9450"
+  palette-fan-selected: "#dce77e12"
+  palette-fan-scrollbar: "#b6a28d"
+  palette-fan-selection-ink: "#302923"
+  banner-city-ground: "#263b49"
+  banner-city-ink: "#f2f4f5"
+  banner-city-heading-ink: "#eef2f4"
+  banner-city-muted: "#bdc9d2"
+  banner-city-rule: "#82939f38"
+  banner-city-table-header: "#ffffff16"
+  banner-city-feature-table: "#ffffff05"
+  banner-city-variant: "#ffffff12"
+  banner-city-variant-hover: "#ffffff26"
+  banner-city-selected: "#dce77e20"
+  banner-city-poster-hover: "#dce77e99"
+  banner-city-scrollbar: "#82939f"
+  banner-city-selection-ink: "#202d35"
   feedback-stream-card: "#fff9f2"
   feedback-stream-ink: "#593f33"
   feedback-stream-like: "#4e7a62"
@@ -239,6 +278,159 @@ colors:
   feedback-console-shadow: "rgb(98 56 32 / 20%)"
   feedback-proof-line: "rgb(106 69 48 / 32%)"
 typography:
+  llm-editor-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(30px, 2.65vw, 46px)"
+    fontWeight: 600
+    lineHeight: 1.18
+    letterSpacing: "-.03em"
+  llm-editor-console-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "34px"
+    fontWeight: 650
+    lineHeight: 1.15
+    letterSpacing: "-.025em"
+  llm-editor-console-title-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "21px"
+    fontWeight: 650
+    lineHeight: 1.15
+    letterSpacing: "-.025em"
+  llm-editor-answer:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "23px"
+    fontWeight: 550
+    lineHeight: 1.36
+  llm-editor-answer-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "16px"
+    fontWeight: 550
+    lineHeight: 1.4
+  llm-editor-ranking:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "20px"
+    lineHeight: 1.4
+  palette-fan-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(30px, 2.65vw, 46px)"
+    fontWeight: 650
+    lineHeight: 1.15
+    letterSpacing: "-.03em"
+  palette-fan-title-stacked:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "40px"
+    fontWeight: 650
+    lineHeight: 1.15
+    letterSpacing: "-.03em"
+  palette-fan-title-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "32px"
+    fontWeight: 650
+    lineHeight: 1.15
+    letterSpacing: "-.03em"
+  palette-fan-description:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(16px, 1.2vw, 20px)"
+    fontWeight: 400
+    lineHeight: 1.55
+  palette-fan-console-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "28px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  palette-fan-console-title-stacked:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "24px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  palette-fan-console-title-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "20px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  palette-fan-table:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: 1.25
+  palette-fan-table-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "12px"
+    fontWeight: 400
+    lineHeight: 1.25
+  banner-city-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(30px, 2.8vw, 48px)"
+    fontWeight: 650
+    lineHeight: 1.12
+    letterSpacing: "-.04em"
+  banner-city-title-stacked:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "40px"
+    fontWeight: 650
+    lineHeight: 1.12
+    letterSpacing: "-.04em"
+  banner-city-title-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "32px"
+    fontWeight: 650
+    lineHeight: 1.12
+    letterSpacing: "-.04em"
+  banner-city-description:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(16px, 1.2vw, 20px)"
+    fontWeight: 400
+    lineHeight: 1.55
+  banner-city-console-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "24px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  banner-city-console-title-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "18px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-.025em"
+  banner-city-table:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.15
+  marketing-slots-header:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(36px, 4.6vw, 64px)"
+    fontWeight: 650
+    lineHeight: 1.06
+    letterSpacing: "-.04em"
+  marketing-slots-header-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "36px"
+    fontWeight: 650
+    lineHeight: 1.06
+    letterSpacing: "-.04em"
+  marketing-slot-title:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "clamp(28px, 2.8vw, 44px)"
+    fontWeight: 600
+    lineHeight: 1.18
+    letterSpacing: "-.03em"
+  marketing-slot-title-tablet:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "36px"
+    fontWeight: 600
+    lineHeight: 1.18
+    letterSpacing: "-.03em"
+  marketing-slot-title-mobile:
+    fontFamily: "Manrope Variable, sans-serif"
+    fontSize: "30px"
+    fontWeight: 600
+    lineHeight: 1.18
+    letterSpacing: "-.03em"
   payments-headline:
     fontFamily: Manrope Variable, sans-serif
     fontSize: clamp(38px,3.2vw,74px)
@@ -598,6 +790,14 @@ typography:
     lineHeight: 1.4
     letterSpacing: "-.025em"
 rounded:
+  llm-editor-answer: "14px"
+  llm-editor-answer-mobile: "12px"
+  llm-editor-control: "9px"
+  llm-editor-choice-action: "8px"
+  llm-editor-score-track: "4px"
+  palette-fan-thumbnail: "5px"
+  palette-fan-swatch: "6px"
+  banner-city-variant: "4px"
   payments-gallery-frame: 12px
   payments-gallery-frame-mobile: 9px
   payments-gallery-dialog: 10px
@@ -628,6 +828,21 @@ rounded:
   switch: "20px"
   round: "50%"
 spacing:
+  llm-editor-console: "25px 30px"
+  llm-editor-console-stacked: "24px"
+  llm-editor-console-mobile: "15px 14px"
+  llm-editor-answer: "18px 22px"
+  llm-editor-answer-mobile: "12px"
+  llm-editor-choice-gap: "22px"
+  palette-fan-panel: "20px"
+  palette-fan-panel-mobile: "8px 10px"
+  palette-fan-table-gap: "24px"
+  palette-fan-table-gap-stacked: "18px"
+  banner-city-panel: "10px 20px 7px"
+  banner-city-panel-stacked: "16px"
+  banner-city-panel-mobile: "12px 10px"
+  banner-city-table-gap: "20px"
+  banner-city-table-gap-stacked: "16px"
   knowledge-desk-column-gap: "18px"
   payments-chapter-gap: clamp(26px,2.4vw,58px)
   payments-product-inset: 28px
@@ -651,6 +866,43 @@ spacing:
   wide: "40px"
   gutter: "clamp(24px, 3.8vw, 64px)"
 components:
+  llm-editor-console:
+    textColor: "{colors.llm-editor-ink}"
+    padding: "{spacing.llm-editor-console}"
+    width: "1040px"
+    height: "500px"
+  llm-editor-answer:
+    backgroundColor: "{colors.llm-editor-answer-fill}"
+    textColor: "{colors.llm-editor-ink}"
+    typography: "{typography.llm-editor-answer}"
+    rounded: "{rounded.llm-editor-answer}"
+    padding: "{spacing.llm-editor-answer}"
+  llm-editor-answer-hover:
+    backgroundColor: "{colors.llm-editor-answer-hover}"
+  llm-editor-choice-action:
+    backgroundColor: "{colors.llm-editor-accent}"
+    textColor: "{colors.llm-editor-ink}"
+    rounded: "{rounded.llm-editor-choice-action}"
+    padding: "8px 12px"
+  palette-fan-console:
+    textColor: "{colors.palette-fan-console-ink}"
+    typography: "{typography.palette-fan-table}"
+    padding: "{spacing.palette-fan-panel}"
+  palette-fan-selected:
+    backgroundColor: "{colors.palette-fan-selected}"
+  banner-city-console:
+    textColor: "{colors.banner-city-ink}"
+    typography: "{typography.banner-city-table}"
+    padding: "{spacing.banner-city-panel}"
+  banner-city-variant:
+    backgroundColor: "{colors.banner-city-variant}"
+    textColor: "{colors.banner-city-ink}"
+    rounded: "{rounded.banner-city-variant}"
+    padding: "5px 9px"
+  banner-city-variant-hover:
+    backgroundColor: "{colors.banner-city-variant-hover}"
+  banner-city-selected:
+    backgroundColor: "{colors.banner-city-selected}"
   knowledge-desk-screen:
     backgroundColor: "{colors.knowledge-product-canvas}"
     textColor: "{colors.knowledge-product-ink}"
@@ -819,7 +1071,7 @@ components:
 
 Applied AI becomes tangible through material scenes, large readable Cyrillic type, and open layouts. Soft silver and deep ink establish a quiet editorial frame; olive marks actions and selected states. Each project has its own explicit colored atmosphere, as requested by the user, while controls and reading conventions stay consistent.
 
-Depth comes chiefly from illustrated objects and overlapping scenes rather than a grid of elevated cards. Visitors can explore a chapter, inspect an illustrative mechanism, read the original case, or find any of the 47 cases directly. This document records the finished implementation. Most generated mockups remain references within user-delegated visual direction. The agriculture and knowledge chapters each have an explicitly user-approved composition, recorded in their scoped sections below; those approvals do not extend to other chapters.
+Depth comes chiefly from illustrated objects and overlapping scenes rather than a grid of elevated cards. Visitors can explore a chapter, inspect an illustrative mechanism, read the original case, or find any of the 47 cases directly. This document records the finished implementation. Most generated mockups remain references within user-delegated visual direction. The agriculture, knowledge, City Display and Palette Fan chapters each have an explicitly user-approved composition, recorded in their scoped sections below; those approvals do not extend to other chapters.
 
 **Key Characteristics:**
 
@@ -849,13 +1101,16 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 - **Forest** (`forest-*`): wildlife, a deep atmospheric field with pale text.
 - **Ice** (`ice-*`): retained incumbent family. The payment gallery uses fixed-light `payments-gallery-*` roles; its disclosure simulator retains the original light/dark instrument overrides.
 - **Payment ice, navy and teal** (`payments-gallery-*`, `payments-product-*`): fixed ice scene/gallery controls and a separate fixed-light product, with fine blue rules and explicit text-backed status states.
+- **City slate and pale ink** (`banner-city-*`): fixed architectural ground, native kiosk text, fine table rules and translucent local selection fills. Shared citron marks the case action, poster selection, feature highlights and keyboard focus.
+- **Warm graphite and cream ink** (`palette-fan-*`): fixed Palette Fan ground and native display text, warm translucent table/tab rules, quiet selected rows and the local scrollbar. Shared citron marks the case action, selected thumbnail, phone tab and keyboard focus. Feature HEX values are data, not global design colors.
+- **Editor's Console sage and ivory** (`llm-editor-*`): fixed scene ground and pale copy surround an ivory photographic reading face. Native dark ink, muted olive text, green progress/focus, warm rules, translucent answer fill and explicit hover/disabled pairs apply only to `#marketing-llm`. The frontmatter records both `--editor-*` values and literal native control colors from `src/llm-editor.css`; mask black is coverage geometry, not visible ink.
 
 ### Neutral
 
 - **Silver ground** (`ground`) and **deep ink** (`ink`): the reading canvas and primary text.
 - **Quiet ink** (`muted`): supporting text; **silver rule** (`line`): dividers; **soft surface** (`surface`): subtle hover and secondary areas.
 - **Translucent silver header** (`header`): fixed navigation above moving content.
-- The `*-dark` entries are alternate values applied to the same CSS variables, not a simultaneous second palette. A saved explicit theme wins over the system preference. Copper, forest and the scoped agriculture, feedback, knowledge desk/product and payment gallery/product scenes keep their fixed chapter colors in both themes. The payment disclosure simulator retains its existing light/dark instrument pairs.
+- The `*-dark` entries are alternate values applied to the same CSS variables, not a simultaneous second palette. A saved explicit theme wins over the system preference. Copper, forest and the scoped agriculture, feedback, knowledge desk/product, payment gallery/product, City Display and Palette Fan scenes keep their fixed chapter colors in both themes. The payment disclosure simulator retains its existing light/dark instrument pairs.
 - Scene ground, foreground, and muted text travel together. Scene actions share olive and `scene-control-ink`; hover states use their recorded variants.
 
 **The Shared Controls Rule.** Change the chapter atmosphere through scene tokens; retain the shared control geometry and readable foreground pairs.
@@ -871,6 +1126,9 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 - **Display:** the hero role in frontmatter. Balanced lines and tight tracking establish the entry view. On phones it becomes `clamp(2.7rem, 10.3vw, 4rem)`; at the smallest width it is (2.55rem).
 - **Headline:** the chapter role in frontmatter. On phones it becomes `clamp(2.65rem, 10vw, 3.6rem)`. Short desktop viewports receive a smaller display scale before reading text is compressed.
 - **Title:** case dialog headings. Catalog rows have a quieter `project-title` role.
+- **Marketing slots:** the scoped `marketing-slots-header` and `marketing-slot-title` roles and their responsive variants apply only to the temporary advertising and marketing extension. They retain Manrope and the shared heading character.
+- **City Display:** the scoped `banner-city-*` roles describe the first marketing chapter's copy and native kiosk. The stacked title and console headings are local roles, not additions to the global display scale; mobile table text keeps its actual CSS size.
+- **Palette Fan:** the scoped `palette-fan-*` roles describe its source title, description and native display. Phone table headings (10px), HEX controls (11px) and labels remain local compact roles; the supporting-color heading retains its full accessible name. Native text keeps its actual CSS size.
 - **Body:** the base role in frontmatter. Chapter descriptions are larger (18px; 16px on smaller layouts); case paragraphs retain the base size with generous leading (1.85). Personal prose is limited to (65ch).
 - **Label:** metadata and compact controls, generally (12–14px). Selected filters gain weight (750) and an underline. Telemetry and result counts use tabular numbers.
 - **Button:** the shared action role in frontmatter. Compact actions use (14px); the mobile header action uses (12px).
@@ -934,6 +1192,40 @@ The main page uses open areas and divider-separated rows. The featured cases hav
 The fixed header holds identity, primary anchors, theme control, and contact. Links reduce opacity on hover. The skip link appears on focus and moves both viewport and keyboard focus to the main content. Theme selection persists when storage is available.
 
 The floating scene rail uses a neutral ground and olive active chapter, with `aria-current="step"`. Its availability follows actual pinning eligibility, not width alone. Native anchors and the compact header remain the mobile wayfinding.
+
+### Marketing Case Slots
+
+The advertising and marketing group follows the six original featured chapters, before the catalog. Eight plain, rule-separated jump links lead to source-backed cases and the existing case dialog. Its first three cases are City Display, Palette Fan and Editor's Console, giving the site nine finished chapters. The remaining five slots pair copy with a native, dashed-outline area labeled «Место для демо», using the existing blue, peach, sage and ice theme families and shared citron action. Those empty areas introduce no imagery, sample data or final demos. Their two-column desktop layout becomes stacked at the existing tablet breakpoint, then compact on phones; no new motion is added. The scoped typography roles above describe this extension, while its exact composition and source mapping remain in [.impeccable/surface-briefs/marketing-slots.md](.impeccable/surface-briefs/marketing-slots.md).
+
+### Banner Analysis — City Display
+
+The user selected `.impeccable/mocks/banner-ab-concepts/city-display.png` for `case-03`. Two physical advertising lightboxes and a low stone kiosk share a slate pavement; independent desktop and portrait plates supply the printed ads, hardware, tree shadows and material depth. Native Manrope copy, the source title and the shared citron action remain on the left. The scene stays fixed in both themes while the shared header retains the visitor's theme.
+
+The display contains real semantic feature and result tables projected into its four corners with a CSS matrix. Thin translucent rules and small variant keys organize the dense instrument; the keys use the local rounded token and the poster hit areas use a scoped (1px) radius to follow physical frames. These are instrument geometry, not page-wide shape rules. Citron outlines (2px) identify selected posters and keyboard focus (3px offset). Selecting A/B updates its feature column and result row; desktop feature buttons highlight headline, offer or CTA on both physical ads. Native pressed states and a polite live region expose that state.
+
+Desktop height is `100svh` with a (740px) minimum. At widths up to (1100px) or aspect ratios up to (4/3), copy returns to normal flow above a separate portrait plate. The tables stack; identical headline and CTA cells span A/B. The mobile panel preserves native CSS text sizing and scrolls internally when needed, with keyboard scrolling and contained scroll chaining. There are no new timers or animation. The mask's black is coverage geometry, not visible ink.
+
+The on-page qualifier is removed at the user's request; do not relocate or reintroduce it, including in accessible labels. Prepared figures: both variants have 12,000 impressions; 240 and 300 clicks produce 2.0% and 2.5% CTR. Selection does not identify a statistical winner. No live analysis or significance calculation runs. Exact GPT Image prompts and provenance are in [assets/banner-city.json](assets/banner-city.json); [the surface brief](.impeccable/surface-briefs/banner-city.md) records responsive behavior, fidelity and review evidence. QA records 110 checks across eight profiles; the independent finish review returned `ship` with no material fixes.
+
+### Color Strategies — Palette Fan
+
+The user selected `.impeccable/mocks/banner-color-concepts/color-fan.png` for `case-04`, `#banner-colors`. A physical fan of printed advertising leaves and companion swatches opens behind a cream-framed analyst display, with a brass pivot, pedestal and painted contact shadows on warm graphite. Independent desktop/portrait scenery and a separate three-row advertising sprite retain the selected material world. Native Manrope source copy and the shared citron case action stay live. The scene remains fixed in both themes; the shared header retains its existing theme behavior.
+
+Semantic tables, buttons and a repeat-placement checkbox occupy the registered display through the shared four-corner projection. The local heading ink and translucent table/tab rules are normative scoped colors above; the black edge mask controls coverage only. Small thumbnail/strip corners and swatch corners follow the local tokens, with phone swatches returning to the thumbnail radius. Shared citron outlines selected thumbnails (1px) and keyboard focus (2px, 3px offset); quiet selected rows link the banner gallery and category comparison. Color buttons copy the actual HEX and announce success, while clipboard failure offers the code through the existing notification.
+
+Desktop uses `100svh` with a (740px) minimum and height-aware artwork sizing; the native console is (846px by 357px). At widths up to (1100px) or aspect ratios up to (4/3), normal-flow copy precedes separate portrait scenery, up to (650px) wide, and the two panels stack. At widths up to (640px), native banners/categories tabs preserve readable controls, ARIA state and Arrow/Home/End navigation. The supporting-color heading is shortened visually while its accessible name stays complete. The panel retains actual CSS text size and contained vertical scrolling only when needed.
+
+The six prepared local feature records supply weighted or unweighted category mixtures; shares total 1, with the first blue share changing from 0.444 to 0.36. Those HEX values remain feature data, not design palette primitives. This internal data description must not become on-page qualifier copy, including in tooltips or accessible labels. The original case dialog and its factual estimate qualifications remain unchanged. There is no new live analysis, significance or business-outcome claim, model/API request, timer or animation. [Provenance](assets/palette-fan.json) and [the surface brief](.impeccable/surface-briefs/palette-fan.md) record exact prompts, fidelity and responsive evidence. QA records 142 passing checks across eight profiles, zero runtime errors and a passing production build; the independent finish review returned `ship` with no material fixes.
+
+### Marketing LLM Evaluation — Editor's Console
+
+For `case-07`, `#marketing-llm`, the assistant selected Editor's Console within the user's delegated visual scope after three GPT Image concepts; this is not an explicit user approval. Fixed sage hardware, secondary paper trays and a broad blank ivory face carry native comparison controls and a semantic result table through the shared four-corner projection. Exact prompts and provenance remain in [assets/llm-editor.json](assets/llm-editor.json).
+
+The scoped title uses the frontmatter role, becoming (40px) on stacked layouts and (32px) on phones. Native console headings use (34px), then (21px) at widths up to (640px); answer text uses (23px), (24px) stacked, and (16px) on phones. Answer corners use (14px), then (12px) on phones. Green outlines (3px, offset 3px) preserve keyboard focus; the case action uses citron focus (2px, offset 4px). Progress and ranking numbers are tabular. The photographic plate supplies material depth; the live interface adds no shadow or animation.
+
+Desktop height is `max(720px, 100svh)` with a native (1040px by 500px) console. At widths up to (1100px) or aspect ratios up to (4/3), copy returns to document flow above an independent portrait plate, at most (680px) wide, and answers stack. The portrait console retains actual CSS text sizing and contained vertical scrolling; at (320px) it scrolls to preserve text. Desktop result rows use (7px) vertical padding and footer padding (12px), leaving (20px) native bottom clearance within the (500px) reading surface.
+
+Six blind local comparisons reveal a personal four-family ranking. Native buttons, progress, live announcements and a semantic table remain functional; focus uses `preventScroll`. No timer, remote call or persistence is added. The user forbids on-page demo/mock/conditional-data qualifiers, including relocated accessible labels. [The surface brief](.impeccable/surface-briefs/llm-editor.md) records the state contract, artwork, 409 browser checks and the full finish review's single material finding; the subsequent `ship` verdict scores its footer containment fix only.
 
 ### Catalog
 
@@ -1042,7 +1334,7 @@ Each instrument retains its chapter case action, original contribution and outco
 - Don't present generated imagery or sample demo values as deployment evidence or measured outcomes.
 - Don't pin a chapter sequence unless every chapter fits the current viewport and reduced motion is off.
 - Don't turn catalog rows and page sections into a uniform grid of elevated cards.
-- Don't claim generated reference mockups are user-approved without explicit approval evidence; the agriculture and Archive Desk comps are recorded scoped exceptions.
+- Don't claim generated reference mockups are user-approved without explicit approval evidence; the agriculture, Archive Desk and City Display comps are recorded scoped exceptions.
 - Don't substitute a display-only font that loses Cyrillic or reduce case body text to fit a scene.
 
 ## Interface copy

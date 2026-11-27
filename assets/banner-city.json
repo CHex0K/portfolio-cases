@@ -1,0 +1,66 @@
+{
+  "caseId": "case-03",
+  "tool": "Built-in GPT Image",
+  "approvedConcept": ".impeccable/mocks/banner-ab-concepts/city-display.png",
+  "authority": "User explicitly chose the City Display concept for implementation.",
+  "assets": [
+    {
+      "key": "desktop",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-c58264ea-b876-4d93-9c4a-af85ffa40d9f.png",
+      "plate": "assets/plates/banner-city-desktop.png",
+      "promptFile": ".impeccable/mocks/banner-city/desktop.prompt.txt",
+      "prompt": "Use case: precise-object-edit.\nInput image1: approved website section concept, authoritative photographic material and composition reference. Produce a separate production scenery plate for real HTML/CSS to overlay. Photorealistic contemporary street advertising, slate-blue concrete wall, believable natural tree shadows, paving, two physically grounded advertising lightboxes A/B and a wide low stone kiosk in front. Preserve the residential campaign imagery and typography on the two physical posters, including the A/B plaques: these belong to the scenery. No robots, no fantasy effects, no added props.\nThe software display must be a completely empty uniform matte dark slate #202d35 opening, WITHOUT ANY application text, rows, numbers, columns or graphics, so native HTML can fill it. Preserve a clear black/silver thin bezel and the stone plinth around that opening.\nNo website text, headings, descriptions, buttons, navigation, logos or header anywhere in the image. No baked interface. No white blank regions. No watermarks.\nKeep realistic lighting, material scale, tactile concrete and soft contact shadows. The two advertising posters must be convincingly designed actual ads, not blurry placeholder rectangles. One advertisement has an offer badge in the middle; the other moves it above its headline. Both say \"Квартиры в современном квартале\" and \"Выбрать квартиру\"; A offer \"Старт продаж от 8,9 млн ₽\", B offer \"От 8,9 млн ₽\".\nDesktop production plate, landscape16:9, preserve the approved camera viewpoint and SAME installation placement as the reference. Remove the top website header by continuing the architectural scene upward; remove the left copy and CTA by revealing quiet slate-blue wall in that region. Keep the large billboard pair on the upper right and kiosk screen on the lower right. The left third remains quiet wall reserved for native project copy. Retain approximately the same kiosk opening quadrilateral and the natural gentle perspective; make its edges crisp and unobstructed. Full-bleed scene edge to edge. This is an isolated background plate, not a new website mockup.",
+      "width": 1671,
+      "height": 941,
+      "sha256": "2e69fcdeba946c39fe1d6fc6796cf3ee6a0f32a43339160d321774363e2ca000",
+      "outputs": [
+        {
+          "file": "public/images/banner-city-desktop.webp",
+          "promptSidecar": "public/images/banner-city-desktop.webp.json",
+          "width": 1671,
+          "height": 941,
+          "bytes": 303716,
+          "sha256": "004f034323e7613cb91ba471d612566ca4d6f901ebbf1974d47efabdb8083113"
+        },
+        {
+          "file": "public/images/banner-city-desktop-1200.webp",
+          "promptSidecar": "public/images/banner-city-desktop-1200.webp.json",
+          "width": 1200,
+          "height": 676,
+          "bytes": 172152,
+          "sha256": "25dde307ed71b81f2421a90444ba73656e5436d8ffbda14ab840faa2706496c7"
+        }
+      ],
+      "sourceSha256": "7d22f313da6d4abbe8cf52de2e05107b9c23145f4aab64d5b0d7d097e39ef641"
+    },
+    {
+      "key": "mobile",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-fe1812eb-d24b-4652-9b14-4a5cdd212047.png",
+      "plate": "assets/plates/banner-city-mobile.png",
+      "promptFile": ".impeccable/mocks/banner-city/mobile.prompt.txt",
+      "prompt": "Use case: precise-object-edit.\nInput image1: approved website section concept, authoritative photographic material and composition reference. Produce a separate production scenery plate for real HTML/CSS to overlay. Photorealistic contemporary street advertising, slate-blue concrete wall, believable natural tree shadows, paving, two physically grounded advertising lightboxes A/B and a wide low stone kiosk in front. Preserve the residential campaign imagery and typography on the two physical posters, including the A/B plaques: these belong to the scenery. No robots, no fantasy effects, no added props.\nThe software display must be a completely empty uniform matte dark slate #202d35 opening, WITHOUT ANY application text, rows, numbers, columns or graphics, so native HTML can fill it. Preserve a clear black/silver thin bezel and the stone plinth around that opening.\nNo website text, headings, descriptions, buttons, navigation, logos or header anywhere in the image. No baked interface. No white blank regions. No watermarks.\nKeep realistic lighting, material scale, tactile concrete and soft contact shadows. The two advertising posters must be convincingly designed actual ads, not blurry placeholder rectangles. One advertisement has an offer badge in the middle; the other moves it above its headline. Both say \"Квартиры в современном квартале\" and \"Выбрать квартиру\"; A offer \"Старт продаж от 8,9 млн ₽\", B offer \"От 8,9 млн ₽\".\nA matching portrait production plate for the PHONE version of this same approved composition. Output portrait1:2. Recompose the installation realistically: two large slim A/B lightboxes side-by-side across the upper third, and the same wide stone kiosk in the foreground, now with a TALL near-front-facing display opening that occupies the lower two thirds. The empty display is about84%of image width and50%of image height, around x8..92%,y41..91%. This makes room for native two-column feature comparisons and a separate result table below them on a phone. Keep the camera close enough that all advertising copy remains legible. The kiosk display should be close to rectangular and minimally skewed, with no text at all inside. No empty top space for website copy: this portrait art is placed below native copy in normal document flow. Continue the same dark-blue architectural wall to all upper edges, sidewalk below, realistic stone bevel and contact shadows at the bottom. No site header, no main heading, no UI, no buttons outside the ads.",
+      "width": 887,
+      "height": 1774,
+      "sha256": "b215bfd4fa42f49b944cc1e6c13f89a7b2c4130829838d40a4b4f35d4f77d3e1",
+      "outputs": [
+        {
+          "file": "public/images/banner-city-mobile.webp",
+          "promptSidecar": "public/images/banner-city-mobile.webp.json",
+          "width": 887,
+          "height": 1774,
+          "bytes": 335150,
+          "sha256": "490082cfc710bd555c1cd780175ce91b37c1a3d8e5a44ae8221410d4e7381e4e"
+        },
+        {
+          "file": "public/images/banner-city-mobile-640.webp",
+          "promptSidecar": "public/images/banner-city-mobile-640.webp.json",
+          "width": 640,
+          "height": 1280,
+          "bytes": 194456,
+          "sha256": "bf08b31b66525e678b8cb9cf43b0a20fbd1981c9d7216368aa444d2ecd291653"
+        }
+      ],
+      "sourceSha256": "749110b41c7abe2548f6a657c526d3e73ae101e223627174b760603b56163b8c"
+    }
+  ]
+}

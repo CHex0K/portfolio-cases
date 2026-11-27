@@ -1,0 +1,86 @@
+{
+  "caseId": "case-04",
+  "tool": "Built-in GPT Image",
+  "approvedConcept": ".impeccable/mocks/banner-color-concepts/color-fan.png",
+  "authority": "Explicit user choice of Palette Fan for implementation.",
+  "assets": [
+    {
+      "key": "desktop",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-d0636f29-ed98-44a0-a980-dc21307679f6.png",
+      "plate": "assets/plates/palette-fan-desktop.png",
+      "width": 1672,
+      "height": 941,
+      "sourceSha256": "2f6591e89c25c08d9ebd1989a671ae50fd476d2e52b00ee489450651dab4b3b8",
+      "sha256": "d1a324e63d0850adaa0f3767c11ba9966a1d576c1a237705f7fc7c1b8933f812",
+      "prompt": "Use case: precise-object-edit.\nInput image1 is the USER-APPROVED palette-fan website design, authoritative for material, color, lighting and artwork. Create production artwork for a real HTML website faithfully based on this reference, not a new direction.\nKeep the large realistically constructed matte color fan with three photographic advertising leaves (blue real-estate, green coffee, coral fashion), companion solid-color leaves, brass pivot and a cream-framed analyst screen seated on a low plinth. Warm graphite/brown architectural studio ground, fine material texture, soft natural contact shadows. The actual printed ads and their text belong in the scenery.\nREMOVE ALL website chrome: no header, navigation, logo, left title, description, CTA or next section. No text about mockups, demos, conditional data, samples, development or illustration anywhere. No extra objects, no neon, no glow, no people outside the fashion advertisement.\nPhysical advertisement text: blue \"Квартиры у реки\" / \"Современный жилой квартал\"; green \"Кофе на каждый день\" / \"Натуральный вкус\"; coral \"Новая коллекция\" / \"Одежда для города\". Match the reference's blue building photograph, green coffee image and coral fashion photograph.\nTHE ANALYST DISPLAY MUST BE EMPTY. Make the entire inner screen a uniform matte very dark warm brown #302923 with no UI, labels, rows, swatches, thumbnails, checkboxes or text. Keep its thin cream bezel and grounded pedestal intact. Real native HTML will be placed in this opening. Preserve crisp clean opening edges, almost front-facing, with minimal perspective.\nOutput a complete landscape16:9 background plate at the same composition as the reference. Preserve the fan and screen positions/sizes very closely. The fan rises behind the screen on the right; the display fills the lower-right half. Fill the former header and left-copy region with the continuous quiet warm graphite wall. Keep a realistic table/floor under the entire installation; all objects are visibly resting on it. The left third remains calm wall for native copy. No baked website text or interface. This is a separable production scene, not a finished screenshot.",
+      "outputs": [
+        {
+          "file": "public/images/palette-fan-desktop.webp",
+          "promptSidecar": "public/images/palette-fan-desktop.webp.json",
+          "width": 1672,
+          "height": 941,
+          "bytes": 160790,
+          "sha256": "f757e2157f216821021b410678291c5a809c9782366e794aebc6e58f47801862"
+        },
+        {
+          "file": "public/images/palette-fan-desktop-1200.webp",
+          "promptSidecar": "public/images/palette-fan-desktop-1200.webp.json",
+          "width": 1200,
+          "height": 675,
+          "bytes": 92434,
+          "sha256": "ec38090530bf7a51afdcf69d0c5d71372fe32f419df37f808baecbb91add05d8"
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-0fb7dc18-9980-4d12-9a7c-76727e97a622.png",
+      "plate": "assets/plates/palette-fan-mobile.png",
+      "width": 887,
+      "height": 1774,
+      "sourceSha256": "8dddf8d753105f41f352c6307a68d4736b6937fee7b1e1b62021205ee7989d1d",
+      "sha256": "116f59b257f225d34c590331b7b1da4ed2f7cf8d3dcdc1d3d9a85bdebf2ed905",
+      "prompt": "Use case: precise-object-edit. Edit this production portrait palette-fan scenery, keeping the same studio, fan, advertisements, lighting and materials. Change ONLY the cream display and its pedestal: widen them toward the LEFT so the empty inner screen spans nearly the full image width, from x7% to x93%. Current screen is too narrow and too far right. The top of the display should stay around y34%, the bottom around y87%; keep the EMPTY dark-brown interior very tall. The rounded cream bezel now starts around x4% and ends around x96%. The wider display naturally occludes part of the lower fan/pivot, which is behind it. Keep the fan advertisements recognizable above the screen. The interior remains COMPLETELY BLANK dark warm-brown #302923: no UI, text, labels, swatches, graphics, footnotes, placeholders, captions or status labels. Do not add any site text, logo, main title or CTA. Maintain portrait1:2, near-front-facing screen, high realism and correctly grounded pedestal/shadows. Match every other detail of the input.",
+      "initialPrompt": "Use case: precise-object-edit.\nInput image1 is the USER-APPROVED palette-fan website design, authoritative for material, color, lighting and artwork. Create production artwork for a real HTML website faithfully based on this reference, not a new direction.\nKeep the large realistically constructed matte color fan with three photographic advertising leaves (blue real-estate, green coffee, coral fashion), companion solid-color leaves, brass pivot and a cream-framed analyst screen seated on a low plinth. Warm graphite/brown architectural studio ground, fine material texture, soft natural contact shadows. The actual printed ads and their text belong in the scenery.\nREMOVE ALL website chrome: no header, navigation, logo, left title, description, CTA or next section. No text about mockups, demos, conditional data, samples, development or illustration anywhere. No extra objects, no neon, no glow, no people outside the fashion advertisement.\nPhysical advertisement text: blue \"Квартиры у реки\" / \"Современный жилой квартал\"; green \"Кофе на каждый день\" / \"Натуральный вкус\"; coral \"Новая коллекция\" / \"Одежда для города\". Match the reference's blue building photograph, green coffee image and coral fashion photograph.\nTHE ANALYST DISPLAY MUST BE EMPTY. Make the entire inner screen a uniform matte very dark warm brown #302923 with no UI, labels, rows, swatches, thumbnails, checkboxes or text. Keep its thin cream bezel and grounded pedestal intact. Real native HTML will be placed in this opening. Preserve crisp clean opening edges, almost front-facing, with minimal perspective.\nOutput a portrait1:2 production plate, a matching PHONE composition of the same approved installation. The open fan spans the upper half with its three photographic leaves clearly recognizable. A tall front-facing cream-framed screen stands in front and occupies most of the lower half: its EMPTY opening should be approximately x8..92%,y44..93% of the portrait, wide enough for a readable native banner/palette list and category comparison below it. Give this screen generous vertical room rather than a short landscape display. Do not add room for site text at the top: native project copy is placed above this artwork. Keep the wall/background and cream pedestal/materials consistent with the landscape reference. Ground everything with correct contact shadows. No text or UI inside the display.",
+      "editSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-334d81f8-985e-4ada-bb55-1ad72379beab.png",
+      "outputs": [
+        {
+          "file": "public/images/palette-fan-mobile.webp",
+          "promptSidecar": "public/images/palette-fan-mobile.webp.json",
+          "width": 887,
+          "height": 1774,
+          "bytes": 138216,
+          "sha256": "db6419e6ec5f836fb004768f22f3159290282a1a54b5a5b08626f0fc56489164"
+        },
+        {
+          "file": "public/images/palette-fan-mobile-640.webp",
+          "promptSidecar": "public/images/palette-fan-mobile-640.webp.json",
+          "width": 640,
+          "height": 1280,
+          "bytes": 81922,
+          "sha256": "b1f63832060546e3744e4425d974cd2d7aba300eaa3af5fabdb685a93fd4e35a"
+        }
+      ]
+    },
+    {
+      "key": "banners",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-adb957d4-0163-496d-9f4b-d0dbc2121d77.png",
+      "plate": "assets/plates/palette-fan-banners.png",
+      "width": 1254,
+      "height": 1254,
+      "sourceSha256": "b0976a2236f29ad2a1e60df8c6e72d67b675cf5dd6478259aec6e16df62997bd",
+      "sha256": "e711b7c3b9f2a6c49f006e0411c3b639cafbd1e24f6f53578b0575cd2ef7d285",
+      "prompt": "Use case: ads-marketing.\nInput image1 is a style/content reference for three fictional printed advertisements in a palette-fan scene. Create a separate PRODUCTION SPRITE SHEET with exactly THREE full-width horizontal banner ads stacked vertically, equal-height rows, no gaps, no outer frame or margin. Overall square1:1 image, each row aspect3:1. No palette chips, no UI, no website, no white grid gutters.\nTop row: cool blue real-estate advertisement with the contemporary waterside building from the reference. Exact text \"Квартиры у реки\", supporting text \"Современный жилой квартал\". Restrained professional blue/white layout, photograph on right, readable type on left.\nMiddle row: forest green/cream coffee advertisement, ceramic cup of latte on a natural tabletop from reference. Exact text \"Кофе на каждый день\", supporting text \"Натуральный вкус\". Professional graphic balance, large photographic cup on right.\nBottom row: muted coral fashion advertisement, brunette woman wearing the coral coat from reference, editorial photography. Exact text \"Новая коллекция\", supporting text \"Одежда для города\". Large clean type on left, photograph on right.\nThese are realistic professionally designed actual advertising graphics, not placeholders. Cyrillic typography crisp and correct, no logos, no extra text, no qualifiers/captions such as demo or conditional data. Each entire row is one finished advertisement edge-to-edge. Keep the same mature imagery, palette and type personality as the reference's printed leaves.",
+      "outputs": [
+        {
+          "file": "public/images/palette-fan-banners.webp",
+          "promptSidecar": "public/images/palette-fan-banners.webp.json",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 315546,
+          "sha256": "c8712ce22b245eebfc0c8c1caa8dbe11ad38515058bab6e6c674e1539580d55f"
+        }
+      ]
+    }
+  ]
+}

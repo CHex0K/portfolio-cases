@@ -1,0 +1,59 @@
+{
+  "generator": "built-in GPT Image",
+  "reference": ".impeccable/mocks/llm-judge-concepts/editor-console.png",
+  "selection": "assistant-selected, not user approved",
+  "assets": [
+    {
+      "key": "desktop",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-fa1ce131-3c8e-4cd4-851b-35de64da9538.png",
+      "plate": "assets/plates/llm-editor-desktop.png",
+      "prompt": "Edit this approved-for-implementation art direction into a production website background plate. Keep the same full 1672x941 landscape camera, layout, desk material, sage green wall/table colors, lighting, paper trays and grounded editorial voting console, its frame and contact shadows. Remove the entire website header, all left-hand website title/copy/button, and absolutely ALL letters, numerals, progress bar, answer cards, dividers and UI controls from the console. Replace the full inner comparison face with ONE completely blank continuous warm ivory surface, smoothly lit with subtle paper texture. The native live website interface will be placed inside this face later, so preserve the original very large display boundaries and thin frame: approximately top-left (619,247), top-right (1548,247), bottom-right (1605,747), bottom-left (550,747) on the 1672x941 image. Do not subdivide or add lines to the blank face. Keep left third quiet uninterrupted sage wall, with no extra objects or text. No labels, logos, watermarks, screens within screens, ornaments or new props. Photorealistic, restrained contemporary editorial tool, not retro. Output a single finished background image, landscape 16:9.",
+      "sourceSha256": "43f95fd6560b5b5f07fbc9571419cd0ec3dc5a3c4a6809e407812e4d9050b106",
+      "sha256": "2dc54c398c316917649e32d21be33c4b31e912e556092ba72ffb70e3e7e848b3",
+      "outputs": [
+        {
+          "file": "public/images/llm-editor-desktop.webp",
+          "promptSidecar": "public/images/llm-editor-desktop.webp.json",
+          "width": 1672,
+          "height": 941,
+          "bytes": 112748,
+          "sha256": "1921e002c7fd751acbdce0db42c815d5d48e0b79aff19940816f6423e4a95741"
+        },
+        {
+          "file": "public/images/llm-editor-desktop-1200.webp",
+          "promptSidecar": "public/images/llm-editor-desktop-1200.webp.json",
+          "width": 1200,
+          "height": 675,
+          "bytes": 52840,
+          "sha256": "554bdc95c081af9b22be9082cc3ee0542ad295b03df3909b7a5d261876cd10ba"
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "source": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-84d386d5-8799-4396-8927-85daee79cc5b.png",
+      "plate": "assets/plates/llm-editor-mobile.png",
+      "prompt": "Create a PORTRAIT 1:2 production background plate adapting the referenced sage editorial voting console for a phone website. Same matte deep forest powder-coated metal, restrained brass fasteners, warm ivory paper, soft neutral side light, sage tabletop and wall, grounded contact shadows, contemporary manufactured realism. Single instrument occupies almost the entire portrait canvas width. A small pair of paper submission trays is visible behind at the very top, but clearly secondary. The MAIN LARGE BLANK IVORY READING FACE must occupy x=5% to95% and y=17% to94% of the entire portrait image, a nearly front-facing very tall rectangle with minimal perspective. This is essential: the future native phone UI needs 550 CSS-pixel height, so make the face huge, tall, broad, nearly parallel-sided, not a short landscape panel. A very thin green metal border, subtle lower pedestal and small grounded feet only. Crop/simplify secondary hardware to favor the large reading surface. Absolutely no text, numerals, graphics, logos, progress bars, cards, dividers, controls or software UI anywhere. One continuous softly lit blank ivory face. No website header/title/button. Quiet matching green above and on edges. No extra objects, no watermark. Portrait aspect ratio1:2.",
+      "sourceSha256": "094dc67fabf1eee8c51b7ac3df929ff5f95d74318c369c031d7a0f09e60ef833",
+      "sha256": "ff5058ace68014ca87032564e0e34aab101e6595328dd7b75adef3a6ca7f9c30",
+      "outputs": [
+        {
+          "file": "public/images/llm-editor-mobile.webp",
+          "promptSidecar": "public/images/llm-editor-mobile.webp.json",
+          "width": 887,
+          "height": 1774,
+          "bytes": 99378,
+          "sha256": "07d1dcc5d4ed37f49cf7a4499a94dac6c030dc9695a5ade6bc21003f858f3a78"
+        },
+        {
+          "file": "public/images/llm-editor-mobile-640.webp",
+          "promptSidecar": "public/images/llm-editor-mobile-640.webp.json",
+          "width": 640,
+          "height": 1280,
+          "bytes": 40104,
+          "sha256": "4ec0bd81983aa165eb1f9ef32b505add47edbbb969953c60d0030373c08dd9ec"
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { renderDemo } from './demos.js';
 import { renderVideoDemo, videoDemoDisclosure } from './video-demo.js';
 import { renderPaymentGallery } from './payment-gallery.js';
 import { renderFeedbackRain } from './feedback-rain.js';
+import { renderCaseSlots } from './case-slots.js';
 
 function renderVisual(project) {
   const artwork = project.image && !['wildlife', 'knowledge', 'agro'].includes(project.slug) ? `<img class="case-scene-art" src="${project.image}" srcset="${project.image.replace('.webp', '-640.webp')} 640w, ${project.image.replace('.webp', '-1024.webp')} 1024w, ${project.image} 1536w" sizes="(max-width: 640px) 100vw, 65vw" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async" />` : '';
@@ -39,7 +40,7 @@ function renderChapter(project, index) {
 }
 
 export function renderChapters() {
-  document.querySelector('#showcase').innerHTML = featured.map(renderChapter).join('');
+  document.querySelector('#showcase').innerHTML = featured.map(renderChapter).join('') + renderCaseSlots();
   document.querySelector('.scene-nav').innerHTML = featured.map((project) =>
     `<a href="#${project.slug}" data-scene="${project.slug}">${project.name}</a>`
   ).join('');
