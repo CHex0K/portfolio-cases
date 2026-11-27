@@ -1,8 +1,9 @@
 import { escapeHtml } from './utils.js';
-import { telemetrySamples, fieldRoute, reviewProducts, reviewTopics, sentimentNames, wildlifeEvents, paymentProviders } from './data/demo-data.js';
-import { telemetryAt, selectReviews, evaluatePayment, formatMoney } from './demo-logic.js';
+import { telemetrySamples, fieldRoute, wildlifeEvents, paymentProviders } from './data/demo-data.js';
+import { telemetryAt, evaluatePayment, formatMoney } from './demo-logic.js';
 import { renderKnowledgeGallery, initKnowledgeGallery } from './knowledge-gallery.js';
 import { initPaymentGallery } from './payment-gallery.js';
+import { renderFeedbackVideo, initFeedbackVideo } from './feedback-video.js';
 import './case-demos.css';
 import './agro-demo.css';
 import './feedback-demo.css';
@@ -13,7 +14,6 @@ const demoFooter = text => `<footer class="workbench-footer">${text}</footer>`;
 const header = (title, detail = '') => `<header class="workbench-header"><h3>${title}</h3>${detail}</header>`;
 const shell = (id, content) => `<section id="demo-${id}" class="case-workbench ${id}-workbench" aria-label="${{ knowledge: 'Демонстрация поиска по документам', agro: 'Демонстрация анализа телеметрии', feedback: 'Демонстрация анализа отзывов', wildlife: 'Демонстрация разбора фотоловушки', payments: 'Симулятор маршрутизации выплат' }[id]}">${content}</section>`;
 const pressed = (selected, value) => `aria-pressed="${selected === value}"`;
-let feedbackState = { product: 'card', topic: 'app', sentiment: 'all' };
 let paymentState = { amount: 12500, providers: paymentProviders.map(item => ({ ...item })), history: [], sequence: 0 };
 
 const chartX = index => 30 + index / 47 * 450;
@@ -31,21 +31,6 @@ function renderAgro() {
     <div class="telemetry-scenarios" role="group" aria-label="Пример режима работы"><button class="text-action" type="button" data-telemetry="17">Штатная работа</button><button class="text-action" type="button" data-telemetry="32">Рост температуры</button></div>
     <p class="telemetry-assessment" id="telemetry-assessment" role="status">Температура выше обычного диапазона. Эпизод выделен для проверки, причина неисправности не установлена.</p>
     ${demoFooter('Демо · синтетическая телеметрия и схема поля')}`);
-}
-
-function sentimentBar(reviews, label = '') {
-  return `<div class="sentiment-bar" role="img" aria-label="${escapeHtml(label || `Распределение ${reviews.length} отзывов по тональности`)}">${['positive', 'negative', 'neutral'].map(key => `<span class="sentiment-${key}" style="flex:${reviews.filter(item => item.sentiment === key).length}"></span>`).join('')}</div>`;
-}
-function feedbackContent() {
-  const selection = selectReviews(feedbackState.product, feedbackState.topic, feedbackState.sentiment);
-  const topic = reviewTopics.find(item => item.id === feedbackState.topic);
-  return `<div class="review-overview"><span>${selection.productReviews.length} учебных отзывов</span>${sentimentBar(selection.productReviews)}<div class="sentiment-filters" role="group" aria-label="Фильтр тональности"><button type="button" data-sentiment="all" ${pressed(feedbackState.sentiment, 'all')}>Все</button>${Object.entries(sentimentNames).map(([id, label]) => `<button type="button" data-sentiment="${id}" ${pressed(feedbackState.sentiment, id)}><i class="sentiment-${id}" aria-hidden="true"></i>${label} <span>${selection.counts[id]}</span></button>`).join('')}</div></div>
-    <div class="review-analysis"><aside class="review-topics"><h4>Темы отзывов</h4>${reviewTopics.map(item => { const rows = selection.productReviews.filter(review => review.topic === item.id); return `<button type="button" data-review-topic="${item.id}" ${pressed(feedbackState.topic, item.id)}><span><strong>${item.label}</strong><small>${rows.length}</small></span>${sentimentBar(rows, `Тема ${item.label}: ${rows.length} отзыва`)}</button>`; }).join('')}
-      <div class="review-dynamics"><h5>Динамика по неделям</h5><div class="week-columns">${[0, 1, 2, 3].map(week => { const rows = selection.productReviews.filter(item => item.week === week); return `<div><div class="week-stack" role="img" aria-label="Неделя ${week + 1}: ${rows.length} отзыва">${['positive', 'negative', 'neutral'].map(key => `<span class="sentiment-${key}" style="--review-count:${rows.filter(item => item.sentiment === key).length}"></span>`).join('')}</div><span>Нед. ${week + 1}</span></div>`; }).join('')}</div></div>
-    </aside><div class="review-detail"><div class="review-detail-heading"><h4>${topic.label}</h4><span>${selection.visible.length} из ${selection.topicReviews.length}</span></div><p class="review-topic-detail">${topic.detail}</p><div class="review-quotes" aria-live="polite">${selection.visible.length ? selection.visible.map(item => `<blockquote><p>«${escapeHtml(item.text)}»</p><footer><span class="tone-label tone-${item.sentiment}">${sentimentNames[item.sentiment]}</span><span>Неделя ${item.week + 1} · #${String(item.id).padStart(2, '0')}</span></footer></blockquote>`).join('') : '<p class="demo-empty">В этой теме нет отзывов с выбранной тональностью. Выберите «Все» или другую тему.</p>'}</div></div></div>`;
-}
-function renderFeedback() {
-  return shell('feedback', `${header('Отзывы о продуктах', `<label class="visually-hidden" for="review-product">Банковский продукт</label><select id="review-product">${reviewProducts.map(item => `<option value="${item.id}">${item.label}</option>`).join('')}</select>`)}<div class="review-content workbench-scroll" data-lenis-prevent>${feedbackContent()}</div>${demoFooter('Демо · отзывы написаны для примера и не принадлежат реальным клиентам')}`);
 }
 
 function wildlifeStill(item, annotated = true) {
@@ -87,7 +72,7 @@ function paymentBody() {
 }
 
 export function renderDemo(slug) {
-  return ({ knowledge: renderKnowledgeGallery, agro: renderAgro, feedback: renderFeedback, wildlife: renderWildlife, payments: () => shell('payments', paymentBody()) }[slug])?.() || '';
+  return ({ knowledge: renderKnowledgeGallery, agro: renderAgro, feedback: renderFeedbackVideo, wildlife: renderWildlife, payments: () => shell('payments', paymentBody()) }[slug])?.() || '';
 }
 
 function initAgro() {
@@ -134,22 +119,6 @@ function initAgro() {
   update();
 }
 
-function initFeedback() {
-  const root = document.querySelector('#demo-feedback');
-  const update = () => { root.querySelector('.review-content').innerHTML = feedbackContent(); };
-  root.querySelector('#review-product').addEventListener('change', event => { feedbackState.product = event.target.value; update(); });
-  root.addEventListener('click', event => {
-    const topic = event.target.closest('[data-review-topic]');
-    const sentiment = event.target.closest('[data-sentiment]');
-    if (topic) feedbackState.topic = topic.dataset.reviewTopic;
-    if (sentiment) feedbackState.sentiment = sentiment.dataset.sentiment;
-    if (topic || sentiment) {
-      update();
-      root.querySelector(topic ? `[data-review-topic="${feedbackState.topic}"]` : `[data-sentiment="${feedbackState.sentiment}"]`)?.focus({ preventScroll: true });
-    }
-  });
-}
-
 function initWildlife() {
   const root = document.querySelector('#demo-wildlife');
   let selected = 0;
@@ -194,6 +163,6 @@ function initPayments() {
 }
 
 export function initDemos(motion) {
-  initKnowledgeGallery(motion); initAgro(); initFeedback(); initWildlife(); initPayments(); initPaymentGallery(motion);
+  initKnowledgeGallery(motion); initAgro(); initFeedbackVideo(); initWildlife(); initPayments(); initPaymentGallery(motion);
 }
 

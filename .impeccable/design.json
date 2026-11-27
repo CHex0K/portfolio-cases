@@ -3655,7 +3655,7 @@
         "internalStackBreakpoint": "640px",
         "desktopHeights": {
           "agro": "Content-led; min-height: 0; approved responsive geometry in extensions.agroIntegrated.",
-          "feedback": "clamp(560px, 39.9vw, 850px); 600px at 1101-1300px; 680px at <=1100px; auto at <=640px. See feedbackIntegrated.",
+          "feedback": "Natural frame height with16:9 video plus header/footer; no old fixed console height.",
           "wildlife": "min-height 600px",
           "payments": "Disclosure simulator min-height650px; gallery/chapter geometry is in paymentsProduct."
         },
@@ -3664,7 +3664,7 @@
       "anatomy": {
         "knowledge": "Archive Desk around authored product captures,library/document/search,text tabs,phase-specific native paper explanations and two answer sources,native enlargement and real mobile scrolling. See livingArchive/knowledgeProduct;inline instrument retired.",
         "agro": "Generated aerial field beneath native parcel labels, synchronized SVG route/tractor, temperature graph and data readings. Slider, normal/rising-temperature presets and explicit replay over 48 synthetic samples. See agroIntegrated; no diagnosed fault claim.",
-        "feedback": "Native three-product selector, record-derived sentiment distribution, topic drilldown, four weekly bars and matching quotations over 36 authored reviews, in the scoped folded-paper scene. See feedbackIntegrated.",
+        "feedback": "Google Drive service recording in the fixed warm Signals Desk paper frame; former native review desk retired. See feedbackIntegrated.",
         "wildlife": "Generated four-sample atlas, observation list and time strip; prepared labels and bounding boxes for stag, fox and boar; empty frame creates no animal event. Annotation toggle; no live classifier.",
         "payments": "Three actual responsive product captures dominate the chapter; see paymentsProduct. Original amount/availability/route/decision/history instrument remains in native disclosure with independent validation,fallback,local debit/reset and no real transfer."
       },
@@ -3948,114 +3948,14 @@
       }
     },
     "feedbackIntegrated": {
-      "scope": "Feedback-only scoped material-system extension of the incumbent Material Diorama Exhibition. Shared header, other worlds, Living Archive, video and factual source cases remain outside this change.",
-      "mode": "Experience with an embedded Operate instrument",
+      "scope": "User-requested replacement of the native review desk with their Google Drive service video; existing scene/copy/proof preserved.",
+      "mode": "Experience with embedded Google Drive player",
       "sources": [
+        "src/feedback-video.js",
         "src/feedback-demo.css",
-        "src/demos.js",
-        "src/render.js",
-        "src/demo-logic.js",
-        "src/data/demo-data.js"
+        "src/demos.js"
       ],
-      "brief": ".impeccable/surface-briefs/feedback-integrated.md",
-      "authority": {
-        "comp": ".impeccable/mocks/feedback-integrated/signals-desk.png",
-        "selection": ".impeccable/mocks/feedback-integrated/signals-desk.json",
-        "approval": "Assistant-selected Signals Desk from three generated compositions under delegated visual scope and the request to repeat the agriculture integration process. Not explicit user pixel approval.",
-        "font": "Existing self-hosted Cyrillic Manrope retained. Font-match CLI measured 40.2px headline cap height but could not resolve its candidate-ranking browser.",
-        "data": "Existing authored records remain the source of chart lengths and displayed values, including where generated-comp lengths differ."
-      },
-      "themePolicy": "Scene and ten rendered console roles remain fixed in both portfolio themes. The feedback-scoped workbench color-scheme: light rule matches the shared explicit-dark selector specificity (0,3,0) and is loaded later, so the native select and menu remain light. Shared header and other chapters retain incumbent theme behavior.",
-      "colors": {
-        "feedback-scene-ground": "{colors.feedback-scene-ground}",
-        "feedback-scene-ink": "{colors.feedback-scene-ink}",
-        "feedback-scene-muted": "{colors.feedback-scene-muted}",
-        "feedback-console-ground": "{colors.feedback-console-ground}",
-        "feedback-console-surface": "{colors.feedback-console-surface}",
-        "feedback-console-ink": "{colors.feedback-console-ink}",
-        "feedback-console-muted": "{colors.feedback-console-muted}",
-        "feedback-console-line": "{colors.feedback-console-line}",
-        "feedback-console-accent": "{colors.feedback-console-accent}",
-        "feedback-console-selected": "{colors.feedback-console-selected}",
-        "feedback-positive": "{colors.feedback-positive}",
-        "feedback-negative": "{colors.feedback-negative}",
-        "feedback-neutral": "{colors.feedback-neutral}",
-        "feedback-tone-positive": "{colors.feedback-tone-positive}",
-        "feedback-tone-negative": "{colors.feedback-tone-negative}",
-        "feedback-tone-neutral": "{colors.feedback-tone-neutral}",
-        "feedback-console-border": "{colors.feedback-console-border}",
-        "feedback-focus": "{colors.feedback-focus}",
-        "feedback-selection": "{colors.feedback-selection}",
-        "feedback-scrollbar": "{colors.feedback-scrollbar}",
-        "feedback-field-ground": "{colors.feedback-field-ground}",
-        "feedback-field-line": "{colors.feedback-field-line}",
-        "feedback-header": "{colors.feedback-header}",
-        "feedback-footer": "{colors.feedback-footer}",
-        "feedback-topic-hover": "{colors.feedback-topic-hover}",
-        "feedback-console-shadow": "{colors.feedback-console-shadow}",
-        "feedback-proof-line": "{colors.feedback-proof-line}"
-      },
-      "typography": {
-        "headline": "{typography.feedback-headline}",
-        "description": "{typography.feedback-description}",
-        "headline-tablet": "{typography.feedback-headline-tablet}",
-        "headline-mobile": "{typography.feedback-headline-mobile}",
-        "body": "{typography.feedback-body}",
-        "console-title": "{typography.feedback-console-title}",
-        "select": "{typography.feedback-select}",
-        "section-title": "{typography.feedback-section-title}",
-        "topic": "{typography.feedback-topic}",
-        "dynamics-title": "{typography.feedback-dynamics-title}",
-        "metadata": "{typography.feedback-metadata}"
-      },
-      "layout": {
-        "chapterWidth": "min(2280px, 90%); margin-left 3.2%; margin-right auto",
-        "chapterColumns": "minmax(0, .205fr) minmax(0, .795fr)",
-        "chapterGap": "{spacing.feedback-chapter-gap}",
-        "chapterMinimum": "max(100svh, 57.15vw)",
-        "chapterPadding": "clamp(64px, 5.18vw, 130px) clamp(36px, 3vw, 70px) on the block axis",
-        "inset": "{spacing.feedback-inset}",
-        "consoleHeight": "clamp(560px, 39.9vw, 850px)",
-        "consoleRadius": "{rounded.feedback-console}",
-        "analysisColumns": "minmax(0, .395fr) minmax(0, .605fr)",
-        "analysisGap": "{spacing.feedback-analysis-gap}",
-        "proof": "74% width after the console; original award and qualified contribution; full width tablet and stacked phone.",
-        "narrowDesktop": "1101-1300px: chapter 94% wide at 3% left, columns .22fr/.78fr, headline 43px, console 600px.",
-        "tablet": "<=1100px: one chapter column, width calc(100% - 64px), 32px gutters/row gap, 26px insets, 46px headline, 680px console, analysis .35fr/.65fr.",
-        "phone": "<=640px: 16px gutters, 18px insets, 39px headline, 14px console body, 15px console radius, natural height; full-width select; topics and weekly bars precede quotes; proof follows in flow.",
-        "phoneScene": "Native 1024x1536 portrait selected at <=640px; height min(100%, 1400px), object-position center top, CSS fade over final 20% into scene ground."
-      },
-      "depth": {
-        "consoleShadow": "0 22px 40px {colors.feedback-console-shadow}, inset 0 1px 1px #fffdf7",
-        "consoleBorder": "1px solid {colors.feedback-console-border}",
-        "paperGrain": "feedback-paper.webp repeats at background-size 600px and opacity .36 in a noninteractive pseudo-element beneath semantic children.",
-        "scene": "Opaque peach paper photography with folded coral and ivory message strips at outer right corners; no pointer events.",
-        "focus": "2px outline in {colors.feedback-focus}, 3px offset.",
-        "scrollbar": "Thin; {colors.feedback-scrollbar} on {colors.feedback-field-ground}.",
-        "proofLine": "1px solid {colors.feedback-proof-line}"
-      },
-      "interaction": {
-        "records": 36,
-        "products": 3,
-        "weeks": 4,
-        "initial": {
-          "product": "card",
-          "topic": "app",
-          "sentiment": "all",
-          "productRecords": 12,
-          "positive": 5,
-          "negative": 4,
-          "neutral": 3,
-          "visibleQuotes": 4
-        },
-        "product": "Native labelled select; changing product retains the selected topic and tone.",
-        "topics": "Three native pressed-state topic buttons; selected fill uses feedback-console-selected; hover uses feedback-topic-hover.",
-        "sentiment": "All/positive/negative/neutral native buttons; selected text is underlined and weight 600 with aria-pressed. Visible labels accompany semantic colors.",
-        "distribution": "Overview counts and bars are computed over all records for the selected product; topic bars use each topic; weekly stacks use product records per week. Topic/tone drilldown filters only quotation detail.",
-        "quotes": "Actual HTML blockquotes, tone/week/record labels, polite live region; an empty state offers All or another topic. Activated filter regains focus after rerender.",
-        "disclosure": "Демо · отзывы написаны для примера и не принадлежат реальным клиентам",
-        "facts": "Original first-place 2025 award and qualified team contribution for Gazprombank remain unchanged; prepared examples are not real customer records or live model output."
-      },
+      "themePolicy": "Fixed light warm frame over the existing peach scene in both themes.",
       "assets": [
         {
           "name": "scene",
@@ -4098,33 +3998,121 @@
           "role": "Fine ivory material grain underneath native workspace text and controls."
         }
       ],
-      "provenance": "Three independent generated production layers; exact prompts are bound by adjacent WebP JSON sidecars and .impeccable/mocks/feedback-integrated/assets.json. Signals Desk is reference-only. No core UI is baked into a shipping raster.",
-      "evidence": {
-        "captures": [
-          ".impeccable/review/feedback-1659.png",
-          ".impeccable/review/feedback-1440.png",
-          ".impeccable/review/feedback-2534.png",
-          ".impeccable/review/feedback-768.png",
-          ".impeccable/review/feedback-390.png",
-          ".impeccable/review/feedback-320.png"
-        ],
-        "artifactAliases": [
-          "artifacts/case-feedback-desktop.png",
-          "artifacts/case-feedback-mobile.png"
-        ],
-        "qa": ".impeccable/review/feedback-qa.json",
-        "implementationChecks": 154,
-        "layouts": 16,
-        "errors": 0,
-        "browser": "Browser plugin unavailable; local Chrome via Playwright.",
-        "detector": ".impeccable/review/feedback-detector.json",
-        "detectorResult": "0 primary, 17 advisory scoped token additions before documentation; not an independent finish verdict.",
-        "mechanicalGates": "Saved full-review evidence reports hero 0.8675 and responsive 0.8031; these are mechanical readings, not a finish verdict.",
-        "reviewStatus": "Initial full review: fix for fixed-light native browser surfaces and finished-system persistence. Appended scoped verdict scores both findings Resolved, validates all six recaptures, observes no fix-induced regression in the reviewed source, records or recaptures, and returns disposition: ship. This covers those two corrections and their inspected regression scope, not a new full-surface review; the initial full review remains preserved.",
-        "documentation": ".impeccable/review/feedback-integrated-documentation.md",
-        "nativeMenuCheck": ".impeccable/review/feedback-native-menu-check.json",
-        "nativeMenuResult": "Computed native-select color scheme light in all 16 layouts; Alt+ArrowDown, ArrowDown, Enter selects app in both themes.",
-        "finishReview": ".impeccable/review/feedback-integrated-finish-review.md"
+      "embed": {
+        "fileId": "14fYtDX0tuuCPMwi6VKtQwujRsSEW5pfA",
+        "source": "https://drive.google.com/file/d/14fYtDX0tuuCPMwi6VKtQwujRsSEW5pfA/preview",
+        "aspectRatio": "16 / 9",
+        "autoplay": false,
+        "fullScreen": true,
+        "lazyVisibleLoad": true,
+        "offscreenAndHiddenUnload": true,
+        "returnBehavior": "Reload paused preview at beginning",
+        "localMediaCopy": false
+      },
+      "colors": {
+        "ground": "#fff9f2",
+        "ink": "#432c24",
+        "muted": "#765747",
+        "line": "#e7c5b1",
+        "frameLine": "#fff0e4",
+        "playerGround": "#1c2421",
+        "header": "rgb(250 233 222 / 68%)"
+      },
+      "layout": {
+        "frameRadius": "18px;15px at <=640px",
+        "player": "responsive 16:9",
+        "copyStackBreakpoint": "1100px",
+        "mobileInset": "16px",
+        "headerFontSize": "17px;15px phone",
+        "supportingFontSize": "12px;10px phone footer"
+      },
+      "depth": "Existing warm structural shadow and600px repeated photographic paper; same scene production rasters.",
+      "provenance": "User-supplied Drive recording; existing generated scene assets unchanged. No local video copy.",
+      "verification": {
+        "layoutChecks": 14,
+        "actualPlayback": "Confirmed advancement to7.5seconds, readyState4, duration133.79seconds in anonymous Chrome.",
+        "historicalReports": "Earlier native-desk QA/review remains historical."
+      },
+      "retiredNativeDesk": {
+        "typography": {
+          "headline": "{typography.feedback-headline}",
+          "description": "{typography.feedback-description}",
+          "headline-tablet": "{typography.feedback-headline-tablet}",
+          "headline-mobile": "{typography.feedback-headline-mobile}",
+          "body": "{typography.feedback-body}",
+          "console-title": "{typography.feedback-console-title}",
+          "select": "{typography.feedback-select}",
+          "section-title": "{typography.feedback-section-title}",
+          "topic": "{typography.feedback-topic}",
+          "dynamics-title": "{typography.feedback-dynamics-title}",
+          "metadata": "{typography.feedback-metadata}"
+        },
+        "layout": {
+          "chapterWidth": "min(2280px, 90%); margin-left 3.2%; margin-right auto",
+          "chapterColumns": "minmax(0, .205fr) minmax(0, .795fr)",
+          "chapterGap": "{spacing.feedback-chapter-gap}",
+          "chapterMinimum": "max(100svh, 57.15vw)",
+          "chapterPadding": "clamp(64px, 5.18vw, 130px) clamp(36px, 3vw, 70px) on the block axis",
+          "inset": "{spacing.feedback-inset}",
+          "consoleHeight": "clamp(560px, 39.9vw, 850px)",
+          "consoleRadius": "{rounded.feedback-console}",
+          "analysisColumns": "minmax(0, .395fr) minmax(0, .605fr)",
+          "analysisGap": "{spacing.feedback-analysis-gap}",
+          "proof": "74% width after the console; original award and qualified contribution; full width tablet and stacked phone.",
+          "narrowDesktop": "1101-1300px: chapter 94% wide at 3% left, columns .22fr/.78fr, headline 43px, console 600px.",
+          "tablet": "<=1100px: one chapter column, width calc(100% - 64px), 32px gutters/row gap, 26px insets, 46px headline, 680px console, analysis .35fr/.65fr.",
+          "phone": "<=640px: 16px gutters, 18px insets, 39px headline, 14px console body, 15px console radius, natural height; full-width select; topics and weekly bars precede quotes; proof follows in flow.",
+          "phoneScene": "Native 1024x1536 portrait selected at <=640px; height min(100%, 1400px), object-position center top, CSS fade over final 20% into scene ground."
+        },
+        "interaction": {
+          "records": 36,
+          "products": 3,
+          "weeks": 4,
+          "initial": {
+            "product": "card",
+            "topic": "app",
+            "sentiment": "all",
+            "productRecords": 12,
+            "positive": 5,
+            "negative": 4,
+            "neutral": 3,
+            "visibleQuotes": 4
+          },
+          "product": "Native labelled select; changing product retains the selected topic and tone.",
+          "topics": "Three native pressed-state topic buttons; selected fill uses feedback-console-selected; hover uses feedback-topic-hover.",
+          "sentiment": "All/positive/negative/neutral native buttons; selected text is underlined and weight 600 with aria-pressed. Visible labels accompany semantic colors.",
+          "distribution": "Overview counts and bars are computed over all records for the selected product; topic bars use each topic; weekly stacks use product records per week. Topic/tone drilldown filters only quotation detail.",
+          "quotes": "Actual HTML blockquotes, tone/week/record labels, polite live region; an empty state offers All or another topic. Activated filter regains focus after rerender.",
+          "disclosure": "Демо · отзывы написаны для примера и не принадлежат реальным клиентам",
+          "facts": "Original first-place 2025 award and qualified team contribution for Gazprombank remain unchanged; prepared examples are not real customer records or live model output."
+        },
+        "evidence": {
+          "captures": [
+            ".impeccable/review/feedback-1659.png",
+            ".impeccable/review/feedback-1440.png",
+            ".impeccable/review/feedback-2534.png",
+            ".impeccable/review/feedback-768.png",
+            ".impeccable/review/feedback-390.png",
+            ".impeccable/review/feedback-320.png"
+          ],
+          "artifactAliases": [
+            "artifacts/case-feedback-desktop.png",
+            "artifacts/case-feedback-mobile.png"
+          ],
+          "qa": ".impeccable/review/feedback-qa.json",
+          "implementationChecks": 154,
+          "layouts": 16,
+          "errors": 0,
+          "browser": "Browser plugin unavailable; local Chrome via Playwright.",
+          "detector": ".impeccable/review/feedback-detector.json",
+          "detectorResult": "0 primary, 17 advisory scoped token additions before documentation; not an independent finish verdict.",
+          "mechanicalGates": "Saved full-review evidence reports hero 0.8675 and responsive 0.8031; these are mechanical readings, not a finish verdict.",
+          "reviewStatus": "Initial full review: fix for fixed-light native browser surfaces and finished-system persistence. Appended scoped verdict scores both findings Resolved, validates all six recaptures, observes no fix-induced regression in the reviewed source, records or recaptures, and returns disposition: ship. This covers those two corrections and their inspected regression scope, not a new full-surface review; the initial full review remains preserved.",
+          "documentation": ".impeccable/review/feedback-integrated-documentation.md",
+          "nativeMenuCheck": ".impeccable/review/feedback-native-menu-check.json",
+          "nativeMenuResult": "Computed native-select color scheme light in all 16 layouts; Alt+ArrowDown, ArrowDown, Enter selects app in both themes.",
+          "finishReview": ".impeccable/review/feedback-integrated-finish-review.md"
+        }
       }
     },
     "paymentsProduct": {
