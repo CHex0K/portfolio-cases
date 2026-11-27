@@ -1,6 +1,7 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { initCasePaging } from './case-paging.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -13,6 +14,8 @@ export function initMotion() {
   let introPlayed = false;
   let resizeTimer;
   let selectedChapter = null;
+  let paused = false;
+  let fallbackScroll = null;
 
   function selectChapter(id) {
     if (selectedChapter === id) return;
@@ -24,18 +27,35 @@ export function initMotion() {
     document.dispatchEvent(new CustomEvent('portfolio:chapterchange', { detail: { id } }));
   }
 
+  function scrollToPosition(top, { immediate = false, onComplete } = {}) {
+    fallbackScroll?.kill();
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (lenis) {
+      lenis.scrollTo(Math.max(0, top), { immediate: immediate || reduceMotion, duration: .7, lock: true, force: true, onComplete });
+    } else if (immediate || reduceMotion) {
+      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
+      onComplete?.();
+    } else {
+      const position = { top: window.scrollY };
+      fallbackScroll = gsap.to(position, { top: Math.max(0, top), duration: .7, ease: 'power3.out', onUpdate: () => window.scrollTo({ top: position.top, behavior: 'instant' }), onComplete });
+    }
+  }
+
+  const paging = initCasePaging({
+    scrollTo: (top, onComplete, immediate = false) => scrollToPosition(top, { immediate, onComplete }),
+    interruptScroll: () => { fallbackScroll?.kill(); lenis?.scrollTo(window.scrollY, { immediate: true, force: true }); },
+    selectChapter,
+    isSuspended: () => paused || Boolean(document.querySelector('dialog[open]')),
+  });
+
   media.add({
     desktop: '(min-width: 901px) and (min-height: 700px)',
     reduceMotion: '(prefers-reduced-motion: reduce)',
   }, ({ conditions }) => {
     const { desktop, reduceMotion } = conditions;
-    // A local scroll story owns its sticky region; avoid nesting the chapter stack around it.
-    const hasLocalStory = chapters.some(chapter => chapter.querySelector('.archive-scene'));
-    const canPin = desktop && !reduceMotion && !hasLocalStory && chapters.every(chapter => chapter.offsetHeight <= innerHeight + 2);
     anchors.clear();
 
-    chapters.forEach((chapter, index) => {
-      // Track each chapter's original document position even while it is pinned.
+    chapters.forEach((chapter) => {
       const marker = ScrollTrigger.create({
         trigger: chapter,
         start: 'top top+=16',
@@ -44,46 +64,9 @@ export function initMotion() {
         onEnterBack: () => selectChapter(chapter.id),
       });
       anchors.set(chapter.id, marker);
-
-      if (!canPin) return;
-      if (index < chapters.length - 1) {
-        ScrollTrigger.create({
-          trigger: chapter,
-          start: 'top top',
-          endTrigger: chapters[chapters.length - 1],
-          end: 'top top',
-          pin: true,
-          pinSpacing: false,
-          anticipatePin: 1,
-        });
-        gsap.to(chapter.querySelector('.chapter-inner'), {
-          scale: .965,
-          opacity: .28,
-          y: -22,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: chapters[index + 1],
-            start: 'top bottom',
-            end: 'top top',
-            scrub: .6,
-          },
-        });
-      }
-      const artwork = chapter.querySelector('.wildlife-frame, .scene-image');
-      if (artwork) gsap.fromTo(artwork, { y: 28 }, {
-        y: -15,
-        ease: 'none',
-        scrollTrigger: { trigger: chapter, start: 'top bottom', end: 'bottom top', scrub: 1 },
-      });
     });
-
-    const visibility = ScrollTrigger.create({
-      trigger: '#showcase', start: 'top center', end: 'bottom top+=80',
-      onToggle: ({ isActive }) => {
-        sceneNav.classList.toggle('is-visible', isActive && canPin);
-        sceneNav.inert = !(isActive && canPin);
-      },
-    });
+    sceneNav.classList.remove('is-visible');
+    sceneNav.inert = true;
 
     if (desktop && !reduceMotion) {
       lenis = new Lenis({ lerp: .095, smoothWheel: true, syncTouch: false });
@@ -100,7 +83,6 @@ export function initMotion() {
         gsap.ticker.remove(tick);
         lenis?.destroy();
         lenis = null;
-        visibility.kill();
         sceneNav.classList.remove('is-visible');
         sceneNav.inert = true;
         anchors.clear();
@@ -112,12 +94,12 @@ export function initMotion() {
   function goTo(hash, immediate = false) {
     const target = document.getElementById(hash.slice(1));
     if (!target) return;
+    paging.cancel();
     const marker = anchors.get(target.id);
     if (marker) selectChapter(target.id);
-    const top = marker ? marker.start + 16 : target.getBoundingClientRect().top + window.scrollY - 70;
-    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (lenis) lenis.scrollTo(Math.max(0, top), { immediate, duration: 1.25 });
-    else window.scrollTo({ top: Math.max(0, top), behavior: immediate || reduceMotion ? 'instant' : 'smooth' });
+    const isCaseStop = target.matches('.chapter, .case-slot') || target.id === 'marketing-slots';
+    const top = paging.enabled() && isCaseStop ? target.getBoundingClientRect().top + window.scrollY : marker ? marker.start + 16 : target.getBoundingClientRect().top + window.scrollY - 70;
+    scrollToPosition(top, { immediate });
   }
 
   document.addEventListener('click', (event) => {
@@ -144,14 +126,17 @@ export function initMotion() {
   window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
   // A viewport can become too short for a chapter without crossing a width breakpoint.
   const handleResize = () => {
+    paging.cancel();
+    fallbackScroll?.kill();
+    lenis?.scrollTo(window.scrollY, { immediate: true, force: true });
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => gsap.matchMediaRefresh(), 180);
   };
   window.addEventListener('resize', handleResize);
 
   return {
-    stop: () => lenis?.stop(),
-    start: () => lenis?.start(),
-    destroy: () => { clearTimeout(resizeTimer); window.removeEventListener('resize', handleResize); media.revert(); },
+    stop: () => { paused = true; paging.cancel(); fallbackScroll?.kill(); lenis?.stop(); },
+    start: () => { paused = false; lenis?.start(); },
+    destroy: () => { paging.destroy(); fallbackScroll?.kill(); clearTimeout(resizeTimer); window.removeEventListener('resize', handleResize); media.revert(); },
   };
 }

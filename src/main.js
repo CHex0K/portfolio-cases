@@ -6,6 +6,7 @@ import './banner-city.css';
 import './palette-fan.css';
 import './llm-editor.css';
 import './marketplace-gallery.css';
+import './case-paging.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
 import { initCatalog } from './catalog.js';

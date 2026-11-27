@@ -22,6 +22,7 @@ Present real project cases as an immersive website. Scrolling should move visito
 
 - Build locally in the current repository. Do not register or publish a hosted site.
 - Provide scroll driven case exploration, case details, and access to all 47 source cases.
+- The user requested one wheel gesture per case and settled full-window case backgrounds. On fine-pointer viewports at least 1101x700, `case-paging` moves between original and marketing cases, the marketing index and the catalog boundary. One gesture's momentum is consumed until the transition and a 240ms quiet period finish. Real nested scrollers, dialogs, keyboard interaction and ordinary catalog scrolling remain available; touch/narrow/short layouts retain natural flow. Reduced motion makes transitions immediate. Case backgrounds are at least 100svh; longer authored content remains in the document. Archive's long sticky story is disabled in this mode, keeping its manual stage controls.
 - The user delegated visual direction and technology choices and requested a distinctive, contemporary, professional result.
 - Preserve team contribution wording and distinguish implemented results from estimates and hypothetical scenarios.
 - Generated scenes and sample interactive data are illustrations, not screenshots or evidence of actual deployments.

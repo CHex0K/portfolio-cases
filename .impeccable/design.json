@@ -5052,6 +5052,28 @@
         "phoneWorldCapture": "Full phone-world capture uses a 1000px-high viewport to include complete 390px-wide artwork; geometry remains width-based."
       },
       "notCanonized": "Mask black is not visible ink. Feature HEX data, compact instrument type and local corner geometry do not become global palette, typography or shape rules. Pre-existing unrelated drift is not repaired."
+    },
+    "casePaging": {
+      "scope": "Desktop wheel navigation through the existing portfolio",
+      "enabled": "min-width1101px and min-height700px and pointer:fine",
+      "sources": [
+        "src/case-paging.js",
+        "src/case-paging.css",
+        "src/motion.js",
+        "src/knowledge-gallery.js"
+      ],
+      "geometry": "Case backgrounds and marketing index at least100svh; taller authored content retained",
+      "gesture": "One stop per wheel gesture,0.7second transition plus240ms quiet lock; instant reduced motion",
+      "preserved": [
+        "Nested scrollers",
+        "Dialogs",
+        "Keyboard/native document reading",
+        "Anchor/history navigation",
+        "Natural touch/narrow/short layout scrolling",
+        "Ordinary catalog scrolling"
+      ],
+      "archive": "Manual3stage controls; no long local sticky story in paging mode",
+      "qa": ".impeccable/review/case-paging-qa.json"
     }
   },
   "components": [

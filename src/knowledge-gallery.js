@@ -185,7 +185,7 @@ export function initKnowledgeGallery(motion) {
     const visualHeight = Math.max(gallery.offsetHeight, sheet.offsetTop + sheet.offsetHeight);
     const frameHeight = Math.max(visualHeight, chapter.querySelector('.chapter-copy').offsetHeight) + 48;
     const canFit = frameHeight <= innerHeight - 80;
-    chapter.classList.toggle('archive-scroll', innerWidth >= 1101 && innerHeight >= 720 && !reducedMotion.matches && canFit);
+    chapter.classList.toggle('archive-scroll', !document.documentElement.classList.contains('case-paging') && innerWidth >= 1101 && innerHeight >= 720 && !reducedMotion.matches && canFit);
     if (!chapter.classList.contains('archive-scroll')) gallery.style.removeProperty('--archive-drift');
     scheduleScroll();
   }
@@ -195,6 +195,7 @@ export function initKnowledgeGallery(motion) {
   }, { rootMargin: '100px 0px' }).observe(chapter);
   window.addEventListener('scroll', scheduleScroll, { passive: true });
   window.addEventListener('resize', configureScroll, { passive: true });
+  document.addEventListener('portfolio:pagingchange', configureScroll);
   reducedMotion.addEventListener('change', configureScroll);
   mainImage.addEventListener('load', () => { positionScreenshot(); configureScroll(); });
   document.fonts.ready.then(configureScroll);

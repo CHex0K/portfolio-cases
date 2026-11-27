@@ -1,0 +1,16 @@
+/* A settled case fills the viewport; authored layouts may remain taller to keep all content. */
+.case-paging #showcase .chapter,
+.case-paging #showcase .case-slot {
+  min-height: 100svh;
+}
+.case-paging .case-slot:not(.chapter) > .case-slot-inner {
+  min-height: 100svh;
+  padding-block: 110px 80px;
+}
+.case-paging .case-slots-header {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: 110px 80px;
+}
