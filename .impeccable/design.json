@@ -2821,6 +2821,31 @@
         "role": "neutral",
         "displayName": "graphite-video-ground",
         "scope": "video graphite scene"
+      },
+      "feedback-stream-card": {
+        "role": "neutral",
+        "displayName": "Feedback stream card",
+        "scope": "decorative review background"
+      },
+      "feedback-stream-ink": {
+        "role": "neutral",
+        "displayName": "Feedback stream ink",
+        "scope": "decorative review background"
+      },
+      "feedback-stream-like": {
+        "role": "neutral",
+        "displayName": "Feedback stream like",
+        "scope": "decorative review background"
+      },
+      "feedback-stream-dislike": {
+        "role": "neutral",
+        "displayName": "Feedback stream dislike",
+        "scope": "decorative review background"
+      },
+      "feedback-stream-stars": {
+        "role": "neutral",
+        "displayName": "Feedback stream stars",
+        "scope": "decorative review background"
       }
     },
     "typographyMeta": {
@@ -3664,7 +3689,7 @@
       "anatomy": {
         "knowledge": "Archive Desk around authored product captures,library/document/search,text tabs,phase-specific native paper explanations and two answer sources,native enlargement and real mobile scrolling. See livingArchive/knowledgeProduct;inline instrument retired.",
         "agro": "Generated aerial field beneath native parcel labels, synchronized SVG route/tractor, temperature graph and data readings. Slider, normal/rising-temperature presets and explicit replay over 48 synthetic samples. See agroIntegrated; no diagnosed fault claim.",
-        "feedback": "Google Drive service recording in the fixed warm Signals Desk paper frame; former native review desk retired. See feedbackIntegrated.",
+        "feedback": "User Drive recording over native accumulating demonstration review columns; pause/reduced-motion/offscreen lifecycle supported. See feedbackIntegrated.",
         "wildlife": "Generated four-sample atlas, observation list and time strip; prepared labels and bounding boxes for stag, fox and boar; empty frame creates no animal event. Annotation toggle; no live classifier.",
         "payments": "Three actual responsive product captures dominate the chapter; see paymentsProduct. Original amount/availability/route/decision/history instrument remains in native disclosure with independent validation,fallback,local debit/reset and no real transfer."
       },
@@ -3948,12 +3973,13 @@
       }
     },
     "feedbackIntegrated": {
-      "scope": "User-requested replacement of the native review desk with their Google Drive service video; existing scene/copy/proof preserved.",
+      "scope": "User-requested accumulating review background behind the existing Drive video. Original title/description and media source retained; bottom award/contribution plaque removed from the chapter overview.",
       "mode": "Experience with embedded Google Drive player",
       "sources": [
         "src/feedback-video.js",
         "src/feedback-demo.css",
-        "src/demos.js"
+        "src/demos.js",
+        "src/feedback-rain.js"
       ],
       "themePolicy": "Fixed light warm frame over the existing peach scene in both themes.",
       "assets": [
@@ -4016,7 +4042,14 @@
         "line": "#e7c5b1",
         "frameLine": "#fff0e4",
         "playerGround": "#1c2421",
-        "header": "rgb(250 233 222 / 68%)"
+        "header": "rgb(250 233 222 / 68%)",
+        "stream": {
+          "card": "#fff9f2",
+          "ink": "#593f33",
+          "like": "#4e7a62",
+          "dislike": "#b56c53",
+          "stars": "#b2874a"
+        }
       },
       "layout": {
         "frameRadius": "18px;15px at <=640px",
@@ -4024,14 +4057,26 @@
         "copyStackBreakpoint": "1100px",
         "mobileInset": "16px",
         "headerFontSize": "17px;15px phone",
-        "supportingFontSize": "12px;10px phone footer"
+        "supportingFontSize": "12px;10px phone footer",
+        "videoWidth": "min(100%,62vw) desktop;100% at<=1100px",
+        "caseCard": {
+          "radius": "12px",
+          "padding": "clamp(20px,1.4vw,32px);22px phone",
+          "background": "#fff9f2",
+          "title": "clamp(32px,2.5vw,50px)",
+          "author": "Александр Зеленцов / Автор кейса",
+          "originalCopyPreserved": true
+        }
       },
       "depth": "Existing warm structural shadow and600px repeated photographic paper; same scene production rasters.",
-      "provenance": "User-supplied Drive recording; existing generated scene assets unchanged. No local video copy.",
+      "provenance": "User Drive video remains remote; existing paper texture frames it. Static scene/portrait assets retired from rendering. Eight independently generated illustrative attachments are traced by assets/feedback-rain-photos.json and their embedded/sidecar metadata.",
       "verification": {
         "layoutChecks": 14,
         "actualPlayback": "Confirmed advancement to7.5seconds, readyState4, duration133.79seconds in anonymous Chrome.",
-        "historicalReports": "Earlier native-desk QA/review remains historical."
+        "historicalReports": "Earlier native-desk QA/review remains historical.",
+        "stream": "27 browser checks passed; actual Drive video advanced over the active background. Final copy-shield/layout follow-up at1717/1280/390.",
+        "denseBackground": "36 focused browser checks passed at2534/1717/1280/768/390/320; full width/height coverage, responsive cleanup, timers/pause, reduced motion and case action verified. No runtime errors.",
+        "scrollAnchoringFix": "28 focused checks passed at1725/768/390px. Reproduced666px unwanted drift before exclusion; after the fix,0px drift over18seconds while reviews continued arriving. Bottom plaque removal, ordinary wheel scrolling, pause/resume and case details verified. Evidence:.impeccable/review/feedback-scroll-fix-qa.json; production build passed."
       },
       "retiredNativeDesk": {
         "typography": {
@@ -4113,6 +4158,47 @@
           "nativeMenuResult": "Computed native-select color scheme light in all 16 layouts; Alt+ArrowDown, ArrowDown, Enter selects app in both themes.",
           "finishReview": ".impeccable/review/feedback-integrated-finish-review.md"
         }
+      },
+      "backgroundStream": {
+        "source": "src/feedback-rain.js",
+        "scrollAnchoring": "overflow-anchor:none on the decorative layer excludes its subtree from page scroll anchoring.",
+        "examples": 18,
+        "columns": 10,
+        "mobileColumns": 2,
+        "mobileBreakpoint": "640px",
+        "maxCardsPerColumn": 26,
+        "maxDomCards": 260,
+        "initialCardsPerColumn": 8,
+        "startDelaysMs": "650+(column*1379)%4200",
+        "baseIntervalsMs": "5200+(column*971)%3200",
+        "intervalVariation": "cursor%3*430ms",
+        "arrivalMs": 1050,
+        "shiftMs": 780,
+        "reactionDelayMs": 1150,
+        "reactionMs": 340,
+        "behavior": "Prepend separate messages, push existing stack down with FLIP; trim oldest below the background clip. No continuous scrolling track or render loop.",
+        "semantics": "Decorative aria-hidden/inert/pointer-events:none layer; written examples and generated attachment photos, not actual customer data.",
+        "pause": "Visible toggle; stop timers and pause per-column Web Animations offscreen/hidden/pagehide; reduced motion starts static, explicit opt-in skips animation.",
+        "foreground": "Opaque ivory author review card, original title/description/action, avatar/name/Автор кейса and NLP footer; no faded ground halo.",
+        "photoManifest": "assets/feedback-rain-photos.json",
+        "photoFiles": [
+          "public/images/feedback-review-coffee.webp",
+          "public/images/feedback-review-headphones.webp",
+          "public/images/feedback-review-bank-card.webp",
+          "public/images/feedback-review-sneakers.webp",
+          "public/images/feedback-review-hotel.webp",
+          "public/images/feedback-review-groceries.webp",
+          "public/images/feedback-review-parcel.webp",
+          "public/images/feedback-review-delivery.webp"
+        ],
+        "responsiveColumns": {
+          "2200px+": 10,
+          "1600-2199px": 8,
+          "1101-1599px": 6,
+          "641-1100px": 4,
+          "<=640px": 2
+        },
+        "coverage": "Visible columns fill chapter height+320px; ResizeObserver/font readiness/arrivals refill coverage; hidden columns are cleared."
       }
     },
     "paymentsProduct": {
