@@ -68,6 +68,7 @@ export function renderVideoDemo() {
     <div class="analysis-stage">
       <img class="analysis-film-ribbon" src="/images/video-film-ribbon.png" alt="" loading="lazy" decoding="async" aria-hidden="true" />
       <section class="video-workspace" id="video-workspace" aria-label="Демонстрационный интерфейс видеоаналитики">
+        <div class="analysis-contact-shadows" aria-hidden="true"><span class="analysis-contact-shadow analysis-contact-shadow--tv"></span><span class="analysis-contact-shadow analysis-contact-shadow--tablet"></span><span class="analysis-contact-shadow analysis-contact-shadow--tv-left"></span><span class="analysis-contact-shadow analysis-contact-shadow--tv-right"></span><span class="analysis-contact-shadow analysis-contact-shadow--cable"></span></div>
         <div class="analysis-native" data-video-content>${renderExample(examples[0])}</div>
         <img class="video-apparatus" src="/images/video-graphite-hardware-open.png" width="1732" height="908" alt="" loading="lazy" decoding="async" aria-hidden="true" />
         <div class="robot-cast" id="robot-cast" aria-hidden="true">

@@ -1,8 +1,8 @@
-.chapter.chapter-video { --scene-ground: #a13d27; padding-block: 88px 28px; background-image: url('/images/video-studio-ground.png'); background-size: 100% 100%; background-repeat: no-repeat; }
+.chapter.chapter-video { --scene-ground: #a13d27; --video-copy-width: clamp(220px, 15.4vw, 265px); --video-scene-offset: calc((var(--video-copy-width) + 20px) / 2); padding-block: 88px 28px; background-image: url('/images/video-studio-ground.png'); background-size: auto 200%; background-position: center top; background-repeat: no-repeat; }
 .chapter.chapter-video .chapter-inner {
   width: min(1800px, calc(100% - 96px));
   min-height: calc(100dvh - 116px);
-  grid-template-columns: clamp(220px, 15.4vw, 265px) minmax(0, 1fr);
+  grid-template-columns: var(--video-copy-width) minmax(0, 1fr);
   column-gap: 20px;
   align-items: start;
   align-content: start;
@@ -20,7 +20,9 @@
 .chapter.chapter-video .chapter-proof > p:last-child { max-width: 340px; }
 .chapter.chapter-video .chapter-copy, .chapter.chapter-video .chapter-proof { position: relative; z-index: 2; }
 .analysis-stage { position: relative; isolation: isolate; }
-.analysis-film-ribbon { position: absolute; z-index: -1; width: 100vw; height: 128%; max-width: none; left: calc(-1 * (clamp(220px, 15.4vw, 265px) + 68px)); top: -12%; object-fit: fill; pointer-events: none; }
+/* Center full-bleed scenery on the viewport rather than the narrower device column. */
+.analysis-stage::before { content: ''; position: absolute; z-index: -2; width: calc(100vw + 4px); height: clamp(180px, 18vw, 330px); left: calc(50% - var(--video-scene-offset)); top: 78%; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 24%), transparent 42%), url('/images/video-studio-ground.png') center top / auto 400%; mask-image: linear-gradient(transparent, #000 5%, #000 65%, transparent); pointer-events: none; }
+.analysis-film-ribbon { position: absolute; z-index: -1; width: calc(100vw + 4px); height: 128%; max-width: none; left: calc(50% - var(--video-scene-offset)); top: -12%; transform: translateX(-50%); object-fit: fill; pointer-events: none; }
 .video-workspace {
   --analysis-ground: #f8e9db;
   --analysis-ink: #352e29;
@@ -39,6 +41,37 @@
   container-type: inline-size;
 }
 .video-apparatus { position: absolute; inset: 0; z-index: 2; width: 100%; height: 105%; object-fit: fill; pointer-events: none; }
+.analysis-contact-shadows { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.analysis-contact-shadow { position: absolute; height: 2%; border-radius: 50%; background: radial-gradient(ellipse, rgb(34 13 8 / 72%), rgb(34 13 8 / 26%) 42%, transparent 72%); }
+.analysis-contact-shadow--tv { left: .5%; top: 81.7%; width: 61%; height: 12%; background: radial-gradient(ellipse, rgb(34 13 8 / 36%) 6%, rgb(34 13 8 / 16%) 40%, transparent 72%); }
+.analysis-contact-shadow--tablet { left: 59.5%; top: 83%; width: 38%; height: 14%; background: radial-gradient(ellipse, rgb(34 13 8 / 32%) 8%, rgb(34 13 8 / 13%) 42%, transparent 72%); }
+/* Crop the actual leg alpha from the 1732×908 hardware plate, not an ellipse. */
+.analysis-contact-shadow--tv-left, .analysis-contact-shadow--tv-right {
+  --foot-y: 679;
+  --foot-height: 94;
+  left: calc(var(--foot-x) / 1732 * 100%);
+  top: calc(var(--foot-y) / 908 * 105%);
+  width: calc(var(--foot-width) / 1732 * 100%);
+  height: calc(var(--foot-height) / 908 * 105%);
+  border-radius: 0;
+  background: none;
+  opacity: .55;
+  filter: blur(.07cqw);
+  transform: translate(.05cqw, .16cqw);
+}
+.analysis-contact-shadow--tv-left { --foot-x: 50; --foot-width: 123; }
+.analysis-contact-shadow--tv-right { --foot-x: 882; --foot-width: 131; }
+.analysis-contact-shadow--tv-left::before, .analysis-contact-shadow--tv-right::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #220d08;
+  mask-image: url('/images/video-graphite-hardware-open.png');
+  mask-repeat: no-repeat;
+  mask-size: calc(1732 / var(--foot-width) * 100%) calc(908 / var(--foot-height) * 100%);
+  mask-position: calc(var(--foot-x) / (1732 - var(--foot-width)) * 100%) calc(var(--foot-y) / (908 - var(--foot-height)) * 100%);
+}
+.analysis-contact-shadow--cable { left: 30%; top: 97%; width: 52%; height: 2.4%; opacity: .65; }
 .analysis-native { display: contents; }
 .video-workspace ::selection { background: var(--analysis-selected); color: var(--analysis-ink); }
 .video-workspace button, .video-workspace a { color: inherit; }
@@ -101,7 +134,8 @@
 .feature-kind { display: inline-block; color: var(--analysis-muted); font-size: 10px; margin-top: 6px; }
 .analysis-feature.is-current > strong { color: var(--analysis-accent); }
 .robot-cast { position: absolute; z-index: 3; inset: 0; pointer-events: none; }
-.video-robot { position: absolute; }
+.video-robot { position: absolute; isolation: isolate; }
+/* Each robot sprite already includes the shadow registered to its feet. */
 .video-robot--scribe { left: 9%; top: 70.8%; width: 12.4%; }
 .video-robot--left { left: 55.6%; top: 66.5%; width: 11.2%; }
 .video-robot--right { left: 88.2%; top: 66.5%; width: 11.7%; }
@@ -113,7 +147,7 @@
 .mobile-device { display: none; }
 .mobile-robot { display: block; width: 100%; height: auto; }
 @media (max-width: 1380px) {
-  .analysis-film-ribbon { left: -272px; }
+  .chapter.chapter-video { --video-copy-width: 220px; }
   .chapter.chapter-video .chapter-inner { grid-template-columns: 220px minmax(0, 1fr); width: calc(100% - 64px); }
   .chapter.chapter-video h2 { font-size: 36px; }
   .chapter.chapter-video .chapter-description { font-size: 15px; }
@@ -125,7 +159,7 @@
   .feature-summary dl { gap: 7px 10px; }
 }
 @media (max-width: 1100px) {
-  .analysis-film-ribbon { left: -32px; }
+  .chapter.chapter-video { --video-scene-offset: 0px; }
   .chapter.chapter-video .chapter-inner { display: flex; flex-direction: column; min-height: auto; gap: 30px; }
   .chapter.chapter-video .chapter-copy { padding-top: 0; }
   .chapter.chapter-video h2 { max-width: 600px; font-size: 42px; }
@@ -159,11 +193,15 @@
   .chapter.chapter-video .chapter-proof span { font-size: 13px; margin-top: 5px; }
   .chapter.chapter-video .chapter-proof .video-disclosure { padding-top: 0; font-size: 12px; }
   .chapter.chapter-video .chapter-proof > p:last-child { padding-top: 0; font-size: 13px; max-width: 500px; }
-  .analysis-film-ribbon { width: 780px; height: 500px; left: -190px; top: -40px; }
+  .analysis-stage::before, .analysis-contact-shadows { display: none; }
+  .analysis-film-ribbon { width: max(780px, calc(100vw + 4px)); height: 500px; top: -40px; }
   .video-workspace { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 28px; aspect-ratio: auto; }
   .video-apparatus { display: none; }
   .mobile-device { display: block; position: absolute; z-index: -1; left: 0; top: 0; width: 100%; max-width: none; object-fit: fill; pointer-events: none; }
   .analysis-tv { position: relative; grid-row: 1; grid-column: 1; z-index: 1; left: auto; top: auto; width: 100%; height: auto; padding: 16px 14px 150px; isolation: isolate; }
+  .analysis-tv::after, .analysis-results::after { content: ''; position: absolute; z-index: -2; left: 50%; top: calc(100% - 120px); width: calc(100vw + 4px); height: 170px; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 22%), transparent 50%), url('/images/video-studio-ground.png') center top / auto 400%; mask-image: linear-gradient(transparent, #000 10%, #000 60%, transparent); pointer-events: none; }
+  .analysis-tv::before { content: ''; position: absolute; z-index: -1; left: -3%; top: calc(-4px + (100% - 166px) * 1.15855); width: 106%; height: 40px; background: radial-gradient(ellipse, rgb(34 13 8 / 36%) 8%, rgb(34 13 8 / 14%) 42%, transparent 72%); pointer-events: none; }
+  .analysis-results::before { content: ''; position: absolute; z-index: -1; left: -3%; bottom: -3px; width: 106%; height: 32px; background: radial-gradient(ellipse, rgb(34 13 8 / 32%) 8%, rgb(34 13 8 / 13%) 42%, transparent 72%); pointer-events: none; }
   .tv-device { left: calc(14px - (100% - 28px) * .03506); top: calc(16px - (100% - 166px) * .06098); width: calc((100% - 28px) * 1.07153); height: calc((100% - 166px) * 1.25366); }
   .tv-ui { position: relative; height: auto; border-radius: 2px; }
   .analysis-toolbar { min-height: 48px; height: auto; padding: 8px 10px; gap: 10px; }

@@ -3754,7 +3754,21 @@
         "tabletMaxWidth": "420px",
         "stackedTabletReadingHeight": "540px",
         "compactRange": "901-1600px",
-        "safeScreens": "Native UI registered proportionally to independently generated production atlas; mobile plate max-width:none."
+        "safeScreens": "Native UI registered proportionally to independently generated production atlas; mobile plate max-width:none.",
+        "filmRibbon": "Viewport-centered with half the copy-column-plus-gap offset compensated; width100vw+4px, extending2px beyond both edges. Stacked offset0; minimum ribbon width780px below901px.",
+        "grounding": "Native floor patch starts at78% of the wide apparatus stage. Robot foot shadows come from the original RGBA sprites, without additional CSS ellipses. Broad TV/tablet shadows span their full device widths, with tight TV-foot/cable contacts. Stacked TV/tablet rows have separate floor patches and full-width shadows. Existing studio texture preserves its aspect ratio.",
+        "groundingValidation": "Earlier layout/control pass:38 Chrome checks across320/390/768/900/901/1100/1280/1440/1920/2432px; source/result/language controls, actual playback,5% volume, face toggle and both themes. This preceded the corrected shadow treatment.",
+        "shadowCorrectionValidation": "32 targeted Chrome checks passed across320/390/768/900/901/1100/1440/1920/2432px: no duplicate robot ellipses, full-width device shadows, containment, ribbon edges, non-intercepting scenery and source/result controls. Enlarged floor-detail captures inspected at2432/1440/390px. Production build passed.",
+        "tvFootShadow": {
+          "source": "Original alpha from public/images/video-graphite-hardware-open.png (1732x908); no ellipse approximation.",
+          "leftCrop": [50, 679, 123, 94],
+          "rightCrop": [882, 679, 131, 94],
+          "cropFormat": "x,y,width,height in original plate pixels",
+          "offset": ".05cqw .16cqw",
+          "blur": ".07cqw",
+          "opacity": 0.55,
+          "validation": "Both masks checked against their source-plate geometry at2432/2032/1440/901px; maximum registration error below0.014px. Enlarged floor captures inspected; build passed."
+        }
       },
       "typography": {
         "heading": "clamp(36px, 2.8vw, 48px), 500, 1.1, -.035em",
