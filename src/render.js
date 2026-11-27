@@ -31,7 +31,7 @@ function renderChapter(project, index) {
         <div class="chapter-visual ${project.image ? 'has-image' : ''}">
           ${renderVisual(project)}
         </div>
-        ${isArchive || project.slug === 'feedback' ? '' : proof}
+        ${isArchive || ['feedback', 'payments'].includes(project.slug) ? '' : proof}
       </div>
       ${isArchive ? proof : ''}
     </section>
