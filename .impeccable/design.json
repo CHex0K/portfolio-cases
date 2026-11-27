@@ -4250,8 +4250,8 @@
         "height": "100svh desktop",
         "canvas": "Uniform cover coordinates shared by scenery and screenshot",
         "copy": "Left graphite plate with original title/description/action",
-        "proof": "Compact left technical plate, original wording",
-        "controls": "One strip below the module: three tabs, enlargement and prototype link",
+        "proof": "Omitted from overview at user request; original facts remain in project data/detail views",
+        "controls": "Three beveled mechanical keys in a compact graphite housing with screw heads. Selected key is depressed with an amber indicator. No separate enlargement/prototype actions; click the screenshot to enlarge. Phone keys44px; reduced motion disables press transitions.",
         "phone": "Normal flow over the wiring; shorter top-cropped preview, full image in native enlargement"
       },
       "prototype": {
@@ -4350,11 +4350,24 @@
         "browser": "Browser plugin not available; installed local Playwright/Chrome used.",
         "build": "passed",
         "coverage": "Conservation of balances, invalid amounts, fallback/unavailable providers, local debit/reset, gallery/zoom/keyboard, legacy disclosure and desktop viewport fit.",
-        "postDisclosureRemoval": "Removal, gallery tab selection and enlargement verified on desktop/mobile without runtime errors; build passed."
+        "postDisclosureRemoval": "Removal, gallery tab selection and enlargement verified on desktop/mobile without runtime errors; build passed.",
+        "postMechanicalControls": {
+          "checks": 94,
+          "widths": [
+            1366,
+            1440,
+            2432,
+            768,
+            390,
+            320
+          ],
+          "coverage": "Proof/action removal, selector images, keyboard and focus, amber selected indicator, image-click enlargement/Escape/focus restoration, overflow and desktop viewport fit.",
+          "runtimeErrors": 0
+        }
       },
       "intentionalAdaptations": [
         "Controls below module rather than above, to clear fixed navigation",
-        "Original proof in the left plate rather than full-width bottom",
+        "Overview proof plaque and separate enlargement/prototype actions removed at user request",
         "Coherent authored transaction figures",
         "Only working product navigation",
         "Top-cropped compact phone preview with full enlargement"
