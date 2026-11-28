@@ -5109,14 +5109,15 @@
     },
     "creativeTrends": {
       "scope": "case-26 / #creative-trends only; user-selected Creative Wall frequency concept",
+      "backgroundFeed": { "source": "assets/trend-feed.json", "controller": "src/trend-feed.js", "covers": 11, "motion": "Upward looping columns, decorative hearts and +1; silent local previews limited to two desktop or one phone; pause, reduced-motion defaults and lifecycle suspension", "verification": ".impeccable/review/trend-feed-qa.json" },
       "selectedConcept": ".impeccable/mocks/trend-video-concepts/creative-wall-frequency.png",
       "brief": ".impeccable/surface-briefs/creative-trends.md",
       "assets": "assets/creative-trends.json",
-      "nativeSources": ["src/creative-trends.js", "src/creative-trends.css", "src/data/creative-trends.js"],
+      "nativeSources": ["src/creative-trends.js", "src/creative-trends.css", "src/data/creative-trends.js", "src/data/creative-trends-revid.js", "src/trend-history.js"],
       "geometry": "Proportional 1670x941 empty graphite board plate with native content at 7%/6.1%/6%/33.8% insets; centered desktop viewport, natural stacked tablet/phone flow",
       "behavior": "Four actual local clips, topic filters, synchronized explanation/evidence seeks, selectable weekly frequencies and local bookmarks; manual play and pause on exit; no timers or document scrolling",
-      "contentProvenance": "Actual Mixkit stock footage; locally authored explanations and weekly count/denominator records. No live social monitoring, model execution or measured commercial-outcome claims.",
-      "verification": { "profiles": 9, "clipStates": 36, "behaviorChecks": 29, "runtimeErrors": 0, "evidence": ".impeccable/review/creative-trends-qa.json" }
+      "contentProvenance": "Three viral references from Revid, snapshot 2026-09-15. Source views and likes; frequencies computed from the retained 1194-record index by broad content type and publication year; native 2018–2026 line/area chart shows indexed counts, observed date spans and maximum, with selected-year shares. Chart verification: .impeccable/review/trend-history-qa.json. Public YouTube copies for Bella/Billie; Billie excerpt trimmed. No live monitoring, historical growth or measured campaign-outcome claims.",
+      "verification": { "profiles": 9, "clipStates": 27, "behaviorChecks": 33, "runtimeErrors": 0, "evidence": ".impeccable/review/creative-trends-qa.json" }
     },
     "brandMentions": {
       "scope": "case-25 / #brand-mentions",

@@ -1,9 +1,13 @@
 import { escapeHtml } from './utils.js';
 import { creativeTrends, trendFilters, trendFrequency } from './data/creative-trends.js';
+import { renderTrendFeed, initTrendFeed } from './trend-feed.js';
+import { renderTrendHistory, trendHistory } from './trend-history.js';
 
 const playIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg>';
 const bookmarkIcon = '<svg viewBox="0 0 20 22" fill="none" aria-hidden="true"><path d="M4 2h12v18l-6-4-6 4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
 const percent = new Intl.NumberFormat('ru-RU', { style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const integer = new Intl.NumberFormat('ru-RU');
+const compact = new Intl.NumberFormat('ru-RU', { notation: 'compact', maximumFractionDigits: 1 });
 const storageKey = 'portfolio-trend-references';
 
 const timestamp = seconds => `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
@@ -15,17 +19,18 @@ function renderReferences(filter = 'all', selected = creativeTrends[0].id) {
   </button>`).join('');
 }
 
-function renderChart(record, selectedWeek = 2) {
-  const maximum = Math.max(...record.weeks.map(({ found, total }) => found / total), .01);
-  return `<div class="trend-chart-heading"><h5>Частота по неделям</h5></div>
-    <div class="trend-chart-bars" role="group" aria-label="Выбрать неделю для статистики">${record.weeks.map((observation, index) => `<button type="button" data-trend-week="${index}" aria-pressed="${selectedWeek === index}" aria-label="Неделя ${index + 1}: ${observation.found} из ${observation.total} роликов, ${percent.format(observation.found / observation.total)}" style="--bar-share:${observation.found / observation.total / maximum}"><span class="trend-chart-value">${observation.found}</span><span class="trend-chart-bar"></span><span class="trend-chart-week">${index + 1}</span></button>`).join('')}</div>
-    <p class="trend-chart-sample">${record.weeks.every(({ total }) => total === record.weeks[0].total) ? `По ${record.weeks[0].total} роликов в неделю` : 'Объём выборки указан для каждой недели'}</p>`;
+function renderSource(record) {
+  const snapshot = record.snapshotDate.split('-').reverse().join('.');
+  return `<div class="trend-source-author"><strong>${escapeHtml(record.author)}</strong><span>${timestamp(record.duration)}</span></div>
+    <p class="trend-source-metrics" title="Просмотры и лайки по Revid на ${snapshot}"><span>${compact.format(record.views)} просмотров</span><span>♡ ${compact.format(record.likes)}</span></p>
+    <div class="trend-source-links"><a href="${escapeHtml(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">TikTok</a><a href="${escapeHtml(record.statisticsSource)}" target="_blank" rel="noopener noreferrer">Revid <time datetime="${record.snapshotDate}">${snapshot}</time></a></div>`;
 }
 
 export function renderCreativeTrends(project) {
   const record = creativeTrends[0];
   const frequency = trendFrequency(record);
   return `<section class="chapter case-slot creative-trends" id="${project.slug}" style="--scene:13" aria-labelledby="title-${project.slug}" data-selected-trend="${record.id}">
+    ${renderTrendFeed()}
     <div class="creative-trends-world">
       <picture class="creative-trends-scenery" aria-hidden="true"><img src="/images/creative-trends-wall.webp" srcset="/images/creative-trends-wall-1200.webp 1200w, /images/creative-trends-wall.webp 1670w" sizes="100vw" width="1670" height="941" alt="" loading="lazy" decoding="async" /></picture>
       <div class="creative-trends-copy">
@@ -45,20 +50,21 @@ export function renderCreativeTrends(project) {
               <button class="trend-main-play" type="button" data-trend-play aria-label="Воспроизвести выбранный ролик">${playIcon}</button>
             </div>
             <div class="trend-keyframes" role="group" aria-label="Ключевые кадры ролика">${record.frames.slice(0, 2).map((time, index) => `<button type="button" data-trend-frame="${index}" aria-label="Открыть ключевой кадр ${timestamp(time)}"><img src="${record.frameImages[index]}" alt="" width="240" height="140" loading="lazy" decoding="async" /><span>${timestamp(time)}</span></button>`).join('')}</div>
-            <div class="trend-selected-label"><strong data-trend-selected-label>${escapeHtml(record.title)}</strong><span data-trend-selected-duration>${timestamp(record.duration)}</span></div>
+            <div class="trend-selected-label" data-trend-source>${renderSource(record)}</div>
           </article>
           <div class="trend-reference-list" role="group" aria-label="Ролики в подборке">${renderReferences()}</div>
           <article class="trend-analysis" aria-labelledby="trend-analysis-title">
             <div class="trend-analysis-explanation"><h4 id="trend-analysis-title">${escapeHtml(record.trend)}</h4><p data-trend-explanation>${escapeHtml(record.explanation)}</p><button class="trend-interval" type="button" data-trend-interval>В ролике: <span>${timestamp(record.interval[0])}–${timestamp(record.interval[1])}</span></button></div>
             <div class="trend-frequency">
-              <div class="trend-frequency-numbers"><span class="trend-period" data-trend-period>За 7 дней</span><p data-trend-frequency-count>${frequency.found} из ${frequency.total} роликов</p><strong data-trend-frequency-share>${percent.format(frequency.share)}</strong></div>
-              <div class="trend-chart" data-trend-chart>${renderChart(record)}</div>
+              <div class="trend-frequency-numbers"><button type="button" class="trend-period" data-trend-period aria-label="Показать все годы публикации">Все годы</button><p data-trend-frequency-count>${integer.format(frequency.found)} из ${integer.format(frequency.total)} роликов</p><strong data-trend-frequency-share>${percent.format(frequency.share)}</strong></div>
+              <div class="trend-chart" data-trend-chart>${renderTrendHistory(record)}</div>
             </div>
           </article>
         </div>
         <p class="trend-error" data-trend-error role="status" hidden></p>
       </div>
     </div>
+    <button class="trend-feed-control" type="button" data-trend-feed-toggle aria-pressed="true" aria-label="Анимация лент на фоне" disabled>Пауза фона</button>
     <p class="visually-hidden" data-trend-status role="status" aria-live="polite"></p>
   </section>`;
 }
@@ -66,6 +72,7 @@ export function renderCreativeTrends(project) {
 export function initCreativeTrends() {
   const root = document.querySelector('.creative-trends');
   if (!root) return;
+  initTrendFeed(root);
   const video = root.querySelector('[data-trend-video]');
   const references = root.querySelector('.trend-reference-list');
   const chart = root.querySelector('[data-trend-chart]');
@@ -73,7 +80,7 @@ export function initCreativeTrends() {
   const error = root.querySelector('[data-trend-error]');
   const save = root.querySelector('[data-trend-save]');
   let selected = creativeTrends[0];
-  let selectedWeek = 2;
+  let selectedYear = null;
   let filter = 'all';
   let visible = false;
   let revision = 0;
@@ -92,11 +99,15 @@ export function initCreativeTrends() {
   }
 
   function updateFrequency() {
-    const frequency = trendFrequency(selected, selectedWeek);
-    root.querySelector('[data-trend-period]').textContent = selectedWeek === 2 ? 'За 7 дней' : `Неделя ${selectedWeek + 1}`;
-    root.querySelector('[data-trend-frequency-count]').textContent = `${frequency.found} из ${frequency.total} роликов`;
+    const frequency = trendFrequency(selected, selectedYear);
+    root.querySelector('[data-trend-period]').textContent = selectedYear === null ? 'Все годы' : selectedYear;
+    root.querySelector('[data-trend-frequency-count]').textContent = `${integer.format(frequency.found)} из ${integer.format(frequency.total)} роликов`;
     root.querySelector('[data-trend-frequency-share]').textContent = percent.format(frequency.share);
-    chart.querySelectorAll('[data-trend-week]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.trendWeek) === selectedWeek)));
+    chart.querySelectorAll('[data-trend-year]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.trendYear) === selectedYear)));
+    const history = trendHistory(selected);
+    chart.querySelector('[data-trend-year-readout]').textContent = selectedYear === null
+      ? `Максимум: ${history.peak.found} роликов в ${history.peak.year}`
+      : `${selectedYear}: ${frequency.found} из ${frequency.total} роликов в подборке`;
   }
 
   function pause() {
@@ -108,7 +119,7 @@ export function initCreativeTrends() {
   function select(record) {
     pause();
     selected = record;
-    selectedWeek = 2;
+    selectedYear = null;
     error.hidden = true;
     root.dataset.selectedTrend = record.id;
     video.src = record.video;
@@ -120,15 +131,14 @@ export function initCreativeTrends() {
     root.querySelector('#trend-analysis-title').textContent = record.trend;
     root.querySelector('[data-trend-explanation]').textContent = record.explanation;
     root.querySelector('[data-trend-interval] span').textContent = `${timestamp(record.interval[0])}–${timestamp(record.interval[1])}`;
-    root.querySelector('[data-trend-selected-label]').textContent = record.title;
-    root.querySelector('[data-trend-selected-duration]').textContent = timestamp(record.duration);
+    root.querySelector('[data-trend-source]').innerHTML = renderSource(record);
     root.querySelectorAll('[data-trend-frame]').forEach((button, index) => {
       button.querySelector('img').src = record.frameImages[index];
       button.querySelector('span').textContent = timestamp(record.frames[index]);
       button.setAttribute('aria-label', `Открыть ключевой кадр ${timestamp(record.frames[index])}`);
     });
     references.querySelectorAll('[data-trend-reference]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.trendReference === record.id)));
-    chart.innerHTML = renderChart(record);
+    chart.innerHTML = renderTrendHistory(record);
     updateFrequency();
     updateSaved();
     status.textContent = `${record.title}. ${record.trend}. ${record.explanation}`;
@@ -174,12 +184,12 @@ export function initCreativeTrends() {
       if (record.id !== selected.id) select(record);
       return;
     }
-    const week = event.target.closest('[data-trend-week]');
-    if (week) {
-      selectedWeek = Number(week.dataset.trendWeek);
+    const year = event.target.closest('[data-trend-year]');
+    if (year || event.target.closest('[data-trend-period]')) {
+      selectedYear = year ? Number(year.dataset.trendYear) : null;
       updateFrequency();
-      const frequency = trendFrequency(selected, selectedWeek);
-      status.textContent = `Неделя ${selectedWeek + 1}: ${frequency.found} из ${frequency.total} роликов, ${percent.format(frequency.share)}.`;
+      const frequency = trendFrequency(selected, selectedYear);
+      status.textContent = `${selected.formatLabel}. ${selectedYear ?? 'Все годы'}: ${frequency.found} из ${frequency.total} роликов, ${percent.format(frequency.share)}.`;
     }
     if (event.target.closest('[data-trend-save]')) {
       if (saved.has(selected.id)) saved.delete(selected.id); else saved.add(selected.id);
@@ -195,7 +205,7 @@ export function initCreativeTrends() {
   });
 
   root.addEventListener('keydown', event => {
-    const group = event.target.closest('.trend-filters, .trend-reference-list, .trend-chart-bars');
+    const group = event.target.closest('.trend-filters, .trend-reference-list, .trend-timeline-points');
     if (!group || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
     const buttons = [...group.querySelectorAll('button')];
     const index = buttons.indexOf(event.target.closest('button'));

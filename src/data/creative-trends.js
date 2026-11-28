@@ -1,54 +1,47 @@
-// Prepared presentation records, not results of live social-media monitoring.
+import { revidSnapshot } from './creative-trends-revid.js';
+
 export const trendFilters = [
   { id: 'all', label: 'Все' },
-  { id: 'products', label: 'Товары' },
-  { id: 'food', label: 'Еда' },
-  { id: 'beauty', label: 'Красота' },
+  { id: 'illusion', label: 'Иллюзии' },
+  { id: 'music', label: 'Музыка' },
+  { id: 'effects', label: 'Эффекты' },
 ];
 
-export const creativeTrends = [
+const presentation = [
   {
-    id: 'juice', title: 'Апельсиновый сок', category: 'food',
-    trend: 'Смена масштаба',
-    explanation: 'Камера отъезжает от стакана и раскрывает всю композицию. Продукт остаётся в центре кадра.',
-    interval: [1, 12], frames: [2.25, 6.75, 11.25],
-    weeks: [{ found: 9, total: 240 }, { found: 16, total: 240 }, { found: 38, total: 240 }],
-    duration: 15, position: '50% 50%',
+    id: 'zachking', title: 'Полёт на метле', category: 'illusion',
+    trend: 'Оптическая иллюзия',
+    explanation: 'Зеркало скрывает скейтборд. Его поворот раскрывает иллюзию полёта.',
+    interval: [3, 14], frames: [5, 11, 15], duration: 18.4,
   },
   {
-    id: 'coffee', title: 'Кофе со льдом', category: 'food',
-    trend: 'Визуальная текстура',
-    explanation: 'Молоко смешивается с кофе в кадре. Цветовые разводы и движение жидкости становятся главным визуальным приёмом.',
-    interval: [1.5, 8], frames: [2.56, 7.67, 12.78],
-    weeks: [{ found: 18, total: 240 }, { found: 22, total: 240 }, { found: 31, total: 240 }],
-    duration: 17.04, position: '49% 50%',
+    id: 'bellapoarch', title: 'M to the B', category: 'music',
+    trend: 'Липсинк под бит',
+    explanation: 'Мимика и движения головы попадают в ритм. Всё внимание — на лице.',
+    interval: [0, 9], frames: [1.5, 4.5, 8], duration: 10.16,
   },
   {
-    id: 'cream', title: 'Текстура крема', category: 'beauty',
-    trend: 'Макро продукта',
-    explanation: 'Крупный план показывает консистенцию крема и прикосновение руки. Свойство продукта видно через действие.',
-    interval: [1, 4.5], frames: [.86, 2.59, 4.32],
-    weeks: [{ found: 12, total: 240 }, { found: 19, total: 240 }, { found: 27, total: 240 }],
-    duration: 5.76, position: '42% 50%',
+    id: 'billieeilish', title: 'Time Warp Scan', category: 'effects',
+    trend: 'Эффект сканирования',
+    explanation: 'Линия сканера замораживает кадр по частям и искажает пропорции лица.',
+    interval: [2, 10], frames: [2, 6.5, 9.5], duration: 10.52,
   },
-  {
-    id: 'packaging', title: 'Упаковка заказа', category: 'products',
-    trend: 'Процесс в кадре',
-    explanation: 'Съёмка сверху показывает сборку заказа: руки выбирают продукт, укладывают его в коробку и добавляют детали.',
-    interval: [3, 15], frames: [3.01, 9.02, 15.03],
-    weeks: [{ found: 7, total: 240 }, { found: 13, total: 240 }, { found: 22, total: 240 }],
-    duration: 20.04, position: '60% 50%',
-  },
-].map(record => ({
-  ...record,
-  source: 'Mixkit',
-  video: `/media/creative-trends/${record.id}.mp4`,
-  poster: `/media/creative-trends/${record.id}-2.webp`,
-  frameImages: [1, 2, 3].map(index => `/media/creative-trends/${record.id}-${index}.webp`),
-}));
+];
 
-export function trendFrequency(record, week = 2) {
-  const observation = record.weeks[week];
+export const creativeTrends = presentation.map(record => {
+  const source = revidSnapshot.records.find(item => item.key === record.id);
+  if (!source) throw new RangeError(`Missing Revid source: ${record.id}`);
+  return {
+    ...source, ...record, source: 'TikTok', position: '50% 50%',
+    statisticsSource: revidSnapshot.sourcePage, snapshotDate: revidSnapshot.snapshotDate,
+    video: `/media/creative-trends/${record.id}.mp4`,
+    poster: `/media/creative-trends/${record.id}-1.webp`,
+    frameImages: [1, 2, 3].map(index => `/media/creative-trends/${record.id}-${index}.webp`),
+  };
+});
+
+export function trendFrequency(record, year = null) {
+  const observation = year === null ? record.frequency : record.years.find(point => point.year === year);
   if (!observation || observation.total <= 0 || observation.found < 0
       || observation.found > observation.total) {
     throw new RangeError('Invalid trend frequency observation');

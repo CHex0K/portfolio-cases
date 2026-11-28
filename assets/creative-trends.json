@@ -28,6 +28,170 @@
   ],
   "media": [
     {
+      "key": "zachking",
+      "sourcePage": "https://www.tiktok.com/@zachking/video/6768504823336815877",
+      "downloaded": ".impeccable/cache/creative-trends/zachking.mp4",
+      "downloadMethod": "Public anonymous TikTok player CDN; yt-dlp attempted first",
+      "frameTimes": [
+        5,
+        11,
+        15
+      ],
+      "prepared": {
+        "file": "public/media/creative-trends/zachking.mp4",
+        "bytes": 4961899,
+        "sha256": "cd094a659f2fb0526e7fbd9b336b4fb6690913d4b71da270f2d1b913da9118df",
+        "duration": 18.4,
+        "width": 576,
+        "height": 1090,
+        "hasAudio": true
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/zachking-1.webp",
+          "bytes": 33308,
+          "sha256": "08aa41ae6a5937b0fdf9fbbd407e91e3a9b791dc3ca7d59b80cbfd8132fc2c29",
+          "time": 5
+        },
+        {
+          "file": "public/media/creative-trends/zachking-2.webp",
+          "bytes": 62616,
+          "sha256": "7cd1156a7a5d71d8ca59e1fe2c14f909b1fca35347765d1c7a365056c87a4ba4",
+          "time": 11
+        },
+        {
+          "file": "public/media/creative-trends/zachking-3.webp",
+          "bytes": 17660,
+          "sha256": "52ad1542c14346325e9abc604d98fcc206d6e0702c5b4e8e0b3d14deb3311352",
+          "time": 15
+        }
+      ]
+    },
+    {
+      "key": "bellapoarch",
+      "sourcePage": "https://www.tiktok.com/@bellapoarch/video/6862153058223197445",
+      "mediaSourcePage": "https://www.youtube.com/watch?v=UmKIXEJq6mo",
+      "downloaded": ".impeccable/cache/creative-trends/bella-original-copy.mp4",
+      "downloadMethod": "yt-dlp; public copy of the same performance",
+      "videoFilter": "crop=240:360:200:0",
+      "frameTimes": [
+        1.5,
+        4.5,
+        8
+      ],
+      "prepared": {
+        "file": "public/media/creative-trends/bellapoarch.mp4",
+        "bytes": 386051,
+        "sha256": "1c6a010a018f022a6f0c6ebb93f7f1f212b0d44e106e9292f4e223f740430e15",
+        "duration": 10.16,
+        "width": 240,
+        "height": 360,
+        "hasAudio": true
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/bellapoarch-1.webp",
+          "bytes": 5404,
+          "sha256": "84b6ac71c9528c5ab404d23af58f5f7d8d20a99da6748896b56b85bb6752d701",
+          "time": 1.5
+        },
+        {
+          "file": "public/media/creative-trends/bellapoarch-2.webp",
+          "bytes": 6018,
+          "sha256": "8154671445b266130701883b14fe5692f55d810aee2da180752150e372230a0f",
+          "time": 4.5
+        },
+        {
+          "file": "public/media/creative-trends/bellapoarch-3.webp",
+          "bytes": 6044,
+          "sha256": "2f745142cdb142646f9993274d3e087c60352b9961732e24515fb28de94a98a7",
+          "time": 8
+        }
+      ]
+    },
+    {
+      "key": "billieeilish",
+      "sourcePage": "https://www.tiktok.com/@billieeilish/video/6894081763379924229",
+      "mediaSourcePage": "https://www.youtube.com/watch?v=kZImSDY7Q_U",
+      "downloaded": ".impeccable/cache/creative-trends/billie-youtube.mp4",
+      "downloadMethod": "yt-dlp; first Time Warp Scan segment of a public compilation",
+      "trim": [
+        0,
+        10.5
+      ],
+      "frameTimes": [
+        2,
+        6.5,
+        9.5
+      ],
+      "prepared": {
+        "file": "public/media/creative-trends/billieeilish.mp4",
+        "bytes": 542677,
+        "sha256": "3393adc0197177e30bbeb64609723217136ed6f231a00f29334609db556019cb",
+        "duration": 10.52,
+        "width": 494,
+        "height": 720,
+        "hasAudio": true
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/billieeilish-1.webp",
+          "bytes": 26192,
+          "sha256": "7552957093c7692ed0fc96172f99d8cf3e8c518f370ef587ffd2764a0d973164",
+          "time": 2
+        },
+        {
+          "file": "public/media/creative-trends/billieeilish-2.webp",
+          "bytes": 28944,
+          "sha256": "5947e09ca2e70712e312d1fdbadee710048f60165ff179b3e0e56ba628eac9ff",
+          "time": 6.5
+        },
+        {
+          "file": "public/media/creative-trends/billieeilish-3.webp",
+          "bytes": 28112,
+          "sha256": "7f0557871fb99911a50c8921bf6785b1dc770522129c64b3a9e8cdfb58dc69a9",
+          "time": 9.5
+        }
+      ]
+    }
+  ],
+  "plateDimensions": [
+    1670,
+    941
+  ],
+  "generator": "Built-in GPT Image",
+  "generatedSource": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-ebcd0b88-89d2-4909-9fe0-ef1549e09e38.png",
+  "implementation": {
+    "scene": "src/creative-trends.js",
+    "styles": "src/creative-trends.css",
+    "data": "src/data/creative-trends.js",
+    "brief": ".impeccable/surface-briefs/creative-trends.md",
+    "nativeBoardInsetsPercent": {
+      "top": 7,
+      "right": 6.1,
+      "bottom": 6,
+      "left": 33.8
+    },
+    "verification": {
+      "profiles": 9,
+      "clipStates": 36,
+      "behaviorChecks": 29,
+      "runtimeErrors": 0,
+      "evidence": ".impeccable/review/creative-trends-qa.json"
+    }
+  },
+  "contentProvenance": {
+    "sourcePage": "https://www.revid.ai/most-viewed-tiktok-videos",
+    "snapshotDate": "2026-09-15",
+    "index": "assets/revid-100m-format-index.json",
+    "statistics": "Source views and likes; format frequencies counted across all 1194 indexed records, grouped by publication year. These are broad source categories, not measurements of the specific visual mechanism or historical growth.",
+    "descriptions": "Short Russian descriptions checked against source frames.",
+    "copies": "Bella and Billie use public YouTube copies; Billie is trimmed to the matching segment. Source duration is retained separately from the prepared file duration.",
+    "publicationHistory": "The annual 2018–2026 graph counts indexed publications by broad Revid content type. Date spans and maxima are derived from those observations. It does not measure historical popularity or establish when a specific visual trend began or ended; the 2026 bucket is partial."
+  },
+  "sourceDataSha256": "dd8b7520c74040a14e21a5d17b81aba8d964c98b826d7b20de1e0382a656a473",
+  "retiredMedia": [
+    {
       "key": "juice",
       "sourcePage": "https://mixkit.co/free-stock-video/serving-juice-in-a-glass-with-some-oranges-on-a-10428/",
       "title": "Serving juice in a glass with some oranges on a white background",
@@ -183,32 +347,5 @@
         }
       ]
     }
-  ],
-  "plateDimensions": [
-    1670,
-    941
-  ],
-  "generator": "Built-in GPT Image",
-  "generatedSource": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-ebcd0b88-89d2-4909-9fe0-ef1549e09e38.png",
-  "implementation": {
-    "scene": "src/creative-trends.js",
-    "styles": "src/creative-trends.css",
-    "data": "src/data/creative-trends.js",
-    "brief": ".impeccable/surface-briefs/creative-trends.md",
-    "nativeBoardInsetsPercent": {
-      "top": 7,
-      "right": 6.1,
-      "bottom": 6,
-      "left": 33.8
-    },
-    "verification": {
-      "profiles": 9,
-      "clipStates": 36,
-      "behaviorChecks": 29,
-      "runtimeErrors": 0,
-      "evidence": ".impeccable/review/creative-trends-qa.json"
-    }
-  },
-  "contentProvenance": "Real Mixkit reference footage. Descriptions and weekly observations are locally authored presentation records; no live collection or inference runs on this site. Counts are not actual monitoring results or business outcome evidence.",
-  "sourceDataSha256": "dd8b7520c74040a14e21a5d17b81aba8d964c98b826d7b20de1e0382a656a473"
+  ]
 }

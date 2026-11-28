@@ -58,16 +58,22 @@ def main():
     media_dir.mkdir(parents=True, exist_ok=True)
     review = ROOT / ".impeccable/review"
     review.mkdir(parents=True, exist_ok=True)
-    contact = Image.new("RGB", (960, 4 * 220), "#242424")
+    contact = Image.new("RGB", (960, len(manifest["media"]) * 220), "#242424")
     draw = ImageDraw.Draw(contact)
 
     for row, item in enumerate(manifest["media"]):
         source = ROOT / item["downloaded"]
         target = media_dir / f"{item['key']}.mp4"
+        trim = item.get("trim")
+        trim_arguments = [] if trim is None else [
+            "-ss", str(trim[0]), "-t", str(trim[1] - trim[0])]
+        filters = [item["videoFilter"]] if item.get("videoFilter") else []
+        filters.append("scale='min(960,iw)':-2")
         subprocess.run([
             "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-            "-i", str(source), "-map", "0:v:0", "-map", "0:a?",
-            "-vf", "scale='min(960,iw)':-2", "-r", "25",
+            "-i", str(source), *trim_arguments,
+            "-map", "0:v:0", "-map", "0:a?",
+            "-vf", ",".join(filters), "-r", "25",
             "-c:v", "libx264", "-crf", "22", "-preset", "fast",
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
             "-movflags", "+faststart", str(target),
@@ -82,8 +88,11 @@ def main():
                             for s in info["streams"]),
         }
         frames = []
-        for index, fraction in enumerate([.15, .45, .75]):
-            time = round(duration * fraction, 2)
+        frame_times = item.get("frameTimes", [
+            round(duration * fraction, 2) for fraction in [.15, .45, .75]])
+        for index, time in enumerate(frame_times):
+            if not 0 <= time < duration:
+                raise ValueError(f"Frame outside video: {item['key']} {time}")
             frame = media_dir / f"{item['key']}-{index + 1}.webp"
             subprocess.run([
                 "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
