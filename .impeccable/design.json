@@ -5106,6 +5106,84 @@
         "initialVolume": 0.05
       },
       "verification": ".impeccable/review/youtube-monitor-qa.json"
+    },
+    "brandMentions": {
+      "scope": "case-25 / #brand-mentions",
+      "direction": "Authored social-feed layers behind actual browser screenshots of a company-mention table.",
+      "sources": [
+        "src/brand-mentions.js",
+        "src/brand-mentions.css",
+        "src/data/brand-mentions.js",
+        "src/data/mentions-layouts.json",
+        "public/mockups/mentions/"
+      ],
+      "colors": {
+        "ground": "#17181c",
+        "ink": "#f2f5f7",
+        "screen": "#f5f7f9",
+        "productInk": "#273d50",
+        "mention": "#e0edf6",
+        "selected": "#438eb6",
+        "accent": "#dce77e"
+      },
+      "captureManifest": "assets/mentions-workspace.json",
+      "brief": ".impeccable/surface-briefs/brand-mentions.md",
+      "states": [
+        "all",
+        "comments-m4",
+        "comments-m5",
+        "comments-m6"
+      ],
+      "data": {
+        "records": 6,
+        "comments": 3,
+        "companies": 4,
+        "platforms": [
+          "Telegram",
+          "VK"
+        ],
+        "source": "locally authored examples; no live collection or inference"
+      },
+      "verification": ".impeccable/review/mentions-qa.json",
+      "feedAppearance": {
+        "authority": "User-supplied Telegram and VK screenshots are appearance references only; screenshot pixels and source texts are not used.",
+        "telegram": {
+          "wallpaper": "public/images/mentions-telegram-doodles.svg",
+          "ground": "#070609",
+          "message": "#202020",
+          "links": "#a58bd8",
+          "reaction": "#2d2939",
+          "font": "Arial",
+          "features": [
+            "outlined doodles",
+            "bold message text",
+            "emoji reaction capsules",
+            "views and timestamps",
+            "comments strip"
+          ]
+        },
+        "vk": {
+          "ground": "#141414",
+          "header": "#222222",
+          "post": "#222222",
+          "search": "#424242",
+          "logo": "#0783ff",
+          "font": "Arial",
+          "features": [
+            "desktop navigation rail",
+            "feed sidebar",
+            "community headers",
+            "subscription controls",
+            "outlined reactions",
+            "comment replies"
+          ]
+        },
+        "verification": [
+          ".impeccable/review/mentions-reference-telegram.png",
+          ".impeccable/review/mentions-reference-vk.png",
+          ".impeccable/review/mentions-qa.json"
+        ]
+      }
     }
   },
   "components": [

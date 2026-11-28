@@ -1,0 +1,10 @@
+{
+  "origin": "Native Chrome browser screenshot of the authored local Mentions product interface. Not AI-generated UI or a screenshot of a real social account.",
+  "source": "artifacts/mentions/all-desktop.png",
+  "url": "http://127.0.0.1:5173/mockups/mentions/index.html?capture=desktop-all#all",
+  "viewport": [
+    1180,
+    766
+  ],
+  "dpr": 2
+}

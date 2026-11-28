@@ -7,6 +7,7 @@ import './palette-fan.css';
 import './llm-editor.css';
 import './marketplace-gallery.css';
 import './youtube-monitor.css';
+import './brand-mentions.css';
 import './case-paging.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
@@ -19,6 +20,7 @@ import { initPaletteFan } from './palette-fan.js';
 import { initLlmEditor } from './llm-editor.js';
 import { initMarketplace } from './marketplace-gallery.js';
 import { initYoutubeMonitor } from './youtube-monitor.js';
+import { initBrandMentions } from './brand-mentions.js';
 
 renderChapters();
 const motion = initMotion();
@@ -31,6 +33,7 @@ initPaletteFan();
 initLlmEditor();
 initMarketplace(motion);
 initYoutubeMonitor();
+initBrandMentions();
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const themeToggle = document.querySelector('.theme-toggle');
