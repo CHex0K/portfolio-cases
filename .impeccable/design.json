@@ -5119,6 +5119,25 @@
       "contentProvenance": "Three viral references from Revid, snapshot 2026-09-15. Source views and likes; frequencies computed from the retained 1194-record index by broad content type and publication year; native 2018–2026 line/area chart shows indexed counts, observed date spans and maximum, with selected-year shares. Chart verification: .impeccable/review/trend-history-qa.json. Public YouTube copies for Bella/Billie; Billie excerpt trimmed. No live monitoring, historical growth or measured campaign-outcome claims.",
       "verification": { "profiles": 9, "clipStates": 27, "behaviorChecks": 33, "runtimeErrors": 0, "evidence": ".impeccable/review/creative-trends-qa.json" }
     },
+    "outdoorLocations": {
+      "scope": "case-29 / #outdoor-locations, final marketing slot",
+      "brief": ".impeccable/surface-briefs/outdoor-locations.md",
+      "assets": "assets/outdoor-locations.json",
+      "nativeSources": [
+        "src/outdoor-locations.js",
+        "src/outdoor-locations.css",
+        "src/data/outdoor-locations.js",
+        "src/data/outdoor-map.js"
+      ],
+      "composition": "Full-bleed local Moscow basemap, ten photographic billboard markers, left project note, audience selector and right location inspector; native mobile detail dialog.",
+      "dataProvenance": "User-authorized fictional metrics and approximate placements. Bounded weighted priority; ten built-in GPT Image photos. CC0 map artwork from Kirill Shrayber / OpenStreetMap, completed geometry subset with visible attribution.",
+      "verification": {
+        "profiles": 8,
+        "checks": 455,
+        "runtimeErrors": 0,
+        "evidence": ".impeccable/review/outdoor-qa.json"
+      }
+    },
     "brandMentions": {
       "scope": "case-25 / #brand-mentions",
       "direction": "Authored social-feed layers behind actual browser screenshots of a company-mention table.",

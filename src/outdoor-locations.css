@@ -1,0 +1,131 @@
+.chapter.outdoor-locations {
+  --scene-ground: #e8e9df;
+  --scene-ink: #263d33;
+  --scene-accent: #dce77e;
+  min-height: 660px;
+  height: 100svh;
+  padding: 0;
+  background: var(--scene-ground);
+  color: var(--scene-ink);
+  color-scheme: light;
+  overflow-anchor: none;
+}
+.outdoor-map-viewport { position: absolute; inset: 0; overflow: hidden; background: #e9e9df; cursor: grab; touch-action: pan-y; }
+.outdoor-map-viewport.is-dragging { cursor: grabbing; }
+.outdoor-map-world { position: absolute; top: 0; left: 0; width: 1600px; transform-origin: 0 0; pointer-events: none; user-select: none; }
+.outdoor-map-world > img { display: block; width: 100%; height: auto; max-width: none; }
+.outdoor-map-markers { position: absolute; inset: 0; pointer-events: none; }
+.outdoor-copy { position: absolute; z-index: 3; top: clamp(126px, 17svh, 210px); left: var(--gutter); width: clamp(210px, 18vw, 275px); }
+.outdoor-copy::before { content: ''; position: absolute; z-index: -1; inset: -30px -25px; border-radius: 22px; background: #f4f4eae6; box-shadow: 0 6px 34px #4f62571c; backdrop-filter: blur(10px); }
+.outdoor-eyebrow { display: block; margin-bottom: 20px; color: #6a7867; font-size: 12px; text-transform: uppercase; letter-spacing: .12em; }
+.outdoor-copy h3 { margin: 0 0 22px; font-size: clamp(38px, 3.1vw, 58px); font-weight: 650; line-height: 1.04; letter-spacing: -.045em; }
+.outdoor-copy > p { margin-bottom: 24px; font-size: 16px; line-height: 1.6; color: #53644f; }
+.outdoor-copy .button-scene { min-height: 49px; padding: 13px 19px; gap: 25px; font-size: 14px; }
+.outdoor-map-toolbar { position: absolute; z-index: 3; left: var(--gutter); bottom: 70px; width: 245px; padding: 15px; border: 1px solid #a6b19a69; border-radius: 12px; background: #f8f8efed; box-shadow: 0 5px 24px #4b5d4b15; }
+.outdoor-city-label { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; font-size: 18px; font-weight: 650; }
+.outdoor-city-label small { color: #6a7867; font-size: 12px; font-weight: 400; white-space: nowrap; }
+.outdoor-audiences { display: flex; flex-wrap: wrap; gap: 5px; }
+.outdoor-audiences > button { flex: 1 1 auto; min-height: 34px; padding: 6px 8px; border: 1px solid #b6c0a5; border-radius: 5px; color: #43563f; background: #edf0e3; font: inherit; font-size: 12px; }
+.outdoor-audiences > button[aria-pressed='true'] { border-color: #557547; background: #35533e; color: #f4f8ed; }
+.outdoor-pin { --priority-color: #657c5e; position: absolute; z-index: 2; width: 62px; height: 50px; padding: 0; border: 0; transform: translate(-50%, -100%); background: transparent; color: #263d33; pointer-events: auto; }
+.outdoor-pin[data-level='medium'] { --priority-color: #a78d43; }
+.outdoor-pin[data-level='low'] { --priority-color: #7c8981; }
+.outdoor-pin::before { content: ''; position: absolute; left: 50%; bottom: 0; width: 51px; height: 9px; border-radius: 50%; transform: translateX(-50%); background: #24372d35; filter: blur(2px); }
+.outdoor-pin-face { position: absolute; z-index: 1; top: 6px; left: 5px; display: block; width: 52px; height: 32px; overflow: hidden; border: 3px solid #546254; border-radius: 3px; background: var(--pin-color); box-shadow: inset 0 1px 2px #ffffff50, 0 3px 5px #25422b38; transform: perspective(150px) rotateY(-10deg) rotateX(3deg); transition: transform .18s, border-color .18s; }
+.outdoor-pin-face img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.outdoor-pin-poles { position: absolute; left: 17px; right: 17px; bottom: 4px; height: 14px; border-left: 4px solid #637166; border-right: 4px solid #637166; filter: drop-shadow(1px 1px 1px #263d3330); }
+.outdoor-pin-score { position: absolute; z-index: 2; right: -2px; top: -5px; min-width: 25px; padding: 3px 4px; border: 2px solid #f5f7ec; border-radius: 7px; color: #fff; background: var(--priority-color); box-shadow: 0 2px 4px #263d3330; font-size: 12px; font-weight: 650; line-height: 1.1; }
+.outdoor-pin-name { position: absolute; left: 50%; bottom: calc(100% + 6px); padding: 5px 8px; border-radius: 5px; transform: translateX(-50%); color: #fff; background: #2c4634; font-size: 12px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.outdoor-pin:hover, .outdoor-pin[aria-pressed='true'], .outdoor-pin:focus-visible { z-index: 5; }
+.outdoor-pin:hover .outdoor-pin-name, .outdoor-pin[aria-pressed='true'] .outdoor-pin-name, .outdoor-pin:focus-visible .outdoor-pin-name { opacity: 1; }
+.outdoor-pin.is-edge-left .outdoor-pin-name { left: 0; transform: none; }
+.outdoor-pin.is-edge-right .outdoor-pin-name { left: auto; right: 0; transform: none; }
+.outdoor-pin:hover .outdoor-pin-face, .outdoor-pin[aria-pressed='true'] .outdoor-pin-face { border-color: #294c32; transform: perspective(150px) rotateY(-4deg) translateY(-4px); }
+.outdoor-pin[aria-pressed='true']::after { content: ''; position: absolute; left: 50%; bottom: -3px; z-index: -1; width: 72px; height: 26px; border: 1px solid #789e5770; border-radius: 50%; transform: translateX(-50%); background: #d9e88990; box-shadow: 0 0 0 7px #d9e88935; }
+.outdoor-inspector { position: absolute; z-index: 6; top: 106px; right: var(--gutter); width: clamp(335px, 27vw, 410px); max-height: calc(100% - 140px); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; border: 1px solid #adb79e; border-radius: 14px; background: #fafaf2; box-shadow: 0 16px 42px #3a514128, 0 2px 7px #3a514114; }
+.outdoor-inspector-header { padding: 12px 16px; }
+.outdoor-inspector-header > label { display: block; margin-bottom: 4px; color: #6d7b66; font-size: 12px; }
+.outdoor-select-wrap { position: relative; }
+.outdoor-select-wrap::after { content: ''; position: absolute; top: 12px; right: 5px; width: 7px; height: 7px; border-right: 1.5px solid #3b5a3d; border-bottom: 1.5px solid #3b5a3d; transform: rotate(45deg); pointer-events: none; }
+.outdoor-select-wrap select { width: 100%; min-height: 30px; padding: 2px 24px 2px 0; appearance: none; border: 0; background: transparent; color: #2e4634; font: inherit; font-size: 16px; font-weight: 600; }
+.outdoor-location-image { position: relative; margin: 0; height: clamp(140px, 18svh, 215px); background: #d7dfcf; overflow: hidden; }
+.outdoor-location-image > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.outdoor-location-image figcaption { position: absolute; left: 12px; bottom: 10px; max-width: calc(100% - 24px); padding: 5px 8px; border: 1px solid #ffffff40; border-radius: 5px; background: #1e342aca; color: #fff; font-size: 12px; line-height: 1.35; backdrop-filter: blur(4px); }
+.outdoor-inspector-body { padding: 16px 18px 18px; }
+.outdoor-place-heading { margin-bottom: 12px; }
+.outdoor-place-heading h4 { margin: 0 0 3px; font-size: 21px; line-height: 1.25; font-weight: 650; letter-spacing: -.03em; }
+.outdoor-place-heading > span { font-size: 12px; color: #71806b; }
+.outdoor-priority { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 15px; padding: 10px 12px; border-radius: 7px; background: #e5edd9; }
+.outdoor-priority > div { display: flex; align-items: center; gap: 12px; }
+.outdoor-priority > div > span { max-width: 85px; color: #55684d; font-size: 12px; line-height: 1.3; }
+.outdoor-priority strong { color: #2f5037; font-size: 32px; line-height: 1; font-weight: 650; letter-spacing: -.05em; white-space: nowrap; }
+.outdoor-priority strong small { margin-left: 3px; color: #6d8061; font-size: 12px; letter-spacing: 0; font-weight: 400; }
+.outdoor-priority-label { max-width: 100px; color: #4b6543; font-size: 12px; line-height: 1.35; text-align: right; }
+.outdoor-priority[data-level='medium'] { background: #eee9d5; }.outdoor-priority[data-level='low'] { background: #e5e9df; }
+.outdoor-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 15px 18px; margin: 0; }
+.outdoor-metrics > div { min-width: 0; }
+.outdoor-metrics dt { color: #6d7b66; font-size: 13px; line-height: 1.4; }
+.outdoor-metrics dd { margin: 4px 0 0; color: #2a4531; font-size: 23px; font-weight: 600; line-height: 1.25; letter-spacing: -.03em; white-space: nowrap; }
+.outdoor-metrics small { margin-left: 4px; color: #75846c; font-size: 12px; font-weight: 400; letter-spacing: 0; }
+.outdoor-meter { display: block; height: 3px; margin-top: 7px; border-radius: 2px; background: #e2e8d8; overflow: hidden; }
+.outdoor-meter i { display: block; height: 100%; border-radius: 2px; background: #8ba86c; }
+.outdoor-insight { margin: 17px 0 0; color: #66775f; font-size: 14px; line-height: 1.55; }
+.outdoor-location-meta { display: flex; justify-content: space-between; gap: 10px; margin-top: 15px; padding-top: 11px; border-top: 1px solid #d8dfcb; color: #6b7b63; font-size: 12px; }
+.outdoor-map-controls { position: absolute; z-index: 6; bottom: 60px; left: calc(var(--gutter) + 290px); display: flex; gap: 6px; }
+.outdoor-map-controls button { min-width: 39px; min-height: 39px; padding: 5px 10px; border: 1px solid #acb89e; border-radius: 6px; background: #fafbf2; color: #3c583e; box-shadow: 0 3px 8px #4b5d4b10; font: inherit; font-size: 20px; }
+.outdoor-map-controls .outdoor-map-reset { padding-inline: 12px; font-size: 12px; }
+.outdoor-map-controls button:disabled { color: #a8b29e; background: #f0f3e9; }
+.outdoor-map-footer { position: absolute; z-index: 6; bottom: 15px; left: var(--gutter); right: var(--gutter); display: flex; justify-content: space-between; align-items: baseline; gap: 20px; color: #617158; font-size: 12px; }
+.outdoor-map-footer a { color: #4d654b; text-decoration: underline; text-underline-offset: 3px; background: #f2f4e9cc; padding: 2px 5px; border-radius: 3px; }
+.outdoor-map-credits { display: flex; flex-wrap: wrap; gap: 4px; }
+.outdoor-locations :focus-visible { outline: 3px solid #446b44; outline-offset: 4px; }
+.outdoor-location-dialog { position: fixed; inset: auto 10px 12px; width: min(480px, calc(100% - 20px)); max-height: calc(100svh - 100px); margin: auto; padding: 0; overflow: auto; overscroll-behavior: contain; border: 1px solid #a9b79d; border-radius: 14px; color: #263d33; background: #fafaf2; box-shadow: 0 18px 70px #12271950; }
+.outdoor-location-dialog::backdrop { background: #18291b70; backdrop-filter: blur(3px); }
+.outdoor-detail-close { display: block; margin: 10px 12px 0 auto; min-height: 34px; padding: 5px 10px; border: 1px solid #b6c3a8; border-radius: 5px; color: #36563b; background: #edf1e3; font: inherit; font-size: 13px; }
+.outdoor-location-dialog .outdoor-inspector { position: static; width: 100%; max-height: none; margin: 0; overflow: visible; border: 0; border-radius: 0; box-shadow: none; }
+@media (min-width: 1001px) and (max-height: 900px) {
+  .outdoor-insight { display: none; }
+  .outdoor-copy > p { margin-bottom: 18px; }
+  .outdoor-eyebrow { margin-bottom: 14px; }
+  .outdoor-copy h3 { margin-bottom: 18px; }
+}
+@media (min-width: 1001px) and (max-height: 700px) {
+  .outdoor-place-heading { display: none; }
+}
+@media (max-width: 1200px) and (min-width: 1001px) {
+  .outdoor-copy, .outdoor-map-toolbar { width: 210px; }
+  .outdoor-copy h3 { font-size: 38px; }
+  .outdoor-copy > p { font-size: 16px; }
+  .outdoor-copy .button-scene { padding-inline: 14px; gap: 18px; }
+  .outdoor-inspector { width: 335px; }
+  .outdoor-map-controls { left: calc(var(--gutter) + 245px); }
+}
+@media (max-width: 1000px) {
+  .chapter.outdoor-locations { display: flex; flex-direction: column; height: auto; min-height: 0; padding-bottom: 30px; }
+  .outdoor-copy { position: relative; order: 0; top: auto; left: auto; width: auto; padding: 106px var(--gutter) 24px; }
+  .outdoor-copy::before { display: none; }
+  .outdoor-copy h3 { margin-bottom: 16px; font-size: 42px; }.outdoor-copy h3 br { display: none; }
+  .outdoor-copy > p { max-width: 620px; margin-bottom: 20px; }
+  .outdoor-eyebrow { margin-bottom: 14px; }
+  .outdoor-map-toolbar { position: relative; order: 1; left: auto; bottom: auto; width: auto; margin: 0 var(--gutter) 16px; padding: 12px 14px; }
+  .outdoor-city-label { margin-bottom: 9px; }.outdoor-audiences { flex-wrap: nowrap; }.outdoor-audiences > button { font-size: 13px; min-height: 38px; }
+  .outdoor-map-viewport { position: relative; inset: auto; order: 2; width: 100%; height: 560px; flex: 0 0 auto; border-block: 1px solid #c1cbb2; }
+  .outdoor-inspector { position: relative; order: 3; top: auto; right: auto; width: min(650px, calc(100% - 2 * var(--gutter))); max-height: none; overflow: visible; margin: 24px auto 0; }
+  .outdoor-location-image { height: auto; aspect-ratio: 3 / 2; }
+  .outdoor-inspector-body { padding: 22px; }.outdoor-place-heading h4 { font-size: 25px; }
+  .outdoor-priority { margin-top: 16px; }.outdoor-priority strong { font-size: 38px; }
+  .outdoor-insight { font-size: 16px; }
+  .outdoor-map-controls { top: calc(var(--outdoor-map-top, 420px) + 490px); bottom: auto; left: var(--gutter); }
+  .outdoor-map-footer { top: calc(var(--outdoor-map-top, 420px) + 535px); bottom: auto; justify-content: flex-end; }
+  .outdoor-map-hint { display: none; }
+}
+@media (max-width: 420px) {
+  .outdoor-copy { padding-top: 96px; }.outdoor-copy h3 { font-size: 34px; }
+  .outdoor-map-viewport { height: 510px; }
+  .outdoor-map-controls { top: calc(var(--outdoor-map-top, 420px) + 440px); }
+  .outdoor-map-footer { top: calc(var(--outdoor-map-top, 420px) + 485px); left: 8px; right: 8px; font-size: 11px; }
+  .outdoor-inspector-body { padding: 17px; }.outdoor-place-heading h4 { font-size: 23px; }
+  .outdoor-priority { gap: 8px; padding: 10px; }.outdoor-priority > div { gap: 7px; }.outdoor-priority-label { max-width: 75px; }
+  .outdoor-metrics { gap: 16px; }.outdoor-metrics dd { font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .outdoor-locations * { transition: none !important; } }

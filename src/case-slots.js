@@ -7,6 +7,7 @@ import { renderMarketplace } from './marketplace-gallery.js';
 import { renderYoutubeMonitor } from './youtube-monitor.js';
 import { renderBrandMentions } from './brand-mentions.js';
 import { renderCreativeTrends } from './creative-trends.js';
+import { renderOutdoorLocations } from './outdoor-locations.js';
 
 const slots = [
   {
@@ -64,6 +65,7 @@ const caseRenderers = {
   'case-24': renderYoutubeMonitor,
   'case-25': renderBrandMentions,
   'case-26': renderCreativeTrends,
+  'case-29': renderOutdoorLocations,
 };
 
 export function renderCaseSlots() {

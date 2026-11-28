@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pushkin",
+    "file": "assets/plates/outdoor/pushkin.png",
+    "promptId": "pushkin"
+  },
+  {
+    "id": "arbat",
+    "file": "assets/plates/outdoor/arbat.png",
+    "promptId": "arbat"
+  },
+  {
+    "id": "smolensk",
+    "file": "assets/plates/outdoor/smolensk.png",
+    "promptId": "smolensk"
+  },
+  {
+    "id": "kutuzov",
+    "file": "assets/plates/outdoor/kutuzov.png",
+    "promptId": "kutuzov"
+  },
+  {
+    "id": "city",
+    "file": "assets/plates/outdoor/city.png",
+    "promptId": "city"
+  },
+  {
+    "id": "belorusskaya",
+    "file": "assets/plates/outdoor/belorusskaya.png",
+    "promptId": "belorusskaya"
+  },
+  {
+    "id": "vdnh",
+    "file": "assets/plates/outdoor/vdnh.png",
+    "promptId": "vdnh"
+  },
+  {
+    "id": "sokolniki",
+    "file": "assets/plates/outdoor/sokolniki.png",
+    "promptId": "sokolniki"
+  },
+  {
+    "id": "taganskaya",
+    "file": "assets/plates/outdoor/taganskaya.png",
+    "promptId": "taganskaya"
+  },
+  {
+    "id": "gorky",
+    "file": "assets/plates/outdoor/gorky.png",
+    "promptId": "gorky"
+  }
+]

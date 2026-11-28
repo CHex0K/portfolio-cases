@@ -1,0 +1,306 @@
+{
+  "caseId": 29,
+  "generationMode": "built-in image_gen",
+  "imagePrompts": [
+    {
+      "id": "pushkin",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A freestanding portrait digital citylight on the broad pavement near Pushkinskaya Square, elegant central Moscow stone buildings and a crosswalk, cloudy bright morning. The ad depicts a cobalt-blue abstract ceramic vase with one orange, no words.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "arbat",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: An illuminated portrait advertising lightbox integrated into a modern glass bus shelter along a central Moscow boulevard near Novy Arbat, pale modernist buildings, a few waiting commuters, late afternoon. The ad is a warm orange unbranded backpack product composition with no text.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "smolensk",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A wide 6-by-3-metre outdoor digital billboard on two stout metal supports at an urban junction near Smolenskaya, Moscow, mix of monumental stone buildings and mid-rise facades, light car traffic. The creative shows large violet headphones on a rich purple background, no text.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "kutuzov",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A landscape roadside 6-by-3-metre advertising billboard beside Kutuzovsky Prospekt in Moscow, broad multilane avenue, Soviet-era residential buildings, ordinary moving cars, crisp sunny daylight. The ad has a tasteful terracotta and cream unbranded car photograph, no words.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "city",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A large rectangular LED advertising screen on a low freestanding structure beside the pedestrian plaza of Moscow City, reflective glass office towers behind it, lunchtime pedestrians, soft architectural daylight. The screen displays flowing turquoise fabric against navy, abstract luxury campaign, no text.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "belorusskaya",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A landscape urban advertising billboard near the plaza and tram wires of Belorusskaya in Moscow, red-brick station context and busy pavement in the middle distance, bright overcast daylight. Its ad features an unbranded cream sneaker on a vivid green background, no words.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "vdnh",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A double-sided portrait citylight advertising structure at a leafy avenue leading toward VDNKh in Moscow, park entrances and mature trees in the distance, casual pedestrians, gentle early summer afternoon. The ad shows a chilled mint-green drink with ice and sliced citrus, no words or logos.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "sokolniki",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A vertical backlit advertising panel by a glass transit shelter near Sokolniki Park in Moscow, leafy street, bicycles and ordinary city walkers, soft morning sun. The creative depicts a black urban bicycle on a clean lemon-yellow background, no text.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "taganskaya",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A slim portrait digital advertising screen on a Moscow pavement near Taganskaya, older stucco buildings and a pedestrian crossing, warm afternoon light, documentary street photography. The ad shows a simple unbranded smartphone with a violet screen on lilac, no text.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    },
+    {
+      "id": "gorky",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one separate landscape 3:2 street photograph for an interactive outdoor-advertising location card in a portfolio.\nPrimary request: A wide outdoor advertising panel along a pedestrian approach to Gorky Park in Moscow, stone embankment details, leafy promenade and distant city architecture, golden evening daylight. The poster has a refined cream and coral contemporary sculpture composition for an arts campaign, no text.\nStyle: genuinely photographic editorial location survey, natural 35mm perspective from eye level, believable billboard scale, weathered metal frame, physical supports touching ground, pavement grain, restrained natural color, modest lived-in imperfections. The advertising structure is the main subject, visible completely and readable as a physical object, taking 30–55% of the frame. Background architecture should support the indicated Moscow district without pretending to be an exact surveyed address. No montage or collage, no website/UI, no watermarks, no readable copy, no gibberish lettering, no invented logos, no implausible neon, no oversaturated AI gloss. One distinct photograph only."
+    }
+  ],
+  "assets": [
+    {
+      "id": "pushkin",
+      "file": "assets/plates/outdoor/pushkin.png",
+      "promptId": "pushkin",
+      "bytes": 2871105,
+      "sha256": "7de17622615cd168d9ba15a20bc322fece1219978850557d11f3f57c6bdddff6",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/pushkin.webp",
+          "bytes": 134964,
+          "sha256": "188a67f98d237102e42b237ee1ffc879d74142a659b545b2287e3a2e9589a8b0",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/pushkin-thumb.webp",
+          "bytes": 3832,
+          "sha256": "5198f3b2009bb7cd4938d43f7ae2558c78dbfa985de1fdccd4720108d5927d34",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "arbat",
+      "file": "assets/plates/outdoor/arbat.png",
+      "promptId": "arbat",
+      "bytes": 2788450,
+      "sha256": "e3bc6c23a662dcf103266afb1a4523fe6a6ee0706f7bd71443564390353e4769",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/arbat.webp",
+          "bytes": 140048,
+          "sha256": "ac603e1e5f742c0e21d191d2ee2cc97f658a809831bf1f5c90eabe00c8074c45",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/arbat-thumb.webp",
+          "bytes": 4492,
+          "sha256": "c947d216c8ae5f9f17b6fe04dd891d4c1a9e46f444c0b3f92e7709c0670dc4f8",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "smolensk",
+      "file": "assets/plates/outdoor/smolensk.png",
+      "promptId": "smolensk",
+      "bytes": 2597650,
+      "sha256": "3aa4f7a77cd04690359c8ac855e0318a5ead717d703d9374751ad4886be573da",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/smolensk.webp",
+          "bytes": 115800,
+          "sha256": "ad7da695f20b2928d9b9348d45f663cb1f365f002be9c426f556b38926e77f9d",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/smolensk-thumb.webp",
+          "bytes": 3784,
+          "sha256": "960b66da73370701eadbd1ce862b70b5a11b70da2fea91aac7da8e143b130da1",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "kutuzov",
+      "file": "assets/plates/outdoor/kutuzov.png",
+      "promptId": "kutuzov",
+      "bytes": 3023075,
+      "sha256": "8936232932fe5022fba70dc954d57bdf30be47a9e3485c61c6594df2a30d9668",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/kutuzov.webp",
+          "bytes": 165958,
+          "sha256": "d375832baf26bd213bc21b43b9bff970d8d8e9e588221bfa3d8bec68400805f8",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/kutuzov-thumb.webp",
+          "bytes": 4626,
+          "sha256": "c17d02f42346339b69290f3270554755d8fa1da5632ce9b8037b11cc78155dea",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "file": "assets/plates/outdoor/city.png",
+      "promptId": "city",
+      "bytes": 2463987,
+      "sha256": "ae8d3d9cf0f8275b986fe0941dffd79c3c9f4b50fb314ec63ec79805f312c19e",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/city.webp",
+          "bytes": 121114,
+          "sha256": "0677f5d92ff3acfe1e0ecd646815b2357f418bb055a49055078b88b479b8162d",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/city-thumb.webp",
+          "bytes": 4574,
+          "sha256": "034db1567cdf2fc3233594fb411b69650e75009cd9047d3109e43291d6014917",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "belorusskaya",
+      "file": "assets/plates/outdoor/belorusskaya.png",
+      "promptId": "belorusskaya",
+      "bytes": 2992727,
+      "sha256": "28376106f4279158d978fc16766e6c940f965887fcf8b616b0e683bbad37fa65",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/belorusskaya.webp",
+          "bytes": 155056,
+          "sha256": "a574f6b51a617561c85dc597be0d38c61a95261d0b54d5d761ba2502e9e37c80",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/belorusskaya-thumb.webp",
+          "bytes": 4088,
+          "sha256": "a0dbb531639eab8a91b012eb0a12f1220e1dd26bb81bcd22c22c19e94283401d",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "vdnh",
+      "file": "assets/plates/outdoor/vdnh.png",
+      "promptId": "vdnh",
+      "bytes": 3013055,
+      "sha256": "e9192eef4d8c085b38ec92116743087592510945397e637ef1d89ab5e6ca8f38",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/vdnh.webp",
+          "bytes": 178752,
+          "sha256": "be521879c0aa2df8d38f09d05c50566c8c95fc4f254a921130bea86bcdde7b37",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/vdnh-thumb.webp",
+          "bytes": 5374,
+          "sha256": "e38c35918c27cda732a557fb0bcf0e284b623c289371ba0bc9af8ceb9109cfe2",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "sokolniki",
+      "file": "assets/plates/outdoor/sokolniki.png",
+      "promptId": "sokolniki",
+      "bytes": 2824153,
+      "sha256": "2aadbdf9a606df90408df2bca68cb188db84218076b449a6075fe90d101069f3",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/sokolniki.webp",
+          "bytes": 169810,
+          "sha256": "6860900e4d2fa3861a32dc6d9687e239a78212f5e7219284532e70c480602c74",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/sokolniki-thumb.webp",
+          "bytes": 5704,
+          "sha256": "0aadb379734b6fd74a5b1492b4b5cc15f3f037710e253fce3d67db891c907be8",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "taganskaya",
+      "file": "assets/plates/outdoor/taganskaya.png",
+      "promptId": "taganskaya",
+      "bytes": 2708555,
+      "sha256": "3a411c7bcf990d556feadb5372483939a73121933e94fdb99d15f5e19373b909",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/taganskaya.webp",
+          "bytes": 130718,
+          "sha256": "3b21a0615452c1dc4fcb7c4ced299bef9b5a36cf6e480b13fdba0e533d67259c",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/taganskaya-thumb.webp",
+          "bytes": 4236,
+          "sha256": "973e4058c475715958f8cbaa7d28a0adc71b3f311e2967e7e00f7220e66cd66e",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    },
+    {
+      "id": "gorky",
+      "file": "assets/plates/outdoor/gorky.png",
+      "promptId": "gorky",
+      "bytes": 3036907,
+      "sha256": "8c2d7475bd348fa3bd0feb63814a5887cefc49783f821705d122b0bf0a05c653",
+      "outputs": [
+        {
+          "file": "public/images/outdoor/gorky.webp",
+          "bytes": 179942,
+          "sha256": "487404194110530d0bdd584f2e1b717e218c50ccbd1cf1440790b9c54008a04a",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "file": "public/images/outdoor/gorky-thumb.webp",
+          "bytes": 5068,
+          "sha256": "bdca509133c34a2036f8cb8f4bc34a62a2cd004156ac036d2ecea9020f468a9c",
+          "width": 160,
+          "height": 107
+        }
+      ]
+    }
+  ],
+  "map": {
+    "worldWidth": 1600,
+    "worldHeight": 983.5,
+    "image": "/images/outdoor-moscow-map.webp",
+    "crop": {
+      "left": 0.1,
+      "top": 0.2,
+      "width": 0.8,
+      "height": 0.5
+    },
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Moscow_Russia_street_map.svg",
+    "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Moscow_Russia_street_map.svg",
+    "author": "Kirill Shrayber",
+    "artworkLicense": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "dataAttribution": "OpenStreetMap contributors",
+    "dataLicenseUrl": "https://www.openstreetmap.org/copyright",
+    "sourceSha256": "cd6ee06b7dca4c87e063d327fb00326f95dac089269139125981ad126973c424",
+    "file": "public/images/outdoor-moscow-map.webp",
+    "bytes": 515104,
+    "sha256": "02bd42fa15fbc5827147fc36efad1e2488222aca11af17d803a25a9e98512b2d",
+    "preparation": "Completed land, water and residential-street geometry layers, central crop, native SVG color adjustment and raster export. The last interrupted layer and later labels/highway layers are omitted. No runtime map service or API key.",
+    "sourceIsLayerSubset": true,
+    "placementCoordinates": "Approximate positions of illustrative inventory on the source artwork; not surveyed advertising assets.",
+    "sourceBytes": 26156440,
+    "sourceLocalCache": ".impeccable/cache/outdoor-locations/moscow-street-map.svg"
+  },
+  "dataProvenance": "The user explicitly authorized invented visibility, footfall and priority values. Locations and imagery are illustrative placements, not a real advertising inventory."
+}
