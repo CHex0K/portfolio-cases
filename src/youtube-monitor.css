@@ -12,8 +12,24 @@
   color-scheme: dark;
 }
 .youtube-monitor-world { position: relative; width: min(100%, calc(100svh * 1659 / 948)); aspect-ratio: 1659 / 948; }
+/* Extend the image edges across wide screens without resizing the monitor. */
+.youtube-monitor-world::before {
+  --edge-extension: max(0px, calc((100vw - 100svh * 1659 / 948) / 2));
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-image-source: url('/images/youtube-monitor-desktop.webp');
+  border-image-slice: 0 1;
+  border-image-width: 0 calc(var(--edge-extension) + 32px);
+  border-image-outset: 0 calc(var(--edge-extension) + 16px);
+  border-image-repeat: stretch;
+  filter: blur(8px);
+}
 .youtube-monitor-device { display: contents; }
 .youtube-monitor-scenery, .youtube-monitor-scenery img { display: block; width: 100%; height: 100%; }
+.youtube-monitor-scenery { mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 16px), transparent); }
 .youtube-monitor-scenery img { max-width: none; }
 .youtube-monitor-copy { position: absolute; z-index: 1; left: 4%; top: 43%; transform: translateY(-50%); width: 20%; }
 .youtube-monitor-copy h3 { margin: 0 0 24px; font-size: clamp(30px, 2.8vw, 48px); font-weight: 600; line-height: 1.12; letter-spacing: -.04em; }
@@ -96,6 +112,7 @@
 @media (max-width: 1100px), (max-aspect-ratio: 4/3), (max-height: 650px) {
   .chapter.youtube-monitor { display: block; padding: 90px 0 20px; }
   .youtube-monitor-world { display: flex; flex-direction: column; align-items: center; width: min(100%, 700px); aspect-ratio: auto; margin-inline: auto; }
+  .youtube-monitor-world::before { content: none; }
   .youtube-monitor-device { display: flex; flex-direction: column; width: 100%; border-style: solid; border-width: calc(min(100vw, 700px) * 110 / 887) calc(min(100vw, 700px) * 46 / 887) calc(min(100vw, 700px) * 314 / 887) calc(min(100vw, 700px) * 45 / 887); border-image-source: url('/images/youtube-monitor-mobile.webp'); border-image-slice: 110 46 314 45; border-image-repeat: stretch; }
   .youtube-monitor-copy { position: relative; left: auto; top: auto; width: 100%; padding: 0 var(--gutter) 28px; transform: none; }
   .youtube-monitor-copy h3 { margin-bottom: 20px; font-size: 36px; }
