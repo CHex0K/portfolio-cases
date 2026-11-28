@@ -6,6 +6,7 @@ import { renderLlmEditor } from './llm-editor.js';
 import { renderMarketplace } from './marketplace-gallery.js';
 import { renderYoutubeMonitor } from './youtube-monitor.js';
 import { renderBrandMentions } from './brand-mentions.js';
+import { renderCreativeTrends } from './creative-trends.js';
 
 const slots = [
   {
@@ -62,6 +63,7 @@ const caseRenderers = {
   'case-12': renderMarketplace,
   'case-24': renderYoutubeMonitor,
   'case-25': renderBrandMentions,
+  'case-26': renderCreativeTrends,
 };
 
 export function renderCaseSlots() {

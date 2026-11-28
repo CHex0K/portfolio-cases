@@ -1,0 +1,214 @@
+{
+  "caseId": 26,
+  "selectedConcept": ".impeccable/mocks/trend-video-concepts/creative-wall-frequency.png",
+  "generationMode": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Asset type: production background plate for a real interactive portfolio case.\nEdit the supplied image, which is the selected graphite magnetic creative-wall concept.\nPreserve exactly the charcoal plaster wall, dark graphite perforated metal board, material grain, near-frontal camera, four corner screws, board perspective, rounded metal rim, soft directional daylight and convincing wall contact shadow. Preserve overall landscape 16:9 composition: board starts near x=520 on a 1672px-wide composition and fills the right two thirds, leaving the left third as uninterrupted charcoal wall.\nREMOVE all website text, heading, subtitle, button, video cards, photographs, paper analysis sheet, chart, colored highlight, filter controls, clips and every other item currently attached to the board. Fill their previous areas seamlessly with the same evenly perforated graphite metal surface. The board is completely empty and ready to hold real HTML controls. The wall on the left is completely empty for real HTML copy. No marks resembling text or a watermark.\nThe metal holes should form a subtle precise regular grid, not a distracting high-contrast pattern. Keep refined photographic material realism. Do not add anything new, no props, no people, no unsupported floating objects, no interface or placeholders. Same recognizable creative-wall design, stripped only of the content that will become native interactive elements. Output one clean wide high-resolution background plate.",
+  "assets": [
+    {
+      "file": "assets/plates/creative-trends-wall.png",
+      "bytes": 1855946,
+      "sha256": "45806d9c30a2c32017107c6e614762e28a97111ad986da91919e566cd1156003",
+      "outputs": [
+        {
+          "file": "public/images/creative-trends-wall.webp",
+          "bytes": 99094,
+          "sha256": "42caf1dc351a36631dfd7ec73d6ed58733373d3fe45881d75a6c69945ad9367c",
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "file": "public/images/creative-trends-wall-1200.webp",
+          "bytes": 61648,
+          "sha256": "b40007aeab38cbd92e75a91add32c2f024ae2ab55a7ac4d4e4bbea278b782778",
+          "width": 1200,
+          "height": 676
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "juice",
+      "sourcePage": "https://mixkit.co/free-stock-video/serving-juice-in-a-glass-with-some-oranges-on-a-10428/",
+      "title": "Serving juice in a glass with some oranges on a white background",
+      "description": "Oranges, a glass and some ices in an image composition on a white background, while they pour orange juice into the glass and the shot opens slowly.",
+      "sourceMedia": "https://assets.mixkit.co/videos/10428/10428-720.mp4",
+      "duration": 15,
+      "downloaded": ".impeccable/cache/creative-trends/juice.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "prepared": {
+        "file": "public/media/creative-trends/juice.mp4",
+        "bytes": 1864723,
+        "sha256": "ce979d58b29e18b4d8d28605786c6fa021451af63f8616b4644b52af45b65fbe",
+        "duration": 15,
+        "width": 720,
+        "height": 1280,
+        "hasAudio": false
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/juice-1.webp",
+          "bytes": 49074,
+          "sha256": "e01b6d5b79a504ee0980555da986046c225bd7f2e3cadb0b7ddf4c3575f0d06c",
+          "time": 2.25
+        },
+        {
+          "file": "public/media/creative-trends/juice-2.webp",
+          "bytes": 46454,
+          "sha256": "86be6aec5fff389714740bfd2df84beb98075aa5e936ab191c932374a11d00ea",
+          "time": 6.75
+        },
+        {
+          "file": "public/media/creative-trends/juice-3.webp",
+          "bytes": 46194,
+          "sha256": "101eafb0ccc4a9308946528ed5e16fc3ecb6282d8baaf2f0ecfeabd14ad8823e",
+          "time": 11.25
+        }
+      ]
+    },
+    {
+      "key": "coffee",
+      "sourcePage": "https://mixkit.co/free-stock-video/a-barista-preparing-coffee-with-milk-and-ice-796/",
+      "title": "A barista preparing coffee with milk and ice",
+      "description": "Close up video of a coffee being prepared with milk and ice. A cold drink in a glass over a wooden table. A person pouring milk in a glass with a metal jug. In the background cups with a spoon in the background. Coffee shop on a sunny day. ",
+      "sourceMedia": "https://assets.mixkit.co/videos/796/796-720.mp4",
+      "duration": 17,
+      "downloaded": ".impeccable/cache/creative-trends/coffee.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "prepared": {
+        "file": "public/media/creative-trends/coffee.mp4",
+        "bytes": 642382,
+        "sha256": "96c9d1a1c14aaeda4605861dd93d622870a6dc04d247bf101f0a1fdcfcb9d15e",
+        "duration": 17.04,
+        "width": 960,
+        "height": 540,
+        "hasAudio": false
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/coffee-1.webp",
+          "bytes": 20844,
+          "sha256": "127a9fa1225a6c374dff45bef6e0e279c0f657951493e33f1f6cfd93b9247132",
+          "time": 2.56
+        },
+        {
+          "file": "public/media/creative-trends/coffee-2.webp",
+          "bytes": 20510,
+          "sha256": "9ac18053950279addc142dc8f1ff5618df63a24192c81edbcc87ebed7b6bf32a",
+          "time": 7.67
+        },
+        {
+          "file": "public/media/creative-trends/coffee-3.webp",
+          "bytes": 19962,
+          "sha256": "36c35b348da6f28a73c1ce55c983eeae95217bbcb24ec11d3ddecaf94ebacc8e",
+          "time": 12.78
+        }
+      ]
+    },
+    {
+      "key": "cream",
+      "sourcePage": "https://mixkit.co/free-stock-video/taking-moisturising-cream-from-a-jar-45160/",
+      "title": "Taking moisturising cream from a jar",
+      "description": "This is a free stock video of Taking moisturising cream from a jar created by Lifebds that you can use in your commercial and non-commercial projects worry-free.",
+      "sourceMedia": "https://assets.mixkit.co/videos/45160/45160-720.mp4",
+      "duration": 6,
+      "downloaded": ".impeccable/cache/creative-trends/cream.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "prepared": {
+        "file": "public/media/creative-trends/cream.mp4",
+        "bytes": 407230,
+        "sha256": "173fd270bb529dff6f4733eecc61a1722f42f2f7cb1f118be4b33165881c06fa",
+        "duration": 5.76,
+        "width": 960,
+        "height": 540,
+        "hasAudio": false
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/cream-1.webp",
+          "bytes": 16774,
+          "sha256": "1851209b43da0a9bb575246e8c35b091b49cb24feb1e1e42b7609045e24c0f67",
+          "time": 0.86
+        },
+        {
+          "file": "public/media/creative-trends/cream-2.webp",
+          "bytes": 17086,
+          "sha256": "be3c636c31bfa27d8e4404fa51278702dea794e7ef6eeef5524dfdaca9f5b0d3",
+          "time": 2.59
+        },
+        {
+          "file": "public/media/creative-trends/cream-3.webp",
+          "bytes": 17946,
+          "sha256": "66a8cc14fee41aa2679fc9b5fa747c1180fcc23f4b485970503d65839c9fca85",
+          "time": 4.32
+        }
+      ]
+    },
+    {
+      "key": "packaging",
+      "sourcePage": "https://mixkit.co/free-stock-video/hands-selecting-and-packaging-handmade-soaps-2812/",
+      "title": "Hands selecting and packaging handmade soaps",
+      "description": "Woman's hands selecting and packing some handmade soaps on a wooden table with different types of soaps and natural ingredients as well as handmade labels",
+      "sourceMedia": "https://assets.mixkit.co/videos/2812/2812-720.mp4",
+      "duration": 20,
+      "downloaded": ".impeccable/cache/creative-trends/packaging.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "prepared": {
+        "file": "public/media/creative-trends/packaging.mp4",
+        "bytes": 3270411,
+        "sha256": "72dd58aa1f00dbde6f4bb55b4d3f4bedb018f233fa16f6de90e2a87360797d40",
+        "duration": 20.04,
+        "width": 960,
+        "height": 540,
+        "hasAudio": false
+      },
+      "frames": [
+        {
+          "file": "public/media/creative-trends/packaging-1.webp",
+          "bytes": 66972,
+          "sha256": "c93d969516d1d32c0ce096d2c44cd340ceb48b666105842bf8e3ca89ad0d99cf",
+          "time": 3.01
+        },
+        {
+          "file": "public/media/creative-trends/packaging-2.webp",
+          "bytes": 69300,
+          "sha256": "c3bc74a80d4ef3d00e6612bce8787ea1edfacc0ac914d68366d0725758d9aa95",
+          "time": 9.02
+        },
+        {
+          "file": "public/media/creative-trends/packaging-3.webp",
+          "bytes": 57456,
+          "sha256": "790f938fb42b8c3665b8bfd45eb98dbf88746046f4fb6353c5762f64fd5d721f",
+          "time": 15.03
+        }
+      ]
+    }
+  ],
+  "plateDimensions": [
+    1670,
+    941
+  ],
+  "generator": "Built-in GPT Image",
+  "generatedSource": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-ebcd0b88-89d2-4909-9fe0-ef1549e09e38.png",
+  "implementation": {
+    "scene": "src/creative-trends.js",
+    "styles": "src/creative-trends.css",
+    "data": "src/data/creative-trends.js",
+    "brief": ".impeccable/surface-briefs/creative-trends.md",
+    "nativeBoardInsetsPercent": {
+      "top": 7,
+      "right": 6.1,
+      "bottom": 6,
+      "left": 33.8
+    },
+    "verification": {
+      "profiles": 9,
+      "clipStates": 36,
+      "behaviorChecks": 29,
+      "runtimeErrors": 0,
+      "evidence": ".impeccable/review/creative-trends-qa.json"
+    }
+  },
+  "contentProvenance": "Real Mixkit reference footage. Descriptions and weekly observations are locally authored presentation records; no live collection or inference runs on this site. Counts are not actual monitoring results or business outcome evidence.",
+  "sourceDataSha256": "dd8b7520c74040a14e21a5d17b81aba8d964c98b826d7b20de1e0382a656a473"
+}

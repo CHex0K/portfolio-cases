@@ -5107,6 +5107,17 @@
       },
       "verification": ".impeccable/review/youtube-monitor-qa.json"
     },
+    "creativeTrends": {
+      "scope": "case-26 / #creative-trends only; user-selected Creative Wall frequency concept",
+      "selectedConcept": ".impeccable/mocks/trend-video-concepts/creative-wall-frequency.png",
+      "brief": ".impeccable/surface-briefs/creative-trends.md",
+      "assets": "assets/creative-trends.json",
+      "nativeSources": ["src/creative-trends.js", "src/creative-trends.css", "src/data/creative-trends.js"],
+      "geometry": "Proportional 1670x941 empty graphite board plate with native content at 7%/6.1%/6%/33.8% insets; centered desktop viewport, natural stacked tablet/phone flow",
+      "behavior": "Four actual local clips, topic filters, synchronized explanation/evidence seeks, selectable weekly frequencies and local bookmarks; manual play and pause on exit; no timers or document scrolling",
+      "contentProvenance": "Actual Mixkit stock footage; locally authored explanations and weekly count/denominator records. No live social monitoring, model execution or measured commercial-outcome claims.",
+      "verification": { "profiles": 9, "clipStates": 36, "behaviorChecks": 29, "runtimeErrors": 0, "evidence": ".impeccable/review/creative-trends-qa.json" }
+    },
     "brandMentions": {
       "scope": "case-25 / #brand-mentions",
       "direction": "Authored social-feed layers behind actual browser screenshots of a company-mention table.",
