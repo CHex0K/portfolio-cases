@@ -4,11 +4,11 @@ Mode: Experience. A narrow extension of the incumbent portfolio, implemented in 
 
 ## User intent and scope
 
-The user requested temporary places for eight advertising and marketing cases. The first two, `case-03` and `case-04`, now implement the explicitly selected [City Display](banner-city.md) and [Palette Fan](palette-fan.md) compositions. The third, `case-07`, implements [Editor's Console](llm-editor.md), selected by the assistant within delegated visual scope rather than explicitly approved by the user. The fourth, `case-12`, implements [Marketplace Workbench](marketplace-workbench.md), also assistant-selected within delegated scope. The remaining four retain concise, faithful descriptions, full original case text and empty demo areas. Together with the original six featured chapters, the site has ten finished chapters; the searchable 47-case catalog remains intact.
+The user requested temporary places for eight advertising and marketing cases. The first two, `case-03` and `case-04`, now implement the explicitly selected [City Display](banner-city.md) and [Palette Fan](palette-fan.md) compositions. The third, `case-07`, implements [Editor's Console](llm-editor.md), selected by the assistant within delegated visual scope rather than explicitly approved by the user. The fourth, `case-12`, implements [Marketplace Workbench](marketplace-workbench.md), also assistant-selected within delegated scope. The fifth, `case-24`, implements [YouTube Monitor](youtube-monitor.md) with the user's MrBeast source clip and a prepared PRIME detection result. The remaining three retain concise, faithful descriptions, full original case text and empty demo areas. Together with the original six featured chapters, the site has eleven finished chapters; the searchable 47-case catalog remains intact.
 
 ## Direction contract
 
-THESIS: Make eight additional marketing projects findable and understandable; show City Display, Palette Fan, Editor's Console and Marketplace Workbench while four future demo areas remain visibly unfinished.
+THESIS: Make eight additional marketing projects findable and understandable; show City Display, Palette Fan, Editor's Console, Marketplace Workbench and YouTube Monitor while three future demo areas remain visibly unfinished.
 
 OWN-WORLD: Retain the portfolio's open editorial layout, locally bundled Cyrillic Manrope, incumbent blue, peach, sage and ice theme pairs, and shared citron case action. Native text and layout supply the complete interface.
 

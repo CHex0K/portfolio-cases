@@ -5074,6 +5074,38 @@
       ],
       "archive": "Manual3stage controls; no long local sticky story in paging mode",
       "qa": ".impeccable/review/case-paging-qa.json"
+    },
+    "youtubeMonitor": {
+      "scope": "case-24 / #youtube-brand-ads",
+      "authority": "Assistant-selected broadcast review workstation within the user-requested visual scope.",
+      "sources": [
+        "src/youtube-monitor.js",
+        "src/youtube-monitor.css",
+        "src/data/youtube-integration.js"
+      ],
+      "assets": "assets/youtube-monitor.json",
+      "brief": ".impeccable/surface-briefs/youtube-monitor.md",
+      "colors": {
+        "ground": "#081f29",
+        "screen": "#11191e",
+        "sidebar": "#182229",
+        "ink": "#e5e9ec",
+        "signal": "#ef7763",
+        "accent": "#dce77e"
+      },
+      "media": {
+        "videoId": "QjvpjXdgugA",
+        "brand": "PRIME",
+        "product": "PRIME Hydration",
+        "interval": [
+          748,
+          789
+        ],
+        "duration": 41,
+        "autoplay": false,
+        "initialVolume": 0.05
+      },
+      "verification": ".impeccable/review/youtube-monitor-qa.json"
     }
   },
   "components": [

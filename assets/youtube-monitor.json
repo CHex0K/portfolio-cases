@@ -1,0 +1,137 @@
+{
+  "generator": "built-in GPT Image",
+  "selection": "Assistant-selected broadcast review workstation within the requested case design scope.",
+  "assets": [
+    {
+      "key": "desktop",
+      "source": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-bad066d3-713d-4482-88fa-81459db2ccf0.png",
+      "plate": "assets/plates/youtube-monitor-desktop.png",
+      "prompt": "Create a single photorealistic website background production plate, landscape 1792x1024, 16:9 composition. This is an editorial video monitoring workstation, photographed straight-on with near orthographic perspective, crafted physical hardware and convincing materials, not a screenshot, not a flat illustration.\nThe full scene is dark petrol blue and graphite, restrained warm studio side-light, slightly worn anodized aluminum, subtle realistic texture and studio depth. On the RIGHT two thirds is one very large precision rectangular professional broadcast review monitor housing, squared front-facing thin dark graphite metal bezel, no perspective skew. Its perfectly rectangular EMPTY matte nearly black screen opening MUST occupy precisely x=29% to 96%, y=14% to 83% of the image. No words, UI, video, text, symbols or graphics inside this empty screen; a live HTML interface will be inserted there. Surrounding chassis minimal and credible, no bulky ornamental controls. A few small physical keys, one subtle red tally lamp and a machined dial can sit on the lower bezel OUTSIDE the opening.\nThe LEFT 26% of the image must be relatively calm unoccupied dark petrol blue negative space for a Russian heading and description to be added later, no objects or light behind this text area. Along bottom edge below the monitor, a shallow desk supports the unit with natural contact shadows, a small solid-state video drive, coiled black video cable and a slim red cable, arranged as a quiet real working setup, no clutter or plants. Faint red light reflecting on the graphite edge suggests ad detection. Keep entire casing and desk clearly physically supported. Top area quiet dark studio backdrop.\nPremium editorial product photography, subtle reflections, coherent single light source, realistic screws, seams and metal, meticulous plausible construction, refined restraint. Avoid sci-fi holograms, neon grids, glowing diagrams, floating panels, robots, gradient UI cards, retro televisions, wood, beige, fake charts, logos, watermarks and ALL written text. Do not render any people.",
+      "aperture": [
+        463,
+        118,
+        1130,
+        586
+      ],
+      "sha256": "286f79b35aa47d56583ab1a919fa80677812ae4d6249fccb4b79b4d078280110",
+      "dimensions": [
+        1659,
+        948
+      ],
+      "outputs": [
+        {
+          "file": "public/images/youtube-monitor-desktop.webp",
+          "width": 1659,
+          "height": 948,
+          "bytes": 71236,
+          "sha256": "74e7bdff4d4583cc395565b210fb9ddd2ed42755f3c375d34e283f1ee3decd19",
+          "promptSidecar": "public/images/youtube-monitor-desktop.webp.json"
+        },
+        {
+          "file": "public/images/youtube-monitor-desktop-1200.webp",
+          "width": 1200,
+          "height": 686,
+          "bytes": 37236,
+          "sha256": "7ebd003fdfb0923a50490ef0996622fa40eff103d93b2597a5c88f5282946a6e",
+          "promptSidecar": "public/images/youtube-monitor-desktop-1200.webp.json"
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "source": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-1acb18d8-9873-4955-8a05-aac113c74524.png",
+      "plate": "assets/plates/youtube-monitor-mobile.png",
+      "prompt": "Photorealistic production background plate for a portfolio website, PORTRAIT 887x1774 aspect 1:2. A single upright slim professional broadcast video review monitor, straight-on near-orthographic, dark slightly worn anodized graphite aluminum with credible small screws and one red tally light, on a dark petrol blue studio desk with convincing contact shadows. Same restrained cool petrol-blue and charcoal color world, warm studio edge lighting and a short neatly coiled red/black cable near bottom. The monitor is large and fills nearly the entire portrait composition. Its perfectly rectangular EMPTY nearly black screen opening occupies x=6% to 94%, y=6% to 88% of the image. This is one continuous blank screen for live responsive HTML: no UI, footage, text, graphics or icons. Thin realistic metal frame, perfectly front-facing, no camera skew, no perspective trapezoid. Housing and two small feet sit firmly on the desk below the screen. Small physical controls only on lower bezel below opening. Calm dark studio backdrop around the sides, premium editorial product photography with true material detail. No floating objects, no people, no robots, no holograms, no fake diagrams, no wood, no beige, no logos, no written text, no watermark. Render all device edges sharply with realistic soft shadows; keep the blank screen flat and unobscured.",
+      "aperture": [
+        45,
+        110,
+        796,
+        1350
+      ],
+      "borderImageSlices": [
+        110,
+        46,
+        314,
+        45
+      ],
+      "sha256": "632a85879bd4a75d70a52a770f930c2b9559246453d9a28ccd3d6194223d7331",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "outputs": [
+        {
+          "file": "public/images/youtube-monitor-mobile.webp",
+          "width": 887,
+          "height": 1774,
+          "bytes": 70214,
+          "sha256": "9b3c826d689dc1426ae02d7853c76b6aa5856ccab5c6f15a818b3f6a577ae925",
+          "promptSidecar": "public/images/youtube-monitor-mobile.webp.json"
+        }
+      ]
+    }
+  ],
+  "media": {
+    "source": "https://www.youtube.com/watch?v=QjvpjXdgugA",
+    "channel": "MrBeast",
+    "title": "10 People Vs World's Deadliest Laser Maze for $250,000",
+    "sourceDurationSeconds": 1559,
+    "intervalSeconds": [
+      748,
+      789
+    ],
+    "durationSeconds": 41,
+    "verification": "Source Russian captions and actual 720p footage reviewed. Main promotional excerpt selected from product introduction to explanation of branded challenge. Other PRIME mentions elsewhere are outside this excerpt. The website presents a prepared detection result and does not run an inference service.",
+    "download": "yt-dlp section 00:12:15-00:13:15, formats 232+251-25 (English original audio). ffmpeg trim offset 13, duration 41, H.264 yuv420p and AAC with faststart.",
+    "frames": [
+      {
+        "file": "poster.webp",
+        "sourceSeconds": 757.022,
+        "decodedFrame": 660
+      },
+      {
+        "file": "product.webp",
+        "sourceSeconds": 757.022,
+        "decodedFrame": 660
+      },
+      {
+        "file": "founders.webp",
+        "sourceSeconds": 772.037,
+        "decodedFrame": 1110
+      },
+      {
+        "file": "challenge.webp",
+        "sourceSeconds": 783.048,
+        "decodedFrame": 1440
+      }
+    ],
+    "files": [
+      {
+        "file": "public/media/youtube-prime/integration.mp4",
+        "bytes": 10712777,
+        "sha256": "041f729dab0162409ff81f9e03523fee2d59152372ce5e4e89f81abcb40f9a1d"
+      },
+      {
+        "file": "public/media/youtube-prime/poster.webp",
+        "bytes": 51470,
+        "sha256": "c0893d24b024be74a44d9e24867bdf8a89b6703f0a52b4240e3f4c5796526b66"
+      },
+      {
+        "file": "public/media/youtube-prime/product.webp",
+        "bytes": 15418,
+        "sha256": "ea174cbd7816531c2b85ea42730c602f022030cdea0fc7b8ab62f42c623c03dd"
+      },
+      {
+        "file": "public/media/youtube-prime/founders.webp",
+        "bytes": 59480,
+        "sha256": "6289e4c57c8ee0af7794eb229be57b37ed8e04eef94bc1ddb4b0bb0bc8596ec8"
+      },
+      {
+        "file": "public/media/youtube-prime/challenge.webp",
+        "bytes": 23204,
+        "sha256": "ac087c76e51b7386e7a79a3c802aa02b61645b0e0cc586a38069430a94ae1cda"
+      }
+    ],
+    "frameExtraction": "Exact decoded frames selected with ffmpeg select=eq(n,frame), at 30000/1001 fps, from the downloaded context. Frames are from the actual source video."
+  }
+}

@@ -7,3 +7,6 @@ dist/
 .DS_Store
 *.log
 кейсы през/
+artifacts/youtube-brand-ads/source.*
+artifacts/youtube-brand-ads/prime-context.mp4
+artifacts/youtube-brand-ads/*.jpg
