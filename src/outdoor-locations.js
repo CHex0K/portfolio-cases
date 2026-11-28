@@ -9,10 +9,10 @@ const compactPinOffsets = { arbat: [-12, -10], smolensk: [0, 5], city: [-8, -14]
 
 function renderMetrics(location, profile) {
   const score = locationScore(location, profile);
-  return `<div class="outdoor-priority" data-level="${level(score)}"><div><span>Приоритет размещения</span><strong>${score}<small>/ 100</small></strong></div><span class="outdoor-priority-label">${levelName(score)}</span></div>
+  return `<div class="outdoor-priority" data-level="${level(score)}"><div><span>Приоритет размещения</span><span class="outdoor-priority-label">${levelName(score)}</span></div><strong>${score}<small>/ 100</small></strong></div>
     <dl class="outdoor-metrics">
-      <div><dt>Видимость</dt><dd>${location.visibility}<small>/ 100</small></dd><span class="outdoor-meter" aria-hidden="true"><i style="width:${location.visibility}%"></i></span></div>
-      <div><dt>Пешеходы в день</dt><dd>${daily(location.footfall)}</dd><span class="outdoor-meter" aria-hidden="true"><i style="width:${Math.min(100, location.footfall / 600)}%"></i></span></div>
+      <div><dt>Видимость</dt><dd>${location.visibility}<small>/ 100</small></dd></div>
+      <div><dt>Пешеходы в день</dt><dd>${daily(location.footfall)}</dd></div>
       <div><dt>Автомобили в день</dt><dd>${daily(location.traffic)}</dd></div>
       <div><dt>Контакт с рекламой</dt><dd>${location.exposure}<small>сек.</small></dd></div>
     </dl>
@@ -30,9 +30,9 @@ export function renderOutdoorLocations(project) {
     <div class="outdoor-copy"><span class="outdoor-eyebrow">Медиапланирование</span><h3 id="title-${project.slug}">Наружная <br />реклама.</h3><p>Сравниваю места размещения по видимости и потоку людей и транспорта.</p><button class="button button-scene" type="button" data-case="${project.id}">Разобрать кейс <span aria-hidden="true">+</span></button></div>
     <div class="outdoor-map-toolbar"><span class="outdoor-city-label">Москва <small>10 конструкций</small></span><div class="outdoor-audiences" role="group" aria-label="Приоритетная аудитория">${outdoorProfiles.map(profile => `<button type="button" data-outdoor-profile="${profile.id}" aria-pressed="${profile.id === 'balanced'}">${profile.label}</button>`).join('')}</div></div>
     <aside class="outdoor-inspector" aria-label="Показатели рекламной конструкции">
-      <div class="outdoor-inspector-header"><label for="outdoor-location-select">Конструкция на карте</label><div class="outdoor-select-wrap"><select id="outdoor-location-select" data-outdoor-select aria-label="Выбрать рекламную конструкцию">${outdoorLocations.map(location => `<option value="${location.id}">${escapeHtml(location.name)}</option>`).join('')}</select></div></div>
-      <figure class="outdoor-location-image"><img data-outdoor-image src="${selected.image}" alt="Рекламная конструкция: ${escapeHtml(selected.name)}" width="960" height="640" loading="lazy" decoding="async" /><figcaption data-outdoor-format>${selected.format}</figcaption></figure>
-      <div class="outdoor-inspector-body"><div class="outdoor-place-heading"><h4 data-outdoor-name>${escapeHtml(selected.name)}</h4><span data-outdoor-district>${escapeHtml(selected.district)}</span></div><div data-outdoor-metrics>${renderMetrics(selected, 'balanced')}</div></div>
+      <div class="outdoor-inspector-header"><label for="outdoor-location-select">Рекламная конструкция</label><div class="outdoor-select-wrap"><h4 data-outdoor-name>${escapeHtml(selected.name)}</h4><select id="outdoor-location-select" data-outdoor-select aria-label="Выбрать рекламную конструкцию">${outdoorLocations.map(location => `<option value="${location.id}">${escapeHtml(location.name)}</option>`).join('')}</select></div></div>
+      <figure class="outdoor-location-image"><img data-outdoor-image src="${selected.image}" alt="Рекламная конструкция: ${escapeHtml(selected.name)}" width="960" height="640" loading="lazy" decoding="async" /><figcaption><span data-outdoor-format>${selected.format}</span><span data-outdoor-district>${escapeHtml(selected.district)}</span></figcaption></figure>
+      <div class="outdoor-inspector-body"><div data-outdoor-metrics>${renderMetrics(selected, 'balanced')}</div></div>
     </aside>
     <div class="outdoor-map-controls" role="group" aria-label="Масштаб карты"><button type="button" data-outdoor-zoom="in" aria-label="Приблизить карту">+</button><button type="button" data-outdoor-zoom="out" aria-label="Отдалить карту">−</button><button class="outdoor-map-reset" type="button" data-outdoor-reset>Все точки</button></div>
     <div class="outdoor-map-footer"><span class="outdoor-map-hint">Выберите конструкцию на карте</span><span class="outdoor-map-credits"><a href="https://commons.wikimedia.org/wiki/File:Moscow_Russia_street_map.svg" target="_blank" rel="noopener noreferrer">Карта: К. Шрайбер</a><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a></span></div>

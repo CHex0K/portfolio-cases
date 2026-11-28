@@ -5129,7 +5129,7 @@
         "src/data/outdoor-locations.js",
         "src/data/outdoor-map.js"
       ],
-      "composition": "Full-bleed local Moscow basemap, ten photographic billboard markers, left project note, audience selector and right location inspector; native mobile detail dialog.",
+      "composition": "Full-bleed local Moscow basemap, ten photographic billboard markers, left project note and audience selector. The right placement inspector uses a white media-inventory catalog treatment: one title, photo caption, tabular label/value rows, thin rules and a restrained priority score. The native mobile detail dialog shares this treatment.",
       "dataProvenance": "User-authorized fictional metrics and approximate placements. Bounded weighted priority; ten built-in GPT Image photos. CC0 map artwork from Kirill Shrayber / OpenStreetMap, completed geometry subset with visible attribution.",
       "verification": {
         "profiles": 8,
