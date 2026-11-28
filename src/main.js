@@ -10,6 +10,7 @@ import './youtube-monitor.css';
 import './brand-mentions.css';
 import './creative-trends.css';
 import './outdoor-locations.css';
+import './video-entities.css';
 import './case-paging.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
@@ -25,6 +26,7 @@ import { initYoutubeMonitor } from './youtube-monitor.js';
 import { initBrandMentions } from './brand-mentions.js';
 import { initCreativeTrends } from './creative-trends.js';
 import { initOutdoorLocations } from './outdoor-locations.js';
+import { initVideoEntities } from './video-entities.js';
 
 renderChapters();
 const motion = initMotion();
@@ -40,6 +42,7 @@ initYoutubeMonitor();
 initBrandMentions();
 initCreativeTrends();
 initOutdoorLocations();
+initVideoEntities();
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const themeToggle = document.querySelector('.theme-toggle');

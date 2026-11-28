@@ -1,0 +1,32 @@
+{
+  "caseId": "case-11",
+  "generationMode": "built-in image_gen",
+  "concept": "Modern metadata annotation light table",
+  "selection": "Assistant-selected within the user's delegated design request.",
+  "prompt": "Use case: product-mockup.\nAsset type: photorealistic material frame for a working Russian video-metadata annotation interface on a portfolio website.\nPrimary request: a modern editorial annotation light table seen precisely from overhead, with a huge blank warm-white rectangular sheet in the middle, surrounded by a narrow physical frame of brushed aluminum, frosted clear acrylic, and deep desaturated cobalt-blue desk material. The blank paper will be replaced by a real HTML interface; keep it completely empty, evenly lit and perfectly rectangular.\nComposition: wide landscape 3:2 image, straight orthographic top-down view, absolutely no perspective, no tilted surfaces. The central blank off-white paper must occupy the rectangle from 6% to 94% of image width and from 8% to 89% of image height. Its edges are horizontal and vertical, all four corners visible. A narrow tactile silver rim and an indigo-blue work surface surround it. Small translucent indexing tabs in pale cyan, pale apricot and muted mint stick out at the lower and right edges, a few stacked blank paper edges under the rim. One slim graphite annotation pen rests along the far bottom edge, never over the central blank surface. Keep the upper and left edges quiet. Everything within the central rectangle is flat uniform warm white #f8f9f6, without texture, shadows, cards or objects.\nStyle: premium real product photography, credible manufactured materials, fine satin metal machining, minute edge wear, natural soft directional studio daylight, subtle contact shadows grounding everything. Contemporary metadata editing and text annotation, not retro, not science fiction.\nConstraints: NO text, NO letters, NO numbers, NO logos, NO interface elements, NO icons, NO screens inside screens, NO graphs, NO luminous neon, NO floating objects, NO decorative particles, NO people or robots. Precise simple geometry with tasteful asymmetry only outside the central blank paper. High resolution. This frame will be nine-sliced responsively, so all distinctive objects must stay near the outer perimeter.",
+  "original": "assets/plates/video-entities/frame.png",
+  "image": "public/images/video-entities-frame.webp",
+  "dataProvenance": "Three authored video metadata examples with prepared entity spans and canonical forms. They are not fetched Rutube records, model outputs or evaluation results. BIO labels and mention counts are computed from the prepared spans. Source case team attribution and qualified effort estimate remain unchanged.",
+  "frameSlices": {
+    "top": 92,
+    "right": 104,
+    "bottom": 124,
+    "left": 92
+  },
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "files": [
+    {
+      "file": "assets/plates/video-entities/frame.png",
+      "bytes": 1601599,
+      "sha256": "b7387ecc3fad9735c13c6e054564d5f0f2b9030ab497fa971a7918848573a445"
+    },
+    {
+      "file": "public/images/video-entities-frame.webp",
+      "bytes": 117802,
+      "sha256": "99d04883971f1c8c2094084a0b13ee94f678fa6f98b6d273f098a1f9e5694c41"
+    }
+  ]
+}

@@ -5215,6 +5215,35 @@
           ".impeccable/review/mentions-qa.json"
         ]
       }
+    },
+    "videoEntities": {
+      "scope": "case-11 / #video-entities, one additional text slot replaced",
+      "brief": ".impeccable/surface-briefs/video-entities.md",
+      "assets": "assets/video-entities.json",
+      "nativeSources": [
+        "src/video-entities.js",
+        "src/video-entities.css",
+        "src/data/video-entities.js"
+      ],
+      "composition": "Cobalt annotation work surface, GPT Image metal/acrylic light table with colored indexing tabs, native source highlights, canonical entity list and BIO result view. Stacked phone layout.",
+      "approval": "Assistant-selected design within user-delegated scope, not an explicitly approved reference.",
+      "dataProvenance": "Three authored metadata examples with prepared Unicode-boundary evidence spans and canonical forms. Mention counts and BIO tags are computed from the spans. No runtime Rutube or model request, confidence score or outcome claim.",
+      "verification": {
+        "profiles": 8,
+        "checks": 514,
+        "runtimeErrors": 0,
+        "pointerAndWheel": {
+          "actualSelection": true,
+          "containedBioScroll": true,
+          "nextCasePaging": true,
+          "coverage": {
+            "chapters": 15,
+            "pending": 32,
+            "cases": 47
+          }
+        },
+        "evidence": ".impeccable/review/video-entities-qa.json"
+      }
     }
   },
   "components": [

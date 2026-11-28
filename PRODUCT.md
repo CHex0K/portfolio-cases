@@ -16,6 +16,10 @@ Visitors exploring Alexander Zelentsov's AI and data projects. Hiring managers a
 
 ## Product Purpose
 
+- All 47 source cases have a dedicated showcase section: 15 implemented visual scenes and 32 text-only slots awaiting individual decoration. The additional group follows marketing in seven navigable directions, with stable readable slugs and the existing full case dialog. Undecorated slots use the unchanged source title and first challenge paragraph. The catalog retains its search, filters and all 47 records; native case paging includes the new sections and group indexes.
+
+- `case-11 / #video-entities` replaces one text slot with a native metadata-annotation workspace in a built-in GPT Image metal/acrylic light-table frame. Three authored title/description records have prepared PER/ORG/LOC spans and canonical forms. Mention counts, filter results and BIO token labels are derived from these spans. Visitors switch records, filter types, select matching evidence in both directions and inspect token labels with keyboard-accessible result tabs. No Rutube fetch, model inference, editable free-text recognition, accuracy score or historical production result is implied. The original team attribution, NLP/rule/BIO/evaluation description and qualified effort estimate remain in the source dialog. Phones stack the source and results, while desktop panes scroll internally; selection never requests document scrolling. Exact prompt, hashes, frame slices and data provenance live in `assets/video-entities.json`.
+
 Present real project cases as an immersive website. Scrolling should move visitors smoothly through projects, each with a specific visual scene and an understandable challenge, contribution, and result.
 
 ## Capabilities and Constraints

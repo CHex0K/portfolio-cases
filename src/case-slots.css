@@ -16,12 +16,24 @@
 .case-slot-preview p { max-width: 34ch; margin: 0; font-size: 14px; line-height: 1.7; color: var(--scene-muted); }
 .case-slot .button-scene { min-height: 48px; font-size: 14px; }
 .case-slot :focus-visible { outline-color: var(--scene-ink); }
+.additional-case-slots .case-slots-index small { flex: 0 0 auto; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.additional-case-group .case-slots-header { border-top: 1px solid var(--line); }
+.additional-case-slots .case-slots-header h2 { overflow-wrap: anywhere; hyphens: auto; }
+.additional-case-group .case-slots-index a { min-height: 64px; padding-block: 12px; font-size: 14px; }
+.case-slot-pending .case-slot-inner { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
+.case-slot-eyebrow { display: block; margin-bottom: 18px; color: var(--scene-muted); font-size: 13px; }
+.case-slot-pending .case-slot-copy h3 { margin-bottom: 0; font-size: clamp(30px, 3.4vw, 52px); line-height: 1.14; text-wrap: pretty; overflow-wrap: anywhere; hyphens: auto; }
+.case-slot-task { padding-left: clamp(24px, 3vw, 48px); border-left: 1px solid color-mix(in srgb, var(--scene-ink) 24%, transparent); }
+.case-slot-task > p { max-width: 48ch; margin-bottom: 28px; font-size: 16px; line-height: 1.75; }
 @media (max-width: 900px) {
   .case-slots-index { column-gap: 32px; }
   .case-slot-inner { grid-template-columns: minmax(0, 1fr); gap: 32px; min-height: 0; padding-block: 56px; }
   .case-slot-copy h3 { max-width: 24ch; font-size: 36px; }
   .case-slot-copy > p { max-width: 65ch; }
   .case-slot-preview { width: 100%; min-height: 240px; max-height: 380px; }
+  .case-slot-pending .case-slot-inner { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .case-slot-task { padding: 24px 0 0; border-left: 0; border-top: 1px solid color-mix(in srgb, var(--scene-ink) 24%, transparent); }
+  .case-slot-task > p { max-width: 65ch; }
 }
 @media (max-width: 640px) {
   .case-slots-header { padding-block: 64px 40px; }
@@ -35,4 +47,6 @@
   .case-slot-preview { min-height: 210px; padding: 28px 22px; }
   .case-slot-preview h4 { font-size: 18px; }
   .case-slot-preview p { font-size: 13px; }
+  .case-slot-pending .case-slot-copy h3 { font-size: 30px; }
+  .case-slot-eyebrow { margin-bottom: 12px; }
 }
