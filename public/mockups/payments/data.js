@@ -1,11 +1,11 @@
 export const providerSeeds = [
-  { id: 'A', channel: 'Основной · СБП', limit: 150000, available: true, health: 'degraded', latency: 1240 },
-  { id: 'B', channel: 'Резерв · СБП', limit: 200000, available: true, health: 'healthy', latency: 420 },
+  { id: 'A', channel: 'Основной, СБП', limit: 150000, available: true, health: 'degraded', latency: 1240 },
+  { id: 'B', channel: 'Резерв, СБП', limit: 200000, available: true, health: 'healthy', latency: 420 },
   { id: 'C', channel: 'Карты', limit: 50000, available: true, health: 'healthy', latency: 480 },
 ];
 export const transactionSeeds = [
   { id: 'TX-24872', time: '14:32:08', amount: 24500, provider: 'A', status: 'completed', recipient: '4187' },
-  { id: 'TX-24871', time: '14:31:42', amount: 12800, provider: 'B', status: 'completed', recipient: '9052', fallback: 'TIMEOUT · 5 000 мс' },
+  { id: 'TX-24871', time: '14:31:42', amount: 12800, provider: 'B', status: 'completed', recipient: '9052', fallback: 'TIMEOUT, 5 000 мс' },
   { id: 'TX-24870', time: '14:31:16', amount: 8640, provider: 'A', status: 'processing', recipient: '7301' },
   { id: 'TX-24869', time: '14:30:58', amount: 5600, provider: 'C', status: 'completed', recipient: '2864' },
   { id: 'TX-24868', time: '14:30:34', amount: 18000, provider: 'B', status: 'completed', recipient: '1179', fallback: 'HTTP 503' },
@@ -20,7 +20,7 @@ export const transactionSeeds = [
 export const incidents = [
   { time: '14:31:42', provider: 'A', code: 'TIMEOUT', detail: 'Ответ не получен за 5 000 мс', transaction: 'TX-24871', outcome: 'Выплата завершена через B', level: 'warning' },
   { time: '14:30:34', provider: 'A', code: 'HTTP 503', detail: 'Сервис временно недоступен', transaction: 'TX-24868', outcome: 'Выплата завершена через B', level: 'warning' },
-  { time: '14:30:12', provider: 'A', code: 'PROVIDER_DECLINED', detail: 'Операция отклонена провайдером', transaction: 'TX-24867', outcome: 'Окончательный отказ · без повтора', level: 'error' },
+  { time: '14:30:12', provider: 'A', code: 'PROVIDER_DECLINED', detail: 'Операция отклонена провайдером', transaction: 'TX-24867', outcome: 'Окончательный отказ, без повтора', level: 'error' },
 ];
 export const statusLabels = { completed: 'Выполнено', processing: 'В обработке', failed: 'Ошибка' };
 export const money = value => new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 0 }).format(value) + ' ₽';

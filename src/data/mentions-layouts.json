@@ -2,7 +2,7 @@
   "desktop": {
     "all": {
       "width": 1180,
-      "height": 766,
+      "height": 737,
       "overflow": false,
       "rows": [
         {
@@ -400,7 +400,7 @@
   "mobile": {
     "all": {
       "width": 390,
-      "height": 1548,
+      "height": 1506,
       "overflow": false,
       "rows": [
         {
@@ -465,7 +465,7 @@
     },
     "comments-m4": {
       "width": 390,
-      "height": 1264,
+      "height": 1210,
       "overflow": false,
       "rows": [
         {
@@ -509,7 +509,7 @@
     },
     "comments-m5": {
       "width": 390,
-      "height": 1264,
+      "height": 1210,
       "overflow": false,
       "rows": [
         {
@@ -553,7 +553,7 @@
     },
     "comments-m6": {
       "width": 390,
-      "height": 1264,
+      "height": 1210,
       "overflow": false,
       "rows": [
         {

@@ -30,7 +30,7 @@ function renderAgro() {
     </div></div>
     <div class="telemetry-scenarios" role="group" aria-label="Пример режима работы"><button class="text-action" type="button" data-telemetry="17">Штатная работа</button><button class="text-action" type="button" data-telemetry="32">Рост температуры</button></div>
     <p class="telemetry-assessment" id="telemetry-assessment" role="status">Температура выше обычного диапазона. Эпизод выделен для проверки, причина неисправности не установлена.</p>
-    ${demoFooter('Демо · синтетическая телеметрия и схема поля')}`);
+    ${demoFooter('Демо, синтетическая телеметрия и схема поля')}`);
 }
 
 function wildlifeStill(item, annotated = true) {
@@ -38,8 +38,8 @@ function wildlifeStill(item, annotated = true) {
   return `<div class="camera-still" role="img" aria-label="Сгенерированный пример: ${item.label.toLowerCase()} на лесной тропе"><img src="/images/wildlife-samples.webp" width="1536" height="1024" class="camera-atlas" style="left:${-item.column * 100}%;top:${-item.row * 100}%" alt="" loading="lazy" /><div class="camera-timestamp">КАМЕРА 04 <time>${item.time}</time></div>${box ? `<div class="camera-detection" ${annotated ? '' : 'hidden'} style="left:${box[0] * 100}%;top:${box[1] * 100}%;width:${box[2] * 100}%;height:${box[3] * 100}%"><span>${item.label}</span></div>` : '<span class="camera-empty-label">Животное не обнаружено</span>'}</div>`;
 }
 function renderWildlife() {
-  return shell('wildlife', `${header('Фотоловушка', '<span>Лесной участок · камера 04</span>')}<div class="camera-layout"><div class="camera-view">${wildlifeStill(wildlifeEvents[0])}<div class="camera-timeline" role="group" aria-label="Кадры наблюдений">${wildlifeEvents.map((item, index) => `<button type="button" data-camera-event="${index}" ${pressed(0, index)} aria-label="${item.label}, ${item.time}"><span class="camera-timeline-segment ${item.animal ? 'has-animal' : ''}"></span><time>${item.time.slice(0, 5)}</time></button>`).join('')}</div><label class="camera-annotation"><input id="camera-annotation" type="checkbox" checked />Показать разметку</label></div>
-    <aside class="camera-events"><h4>Наблюдения <span>4</span></h4>${wildlifeEvents.map((item, index) => `<button type="button" data-camera-event="${index}" ${pressed(0, index)}><time>${item.time}</time><strong>${item.label}</strong><span>${item.duration ? `${item.duration} с` : 'Без события'}</span></button>`).join('')}<p id="camera-event-description" aria-live="polite">Олень · пример эпизода длительностью 17 секунд.</p></aside></div>${demoFooter('Демо · кадры сгенерированы, события и разметка подготовлены для примера')}`);
+  return shell('wildlife', `${header('Фотоловушка', '<span>Лесной участок, камера 04</span>')}<div class="camera-layout"><div class="camera-view">${wildlifeStill(wildlifeEvents[0])}<div class="camera-timeline" role="group" aria-label="Кадры наблюдений">${wildlifeEvents.map((item, index) => `<button type="button" data-camera-event="${index}" ${pressed(0, index)} aria-label="${item.label}, ${item.time}"><span class="camera-timeline-segment ${item.animal ? 'has-animal' : ''}"></span><time>${item.time.slice(0, 5)}</time></button>`).join('')}</div><label class="camera-annotation"><input id="camera-annotation" type="checkbox" checked />Показать разметку</label></div>
+    <aside class="camera-events"><h4>Наблюдения <span>4</span></h4>${wildlifeEvents.map((item, index) => `<button type="button" data-camera-event="${index}" ${pressed(0, index)}><time>${item.time}</time><strong>${item.label}</strong><span>${item.duration ? `${item.duration} с` : 'Без события'}</span></button>`).join('')}<p id="camera-event-description" aria-live="polite">Олень, пример эпизода длительностью 17 секунд.</p></aside></div>${demoFooter('Демо, кадры сгенерированы, события и разметка подготовлены для примера')}`);
 }
 
 function routingBoard() {
@@ -54,7 +54,7 @@ function paymentExplanation() {
   return `${result.selected.name} выбран: доступен, лимита достаточно.${excluded.length ? ` Исключены: ${excluded.map(item => `${item.id} — ${item.reason.toLowerCase()}`).join('; ')}.` : ' Использован первый допустимый маршрут.'}`;
 }
 function paymentHistory() {
-  return paymentState.history.length ? `<ol class="payout-history">${paymentState.history.slice(-3).reverse().map(item => `<li><span>${item.id}</span><strong>${formatMoney(item.amount)}</strong><span>${item.provider} · проведено в демо</span></li>`).join('')}</ol>` : '<p class="payment-empty">Проведите демо-выплату, чтобы увидеть решение в журнале.</p>';
+  return paymentState.history.length ? `<ol class="payout-history">${paymentState.history.slice(-3).reverse().map(item => `<li><span>${item.id}</span><strong>${formatMoney(item.amount)}</strong><span>${item.provider}, проведено в демо</span></li>`).join('')}</ol>` : '<p class="payment-empty">Проведите демо-выплату, чтобы увидеть решение в журнале.</p>';
 }
 function paymentBody() {
   const result = evaluatePayment(paymentState.providers, paymentState.amount);
@@ -68,7 +68,7 @@ function paymentBody() {
     <p id="payment-decision" class="payment-decision" role="status">${paymentExplanation()}</p>
     <div class="payout-actions"><button id="simulate-payment" class="workbench-action" type="button" ${result.selected ? '' : 'disabled'}>Провести демо-выплату</button><button id="reset-payments" class="text-action" type="button">Сбросить</button></div>
     <div id="payment-log" class="payment-log" aria-live="polite">${paymentHistory()}</div>
-    ${demoFooter('Демо · расчёт выполняется на условных лимитах, деньги не переводятся')}`;
+    ${demoFooter('Демо, расчёт выполняется на условных лимитах, деньги не переводятся')}`;
 }
 
 export function renderDemo(slug) {
@@ -126,7 +126,7 @@ function initWildlife() {
     const item = wildlifeEvents[selected];
     root.querySelector('.camera-still').outerHTML = wildlifeStill(item, root.querySelector('#camera-annotation').checked);
     root.querySelectorAll('[data-camera-event]').forEach(button => button.setAttribute('aria-pressed', Number(button.dataset.cameraEvent) === selected));
-    root.querySelector('#camera-event-description').textContent = item.animal ? `${item.label} · пример эпизода длительностью ${item.duration} секунд.` : 'На этом учебном кадре животного нет. Событие не создаётся.';
+    root.querySelector('#camera-event-description').textContent = item.animal ? `${item.label}, пример эпизода длительностью ${item.duration} секунд.` : 'На этом учебном кадре животного нет. Событие не создаётся.';
   };
   root.addEventListener('click', event => { const button = event.target.closest('[data-camera-event]'); if (button) { selected = Number(button.dataset.cameraEvent); update(); } });
   root.querySelector('#camera-annotation').addEventListener('change', update);

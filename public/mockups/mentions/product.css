@@ -22,8 +22,6 @@ h1 { margin: 0 0 4px; font-size: 25px; font-weight: 650; letter-spacing: -.035em
 .view-switch button[aria-pressed='true'] { background: #fff; color: #245e80; border-color: #d1dfe8; box-shadow: 0 1px 2px #203b4e06; }
 .view-switch button span { margin-left: 5px; color: #8296a4; font-size: 12px; }
 .source-summary { display: flex; align-items: center; gap: 7px; color: #6b8191; font-size: 12px; }
-.source-summary i { width: 5px; height: 5px; border-radius: 50%; background: #5598c6; }
-.source-summary i:nth-child(2) { margin-left: 9px; background: #4f73bf; }
 .mentions-table { width: 100%; table-layout: fixed; border-collapse: collapse; background: #fff; border: 1px solid #dce4eb; }
 .source-column { width: 24%; }
 .brand-column { width: 13%; }
@@ -45,7 +43,6 @@ mark { padding: 0 2px; border-radius: 2px; background: #e0edf6; color: #285b7c; 
 .comment-author { display: block; margin-top: 4px; color: #899ba7; font-size: 11px; }
 .is-selected { background: #f3f8fb; }
 .is-selected td:first-child { box-shadow: inset 3px 0 #438eb6; }
-.table-footer { display: flex; justify-content: space-between; gap: 15px; margin-top: 13px; color: #8495a2; font-size: 11px; }
 .comment-context { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 18px; padding: 17px 19px; background: #fff; border: 1px solid #dce4eb; border-radius: 4px; }
 .comment-context > div + div { padding-left: 22px; border-left: 1px solid #e2e9ed; }
 .context-label { display: block; color: #738999; font-size: 11px; }
@@ -97,5 +94,4 @@ mark { padding: 0 2px; border-radius: 2px; background: #e0edf6; color: #285b7c; 
   .comment-context { grid-template-columns: 1fr; gap: 16px; padding: 16px; margin-top: 16px; }
   .comment-context > div + div { padding: 16px 0 0; border-left: 0; border-top: 1px solid #e2e9ed; }
   .comment-context p { font-size: 14px; }
-  .table-footer { flex-direction: column; gap: 5px; line-height: 1.6; }
 }

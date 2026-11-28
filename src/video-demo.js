@@ -50,13 +50,13 @@ function renderExample(example) {
           <button type="button" role="tab" id="features-tab" aria-controls="features-panel" aria-selected="false" tabindex="-1" data-analysis-tab="features">Признаки <span>${example.features.length}</span></button>
         </div>
         <div id="transcript-panel" class="analysis-panel" role="tabpanel" aria-labelledby="transcript-tab" data-lenis-prevent>
-          <div class="transcript-tools"><span id="transcript-language-label">${scenes ? 'Сцены · RU' : 'Перевод речи'}</span><div role="group" aria-label="Язык ${scenes ? 'описания' : 'транскрипта'}"><button type="button" data-transcript-language="ru" aria-label="RU: русский" aria-pressed="true">RU</button><button type="button" data-transcript-language="en" aria-label="EN: English" aria-pressed="false">EN</button></div></div>
+          <div class="transcript-tools"><span id="transcript-language-label">${scenes ? 'Сцены, RU' : 'Перевод речи'}</span><div role="group" aria-label="Язык ${scenes ? 'описания' : 'транскрипта'}"><button type="button" data-transcript-language="ru" aria-label="RU: русский" aria-pressed="true">RU</button><button type="button" data-transcript-language="en" aria-label="EN: English" aria-pressed="false">EN</button></div></div>
           <ol class="transcript-cues" aria-label="${scenes ? 'Описание сцен' : 'Фразы'} с таймкодами"></ol>
           <p class="analysis-hint">${scenes ? 'Краткое описание происходящего, не дословная речь. Нажмите на сцену, чтобы посмотреть её в ролике.' : 'Нажмите на фразу, чтобы воспроизвести её в ролике.'}</p>
         </div>
         <div id="features-panel" class="analysis-panel" role="tabpanel" aria-labelledby="features-tab" data-lenis-prevent hidden><ul class="analysis-features">${featureRows(example)}</ul></div>
         <div class="feature-summary">
-          <div class="summary-heading"><h4 class="visually-hidden">Извлечённые признаки</h4><button class="more-features" type="button" data-more-features aria-controls="features-panel" aria-label="Ещё признаки: показать полный список" title="Показать остальные признаки"><span aria-hidden="true">···</span><span class="more-label visually-hidden">Ещё</span></button></div>
+          <div class="summary-heading"><h4 class="visually-hidden">Извлечённые признаки</h4><button class="more-features" type="button" data-more-features aria-controls="features-panel" aria-label="Ещё признаки: показать полный список" title="Показать остальные признаки"><span aria-hidden="true">…</span><span class="more-label visually-hidden">Ещё</span></button></div>
           <dl>${summary.map(feature => `<div class="summary-${feature.id}"><dt>${escapeHtml(feature.label)}</dt><dd>${escapeHtml(feature.value)}</dd></div>`).join('')}</dl>
         </div>
       </div><img class="mobile-device tablet-device" src="/images/video-graphite-tablet.png" width="360" height="506" alt="" aria-hidden="true" loading="lazy" /></aside>
@@ -230,7 +230,7 @@ export function initVideoDemo() {
       language = translation.dataset.transcriptLanguage;
       workspace.querySelectorAll('[data-transcript-language]').forEach(button => button.setAttribute('aria-pressed', button === translation));
       workspace.querySelector('#transcript-language-label').textContent = example.transcriptKind === 'scenes'
-        ? `Сцены · ${language.toUpperCase()}` : language === 'ru' ? 'Перевод речи' : 'Оригинальная речь';
+        ? `Сцены, ${language.toUpperCase()}` : language === 'ru' ? 'Перевод речи' : 'Оригинальная речь';
       renderTranscript();
     }
   });

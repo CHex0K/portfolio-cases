@@ -61,10 +61,10 @@ function marketView() {
   const selected = marketProducts.find((item) => item.id === selectedProduct);
   const closest = [...marketProducts].filter((item) => item.id !== product.id).sort((a, b) => Math.abs(a.price - product.price) - Math.abs(b.price - product.price)).slice(0, 5);
   const tableProducts = [...closest, marketProducts.find((item) => item.id === product.id)].sort((a, b) => a.price - b.price);
-  return `${heading('Рынок городских рюкзаков', '18–22 л · 12 товаров')}
+  return `${heading('Рынок городских рюкзаков', '18–22 л, 12 товаров')}
     <div class="market-summary"><section><h2>Цена и заказы</h2>${scatterChart()}</section><section class="market-notes"><dl><div><dt>Медианная цена</dt><dd>${rubles.format(benchmark.price)} ₽</dd></div><div><dt>Цена Nord 20</dt><dd>${rubles.format(product.price)} ₽ <span>+${percent.format(benchmark.premium)}</span></dd></div></dl><p>Nord 20 — легче большинства товаров в подборке. Цена выше медианы, поэтому вес и гарантию стоит объяснить в карточке.</p></section></div>
     <div class="market-table-wrap"><table class="market-table"><caption>Ближайшие по цене: 6 из 12 товаров</caption><thead><tr><th scope="col">Товар</th><th scope="col">Цена</th><th scope="col">Объём</th><th scope="col">Вес</th><th scope="col">Заказы</th><th scope="col">Рейтинг</th></tr></thead><tbody>${tableProducts.map((item) => `<tr class="${item.id === selectedProduct ? 'selected' : ''}"><th scope="row"><button type="button" data-select-product="${item.id}" aria-pressed="${item.id === selectedProduct}">${item.name}${item.id === product.id ? '<span class="own-product">Ваш товар</span>' : ''}</button></th><td>${rubles.format(item.price)} ₽</td><td>${item.volume} л</td><td>${item.weight} г</td><td>${item.orders}</td><td>${decimals.format(item.rating)}</td></tr>`).join('')}</tbody></table></div>
-    <p class="selection-note">На графике: ${selected.name} · ${rubles.format(selected.price)} ₽ · ${selected.orders} заказов</p>`;
+    <p class="selection-note">На графике: ${selected.name}, ${rubles.format(selected.price)} ₽, ${selected.orders} заказов</p>`;
 }
 
 function contentView() {

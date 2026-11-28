@@ -232,7 +232,7 @@ def main():
             {
                 "id": "advertised_object",
                 "label": "Рекламный объект",
-                "value": "iPhone 7 · AirPods · Apple Watch Series 2",
+                "value": "iPhone 7, AirPods, Apple Watch Series 2",
                 "basis": "Все три продуктовые линии показаны в отдельных частях ролика.",
                 "type": "observation",
                 "time": 22,
@@ -240,7 +240,7 @@ def main():
             {
                 "id": "key_benefits",
                 "label": "Ключевые преимущества",
-                "value": "Камера · защита от воды · свобода без проводов",
+                "value": "Камера, защита от воды, свобода без проводов",
                 "basis": "Рекламные акценты: камера iPhone и съёмка при слабом свете; вода и плавание с Watch; беспроводные AirPods. Это сообщения ролика, не независимая проверка свойств.",
                 "type": "interpretation",
                 "time": 42,

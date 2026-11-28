@@ -14,7 +14,7 @@ function colorButton(hex, label) {
 }
 
 function categoryRows(weighted) {
-  return aggregateCategoryPalettes(weighted).map((category) => `<tr data-category-row="${category.id}"><th scope="row"><button type="button" data-palette-select="${category.id}" aria-pressed="false">${category.category}</button></th><td><div class="palette-fan-strip" role="img" aria-label="${category.colors.map(({ hex, share }) => `${hex}: ${percent.format(share)}`).join('; ')}">${category.colors.map(({ hex, share }) => `<span style="background:${hex};flex-grow:${share}" title="${hex} · ${percent.format(share)}"></span>`).join('')}</div></td></tr>`).join('');
+  return aggregateCategoryPalettes(weighted).map((category) => `<tr data-category-row="${category.id}"><th scope="row"><button type="button" data-palette-select="${category.id}" aria-pressed="false">${category.category}</button></th><td><div class="palette-fan-strip" role="img" aria-label="${category.colors.map(({ hex, share }) => `${hex}: ${percent.format(share)}`).join('; ')}">${category.colors.map(({ hex, share }) => `<span style="background:${hex};flex-grow:${share}" title="${hex}, ${percent.format(share)}"></span>`).join('')}</div></td></tr>`).join('');
 }
 
 export function renderPaletteFan(project) {

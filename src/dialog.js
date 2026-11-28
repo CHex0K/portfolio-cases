@@ -24,7 +24,7 @@ export function initCaseDialog(motion) {
       <section><h3>Что сделал</h3>${paragraphs(project.work)}</section>
       <section><h3>Результат</h3>${paragraphs(project.result)}</section>
       ${hasEstimate ? '<p class="estimate-note">Оценки и расчётные сценарии приведены с условиями из исходного описания кейса. Они не означают подтверждённый измеренный эффект.</p>' : ''}
-      ${project.technologies.length ? `<div class="case-technologies"><h3>Технологии</h3><p>${project.technologies.map(escapeHtml).join(' · ')}</p></div>` : ''}
+      ${project.technologies.length ? `<div class="case-technologies"><h3>Технологии</h3><p>${project.technologies.map(escapeHtml).join(', ')}</p></div>` : ''}
       <div class="case-bottom"><button class="text-link" type="button" id="copy-case">Скопировать ссылку на кейс</button><span>По материалам портфолио Александра Зеленцова</span></div>
     `;
     if (!dialog.open) {

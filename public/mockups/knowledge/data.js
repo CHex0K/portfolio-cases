@@ -2,7 +2,7 @@
 export const documents = [
   {
     "id": "ttech",
-    "title": "Т-Технологии · III квартал 2026",
+    "title": "Т-Технологии, III квартал 2026",
     "publisher": "Т-Технологии",
     "collection": "finance",
     "pageNumber": 6,
@@ -84,7 +84,7 @@ export const documents = [
   },
   {
     "id": "sber",
-    "title": "Сбер · III квартал 2026",
+    "title": "Сбер, III квартал 2026",
     "publisher": "Сбер",
     "collection": "finance",
     "pageNumber": 11,
@@ -122,7 +122,7 @@ export const documents = [
   },
   {
     "id": "yandex",
-    "title": "Яндекс · III квартал 2026",
+    "title": "Яндекс, III квартал 2026",
     "publisher": "Яндекс",
     "collection": "finance",
     "pageNumber": 4,
@@ -149,7 +149,7 @@ export const documents = [
   },
   {
     "id": "ozon",
-    "title": "Ozon · III квартал 2026",
+    "title": "Ozon, III квартал 2026",
     "publisher": "Ozon",
     "collection": "finance",
     "pageNumber": 4,
@@ -177,7 +177,7 @@ export const documents = [
   },
   {
     "id": "x5",
-    "title": "X5 · Презентация для инвесторов",
+    "title": "X5, Презентация для инвесторов",
     "publisher": "X5",
     "collection": "finance",
     "pageNumber": 3,
@@ -205,7 +205,7 @@ export const documents = [
   },
   {
     "id": "vk",
-    "title": "VK · III квартал 2026",
+    "title": "VK, III квартал 2026",
     "publisher": "VK",
     "collection": "finance",
     "pageNumber": 4,
@@ -233,7 +233,7 @@ export const documents = [
   },
   {
     "id": "kearney",
-    "title": "Kearney · Global Cities Report 2026",
+    "title": "Kearney, Global Cities Report 2026",
     "publisher": "Kearney",
     "collection": "research",
     "pageNumber": 8,
@@ -260,7 +260,7 @@ export const documents = [
   },
   {
     "id": "goldman",
-    "title": "Goldman Sachs · Music in the Air 2026",
+    "title": "Goldman Sachs, Music in the Air 2026",
     "publisher": "Goldman Sachs",
     "collection": "research",
     "pageNumber": 8,
@@ -287,7 +287,7 @@ export const documents = [
   },
   {
     "id": "longevity",
-    "title": "100plus · Долголетие как бизнес",
+    "title": "100plus, Долголетие как бизнес",
     "publisher": "100plus",
     "collection": "research",
     "pageNumber": 6,
@@ -314,7 +314,7 @@ export const documents = [
   },
   {
     "id": "sberuniversity",
-    "title": "СберУниверситет · Горизонт 2031",
+    "title": "СберУниверситет, Горизонт 2031",
     "publisher": "СберУниверситет",
     "collection": "research",
     "pageNumber": 3,
@@ -342,7 +342,7 @@ export const documents = [
   },
   {
     "id": "energy",
-    "title": "TotalEnergies · Energy Outlook 2026",
+    "title": "TotalEnergies, Energy Outlook 2026",
     "publisher": "TotalEnergies",
     "collection": "outlook",
     "pageNumber": 6,
@@ -369,7 +369,7 @@ export const documents = [
   },
   {
     "id": "yum",
-    "title": "Yum! Brands · Food Trends 2027",
+    "title": "Yum! Brands, Food Trends 2027",
     "publisher": "Yum! Brands",
     "collection": "outlook",
     "pageNumber": 6,
@@ -397,7 +397,7 @@ export const documents = [
   },
   {
     "id": "mckinsey",
-    "title": "McKinsey · On Investing №12",
+    "title": "McKinsey, On Investing №12",
     "publisher": "McKinsey",
     "collection": "outlook",
     "pageNumber": 9,
@@ -424,7 +424,7 @@ export const documents = [
   },
   {
     "id": "mobility",
-    "title": "Мобилити · Кикшеринг в России",
+    "title": "Мобилити, Кикшеринг в России",
     "publisher": "Мобилити",
     "collection": "research",
     "pageNumber": 3,

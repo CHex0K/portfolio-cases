@@ -115,7 +115,7 @@
       "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#product",
       "file": "artifacts/marketplace-product.png",
       "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#product, viewport 1080x686, DPR2, profile desktop. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
-      "sha256": "8fca9498a89f004b3d1c2715b016b98d453579db1e01c2cce94d545c60f74427",
+      "sha256": "006997b4378d74cc12345b4adbb8e63782236afa354d49d086f50e31fc1c68bb",
       "pixelWidth": 2160,
       "pixelHeight": 1372,
       "outputs": [
@@ -123,15 +123,15 @@
           "file": "public/images/marketplace-screen-product.webp",
           "width": 2160,
           "height": 1372,
-          "bytes": 204630,
-          "sha256": "6e32590f3085d633c204d62b3f4db49e2624c84790287323a98d07371e718db6"
+          "bytes": 204798,
+          "sha256": "a7a90fb69aad23a73614e27a854745a8f635f1091ba20a79f25c811c2412d9cf"
         },
         {
           "file": "public/images/marketplace-screen-product-1280.webp",
           "width": 1280,
           "height": 813,
-          "bytes": 91652,
-          "sha256": "771c4ec0e5999008acfff1f256f2a2ceec045dafa71d82f32b3cf2e00b64718e"
+          "bytes": 91616,
+          "sha256": "27b25dd583997b99b7b86054f6e74c79e5d7a484cdbe7fb7063e11399c6861cf"
         }
       ]
     },
@@ -146,7 +146,7 @@
       "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
       "file": "artifacts/marketplace-market.png",
       "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 1080x686, DPR2, profile desktop. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
-      "sha256": "3ea9219df4ead53f1ca78fec5f2968a74899e94963e1b884d48fcdd1b3d925fa",
+      "sha256": "e18baa6a55bdd84b7e064cba1e8de120a7e515527dc8fb19d805f72ee5265e98",
       "pixelWidth": 2160,
       "pixelHeight": 1372,
       "outputs": [
@@ -154,15 +154,15 @@
           "file": "public/images/marketplace-screen-market.webp",
           "width": 2160,
           "height": 1372,
-          "bytes": 140092,
-          "sha256": "54504f91a35debda4424ef828695b0fe3be04a7bc73b859520365535298bfac3"
+          "bytes": 140098,
+          "sha256": "14dc264560298e9620e523914ffc51ea58f528d3e0efc7c321302a899efaddc0"
         },
         {
           "file": "public/images/marketplace-screen-market-1280.webp",
           "width": 1280,
           "height": 813,
-          "bytes": 75080,
-          "sha256": "5bc4c9125ac51c169305d6a73a13d1e8a68d55f2c8e27b1928f2c335f3b06831"
+          "bytes": 75050,
+          "sha256": "b9e2f54847cef6e8ecf3e1337e1c6cb89119f67acad7d37b38669472414f170e"
         }
       ]
     },
@@ -232,7 +232,7 @@
       "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
       "file": "artifacts/marketplace-market-tablet.png",
       "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 768x900, DPR2, profile tablet. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
-      "sha256": "9f212a4891186940392bc597fa3ef58f25c6bac5b7c567989220313fc2cc6b0e",
+      "sha256": "c9cac00063d488161adc4e23081ca5f9de299e389d4e95783310431fe1f0e9aa",
       "pixelWidth": 1536,
       "pixelHeight": 1800,
       "outputs": [
@@ -240,8 +240,8 @@
           "file": "public/images/marketplace-screen-market-tablet.webp",
           "width": 1536,
           "height": 1800,
-          "bytes": 143410,
-          "sha256": "388e8ed704046a6cea5d694ca1e9cbcf74994fabecdeb0926babf2289dcbd98b"
+          "bytes": 143208,
+          "sha256": "d55b27bc3a3aa41b13fa187b456b386745346edf6b5ec7d1368756f5060a4d4a"
         }
       ]
     },
@@ -256,7 +256,7 @@
       "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#content",
       "file": "artifacts/marketplace-content-tablet.png",
       "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#content, viewport 768x900, DPR2, profile tablet. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
-      "sha256": "e1256e28d2c70bc1ccb1b1cb02c5cd70c4cfb0159359903ba8528b5a8dde3195",
+      "sha256": "1a4451a3e11a5458a5071c940500b03bae4e4f9d1ca8d420180952512cd1299a",
       "pixelWidth": 1536,
       "pixelHeight": 1800,
       "outputs": [
@@ -264,8 +264,8 @@
           "file": "public/images/marketplace-screen-content-tablet.webp",
           "width": 1536,
           "height": 1800,
-          "bytes": 231126,
-          "sha256": "438636126e71ef678af077418041e98500f35b594dc2d734e12d3a121146cad1"
+          "bytes": 231150,
+          "sha256": "a6fd373bd1c2b53bd5b0e8200eb9cf1826c16b096179bec52f02af013e2e5d01"
         }
       ]
     },
@@ -304,7 +304,7 @@
       "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
       "file": "artifacts/marketplace-market-mobile.png",
       "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 390x844, DPR2, profile mobile. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
-      "sha256": "4a9ae4ac7aff41f189aa076874a94ee45de72a49576d4e839aca869526774695",
+      "sha256": "6a0eed67813312d28c3735ecda695017fc4a7cea4d17b0754846d02ebd948bda",
       "pixelWidth": 780,
       "pixelHeight": 2242,
       "outputs": [
@@ -312,8 +312,8 @@
           "file": "public/images/marketplace-screen-market-mobile.webp",
           "width": 780,
           "height": 2242,
-          "bytes": 120546,
-          "sha256": "219169118685d55b98530cdf0ad53fd68e28613ca84fa42757cfd128e3458c8d"
+          "bytes": 120688,
+          "sha256": "073a130f4278c3f77abe0d637ecace437e478f2a9eae18e1dfdb1fd29cd2fd8f"
         }
       ]
     },
@@ -376,7 +376,7 @@
       "url": "http://127.0.0.1:5173/mockups/marketplace/index.html#market",
       "file": "artifacts/marketplace-market-compact.png",
       "origin": "Native Playwright/Chrome browser capture of locally authored Polka UI, route http://127.0.0.1:5173/mockups/marketplace/index.html#market, viewport 320x900, DPR2, profile compact. Full page, bundled Manrope and generated product photography; not a corporate screenshot.",
-      "sha256": "e02a68f2a5cb9afe6b5327990a854a07ae1f885a9a2fb4bb50fd145c57d36673",
+      "sha256": "25c213ec9461d0f4ec307d5b9abfc99104b77562838e4704f588051aeb0864d8",
       "pixelWidth": 640,
       "pixelHeight": 2214,
       "outputs": [
@@ -384,8 +384,8 @@
           "file": "public/images/marketplace-screen-market-compact.webp",
           "width": 640,
           "height": 2214,
-          "bytes": 117212,
-          "sha256": "8f200c70f84ca83e786c7afeaf716c060eb0d0ceef14156d670e9dc1740894b0"
+          "bytes": 117148,
+          "sha256": "669a5e4a85721da94ce0685c67ef260dc31d05e51932c45e6c233e1de7cc1aa1"
         }
       ]
     },

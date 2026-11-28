@@ -5,11 +5,11 @@ import { escapeHtml } from './utils.js';
 const screens = [
   {
     id: 'library', image: '/images/knowledge-product-library.webp', label: 'Архив', detail: 'Материалы команды', title: 'Библиотека документов', description: 'Документы с фильтрами по коллекции и году.',
-    note: { title: 'Материалы компании', text: 'В компании накоплены сотни документов и презентаций. Исследования, отчёты и инструкции хранятся в разных файлах и коллекциях.', highlight: 'сотни документов и презентаций', detail: 'Документы · презентации · отчёты' },
+    note: { title: 'Материалы компании', text: 'В компании накоплены сотни документов и презентаций. Исследования, отчёты и инструкции хранятся в разных файлах и коллекциях.', highlight: 'сотни документов и презентаций', detail: 'Документы, презентации, отчёты' },
   },
   {
     id: 'document', image: '/images/knowledge-product-document.webp', label: 'Фрагмент', detail: 'Найденный источник', title: 'Просмотр документа', description: 'Документ, извлечённый фрагмент и сведения об источнике.',
-    note: { title: 'Сложные слайды', text: 'Слайды могут содержать сложные схемы, таблицы и графики. Система распознаёт их и переводит содержимое в простой текст.', highlight: 'переводит содержимое в простой текст', detail: 'Схемы · таблицы · графики' },
+    note: { title: 'Сложные слайды', text: 'Слайды могут содержать сложные схемы, таблицы и графики. Система распознаёт их и переводит содержимое в простой текст.', highlight: 'переводит содержимое в простой текст', detail: 'Схемы, таблицы, графики' },
   },
   {
     id: 'search', image: '/images/knowledge-product-search.webp', label: 'Ответ', detail: 'С цитатами', title: 'Результаты поиска', description: 'Ответ на вопрос со ссылками на найденные документы.',
@@ -24,7 +24,7 @@ function renderExplanation(screen, index) {
   const text = escapeHtml(note.text).replace(escapeHtml(note.highlight), `<mark>${escapeHtml(note.highlight)}</mark>`);
   const references = note.sources?.map((id, position) => {
     const document = knowledgeDocuments.find(item => item.id === id);
-    return `<li><span>[${position + 1}]</span><span>${escapeHtml(document.publisher)}<small>${escapeHtml(document.page)} · ${escapeHtml(document.slideTitle)}</small></span></li>`;
+    return `<li><span>[${position + 1}]</span><span>${escapeHtml(document.publisher)}<small>${escapeHtml(document.page)}, ${escapeHtml(document.slideTitle)}</small></span></li>`;
   }).join('');
   return `<div class="archive-paper-note" data-knowledge-note="${index}" data-active="${index === 0}" aria-hidden="${index !== 0}">
     <div class="archive-paper-source"><h3>${escapeHtml(note.title)}</h3><span>0${index + 1} / 03</span></div>
@@ -51,7 +51,7 @@ export function renderKnowledgeGallery() {
     <div class="knowledge-gallery-footer">
       <div class="knowledge-gallery-tabs" role="tablist" aria-label="Путь от архива к ответу">${screens.map((screen, index) => `<button type="button" id="knowledge-screen-tab-${index}" role="tab" aria-controls="knowledge-screen-panel" aria-selected="${index === 0}" tabindex="${index === 0 ? 0 : -1}" data-knowledge-screen="${index}"><span>${screen.label}</span><small>${screen.detail}</small></button>`).join('')}</div>
       <div class="knowledge-gallery-actions"><button class="knowledge-zoom-action" type="button" data-enlarge-knowledge>Увеличить экран</button><a href="/mockups/knowledge/index.html#search" target="_blank" rel="noopener noreferrer">Открыть макет</a></div>
-      <p class="knowledge-gallery-note">Концепт интерфейса · демонстрационные материалы</p>
+      <p class="knowledge-gallery-note">Концепт интерфейса, демонстрационные материалы</p>
     </div>
     <dialog class="knowledge-zoom-dialog" id="knowledge-zoom-dialog" aria-labelledby="knowledge-zoom-title" data-lenis-prevent>
       <div class="knowledge-zoom-header"><h3 id="knowledge-zoom-title">${first.title}</h3><button type="button" id="knowledge-zoom-close">Закрыть</button></div>
