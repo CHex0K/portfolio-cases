@@ -37,14 +37,22 @@
         "height": 1080
       },
       "theme": "dark",
-      "file": ".impeccable/review/case-video-process/dialog-1920x1080-dark.png",
-      "bytes": 221420,
-      "sha256": "bdaa48699dd6314bc8fd6e2d4bed38ab454da85e7612beb003c3234692ce02a0",
-      "diagram": {
-        "file": ".impeccable/review/case-video-process/flow-1920-dark.png",
-        "bytes": 169063,
-        "sha256": "a40af05b7ef983a4fb6bf441f0e2103a467cd3b7c554b6a0845ed01c339ae7be"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-01-1920-dark-top.png",
+          "bytes": 221420,
+          "sha256": "bdaa48699dd6314bc8fd6e2d4bed38ab454da85e7612beb003c3234692ce02a0"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 213,
+          "file": ".impeccable/review/all-case-processes/case-01-1920-dark-bottom.png",
+          "bytes": 198509,
+          "sha256": "7b4194fe5b61ac2f4f017cab437d7f0cc241397375868396f31aa375a29cac36"
+        }
+      ]
     },
     {
       "viewport": {
@@ -52,14 +60,22 @@
         "height": 900
       },
       "theme": "light",
-      "file": ".impeccable/review/case-video-process/dialog-1440x900-light.png",
-      "bytes": 168328,
-      "sha256": "5e25f721052ce6187b6bca5899e22838b1a7504d23263075987380dcccb8ca29",
-      "diagram": {
-        "file": ".impeccable/review/case-video-process/flow-1440-light.png",
-        "bytes": 256586,
-        "sha256": "9a952c6b84839513f2cd98667e57c27a037ca64c4190f31b49e55302a5c77d42"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-01-1440-light-top.png",
+          "bytes": 168328,
+          "sha256": "5e25f721052ce6187b6bca5899e22838b1a7504d23263075987380dcccb8ca29"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 414,
+          "file": ".impeccable/review/all-case-processes/case-01-1440-light-bottom.png",
+          "bytes": 144469,
+          "sha256": "a9b9570c19af24d7c15434aff4a6227d2b0c78c6d1b9b8d4a42e001dc4f82af4"
+        }
+      ]
     },
     {
       "viewport": {
@@ -67,14 +83,22 @@
         "height": 800
       },
       "theme": "dark",
-      "file": ".impeccable/review/case-video-process/dialog-1280x800-dark.png",
-      "bytes": 144173,
-      "sha256": "fef1d96542219fd08de7da879b3548237a8cd42c8ba74b1582c388a2572f51a5",
-      "diagram": {
-        "file": ".impeccable/review/case-video-process/flow-1280-dark.png",
-        "bytes": 263816,
-        "sha256": "f4164b1e5162e2c6881b89750f3b49fb3f8f1c14b66bc2b4e45b99e7751bf928"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-01-1280-dark-top.png",
+          "bytes": 144159,
+          "sha256": "d9fceba09c6baaef55389f06ef44a77c45a34fc270510538b4f8213308bd5ad2"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 563,
+          "file": ".impeccable/review/all-case-processes/case-01-1280-dark-bottom.png",
+          "bytes": 113597,
+          "sha256": "d76d33487b15845c41894f7e889a9f1532f6e01a4efc4623622cc358fe5649fe"
+        }
+      ]
     },
     {
       "viewport": {
@@ -82,59 +106,195 @@
         "height": 768
       },
       "theme": "light",
-      "file": ".impeccable/review/case-video-process/dialog-1024x768-light.png",
-      "bytes": 141718,
-      "sha256": "30c6e8428609e3c866d17bd197dcbb6191fb44c59831cfa51f200a7d68c53ada",
-      "diagram": {
-        "file": ".impeccable/review/case-video-process/flow-1024-light.png",
-        "bytes": 125979,
-        "sha256": "c4c2fd31a9624507dd44ade3ca95c6b4e6b55060ae7cb5e90448233d0c93df51"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-01-1024-light-top.png",
+          "bytes": 141718,
+          "sha256": "30c6e8428609e3c866d17bd197dcbb6191fb44c59831cfa51f200a7d68c53ada"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 1329,
+          "file": ".impeccable/review/all-case-processes/case-01-1024-light-bottom.png",
+          "bytes": 109029,
+          "sha256": "2e700bb50d83a219338804c78eacd22a3efb6fa04e5349c5dad7666b91684db9"
+        }
+      ]
     },
     {
       "viewport": {
         "width": 390,
         "height": 844
       },
-      "theme": "dark",
-      "file": ".impeccable/review/case-video-process/dialog-390x844-dark.png",
-      "bytes": 79983,
-      "sha256": "5c4aa9e4e4171f4a2dfd136410f6d55a1d17920cf3140509ff255fb29e009b70",
-      "diagram": {
-        "file": ".impeccable/review/case-video-process/flow-390-dark.png",
-        "bytes": 114778,
-        "sha256": "42de1a84b0eba6ddff5f9ab6a7e1cf5019e23ab119ebd4015e101458cc8f610c"
-      }
+      "theme": "light",
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-01-390-light-top.png",
+          "bytes": 81042,
+          "sha256": "5a58f4e08467527cea0e4dcd8012ea52cbe5728039fe8752cde78e6038d8d7c6"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 2203,
+          "file": ".impeccable/review/all-case-processes/case-01-390-light-bottom.png",
+          "bytes": 60616,
+          "sha256": "4ae5956324da0949338c34e16025683754438cb9da5f2f3d3dfed64c3ecf9170"
+        }
+      ]
     },
     {
       "viewport": {
         "width": 320,
         "height": 740
       },
-      "theme": "light",
-      "file": ".impeccable/review/case-video-process/dialog-320x740-light.png",
-      "bytes": 55254,
-      "sha256": "3c3ac18a8883ce52e5e2bd9aaa1c63b1c16818940f16e3165738bb2e7be27e34",
-      "diagram": {
-        "file": ".impeccable/review/case-video-process/flow-320-light.png",
-        "bytes": 120765,
-        "sha256": "112f994d95e233f8d9df87709811af098b25213daec92fbf0df18c48f8238ffe"
-      }
+      "theme": "dark",
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-01-320-dark-top.png",
+          "bytes": 54383,
+          "sha256": "480a770610576e773c4146cef370f9a0975df33df06eda65622d9bd64faaa49b"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 2792,
+          "file": ".impeccable/review/all-case-processes/case-01-320-dark-bottom.png",
+          "bytes": 49821,
+          "sha256": "b3e88e5adcbaf9e6e450df2d0cb234731e354de01a496e6c5bf1bb99f1cdc89f"
+        }
+      ]
     }
   ],
   "capture": {
-    "url": "http://127.0.0.1:5173/#case-01",
     "browser": "Chrome through Playwright",
-    "state": "First project modal open at its top. Full diagram captures scroll the modal as needed. Fonts and poster decoded before capture. Theme explicitly selected. Viewport dimensions validated against each PNG header; dialog width is recorded separately.",
-    "capturedAt": "2026-11-30T05:36:41.473Z"
+    "capturedAt": "2026-11-30T06:05:17.307Z",
+    "state": "Each original case dialog is rendered at each declared viewport/theme. Fonts and visible source media decode before capture. Screenshots are native viewport captures at explicit top/bottom dialog scroll offsets; no whole-diagram or modified-viewport capture is implied. QA records actual dialog/figure bounds, source narrative equality and clipping checks.",
+    "url": "http://127.0.0.1:5173/#case-01"
   },
   "verification": {
-    "script": ".impeccable/review/case-video-process/qa.mjs",
-    "report": ".impeccable/review/case-video-process/qa.json",
-    "checks": 88,
+    "script": ".impeccable/review/all-case-processes/qa.mjs",
+    "report": ".impeccable/review/all-case-processes/qa.json",
+    "checks": 2554,
     "profiles": 6,
+    "sourceCases": 47,
+    "renderedCaseProfiles": 282,
     "browserErrors": [],
-    "build": "npm run build passed"
+    "build": "npm run build passed",
+    "scope": "All-case suite including this project at every profile"
   },
-  "heading": "Схема проекта"
+  "heading": "Схема проекта",
+  "previousReview": {
+    "verification": {
+      "script": ".impeccable/review/case-video-process/qa.mjs",
+      "report": ".impeccable/review/case-video-process/qa.json",
+      "checks": 88,
+      "profiles": 6,
+      "browserErrors": [],
+      "build": "npm run build passed"
+    },
+    "screenshots": [
+      {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "theme": "dark",
+        "file": ".impeccable/review/case-video-process/dialog-1920x1080-dark.png",
+        "bytes": 221420,
+        "sha256": "bdaa48699dd6314bc8fd6e2d4bed38ab454da85e7612beb003c3234692ce02a0",
+        "diagram": {
+          "file": ".impeccable/review/case-video-process/flow-1920-dark.png",
+          "bytes": 169063,
+          "sha256": "a40af05b7ef983a4fb6bf441f0e2103a467cd3b7c554b6a0845ed01c339ae7be"
+        }
+      },
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "theme": "light",
+        "file": ".impeccable/review/case-video-process/dialog-1440x900-light.png",
+        "bytes": 168328,
+        "sha256": "5e25f721052ce6187b6bca5899e22838b1a7504d23263075987380dcccb8ca29",
+        "diagram": {
+          "file": ".impeccable/review/case-video-process/flow-1440-light.png",
+          "bytes": 256586,
+          "sha256": "9a952c6b84839513f2cd98667e57c27a037ca64c4190f31b49e55302a5c77d42"
+        }
+      },
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "theme": "dark",
+        "file": ".impeccable/review/case-video-process/dialog-1280x800-dark.png",
+        "bytes": 144173,
+        "sha256": "fef1d96542219fd08de7da879b3548237a8cd42c8ba74b1582c388a2572f51a5",
+        "diagram": {
+          "file": ".impeccable/review/case-video-process/flow-1280-dark.png",
+          "bytes": 263816,
+          "sha256": "f4164b1e5162e2c6881b89750f3b49fb3f8f1c14b66bc2b4e45b99e7751bf928"
+        }
+      },
+      {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "theme": "light",
+        "file": ".impeccable/review/case-video-process/dialog-1024x768-light.png",
+        "bytes": 141718,
+        "sha256": "30c6e8428609e3c866d17bd197dcbb6191fb44c59831cfa51f200a7d68c53ada",
+        "diagram": {
+          "file": ".impeccable/review/case-video-process/flow-1024-light.png",
+          "bytes": 125979,
+          "sha256": "c4c2fd31a9624507dd44ade3ca95c6b4e6b55060ae7cb5e90448233d0c93df51"
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "dark",
+        "file": ".impeccable/review/case-video-process/dialog-390x844-dark.png",
+        "bytes": 79983,
+        "sha256": "5c4aa9e4e4171f4a2dfd136410f6d55a1d17920cf3140509ff255fb29e009b70",
+        "diagram": {
+          "file": ".impeccable/review/case-video-process/flow-390-dark.png",
+          "bytes": 114778,
+          "sha256": "42de1a84b0eba6ddff5f9ab6a7e1cf5019e23ab119ebd4015e101458cc8f610c"
+        }
+      },
+      {
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "theme": "light",
+        "file": ".impeccable/review/case-video-process/dialog-320x740-light.png",
+        "bytes": 55254,
+        "sha256": "3c3ac18a8883ce52e5e2bd9aaa1c63b1c16818940f16e3165738bb2e7be27e34",
+        "diagram": {
+          "file": ".impeccable/review/case-video-process/flow-320-light.png",
+          "bytes": 120765,
+          "sha256": "112f994d95e233f8d9df87709811af098b25213daec92fbf0df18c48f8238ffe"
+        }
+      }
+    ],
+    "capture": {
+      "url": "http://127.0.0.1:5173/#case-01",
+      "browser": "Chrome through Playwright",
+      "state": "First project modal open at its top. Full diagram captures scroll the modal as needed. Fonts and poster decoded before capture. Theme explicitly selected. Viewport dimensions validated against each PNG header; dialog width is recorded separately.",
+      "capturedAt": "2026-11-30T05:36:41.473Z"
+    }
+  },
+  "aggregateReview": "assets/case-project-processes.json"
 }

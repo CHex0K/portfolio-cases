@@ -3,6 +3,7 @@ import { escapeHtml, notify } from './utils.js';
 import { renderVideoCaseProcess } from './case-video-process.js';
 import { renderKnowledgeCaseProcess } from './case-knowledge-process.js';
 import { renderTelemetryCaseProcess } from './case-telemetry-process.js';
+import { renderProjectCaseProcess } from './case-project-process.js';
 
 const processRenderers = new Map([
   ['case-01', renderVideoCaseProcess],
@@ -26,9 +27,8 @@ export function initCaseDialog(motion) {
     const category = categories.find((item) => item.id === project.category).label;
     const paragraphs = (items) => items.map((text) => `<p>${escapeHtml(text)}</p>`).join('');
     const hasEstimate = project.result.some((text) => /расчет|расчёт|сценар|потенциаль|по оценке/i.test(text));
-    const renderProcess = processRenderers.get(id);
-    const hasProcess = Boolean(renderProcess);
-    dialog.classList.toggle('has-process', hasProcess);
+    const renderProcess = processRenderers.get(id) || (() => renderProjectCaseProcess(id));
+    dialog.classList.add('has-process');
     dialog.dataset.caseId = id;
     const narrative = `
       <p class="case-domain">${escapeHtml(project.domain)} / ${escapeHtml(category)}</p>
@@ -40,9 +40,7 @@ export function initCaseDialog(motion) {
       ${project.technologies.length ? `<div class="case-technologies"><h3>Технологии</h3><p>${project.technologies.map(escapeHtml).join(', ')}</p></div>` : ''}
       <div class="case-bottom"><button class="text-link" type="button" id="copy-case">Скопировать ссылку на кейс</button><span>По материалам портфолио Александра Зеленцова</span></div>
     `;
-    content.innerHTML = hasProcess
-      ? `<div class="case-detail-layout"><div class="case-narrative">${narrative}</div>${renderProcess()}</div>`
-      : narrative;
+    content.innerHTML = `<div class="case-detail-layout"><div class="case-narrative">${narrative}</div>${renderProcess()}</div>`;
     if (!dialog.open) {
       motion.stop();
       dialog.showModal();

@@ -5514,12 +5514,15 @@
       "composition": "Original narrative left; three-channel processing flow with concrete output right. Adaptive single column.",
       "generationMode": "Native HTML/SVG. Existing Apple poster reused. No new generated imagery or unsupported production metrics.",
       "verification": {
-        "script": ".impeccable/review/case-video-process/qa.mjs",
-        "report": ".impeccable/review/case-video-process/qa.json",
-        "checks": 88,
+        "script": ".impeccable/review/all-case-processes/qa.mjs",
+        "report": ".impeccable/review/all-case-processes/qa.json",
+        "checks": 2554,
         "profiles": 6,
+        "sourceCases": 47,
+        "renderedCaseProfiles": 282,
         "browserErrors": [],
-        "build": "npm run build passed"
+        "build": "npm run build passed",
+        "scope": "All-case suite including this bespoke diagram"
       }
     },
     "knowledgeCaseProcess": {
@@ -5537,12 +5540,15 @@
       "composition": "Two-path document preparation and free-form question retrieval, ending in an answer with actual source previews/pages.",
       "generationMode": "Native HTML/SVG; unchanged existing source covers and slide previews. No new generated imagery or API footer.",
       "verification": {
-        "script": ".impeccable/review/case-knowledge-process/qa.mjs",
-        "report": ".impeccable/review/case-knowledge-process/qa.json",
-        "checks": 121,
+        "script": ".impeccable/review/all-case-processes/qa.mjs",
+        "report": ".impeccable/review/all-case-processes/qa.json",
+        "checks": 2554,
         "profiles": 6,
+        "sourceCases": 47,
+        "renderedCaseProfiles": 282,
         "browserErrors": [],
-        "build": "npm run build passed"
+        "build": "npm run build passed",
+        "scope": "All-case suite including this bespoke diagram"
       }
     },
     "telemetryCaseProcess": {
@@ -5560,10 +5566,45 @@
       "composition": "Original narrative left; source-grounded telemetry table, preparation, ensemble, analysis and inspection-episode diagram right.",
       "generationMode": "Native HTML/SVG only; existing source media and historical prompts are untouched.",
       "verification": {
-        "script": ".impeccable/review/case-telemetry-process/qa.mjs",
-        "report": ".impeccable/review/case-telemetry-process/qa.json",
-        "checks": 109,
+        "script": ".impeccable/review/all-case-processes/qa.mjs",
+        "report": ".impeccable/review/all-case-processes/qa.json",
+        "checks": 2554,
         "profiles": 6,
+        "sourceCases": 47,
+        "renderedCaseProfiles": 282,
+        "browserErrors": [],
+        "build": "npm run build passed",
+        "scope": "All-case suite including this bespoke diagram"
+      }
+    },
+    "allCaseProcesses": {
+      "scope": "All 47 original project detail dialogs",
+      "heading": "Схема проекта",
+      "brief": ".impeccable/surface-briefs/all-case-processes.md",
+      "assets": "assets/case-project-processes.json",
+      "nativeSources": [
+        "src/dialog.js",
+        "src/case-project-process.js",
+        "src/case-project-process.css",
+        "src/data/case-processes.js",
+        "src/case-process-shared.js",
+        "src/case-process.css",
+        "src/main.js"
+      ],
+      "coverage": {
+        "sourceCases": 47,
+        "bespokeDiagrams": 3,
+        "additionalAuthoredDiagrams": 44
+      },
+      "composition": "Source narrative on the left and case-specific process diagram on the right. Inputs, parallel/conditional stages and concrete output records follow the project. Single-column layout on narrow screens.",
+      "generationMode": "Native HTML/SVG and existing bespoke media; no new generated image or modification to source footage or historical generation prompts.",
+      "verification": {
+        "script": ".impeccable/review/all-case-processes/qa.mjs",
+        "report": ".impeccable/review/all-case-processes/qa.json",
+        "checks": 2554,
+        "profiles": 6,
+        "sourceCases": 47,
+        "renderedCaseProfiles": 282,
         "browserErrors": [],
         "build": "npm run build passed"
       }

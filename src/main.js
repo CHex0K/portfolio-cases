@@ -4,6 +4,7 @@ import './styles.css';
 import './case-process.css';
 import './case-knowledge-process.css';
 import './case-telemetry-process.css';
+import './case-project-process.css';
 import './case-slots.css';
 import './banner-city.css';
 import './palette-fan.css';

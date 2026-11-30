@@ -59,16 +59,22 @@
         "height": 1080
       },
       "theme": "dark",
-      "viewportCapture": {
-        "file": ".impeccable/review/case-telemetry-process/dialog-1920x1080-dark.png",
-        "bytes": 195993,
-        "sha256": "403a89dd117969a789990cd99f0890373792b05d67df5450bdd619ce22f6ac58"
-      },
-      "diagramCapture": {
-        "file": ".impeccable/review/case-telemetry-process/flow-1920-dark.png",
-        "bytes": 221600,
-        "sha256": "c13cffdbec50addf80353ea7835d4ba492eedbd8d0d1dcdde51fc9c5821ffd5b"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-15-1920-dark-top.png",
+          "bytes": 196029,
+          "sha256": "41785392b550a16f345ba007ecb50f254a137aeb244d2520219bc075d7302c98"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 358,
+          "file": ".impeccable/review/all-case-processes/case-15-1920-dark-bottom.png",
+          "bytes": 168040,
+          "sha256": "a0b2961af1d25266f99fa918058bbf46c660719315923d51b7e7838c8179832f"
+        }
+      ]
     },
     {
       "viewport": {
@@ -76,16 +82,22 @@
         "height": 900
       },
       "theme": "light",
-      "viewportCapture": {
-        "file": ".impeccable/review/case-telemetry-process/dialog-1440x900-light.png",
-        "bytes": 154133,
-        "sha256": "9af9df205a5d61f60a8aeb2f5ac1b2d4a96a7ff8f18f3b0f760feef82a29c31d"
-      },
-      "diagramCapture": {
-        "file": ".impeccable/review/case-telemetry-process/flow-1440-light.png",
-        "bytes": 274599,
-        "sha256": "697c912211ee2368af2627e415a647b40e05eac424541617b29c2d9d1f4efdb5"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-15-1440-light-top.png",
+          "bytes": 154202,
+          "sha256": "933004682e54d50d2acb55a3b9cf739ab360a2ca6c3ca279a8d6be4065b1ac9c"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 516,
+          "file": ".impeccable/review/all-case-processes/case-15-1440-light-bottom.png",
+          "bytes": 124717,
+          "sha256": "04fa13fcb020d3f8cd1840913dc33228230058627837118f7d650430fb6df608"
+        }
+      ]
     },
     {
       "viewport": {
@@ -93,16 +105,22 @@
         "height": 800
       },
       "theme": "dark",
-      "viewportCapture": {
-        "file": ".impeccable/review/case-telemetry-process/dialog-1280x800-dark.png",
-        "bytes": 122517,
-        "sha256": "4ce9fe7f408f215aa5210453b659de88781b6275878e314214d7ae641b52837e"
-      },
-      "diagramCapture": {
-        "file": ".impeccable/review/case-telemetry-process/flow-1280-dark.png",
-        "bytes": 285949,
-        "sha256": "8e741267f113ab0285dcbb495cbce238a78e3df8e10aa71ce99561bd0717befe"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-15-1280-dark-top.png",
+          "bytes": 122574,
+          "sha256": "c79f2ad5568cdec0c1b037094d76c62a0b282e0b3af729ca78b2ee37c076806a"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 612,
+          "file": ".impeccable/review/all-case-processes/case-15-1280-dark-bottom.png",
+          "bytes": 103817,
+          "sha256": "9882d4abbccec84bb62dab8c5d753a920d4950b10506b6369a74dc709b632875"
+        }
+      ]
     },
     {
       "viewport": {
@@ -110,64 +128,206 @@
         "height": 768
       },
       "theme": "light",
-      "viewportCapture": {
-        "file": ".impeccable/review/case-telemetry-process/dialog-1024x768-light.png",
-        "bytes": 137808,
-        "sha256": "123d889c45b29c1cd67816744d1dae12d62fa912812a90d4b657ccdc44beb197"
-      },
-      "diagramCapture": {
-        "file": ".impeccable/review/case-telemetry-process/flow-1024-light.png",
-        "bytes": 215369,
-        "sha256": "e730999c7214f9b2ff647eb1022597742a0eeb2ca909a95803a2f7615c85fa1e"
-      }
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-15-1024-light-top.png",
+          "bytes": 137908,
+          "sha256": "9790d33ae827bfecd6e5e41b0fa5459982d194322c6a644e311d671b5994448d"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 1576,
+          "file": ".impeccable/review/all-case-processes/case-15-1024-light-bottom.png",
+          "bytes": 95174,
+          "sha256": "e729dd522af8587cb3fa5647e500d825dd49284e96ae76862962e85249a040f4"
+        }
+      ]
     },
     {
       "viewport": {
         "width": 390,
         "height": 844
       },
-      "theme": "dark",
-      "viewportCapture": {
-        "file": ".impeccable/review/case-telemetry-process/dialog-390x844-dark.png",
-        "bytes": 74067,
-        "sha256": "8c57cd6ce0b4729c12007bc135731cfeebd00136298ac28710a85dd7333c0385"
-      },
-      "diagramCapture": {
-        "file": ".impeccable/review/case-telemetry-process/flow-390-dark.png",
-        "bytes": 113084,
-        "sha256": "269d81752e8bd249e7b5e528125ad626672c2ec91c5e485afdca59f10e906d98"
-      }
+      "theme": "light",
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-15-390-light-top.png",
+          "bytes": 75464,
+          "sha256": "fc8d9de2f1e43e687fe8e71d8937ce74931a2ff0fe89c02030b75ef60625fa7c"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 2071,
+          "file": ".impeccable/review/all-case-processes/case-15-390-light-bottom.png",
+          "bytes": 53815,
+          "sha256": "cb53d162739fb9222313847a293b73b8fbd4d7296b31f3af935a20a0669ed744"
+        }
+      ]
     },
     {
       "viewport": {
         "width": 320,
         "height": 740
       },
-      "theme": "light",
-      "viewportCapture": {
-        "file": ".impeccable/review/case-telemetry-process/dialog-320x740-light.png",
-        "bytes": 51131,
-        "sha256": "c6d432ef37774bf26ad7ddf017abb1b05c51c97ad5bad28eafb54f8b0750b2d3"
-      },
-      "diagramCapture": {
-        "file": ".impeccable/review/case-telemetry-process/flow-320-light.png",
-        "bytes": 112325,
-        "sha256": "4171f117116b086901f0cada4f7afde2afab483a18bb3f10deb0482e49d1a80a"
-      }
+      "theme": "dark",
+      "captures": [
+        {
+          "position": "top",
+          "dialogScrollTop": 0,
+          "file": ".impeccable/review/all-case-processes/case-15-320-dark-top.png",
+          "bytes": 49969,
+          "sha256": "33a5d95dc06ba52422c8c5ff8a05c91604694e4e064fad5bdb635b6ca4de20ad"
+        },
+        {
+          "position": "bottom",
+          "dialogScrollTop": 2625,
+          "file": ".impeccable/review/all-case-processes/case-15-320-dark-bottom.png",
+          "bytes": 49632,
+          "sha256": "ce7482b6d3d7895d820b201a28d1e49895b0d7ee997c6c3da0a329341c720ee8"
+        }
+      ]
     }
   ],
   "capture": {
-    "url": "http://127.0.0.1:5173/#case-15",
     "browser": "Chrome through Playwright",
-    "state": "Original source dialog open at its top; complete diagram capture scrolls as needed. Fonts loaded and theme selected explicitly.",
-    "capturedAt": "2026-11-30T05:45:40.034Z"
+    "capturedAt": "2026-11-30T06:05:17.307Z",
+    "state": "Each original case dialog is rendered at each declared viewport/theme. Fonts and visible source media decode before capture. Screenshots are native viewport captures at explicit top/bottom dialog scroll offsets; no whole-diagram or modified-viewport capture is implied. QA records actual dialog/figure bounds, source narrative equality and clipping checks.",
+    "url": "http://127.0.0.1:5173/#case-15"
   },
   "verification": {
-    "script": ".impeccable/review/case-telemetry-process/qa.mjs",
-    "report": ".impeccable/review/case-telemetry-process/qa.json",
-    "checks": 109,
+    "script": ".impeccable/review/all-case-processes/qa.mjs",
+    "report": ".impeccable/review/all-case-processes/qa.json",
+    "checks": 2554,
     "profiles": 6,
+    "sourceCases": 47,
+    "renderedCaseProfiles": 282,
     "browserErrors": [],
-    "build": "npm run build passed"
-  }
+    "build": "npm run build passed",
+    "scope": "All-case suite including this project at every profile"
+  },
+  "previousReview": {
+    "verification": {
+      "script": ".impeccable/review/case-telemetry-process/qa.mjs",
+      "report": ".impeccable/review/case-telemetry-process/qa.json",
+      "checks": 109,
+      "profiles": 6,
+      "browserErrors": [],
+      "build": "npm run build passed"
+    },
+    "screenshots": [
+      {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "theme": "dark",
+        "viewportCapture": {
+          "file": ".impeccable/review/case-telemetry-process/dialog-1920x1080-dark.png",
+          "bytes": 195993,
+          "sha256": "403a89dd117969a789990cd99f0890373792b05d67df5450bdd619ce22f6ac58"
+        },
+        "diagramCapture": {
+          "file": ".impeccable/review/case-telemetry-process/flow-1920-dark.png",
+          "bytes": 221600,
+          "sha256": "c13cffdbec50addf80353ea7835d4ba492eedbd8d0d1dcdde51fc9c5821ffd5b"
+        }
+      },
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "theme": "light",
+        "viewportCapture": {
+          "file": ".impeccable/review/case-telemetry-process/dialog-1440x900-light.png",
+          "bytes": 154133,
+          "sha256": "9af9df205a5d61f60a8aeb2f5ac1b2d4a96a7ff8f18f3b0f760feef82a29c31d"
+        },
+        "diagramCapture": {
+          "file": ".impeccable/review/case-telemetry-process/flow-1440-light.png",
+          "bytes": 274599,
+          "sha256": "697c912211ee2368af2627e415a647b40e05eac424541617b29c2d9d1f4efdb5"
+        }
+      },
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "theme": "dark",
+        "viewportCapture": {
+          "file": ".impeccable/review/case-telemetry-process/dialog-1280x800-dark.png",
+          "bytes": 122517,
+          "sha256": "4ce9fe7f408f215aa5210453b659de88781b6275878e314214d7ae641b52837e"
+        },
+        "diagramCapture": {
+          "file": ".impeccable/review/case-telemetry-process/flow-1280-dark.png",
+          "bytes": 285949,
+          "sha256": "8e741267f113ab0285dcbb495cbce238a78e3df8e10aa71ce99561bd0717befe"
+        }
+      },
+      {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "theme": "light",
+        "viewportCapture": {
+          "file": ".impeccable/review/case-telemetry-process/dialog-1024x768-light.png",
+          "bytes": 137808,
+          "sha256": "123d889c45b29c1cd67816744d1dae12d62fa912812a90d4b657ccdc44beb197"
+        },
+        "diagramCapture": {
+          "file": ".impeccable/review/case-telemetry-process/flow-1024-light.png",
+          "bytes": 215369,
+          "sha256": "e730999c7214f9b2ff647eb1022597742a0eeb2ca909a95803a2f7615c85fa1e"
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "dark",
+        "viewportCapture": {
+          "file": ".impeccable/review/case-telemetry-process/dialog-390x844-dark.png",
+          "bytes": 74067,
+          "sha256": "8c57cd6ce0b4729c12007bc135731cfeebd00136298ac28710a85dd7333c0385"
+        },
+        "diagramCapture": {
+          "file": ".impeccable/review/case-telemetry-process/flow-390-dark.png",
+          "bytes": 113084,
+          "sha256": "269d81752e8bd249e7b5e528125ad626672c2ec91c5e485afdca59f10e906d98"
+        }
+      },
+      {
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "theme": "light",
+        "viewportCapture": {
+          "file": ".impeccable/review/case-telemetry-process/dialog-320x740-light.png",
+          "bytes": 51131,
+          "sha256": "c6d432ef37774bf26ad7ddf017abb1b05c51c97ad5bad28eafb54f8b0750b2d3"
+        },
+        "diagramCapture": {
+          "file": ".impeccable/review/case-telemetry-process/flow-320-light.png",
+          "bytes": 112325,
+          "sha256": "4171f117116b086901f0cada4f7afde2afab483a18bb3f10deb0482e49d1a80a"
+        }
+      }
+    ],
+    "capture": {
+      "url": "http://127.0.0.1:5173/#case-15",
+      "browser": "Chrome through Playwright",
+      "state": "Original source dialog open at its top; complete diagram capture scrolls as needed. Fonts loaded and theme selected explicitly.",
+      "capturedAt": "2026-11-30T05:45:40.034Z"
+    }
+  },
+  "aggregateReview": "assets/case-project-processes.json"
 }
