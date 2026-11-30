@@ -1133,7 +1133,7 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 
 - **Silver ground** (`ground`) and **deep ink** (`ink`): the reading canvas and primary text.
 - **Quiet ink** (`muted`): supporting text; **silver rule** (`line`): dividers; **soft surface** (`surface`): subtle hover and secondary areas.
-- **Translucent silver header** (`header`): fixed navigation above moving content.
+- **Header token** (`header`): retained legacy color vocabulary; the global header was removed at the user’s request.
 - The `*-dark` entries are alternate values applied to the same CSS variables, not a simultaneous second palette. A saved explicit theme wins over the system preference. Copper, forest and the scoped agriculture, feedback, knowledge desk/product, payment gallery/product, City Display and Palette Fan scenes keep their fixed chapter colors in both themes. The payment disclosure simulator retains its existing light/dark instrument pairs.
 - Scene ground, foreground, and muted text travel together. Scene actions share olive and `scene-control-ink`; hover states use their recorded variants.
 
@@ -1155,7 +1155,7 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 - **Palette Fan:** the scoped `palette-fan-*` roles describe its source title, description and native display. Phone table headings (10px), HEX controls (11px) and labels remain local compact roles; the supporting-color heading retains its full accessible name. Native text keeps its actual CSS size.
 - **Body:** the base role in frontmatter. Chapter descriptions are larger (18px; 16px on smaller layouts); case paragraphs retain the base size with generous leading (1.85). Personal prose is limited to (65ch).
 - **Label:** metadata and compact controls, generally (12–14px). Selected filters gain weight (750) and an underline. Telemetry and result counts use tabular numbers.
-- **Button:** the shared action role in frontmatter. Compact actions use (14px); the mobile header action uses (12px).
+- **Button:** the shared action role in frontmatter. Compact actions use (14px).
 
 **The Reading First Rule.** Keep a 16px body base and reduce display scale before compressing readable case content.
 
@@ -1163,7 +1163,7 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 
 The canvas is open and editorial. Content is centered at a maximum width (1400px), with fluid side gutters from `spacing.gutter`. Large sections use responsive vertical space (`clamp(80px, 10vw, 150px)`); mobile sections use (70px). The personal hero has a separate maximum width of 1800px, factual personal copy, a layered portrait and original photographic prints, followed by three project links. Desktop chapters use two columns (`.95fr 1.05fr`) and a proof row spanning both columns.
 
-The fixed header is (80px), becomes (72px) at widths up to (900px), and (68px) at widths up to (640px). The middle breakpoint condenses identity to its monogram. On phones, copy precedes artwork; the preview retains three short text links while thumbnails and secondary lines are hidden. Chapters, catalog, about, and case details simplify to vertical reading. Catalog rows become a title/domain stack with a compact action column. Mobile gutters are (22px), then (18px) at widths up to (360px).
+There is no global fixed header. The personal hero uses 24px top padding, reduced to 20px on short desktop viewports. Anchors and native scroll padding use no header offset. On phones, copy precedes artwork and three direct project links remain below it. Chapters, catalog, about, and case details simplify to vertical reading. Catalog rows become a title/domain stack with a compact action column. Mobile gutters are (22px), then (18px) at widths up to (360px).
 
 The optional global chapter stacking requires width at least (901px), height at least (700px), reduced motion off, and **every chapter's measured height to fit the viewport**, with the implementation's (2px) tolerance. A local archive scene disables that global stacking path to avoid nested pins. Eligible global chapters otherwise overlap as the next scene enters. The Archive Desk owns its separate bounded sticky region, described below; short laptop and mobile layouts preserve normal vertical flow. The scene navigation is visible and interactive only while the showcase is active **and** global pinning is eligible; when hidden it is inert. Resizing re-evaluates fit.
 
@@ -1173,7 +1173,7 @@ Chapter images use responsive WebP sources at (640w), (1024w), and (1536w), with
 
 ## Elevation & Depth
 
-The page is flat at rest. Illustration supplies material depth, thin rules organize evidence, and chapter overlap supplies temporal depth. The fixed header has a translucent ground and blur (16px), without a card shadow. Scene navigation and the native case dialog have specific structural shadows; the dialog backdrop dims and blurs the page (6px).
+The page is flat at rest. Illustration supplies material depth, thin rules organize evidence, and chapter overlap supplies temporal depth. Scene navigation and the native case dialog have specific structural shadows; the dialog backdrop dims and blurs the page (6px).
 
 ### Shadow Vocabulary
 
@@ -1399,7 +1399,7 @@ The Creative Wall backdrop now uses vertically looping TikTok-style cards across
 
 The final marketing slot uses a full-bleed Moscow cartographic field in soft sage, warm gray, cream and muted water blue. A compact project note sits on the left, audience controls below it, and a light location inspector floats on the right. Ten miniature advertising structures have photo faces, support posts, contact shadows, selected halos and priority badges; imagery includes both classic landscape billboards and portrait city formats. Selected location photos and quantitative information are native, with no interface pixels generated into the map. The map is a local derivative of Kirill Shrayber's CC0 Moscow vector artwork and its OpenStreetMap source, with visible credits. Completed land, water and street layers are used; the last interrupted layer and later highway/label layers are omitted. Placements are approximate, metrics user-authorized fiction, and ranking is a deterministic weighted calculation.
 
-Desktop inspector content fits beneath the fixed header; short screens omit duplicate headings and secondary prose. Phone content flows naturally and a billboard tap opens a native dialog with the complete selected card. Close, Escape, dropdown selection, keyboard zoom/pan and all-points reset preserve normal page navigation. Nearby phone markers receive small offsets so each remains clickable. Exact prompts, map provenance, file hashes and shipping derivatives: `assets/outdoor-locations.json`; source and behavioral brief: `.impeccable/surface-briefs/outdoor-locations.md`.
+Desktop inspector content fits within the viewport; short screens omit duplicate headings and secondary prose. Phone content flows naturally and a billboard tap opens a native dialog with the complete selected card. Close, Escape, dropdown selection, keyboard zoom/pan and all-points reset preserve normal page navigation. Nearby phone markers receive small offsets so each remains clickable. Exact prompts, map provenance, file hashes and shipping derivatives: `assets/outdoor-locations.json`; source and behavioral brief: `.impeccable/surface-briefs/outdoor-locations.md`.
 
 ## Personal introduction — scoped home extension
 

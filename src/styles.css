@@ -46,7 +46,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-padding-top: 84px; scrollbar-color: #778267 var(--ground); overflow-x: clip; }
+html { scroll-padding-top: 0; scrollbar-color: #778267 var(--ground); overflow-x: clip; }
 body { margin: 0; font-size: 16px; line-height: 1.6; overflow-x: clip; }
 body, button, input { font-family: 'Manrope Variable', sans-serif; }
 button, input { font-size: inherit; }
@@ -282,7 +282,7 @@ button, a, input { outline-offset: 5px; }
 
 @media (max-width: 640px) {
   :root { --gutter: 22px; }
-  html { scroll-padding-top: 72px; }
+  html { scroll-padding-top: 0; }
   .site-header { gap: 12px; padding-inline: 20px; height: 68px; }
   .monogram { font-size: 24px; }
   .main-nav { gap: 15px; }

@@ -66,24 +66,14 @@ initUnauthorizedTrade();
 initTenderPricing(motion);
 document.querySelector('#year').textContent = new Date().getFullYear();
 
-const themeToggle = document.querySelector('.theme-toggle');
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 const isDark = () => document.documentElement.dataset.theme
   ? document.documentElement.dataset.theme === 'dark'
   : systemTheme.matches;
 
-function updateThemeControl() {
-  themeToggle.textContent = isDark() ? 'Светлая' : 'Тёмная';
-  themeToggle.setAttribute('aria-label', `${themeToggle.textContent} тема`);
-  themeToggle.title = isDark() ? 'Включить светлую тему' : 'Включить тёмную тему';
+function updateThemeColor() {
   document.querySelector('meta[name="theme-color"]').content = isDark() ? '#1c2421' : '#f3f4f0';
 }
 
-themeToggle.addEventListener('click', () => {
-  const theme = isDark() ? 'light' : 'dark';
-  document.documentElement.dataset.theme = theme;
-  try { localStorage.setItem('portfolio-theme', theme); } catch { /* Theme works without persistence. */ }
-  updateThemeControl();
-});
-systemTheme.addEventListener('change', updateThemeControl);
-updateThemeControl();
+systemTheme.addEventListener('change', updateThemeColor);
+updateThemeColor();

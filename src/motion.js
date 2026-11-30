@@ -100,7 +100,7 @@ export function initMotion() {
     const marker = anchors.get(target.id);
     if (marker) selectChapter(target.id);
     const isCaseStop = target.matches('.chapter, .case-slot, .case-slots, .case-slots-header');
-    const top = paging.enabled() && isCaseStop ? target.getBoundingClientRect().top + window.scrollY : marker ? marker.start + 16 : target.getBoundingClientRect().top + window.scrollY - 70;
+    const top = paging.enabled() && isCaseStop ? target.getBoundingClientRect().top + window.scrollY : marker ? marker.start + 16 : target.getBoundingClientRect().top + window.scrollY;
     scrollToPosition(top, { immediate });
   }
 

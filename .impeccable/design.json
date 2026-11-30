@@ -5619,7 +5619,9 @@
         "desktopMaxWidth": 1800,
         "desktopHeight": "100svh",
         "smallScreen": "Natural height, copy before photographs",
-        "portrait": "480w, 800w and 1200w transparent WebP"
+        "portrait": "480w, 800w and 1200w transparent WebP",
+        "globalHeader": false,
+        "topPadding": "24px, 20px on short desktops"
       },
       "typography": {
         "display": "Manrope 550, two-line personal name",
@@ -5684,13 +5686,6 @@
       "html": "<label class=\"ds-search\"><input type=\"search\" aria-label=\"Поиск по проектам, отраслям и технологиям\" placeholder=\"Проект, отрасль или технология\" /><span class=\"ds-search-key\" aria-hidden=\"true\">Поиск</span></label>",
       "css": ".ds-search{font-family:\"Manrope Variable\",sans-serif;}.ds-search{display: flex; align-items: center; border-bottom: 1px solid var(--ink,#202720); gap: 15px; padding: 12px 0;}.ds-search input{width: 100%; border: 0; border-radius: 0; background: transparent; font-size: clamp(17px, 2vw, 24px); color: var(--ink,#202720); padding: 8px 0; outline-offset: 8px; min-height: 48px; min-width: 0;}.ds-search input::placeholder{color: var(--muted,#5b625a); opacity: 1;}.ds-search-key{color: var(--muted,#5b625a); font-size: 12px;}.ds-search input{font-family:inherit;caret-color:#6b7728;}.ds-search input:focus-visible{outline:3px solid #6e7b27;outline-offset:8px;}@media(max-width:640px){.ds-search input{font-size:16px;}.ds-search-key{display:none;}}",
       "refersTo": "search-field"
-    },
-    {
-      "name": "Primary Navigation",
-      "kind": "nav",
-      "description": "Quiet text anchors from the fixed header.",
-      "html": "<nav class=\"ds-main-nav\" aria-label=\"Основная навигация\"><a href=\"#video\">Проекты</a><a href=\"#catalog\">Каталог <span class=\"ds-nav-count\">47</span></a><a href=\"#about\">Обо мне</a></nav>",
-      "css": ".ds-main-nav{font-family:\"Manrope Variable\",sans-serif;}.ds-main-nav{display: flex; align-items: center; gap: clamp(20px, 2.6vw, 40px);}.ds-main-nav a{font-size: 14px; padding-block: 16px; transition: opacity .2s;}.ds-main-nav a:hover{opacity: .6;}.ds-nav-count{font-size: 11px; vertical-align: super; margin-left: 3px;}.ds-main-nav{color:var(--ink,#202720);}.ds-main-nav a{color:inherit;text-decoration:none;}.ds-main-nav a:focus-visible{outline:3px solid #6e7b27;outline-offset:5px;}@media(max-width:640px){.ds-main-nav{gap:15px;}.ds-main-nav a{font-size:12px;}.ds-main-nav a:last-child{display:none;}}"
     },
     {
       "name": "Category Filter",

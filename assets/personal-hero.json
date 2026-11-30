@@ -121,23 +121,23 @@
   "sourceFiles": [
     {
       "file": "index.html",
-      "bytes": 11302,
-      "sha256": "cf5d2776481eda9e0c5d71d27fc2ea6066877a33ed86ac2235f55ccb0a28fa4c"
+      "bytes": 10416,
+      "sha256": "dea56d0c5b52645116e8a0c7660a27b69108623388ed2c132136c7f2864cbebd"
     },
     {
       "file": "src/main.js",
-      "bytes": 3403,
-      "sha256": "e2c3ab720178acea1ad3fe9698dd6bf227b588cf752de6c75e5b494125865b74"
+      "bytes": 2785,
+      "sha256": "2cfbec9c181e7671373a5af9f5c3750f23e122c3e2102b398be1380140cce02d"
     },
     {
       "file": "src/motion.js",
-      "bytes": 5863,
-      "sha256": "64b69e7e6c06fab6ac8d70c5e15ac17b3cb16d8f30a6fe8117bddf1c77e3aca3"
+      "bytes": 5858,
+      "sha256": "fd0972c79bde85102c31447d2a34d2ca7be08045dde16f54bf3b27330a40df95"
     },
     {
       "file": "src/hero-personal.css",
       "bytes": 8488,
-      "sha256": "3a95ff83aece5e704288cf0b413d8eea604872204c4eb44a29af5f033138ab42"
+      "sha256": "4e0ba8a4255298057b6c56dd85e9032c6d2f5d1cca22bfcba244d3906c3da761"
     },
     {
       "file": "src/hero-personal.js",
@@ -153,36 +153,41 @@
       "file": "src/hero-binary.js",
       "bytes": 16848,
       "sha256": "aaf21cf1122111246f115697427a51f9123286a05e278e51c35c2af11af498a7"
+    },
+    {
+      "file": "src/styles.css",
+      "bytes": 26666,
+      "sha256": "3a0be8b7c2be940abafaebe617e0cfa52cd8804d14fb55018e24308e4b901783"
     }
   ],
   "validation": {
     "reports": [
       {
         "file": ".impeccable/review/personal-hero/qa.json",
-        "bytes": 12607,
-        "sha256": "cb4c67114a1c2e1bb83712daf153ac3dfdc1bfdc054a141e8f8731fc986a0909"
+        "bytes": 12591,
+        "sha256": "6943b06ebcc90c61d9cfa872d9706fec6295f567354dff4900e84a31cb309fe6"
       },
       {
         "file": ".impeccable/review/binary-hero/qa.json",
-        "bytes": 3866,
-        "sha256": "7887be200f089bcfe53176784d759972c31243cdc187002d51db90b56b8795b3"
+        "bytes": 3857,
+        "sha256": "fd131e4edea72f0073bf43603d20ddf5732c8186040a6718397aebfa1aa51bda"
       },
       {
         "file": ".impeccable/review/binary-hero/continuity.json",
-        "bytes": 13869,
-        "sha256": "dc9eddb14fcc0ddbb4bc9c56acbc257a1c5559fb14fae6d59d3d9d14ec7b4cef"
+        "bytes": 13853,
+        "sha256": "60968ef1685eb8ae1e691d18b854d4bae4ebd97347f0c1e59c695e2c48f6f49d"
       }
     ],
     "scripts": [
       {
         "file": ".impeccable/review/personal-hero/qa.mjs",
-        "bytes": 7743,
-        "sha256": "08a20a6aefb4214de9a2eb4fae2772ae6e5b05362ddeefc1b735968f2d736e68"
+        "bytes": 7824,
+        "sha256": "e1fbfdf1303ae036c966b2ff8735402591bceb3e10d5b5ddf9cd611b350cea21"
       },
       {
         "file": ".impeccable/review/binary-hero/qa.mjs",
-        "bytes": 11953,
-        "sha256": "4640f1059d757e9cb8bd9e9affe75d3e25c368e8c8fa28558920878e9ddf8ef8"
+        "bytes": 11991,
+        "sha256": "c7525f9780939565708851d9dda9257dcd5de2960937f74a0c502855b0e00dbd"
       },
       {
         "file": ".impeccable/review/binary-hero/continuity.mjs",
@@ -195,42 +200,42 @@
     "introStages": [
       {
         "targetMs": 0,
-        "capturedMs": 229.60000002384186,
+        "capturedMs": 304.19999998807907,
         "state": "intro",
         "photo": 0,
         "copy": 0
       },
       {
         "targetMs": 650,
-        "capturedMs": 694.1999999880791,
+        "capturedMs": 692.5999999642372,
         "state": "intro",
         "photo": 0,
         "copy": 0
       },
       {
         "targetMs": 1400,
-        "capturedMs": 1485,
+        "capturedMs": 1495.8999999761581,
         "state": "intro",
         "photo": 0,
         "copy": 0
       },
       {
         "targetMs": 1950,
-        "capturedMs": 2026.6000000238419,
+        "capturedMs": 2007.5,
         "state": "intro",
         "photo": 0,
-        "copy": 0.066
+        "copy": 0.021
       },
       {
         "targetMs": 2450,
-        "capturedMs": 2830.899999976158,
+        "capturedMs": 2980.5,
         "state": "ready",
         "photo": 1,
         "copy": 1
       },
       {
         "targetMs": 3250,
-        "capturedMs": 3413.199999988079,
+        "capturedMs": 3402.599999964237,
         "state": "ready",
         "photo": 1,
         "copy": 1
@@ -240,208 +245,208 @@
     "captures": [
       {
         "file": ".impeccable/review/personal-hero/hero-2525x1185-dark.png",
-        "bytes": 1183903,
-        "sha256": "d0d14bae057c2c6a9e8a86f11da05134612ebc196765033f822c51d139a5d714"
+        "bytes": 1231742,
+        "sha256": "37ac382832dc561d2acef5a0d3eb571c1d6fa173ea6125d38a83cc7df26893c2"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1920x1080-dark.png",
-        "bytes": 967867,
-        "sha256": "211ad65a5b8e5066150f4ee94f4d2e101f6bb6b9904a76e6fd68418d5bc58380"
+        "bytes": 1002756,
+        "sha256": "8add3057acac4ba40bd1299f7f6669941a2ebec628e3be4a61d00b11f491793c"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1440x900-light.png",
-        "bytes": 680261,
-        "sha256": "258ceff1f42fe6e456b635f4382ff86bdc752adf12503699f34060e6cc3fe509"
+        "bytes": 707159,
+        "sha256": "5fddefa568fadf7e3be6e65b5ae32f626b29bb93a6d4424a09e15c2c96ad414f"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1366x768-dark.png",
-        "bytes": 528944,
-        "sha256": "d24aec8b89f6cf10171ce8c14ef9e064a36b4fb21d559682dc69a1b17a4ddd88"
+        "bytes": 556396,
+        "sha256": "de6b1a3a972f8b9cb25d3f9c9c26243c5b90e54c02faccfc5d46ca573e16973a"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1101x700-light.png",
-        "bytes": 424824,
-        "sha256": "f3fdee7d1006adaf61242eb3861c84ea495e25ec013caacd754f7e21f1f51a49"
+        "bytes": 441279,
+        "sha256": "4ce584e9f83ac7e37485132ceab8c7594c28f3d5ebf742624c4a7f9b7ac8da40"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-768x1024-light.png",
-        "bytes": 393301,
-        "sha256": "aeaa29a4e5f9e20160eedcfe75e98c5f83de1881c722a35c86aeaeef53f787bf"
+        "bytes": 402159,
+        "sha256": "01896636e3d245941450ad32992b4602524874910897c91e018d8aee4850ff08"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-390x844-dark.png",
-        "bytes": 206671,
-        "sha256": "23e60cec112ab22a0040d898807c47027e4a3ff8fa15bd88f1a9579d3320299c"
+        "bytes": 200447,
+        "sha256": "c4e6dad87f592be8d23928634d024fa16231facf4f693daa3eac1fbee6a03f2f"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-320x740-light.png",
-        "bytes": 171406,
-        "sha256": "3501b79874b8a77cf6df11990689288f2f45ec03106a771ea40595f5f57dc15e"
+        "bytes": 177520,
+        "sha256": "0c6e3d0a632899ee0044b1524193897bf480187ce30b9cc518e80c924f37bf82"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1366x600-light.png",
-        "bytes": 509294,
-        "sha256": "c4672001856034e56fa61404ab1c52cb8f0f101b8e8425cd29b226a2c6065555"
+        "bytes": 495841,
+        "sha256": "4e81e2ed302c008b2d76aa260d9f8768d60d457e7f3580cd1e9318542cfd6ba9"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-pointer.png",
-        "bytes": 687692,
-        "sha256": "22583131da98795974594ae88f2e88f993ca92203c7685ad29a73bb00ff6a6e8"
+        "bytes": 715254,
+        "sha256": "4aa42904b5501b4a29a94a29df4ed6488af1e53822916577decc49ae13a8ad2d"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-transition-midpoint.png",
-        "bytes": 703827,
-        "sha256": "a6321d39737fb0a13820d756999c8b7c8f95c956ef47470cbbe07b352a704b2c"
+        "bytes": 744943,
+        "sha256": "a4e68651d3e160b45a1a5babe281687d9c14b0c385d2af1bbd79589020f42672"
       },
       {
         "file": ".impeccable/review/personal-hero/first-case-after-wheel.png",
-        "bytes": 932541,
-        "sha256": "ed3f95f97da563d9da1b3bca01641a54d1d6b19a21643f066d8801f6ed547b7a"
+        "bytes": 987068,
+        "sha256": "e3f9b4de99068e8c7f27cb0975f54314c012f5268dd36b698a6d70712fdc2523"
       },
       {
         "file": ".impeccable/review/binary-hero/intro-0000.png",
-        "bytes": 79778,
-        "sha256": "c107f3ffc8e43220103e997064892ee95aac6a77b967062052c6f9a938e64ff0"
+        "bytes": 70182,
+        "sha256": "c26ae9949123c93c707e9316a72a327c5d7c60615ef8c1d062715eb96736fe0b"
       },
       {
         "file": ".impeccable/review/binary-hero/intro-0650.png",
-        "bytes": 131489,
-        "sha256": "5ddecafb798ba091f22796384b365c7271950d6217d63d50aa6a37e2b2b4007c"
+        "bytes": 129371,
+        "sha256": "8a38ac8ae74b3c6a71d949b7a3541c19634e1a9f26d21c483759f596e3e56f45"
       },
       {
         "file": ".impeccable/review/binary-hero/intro-1400.png",
-        "bytes": 392841,
-        "sha256": "545a95c7d406d5b95da979ab41772c549aacefcd76e1cfa2f0ee9b34ec9f9760"
+        "bytes": 443827,
+        "sha256": "d4c141572972e6bc95babcb3d12ee85f380b2bf46c18ebb2b88f6ae1a4b5aba2"
       },
       {
         "file": ".impeccable/review/binary-hero/intro-1950.png",
-        "bytes": 141090,
-        "sha256": "b90f8f489d0a742bc29a40ef3e7842c0dc8e718aeb286b53631e80e0b1bdb3d5"
+        "bytes": 149170,
+        "sha256": "974b84a0fa323caa1ae2032fd19f44c7c3453d518284328eb95fe4eb95e461f5"
       },
       {
         "file": ".impeccable/review/binary-hero/intro-2450.png",
-        "bytes": 647767,
-        "sha256": "d38fe3146923444975a4ecfe3ac7a66bf90ca2e719260e2ae4b448eb200f7a7a"
+        "bytes": 729361,
+        "sha256": "1cb8f488377d8097c79b13c4b655dfa8fd5f6a97c11330b34c3780cbe6094b69"
       },
       {
         "file": ".impeccable/review/binary-hero/intro-3250.png",
-        "bytes": 682609,
-        "sha256": "5e40ed0404afd00778cc5d322db5731ae08b378c4cd40e2d0e85fee5abdb8bbc"
+        "bytes": 709551,
+        "sha256": "845ebf7b06dd8734b9b483a6a3a5867c35cafc74fcebf23b4612b7ab56b4efcd"
       },
       {
         "file": ".impeccable/review/binary-hero/pointer.png",
-        "bytes": 685173,
-        "sha256": "650d8e7fbaacb344835eb7684aa23e94767d6443e7ccd37f43929b60b814fe93"
+        "bytes": 712668,
+        "sha256": "ec7a87007aaa65538fd26caf37f35a5068523e35881402a70223a349bfe1931b"
       },
       {
         "file": ".impeccable/review/binary-hero/ready-light.png",
-        "bytes": 708606,
-        "sha256": "034e61f50c161e6adf0bc1008a261e18a7e97fd096aff08734009e13a7e49ccf"
+        "bytes": 734608,
+        "sha256": "0cb671c8149cf196ab6ef87d863f4a0c48ce1519f5ec518722726656dd48cd52"
       },
       {
         "file": ".impeccable/review/binary-hero/ready-phone.png",
-        "bytes": 221034,
-        "sha256": "238b28afa9ec5db679c21c94862fc9e544836b7f3c49672426b8249c7da544be"
+        "bytes": 215050,
+        "sha256": "04b8e12e112279eacfa0ed5f55e49fc34edc5ec0fa9a46516aedcdd920552e27"
       },
       {
         "file": ".impeccable/review/binary-hero/replay-binary-only.png",
-        "bytes": 329994,
-        "sha256": "dcf6a113cfe55cb217b7612b1293d159b43fc60b1d4a7d92947b9b72994153be"
+        "bytes": 350755,
+        "sha256": "53837c214cf265d99a062aef73940cac9badde09a28258f580bd4782942e02ec"
       },
       {
         "file": ".impeccable/review/binary-hero/replay-ready.png",
-        "bytes": 682584,
-        "sha256": "754ea1334382c01d33d4de3639d4129e03f762f212c9e874780744bb4e95b433"
+        "bytes": 709231,
+        "sha256": "65b65074350b6c608890b6414a562218139303b101b3ba63cd5dfb020bf94a9a"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-dark-2250.png",
-        "bytes": 270470,
-        "sha256": "34b88c44ad49051d958b40e88560217ea86905f011378c2b9e404db87c9b5cad"
+        "bytes": 279525,
+        "sha256": "03b1d831b5992023d2240306994abbebb0a238f5de82632b4c4b3c3f037ec497"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-dark-2500.png",
-        "bytes": 621563,
-        "sha256": "dcd32dd6627c1f53460a97d5ea6b5eae8cf48e1321dd425b7c47ffcae65f4a70"
+        "bytes": 647118,
+        "sha256": "c399e3d25b9a5426ca61d4a581c4d824b0671ff916f1e9071180ce5a92b01563"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-dark-2750.png",
-        "bytes": 673734,
-        "sha256": "679fff6a383e073ebde557725f79a6e75a3f189f5976954830f68e61f8133644"
+        "bytes": 701768,
+        "sha256": "e2029edf7e4e025289f743da9fb1fd9222657221108fb06261076f908b5c587b"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-dark-2890.png",
-        "bytes": 682660,
-        "sha256": "d56d7e37c2741a5a781fa787a6f620efdb4c83b36fb93f0ef2c7b7e6c9196957"
+        "bytes": 709816,
+        "sha256": "73e41d80c70274f0d8cf80e808296bc8785faba8bb9bdeffc77a0e457a285720"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-dark-2940.png",
-        "bytes": 682499,
-        "sha256": "5502c123565008c3cf727e184cbe8788c64965bd31b23b233029071b3638a800"
+        "bytes": 709727,
+        "sha256": "35b938dad1b009dbcbe41c9601dbcac028c171261ec6a9f1290fe454630e0c44"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-dark-2985.png",
-        "bytes": 682741,
-        "sha256": "b4c6fd85e0044da79c83d0c7102e46df7dc0050287b8d7c56f8729893707ab38"
+        "bytes": 709988,
+        "sha256": "7a3ec800d15bc29d9bc05e6d70cc5b7d25dfa1073e01bf0ac08057b5e07aecf1"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-light-2250.png",
-        "bytes": 306072,
-        "sha256": "99f30453f693bbc280f78b99a1f08c0fc132ab1f28f5df472b3635454faa52d5"
+        "bytes": 315232,
+        "sha256": "ba706a5143c2fef80f0db942817754aaedc39d0d3adfd4ba665eeb6fe6a5948a"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-light-2500.png",
-        "bytes": 639463,
-        "sha256": "d4d22c64b4b605cb1a032eda15abc0a6d2085d75bbbcdea6a94c139d45ed8f4e"
+        "bytes": 666496,
+        "sha256": "c9a4e864a392e60c1cb3240d5829db1b95bc4bff28b2a15db73a7ed1ffcd1ab2"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-light-2750.png",
-        "bytes": 689962,
-        "sha256": "63d9ad6647505f34a716675b96304825b5f1dbd99acc816980a61b32fbd837bf"
+        "bytes": 716577,
+        "sha256": "673e24fc8bb44d799c2b1c3be81b585b3264e0021ac832c75ca75e07d365a090"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-light-2890.png",
-        "bytes": 705267,
-        "sha256": "13fe785da7e86d3991a43354d1a9f0f760628c1d5dbdff31a1c14f79cd213107"
+        "bytes": 730365,
+        "sha256": "f34553074bcc54d3ba5b04f40bfe67f42e099d451b422ba82fb77019022b130f"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-light-2940.png",
-        "bytes": 704903,
-        "sha256": "a9382acc6a3fa0503651b47fbc73290a1a7ddb7a4607db26344b6cf785c49f97"
+        "bytes": 730583,
+        "sha256": "5503a5301a138c490222236502090ff1763181f347535798d1e4c971230a76f9"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-1440-light-2985.png",
-        "bytes": 704898,
-        "sha256": "169d325608064298279334c222a53f0af31df5aec5733e585b81db3565097bea"
+        "bytes": 730126,
+        "sha256": "9dd399f1d3d073259c8cfbb04cf1cb17c04aa1315bf5f14db391837f92e1b28a"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-390-dark-2250.png",
-        "bytes": 102671,
-        "sha256": "e94004b818340ad39e1c52bf757d3f1b922f68eb010180fe73920fc88d461734"
+        "bytes": 98908,
+        "sha256": "77393433785ba7fc3d6e53edff0d6043ca8acc26f3b59aa3422035749ee2bbbc"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-390-dark-2500.png",
-        "bytes": 213830,
-        "sha256": "aa10ea71fa59b4502415110b49b580321112e0d82e714a79ae24e5bf3aa83f8a"
+        "bytes": 210111,
+        "sha256": "fc37ac0a00fb68ef17174dcfc3d858a3bb99144ddd44386f30877ccbb3943962"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-390-dark-2750.png",
-        "bytes": 218365,
-        "sha256": "eda9696a26df72cf137dbd5ebb28780945c30aafeda1c90142aaf7f6ba4fc1e4"
+        "bytes": 212285,
+        "sha256": "26325fd763d063071dcbb2a62ff3d88a57e3591a2841be250ad9fd2a6e42421e"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-390-dark-2890.png",
-        "bytes": 220799,
-        "sha256": "238a79040c45a33eb724ba9e66b8f4f7495560166d2ae3b231fa59f50df60fac"
+        "bytes": 214976,
+        "sha256": "3cc9eaaf5ee91a2bd21b34ef90107816252e92f4460465c06325d29fb565edb4"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-390-dark-2940.png",
-        "bytes": 220904,
-        "sha256": "5eb332dbf7b94491b225462af56c2bb5039b9c593a23490be02f47cb2bf9fa35"
+        "bytes": 214767,
+        "sha256": "bb0454206f13c8c95163517dc1afcabd6a4b9d0a610e59e4828b64901d645df6"
       },
       {
         "file": ".impeccable/review/binary-hero/handoff-390-dark-2985.png",
-        "bytes": 221013,
-        "sha256": "ee507cb617b2501f2f7fbc893eee649d4da82d880e21641b0bd067f98acc87a7"
+        "bytes": 214753,
+        "sha256": "8f82a3233d97e753d523de5c9aa068154a23d5e73b053eef181ae3a5034c105e"
       }
     ],
     "build": "npm run build passed; pre-existing main-chunk size advisory remains.",
@@ -450,21 +455,21 @@
         "width": 1440,
         "height": 900,
         "theme": "dark",
-        "canvasAlphaRatio": 0.9768284608659878,
+        "canvasAlphaRatio": 0.9799035291124873,
         "photoPositionUnchanged": true
       },
       {
         "width": 1440,
         "height": 900,
         "theme": "light",
-        "canvasAlphaRatio": 0.9757854007729939,
+        "canvasAlphaRatio": 0.9719396237897048,
         "photoPositionUnchanged": true
       },
       {
         "width": 390,
         "height": 844,
         "theme": "dark",
-        "canvasAlphaRatio": 0.980101912956311,
+        "canvasAlphaRatio": 0.9780085394815373,
         "photoPositionUnchanged": true
       }
     ]
@@ -473,5 +478,16 @@
     "file": "src/data/cases.json",
     "bytes": 80335,
     "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  },
+  "navigation": {
+    "globalHeader": false,
+    "theme": "Previously saved preference or operating-system preference; no header toggle",
+    "anchors": "Project links in the hero, existing case controls and the footer return-to-top link",
+    "anchorOffset": 0,
+    "heroTopPadding": {
+      "desktop": 24,
+      "shortDesktop": 20,
+      "phone": 24
+    }
   }
 }

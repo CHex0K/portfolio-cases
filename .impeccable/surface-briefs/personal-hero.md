@@ -13,3 +13,5 @@
 - Scope: local preview only; source cases unchanged.
 
 The final intro and idle frames share the particle renderer: symbols emerge from the same lattice during the photo reveal and gradually gain drift. Canvas cover opacity and native photo opacity are compensated as a single visible reveal. Endpoint continuity checks in three viewport/theme profiles verify stable photo/text opacity, matching photo positions and no abrupt canvas particle-density change. See `.impeccable/review/binary-hero/continuity.json`.
+
+The user removed the entire global header, including identity, navigation, theme toggle and contact action. Hero top spacing and anchor offsets no longer reserve its height. Contact and return-to-top links remain in the footer.
