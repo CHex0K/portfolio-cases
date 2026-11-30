@@ -64,15 +64,15 @@
           "position": "top",
           "dialogScrollTop": 0,
           "file": ".impeccable/review/all-case-processes/case-15-1920-dark-top.png",
-          "bytes": 196029,
-          "sha256": "41785392b550a16f345ba007ecb50f254a137aeb244d2520219bc075d7302c98"
+          "bytes": 189084,
+          "sha256": "c3a23ac9192c37df410b8c54e7a3ff045d3c0a2faf5cfdf80b5714cac7c99e51"
         },
         {
           "position": "bottom",
           "dialogScrollTop": 358,
           "file": ".impeccable/review/all-case-processes/case-15-1920-dark-bottom.png",
-          "bytes": 168040,
-          "sha256": "a0b2961af1d25266f99fa918058bbf46c660719315923d51b7e7838c8179832f"
+          "bytes": 154879,
+          "sha256": "60cca230bb1dd8f41c2a2948161dfacb889d85848bd22ed9bf27e4e635442722"
         }
       ]
     },
@@ -94,8 +94,8 @@
           "position": "bottom",
           "dialogScrollTop": 516,
           "file": ".impeccable/review/all-case-processes/case-15-1440-light-bottom.png",
-          "bytes": 124717,
-          "sha256": "04fa13fcb020d3f8cd1840913dc33228230058627837118f7d650430fb6df608"
+          "bytes": 112014,
+          "sha256": "2219d20c344d09742467208ebb8e1c07fb6ba6f30e2db2eade7f065d7809cfca"
         }
       ]
     },
@@ -117,8 +117,8 @@
           "position": "bottom",
           "dialogScrollTop": 612,
           "file": ".impeccable/review/all-case-processes/case-15-1280-dark-bottom.png",
-          "bytes": 103817,
-          "sha256": "9882d4abbccec84bb62dab8c5d753a920d4950b10506b6369a74dc709b632875"
+          "bytes": 90611,
+          "sha256": "e56c103f41f1a166894a205b5aac97b382a2984ddf92b2b0bbd74645ebf9dd94"
         }
       ]
     },
@@ -138,10 +138,10 @@
         },
         {
           "position": "bottom",
-          "dialogScrollTop": 1576,
+          "dialogScrollTop": 1434,
           "file": ".impeccable/review/all-case-processes/case-15-1024-light-bottom.png",
-          "bytes": 95174,
-          "sha256": "e729dd522af8587cb3fa5647e500d825dd49284e96ae76862962e85249a040f4"
+          "bytes": 95087,
+          "sha256": "0d8b9b4b4501cd1d365d5267d788fef5ce2eb7f90994abdff8fdb4dcb4b90a61"
         }
       ]
     },
@@ -161,10 +161,10 @@
         },
         {
           "position": "bottom",
-          "dialogScrollTop": 2071,
+          "dialogScrollTop": 1883,
           "file": ".impeccable/review/all-case-processes/case-15-390-light-bottom.png",
-          "bytes": 53815,
-          "sha256": "cb53d162739fb9222313847a293b73b8fbd4d7296b31f3af935a20a0669ed744"
+          "bytes": 53801,
+          "sha256": "d9891187df0313c02c5ba4e927ebd8dc776dcfdd165d2d78ca55d79377061148"
         }
       ]
     },
@@ -184,17 +184,17 @@
         },
         {
           "position": "bottom",
-          "dialogScrollTop": 2625,
+          "dialogScrollTop": 2395,
           "file": ".impeccable/review/all-case-processes/case-15-320-dark-bottom.png",
-          "bytes": 49632,
-          "sha256": "ce7482b6d3d7895d820b201a28d1e49895b0d7ee997c6c3da0a329341c720ee8"
+          "bytes": 49639,
+          "sha256": "9d84d8f49827b57269bd21fa4a5d2681e09721bc21a6db2e65a3827d78722454"
         }
       ]
     }
   ],
   "capture": {
     "browser": "Chrome through Playwright",
-    "capturedAt": "2026-11-30T06:05:17.307Z",
+    "capturedAt": "2026-11-30T06:13:26.898Z",
     "state": "Each original case dialog is rendered at each declared viewport/theme. Fonts and visible source media decode before capture. Screenshots are native viewport captures at explicit top/bottom dialog scroll offsets; no whole-diagram or modified-viewport capture is implied. QA records actual dialog/figure bounds, source narrative equality and clipping checks.",
     "url": "http://127.0.0.1:5173/#case-15"
   },

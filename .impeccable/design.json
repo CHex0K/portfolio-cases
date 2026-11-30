@@ -5584,6 +5584,7 @@
       "assets": "assets/case-project-processes.json",
       "nativeSources": [
         "src/dialog.js",
+        "src/styles.css",
         "src/case-project-process.js",
         "src/case-project-process.css",
         "src/data/case-processes.js",

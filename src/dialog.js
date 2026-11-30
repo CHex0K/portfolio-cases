@@ -26,7 +26,6 @@ export function initCaseDialog(motion) {
     }
     const category = categories.find((item) => item.id === project.category).label;
     const paragraphs = (items) => items.map((text) => `<p>${escapeHtml(text)}</p>`).join('');
-    const hasEstimate = project.result.some((text) => /расчет|расчёт|сценар|потенциаль|по оценке/i.test(text));
     const renderProcess = processRenderers.get(id) || (() => renderProjectCaseProcess(id));
     dialog.classList.add('has-process');
     dialog.dataset.caseId = id;
@@ -36,9 +35,8 @@ export function initCaseDialog(motion) {
       <section><h3>Задача</h3>${paragraphs(project.challenge)}</section>
       <section><h3>Что сделал</h3>${paragraphs(project.work)}</section>
       <section><h3>Результат</h3>${paragraphs(project.result)}</section>
-      ${hasEstimate ? '<p class="estimate-note">Оценки и расчётные сценарии приведены с условиями из исходного описания кейса. Они не означают подтверждённый измеренный эффект.</p>' : ''}
       ${project.technologies.length ? `<div class="case-technologies"><h3>Технологии</h3><p>${project.technologies.map(escapeHtml).join(', ')}</p></div>` : ''}
-      <div class="case-bottom"><button class="text-link" type="button" id="copy-case">Скопировать ссылку на кейс</button><span>По материалам портфолио Александра Зеленцова</span></div>
+      <div class="case-bottom"><button class="text-link" type="button" id="copy-case">Скопировать ссылку на кейс</button></div>
     `;
     content.innerHTML = `<div class="case-detail-layout"><div class="case-narrative">${narrative}</div>${renderProcess()}</div>`;
     if (!dialog.open) {

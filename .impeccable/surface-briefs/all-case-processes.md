@@ -10,6 +10,8 @@ src/case-project-process.js renders the 44 definitions with semantic headings, l
 
 The original source document, source videos, existing images, historical prompts and chapter-specific interactions are preserved. No new bitmap generation is needed.
 
+At the user's request, the shared estimate disclaimer and the portfolio-attribution line are removed from every detail dialog. The copy-link control remains. Original result paragraphs are preserved as supplied.
+
 Browser coverage and reproducible capture provenance are maintained by .impeccable/review/all-case-processes/qa.mjs and assets/case-project-processes.json. Every source case is checked on six viewport/theme profiles. Viewport captures record both the top and bottom of each native dialog with explicit scroll positions; they are not described as unclipped whole-diagram captures. The suite checks original narrative equality, exact heading and accessibility, matching diagram selection, overflow within text and diagram surfaces, image loading, conditional responsive placement, modal close behavior and representative scroll stability. The original case-data SHA-256 is compared with the pre-change source provenance.
 
 ## Completed validation

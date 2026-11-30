@@ -5,3 +5,4 @@
 - Regenerate product screenshots from their source interface when its text changes. Keep screenshot coordinates and capture provenance synchronized.
 - Preserve original source documents, source-video footage and historical image-generation prompts when adjusting website punctuation.
 - Use the single heading «Схема проекта» for all process infographics in project detail dialogs. Do not add an eyebrow or a case-specific headline above the diagram.
+- Do not append a separate estimate disclaimer or portfolio-attribution line to project detail dialogs.
