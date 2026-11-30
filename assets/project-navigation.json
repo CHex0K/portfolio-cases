@@ -1,0 +1,509 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "request": "Scroll the page while the pointer is over the navigation, and always display the current section in matching typography at the upper right, including when collapsed.",
+  "source": {
+    "file": "src/data/cases.json",
+    "bytes": 80335,
+    "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  },
+  "registry": "src/data/project-topics.js",
+  "topics": [
+    {
+      "id": "marketing-slots",
+      "title": "Реклама и маркетинг",
+      "cases": [
+        {
+          "id": "case-01",
+          "label": "Рекламные видео"
+        },
+        {
+          "id": "case-03",
+          "label": "Баннеры и A/B-тесты"
+        },
+        {
+          "id": "case-04",
+          "label": "Цветовые стратегии"
+        },
+        {
+          "id": "case-07",
+          "label": "Оценка LLM"
+        },
+        {
+          "id": "case-09",
+          "label": "Анализ отзывов"
+        },
+        {
+          "id": "case-12",
+          "label": "Аналитика маркетплейсов"
+        },
+        {
+          "id": "case-24",
+          "label": "Реклама в YouTube"
+        },
+        {
+          "id": "case-25",
+          "label": "Упоминания компаний"
+        },
+        {
+          "id": "case-26",
+          "label": "Трендовые ролики"
+        },
+        {
+          "id": "case-29",
+          "label": "Наружная реклама"
+        }
+      ]
+    },
+    {
+      "id": "ai-assistants",
+      "title": "ИИ-помощники",
+      "cases": [
+        {
+          "id": "case-02",
+          "label": "Поиск по документам"
+        },
+        {
+          "id": "case-32",
+          "label": "ИИ-секретарь совещаний"
+        },
+        {
+          "id": "case-06",
+          "label": "Адаптация сотрудников"
+        },
+        {
+          "id": "case-10",
+          "label": "Поддержка студентов"
+        },
+        {
+          "id": "case-34",
+          "label": "Поддержка Rutube"
+        },
+        {
+          "id": "case-38",
+          "label": "Льготы и нормативы РЖД"
+        },
+        {
+          "id": "case-05",
+          "label": "Мониторинг новостей"
+        }
+      ]
+    },
+    {
+      "id": "video-search",
+      "title": "Поиск и организация видео",
+      "cases": [
+        {
+          "id": "case-11",
+          "label": "Сущности в видео"
+        },
+        {
+          "id": "case-19",
+          "label": "Поиск видео по смыслу"
+        },
+        {
+          "id": "case-33",
+          "label": "Тегирование видео"
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "title": "Компьютерное зрение и речь",
+      "cases": [
+        {
+          "id": "case-20",
+          "label": "Выявление уличной торговли"
+        },
+        {
+          "id": "case-27",
+          "label": "Анализ фотоловушек"
+        },
+        {
+          "id": "case-21",
+          "label": "Распознавание лебедей"
+        },
+        {
+          "id": "case-35",
+          "label": "Голосовые команды"
+        },
+        {
+          "id": "case-41",
+          "label": "Маркировка изделий"
+        },
+        {
+          "id": "case-42",
+          "label": "Нарушения ПДД"
+        }
+      ]
+    },
+    {
+      "id": "predictive-analytics",
+      "title": "Прогнозирование и аналитика",
+      "cases": [
+        {
+          "id": "case-15",
+          "label": "Анализ телеметрии"
+        },
+        {
+          "id": "case-13",
+          "label": "Лояльность клиентов"
+        },
+        {
+          "id": "case-14",
+          "label": "Аномалии веб-сервиса"
+        },
+        {
+          "id": "case-17",
+          "label": "Продуктовые кластеры"
+        },
+        {
+          "id": "case-22",
+          "label": "Кредитные рейтинги"
+        },
+        {
+          "id": "case-28",
+          "label": "Анализ сна"
+        },
+        {
+          "id": "case-30",
+          "label": "Отказы серверных дисков"
+        },
+        {
+          "id": "case-39",
+          "label": "Отток клиентов РЖД"
+        }
+      ]
+    },
+    {
+      "id": "documents-industry",
+      "title": "Документы и промышленность",
+      "cases": [
+        {
+          "id": "case-23",
+          "label": "Обоснование НМЦД"
+        },
+        {
+          "id": "case-18",
+          "label": "Редактирование текстов"
+        },
+        {
+          "id": "case-36",
+          "label": "Каталог товаров РЖД"
+        },
+        {
+          "id": "case-37",
+          "label": "Проверка требований авто"
+        },
+        {
+          "id": "case-40",
+          "label": "Экологическая документация"
+        },
+        {
+          "id": "case-43",
+          "label": "Изменения техдокументации"
+        },
+        {
+          "id": "case-44",
+          "label": "Показатели компаний"
+        }
+      ]
+    },
+    {
+      "id": "finance-automation",
+      "title": "Финтех и интеграции",
+      "cases": [
+        {
+          "id": "case-46",
+          "label": "Платёжные маршруты"
+        },
+        {
+          "id": "case-47",
+          "label": "Интеграции провайдеров"
+        },
+        {
+          "id": "case-45",
+          "label": "Агент для биржевых торгов"
+        }
+      ]
+    },
+    {
+      "id": "hr-learning",
+      "title": "HR и обучение",
+      "cases": [
+        {
+          "id": "case-16",
+          "label": "Резюме и вакансии"
+        },
+        {
+          "id": "case-31",
+          "label": "Карьерные прогнозы"
+        },
+        {
+          "id": "case-08",
+          "label": "Обучение работе с ИИ"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "railWidth": 228,
+    "reservedWidth": 0,
+    "right": 18,
+    "top": 22,
+    "compact": "Launcher, scrollable panel and outside-click scrim below 1440px",
+    "backgrounds": "Original case dimensions, positions, typography, backgrounds and physical interfaces restored. Overlay may cover case content.",
+    "compactMaxWidth": 1439,
+    "defaultOpen": false,
+    "activation": "Fine hover pointer at all widths; visible launcher on touch or keyboard focus"
+  },
+  "appearance": {
+    "font": "Manrope",
+    "caseLabelPx": 13,
+    "topicLabelPx": 14,
+    "inactiveOpacity": 0.56,
+    "lightGroundInactiveOpacity": 0.72,
+    "currentTopicOpacity": 0.92,
+    "currentLocationOpacity": 1,
+    "palette": "Current scene ink and ground tokens",
+    "reducedMotion": "No opacity transitions",
+    "intro": "Rail and launcher reveal after the interruptible binary opening"
+  },
+  "behavior": {
+    "tracking": "Cached section positions, viewport reading line at min(height * .25, 180), contact fallback at document bottom",
+    "expansion": "Current topic only by default; manual group disclosure resets when location changes",
+    "anchors": "Existing hub and case slugs, immediate for distant jumps",
+    "scroll": "Wheel over the list participates in existing case paging. Outside paging mode or below the cases, normalized wheel deltas forward to the same motion controller or native window scrolling. Touch, keyboard and scrollbar access retain internal menu overflow. No case geometry changes.",
+    "focus": "The current-section label is a persistent launcher for pointer, touch and keyboard. Hover never moves focus; Escape returns focus to the label.",
+    "dialogs": "Inert and hidden visually behind native dialogs",
+    "globalLinks": [
+      "home",
+      "catalog",
+      "about",
+      "contact"
+    ],
+    "collapse": "Starts hidden. Hover at the right edge reveals it, leaving the area hides it. Explicit collapse suppresses reopening until the pointer leaves the activation edge.",
+    "currentSection": "A scene-colored 14px, weight-600 label in the upper right names the active topic. Home, catalog, about and contact have their own labels. It stays above the expanded menu and remains visible when collapsed, except during the existing intro and native modal suspension."
+  },
+  "sourceFiles": [
+    {
+      "file": "index.html",
+      "bytes": 10126,
+      "sha256": "216c3e117c4c5c801367bc26517425508b77af2725de1911868383c4fc110b94"
+    },
+    {
+      "file": "src/main.js",
+      "bytes": 2984,
+      "sha256": "e8093ecbf3cb96e065964ec5da5866c0ae576421adb0ba954c54da03b7c500c1"
+    },
+    {
+      "file": "src/render.js",
+      "bytes": 6832,
+      "sha256": "97e473cdefe3fad8ad7855b19aa4e83ee45d39c2e06244c59b64195c1d82f2f5"
+    },
+    {
+      "file": "src/motion.js",
+      "bytes": 5852,
+      "sha256": "2cb5a200e9460ed5cb98eafbd7db8c2574d8fd35be68cebf59eea64cd321babe"
+    },
+    {
+      "file": "src/case-paging.js",
+      "bytes": 5870,
+      "sha256": "5c1e2dd77663bddf46ee9cd626573bd387fbbc5cfb1fcc777f128221e7553a5c"
+    },
+    {
+      "file": "src/project-navigation.js",
+      "bytes": 12751,
+      "sha256": "2a44f41a5576b13ae868c883412fb648fddddd0942172c530685509710241960"
+    },
+    {
+      "file": "src/project-navigation.css",
+      "bytes": 5749,
+      "sha256": "e7e3697afaf16ff650d103a474442f9118864c17512478acc719b832ee08018a"
+    },
+    {
+      "file": "src/data/project-navigation.js",
+      "bytes": 2576,
+      "sha256": "7a8fff06c6ce76b46e2a6dba4c2d2ff6dd2b565353ff6cf73dabc09d1e0837b2"
+    },
+    {
+      "file": "src/styles.css",
+      "bytes": 25875,
+      "sha256": "d92277c40f16d435694715de21b70fde748b9ab94e2a91df0ad983689c119a4c"
+    },
+    {
+      "file": "src/hero-binary.css",
+      "bytes": 4425,
+      "sha256": "ecf05943028a9c760a365bdf1fd89dfd7f9096892083931c5f6f9eedf52ff6dc"
+    },
+    {
+      "file": "src/unauthorized-trade.js",
+      "bytes": 11832,
+      "sha256": "f322dcd4582ed61110d4bd6565006a310f8548492fe0815e4b6b1aa813c70dc2"
+    }
+  ],
+  "verification": {
+    "checks": 137,
+    "profiles": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "dark",
+        "reduced": false,
+        "touch": false
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "reduced": true,
+        "touch": false
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "theme": "dark",
+        "reduced": false,
+        "touch": false
+      },
+      {
+        "width": 1000,
+        "height": 800,
+        "theme": "light",
+        "reduced": false,
+        "touch": false
+      },
+      {
+        "width": 1000,
+        "height": 600,
+        "theme": "dark",
+        "reduced": true,
+        "touch": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "reduced": true,
+        "touch": true
+      }
+    ],
+    "errors": [],
+    "script": {
+      "file": ".impeccable/review/project-navigation/scroll-label-qa.mjs",
+      "bytes": 6764,
+      "sha256": "14d00fff4ca38cc3c6185ea962ccae9471e2d4c8943ed7018cf5e6393b0d5205"
+    },
+    "report": {
+      "file": ".impeccable/review/project-navigation/scroll-label-qa.json",
+      "bytes": 793,
+      "sha256": "6f21a56d98d555bbd36204d00c9c1535b5b4a7b3c374763bfc93ecc3ab71f113"
+    },
+    "captures": [
+      {
+        "file": ".impeccable/review/project-navigation/status-closed-1000x600.png",
+        "bytes": 366735,
+        "sha256": "305d9a6c0c0270ceba298224035957aec5054e2480aaeb46946116f4b084412f"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-closed-1000x800.png",
+        "bytes": 557579,
+        "sha256": "74dc33b0469e03698916f1839838e6a45aeaada624609a5095990f78ed308064"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-closed-1366x768.png",
+        "bytes": 839568,
+        "sha256": "917e7e71c496da0d07307d4ee9639825ffdd161bde3dd9eea8e5fb8e06e8964e"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-closed-1440x900.png",
+        "bytes": 993325,
+        "sha256": "1e2ac5272ee984ac1a52f8982161952af8542aa6491f1c4e639a130a736144c6"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-closed-1920x1080.png",
+        "bytes": 1427541,
+        "sha256": "0044748b264f8507435f1354dff508b439188c4e8970aa282caa917ec79ae789"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-closed-390x844.png",
+        "bytes": 190914,
+        "sha256": "c1a1ce5d25e23206424356fad04b3564f458da1312eb3dde97c0facb5b93a411"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-open-1000x600.png",
+        "bytes": 206313,
+        "sha256": "5e6feab08f8e878504fb4f40029c7c19bbf9153a3b35ee02687d48d2dd4a70ad"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-open-1000x800.png",
+        "bytes": 337513,
+        "sha256": "e5635f034bb9c3fd6faf80cfc6ca3b4163236912e17da59e72cbbd610c7a083f"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-open-1366x768.png",
+        "bytes": 600783,
+        "sha256": "4aba0990aaa89205ee64430928abe5b9db1862e5cf936f228ceed6ab1a793742"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-open-1440x900.png",
+        "bytes": 727783,
+        "sha256": "76750e5159a43524a9de58bb5d09d56ce3b2cde6cc72471f87e0a6495fbd8828"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-open-1920x1080.png",
+        "bytes": 946410,
+        "sha256": "09d4c0965abcb8b238ae68556d712a8026ca777b3b1e5d19a74f428bcd35da59"
+      },
+      {
+        "file": ".impeccable/review/project-navigation/status-open-390x844.png",
+        "bytes": 110808,
+        "sha256": "b9e2ef6df42f3fbb255102f93e1f5cec9d725adc9fe81fe84e23d13a94901c00"
+      }
+    ],
+    "topicRegression": {
+      "checks": 290,
+      "report": {
+        "file": ".impeccable/review/project-topics/qa.json",
+        "bytes": 11981,
+        "sha256": "93d554c1446d7742c15f5d1cb451bbba46b2a9d7d2d2d1e216b3e9ccb83e8131"
+      }
+    },
+    "heroRegression": {
+      "checks": 40,
+      "report": {
+        "file": ".impeccable/review/personal-hero/qa.json",
+        "bytes": 5080,
+        "sha256": "b964a8b58cae051b09bf318171161403087d3d19965e26ce18f6d8178ed407ef"
+      }
+    },
+    "build": "npm run build passed, 109 modules; existing main-chunk size advisory remains.",
+    "geometryChanges": [],
+    "previousRegressionEvidence": "Prior topic, hero, overlay and hover reports are retained separately. Current checks cover wheel navigation forward/back over the list, cross-topic paging, ordinary Lenis/native scroll, all eight topic labels, global destinations, touch and unchanged case geometry across six profiles.",
+    "overlayRegression": {
+      "checks": 288,
+      "report": {
+        "file": ".impeccable/review/project-navigation/qa.json",
+        "bytes": 2215,
+        "sha256": "99df77a9cdb6d3555a7e49060d811d91395d3f568c2f89d77e2efa717bb0b630"
+      },
+      "note": "Previous overlay revision verified original geometry across 19 completed cases."
+    },
+    "hoverRegression": {
+      "checks": 107,
+      "report": {
+        "file": ".impeccable/review/project-navigation/hover-qa.json",
+        "bytes": 483,
+        "sha256": "692aa9e052fa8b1b36fe7e32a258162aee6384f61822c0a38dd2e8961ae3bc88"
+      },
+      "note": "Historical hover revision before permanent section label and wheel forwarding."
+    }
+  },
+  "hover": {
+    "media": "(hover: hover) and (pointer: fine)",
+    "edgePx": 72,
+    "exitGraceMs": 180,
+    "panelGapPx": 18,
+    "focus": "Hover does not move keyboard focus. The section-name launcher is always visible. Keyboard interaction keeps the list accessible until focus leaves or Escape is pressed."
+  }
+}

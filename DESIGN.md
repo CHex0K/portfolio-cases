@@ -1069,16 +1069,14 @@ components:
     textColor: "#fff"
     rounded: "5px"
     padding: "9px 17px"
-  scene-nav:
-    backgroundColor: "{colors.ground}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.md}"
-    padding: "7px"
-  scene-nav-current:
-    backgroundColor: "{colors.accent}"
-    textColor: "#202720"
-    rounded: "{rounded.sm}"
-    padding: "10px 13px"
+  project-navigation:
+    backgroundColor: "scene ground, translucent"
+    textColor: "scene ink"
+    width: "228px"
+    reservedWidth: "0"
+  project-navigation-current:
+    opacity: "1"
+    fontWeight: "700"
   case-dialog:
     backgroundColor: "{colors.ground}"
     textColor: "{colors.ink}"
@@ -1165,7 +1163,7 @@ The canvas is open and editorial. Content is centered at a maximum width (1400px
 
 There is no global fixed header. The personal hero uses 24px top padding, reduced to 20px on short desktop viewports. Anchors and native scroll padding use no header offset. On phones, copy precedes artwork and three direct project links remain below it. Chapters, catalog, about, and case details simplify to vertical reading. Catalog rows become a title/domain stack with a compact action column. Mobile gutters are (22px), then (18px) at widths up to (360px).
 
-The optional global chapter stacking requires width at least (901px), height at least (700px), reduced motion off, and **every chapter's measured height to fit the viewport**, with the implementation's (2px) tolerance. A local archive scene disables that global stacking path to avoid nested pins. Eligible global chapters otherwise overlap as the next scene enters. The Archive Desk owns its separate bounded sticky region, described below; short laptop and mobile layouts preserve normal vertical flow. The scene navigation is visible and interactive only while the showcase is active **and** global pinning is eligible; when hidden it is inert. Resizing re-evaluates fit.
+The optional global chapter stacking requires width at least (901px), height at least (700px), reduced motion off, and **every chapter's measured height to fit the viewport**, with the implementation's (2px) tolerance. A local archive scene disables that global stacking path to avoid nested pins. Eligible global chapters otherwise overlap as the next scene enters. The Archive Desk owns its separate bounded sticky region, described below; short laptop and mobile layouts preserve normal vertical flow. The right-side topic navigation is available independently of chapter-paging eligibility and becomes inert behind modal dialogs. Resizing re-evaluates fit.
 
 Where enabled, desktop scrolling uses Lenis (lerp .095). Pinned transitions gently scale outgoing content (.965), lower opacity (.28), and lift it (-22px), with scrubbed artwork drift. Anchors retain real chapter positions. Reduced motion disables pinning, smooth-wheel enhancement, intro animation, and hover transforms; reduced transparency removes header and backdrop blur. Ordinary links, focus, and native touch scrolling remain the foundation.
 
@@ -1180,11 +1178,11 @@ The page is flat at rest. Illustration supplies material depth, thin rules organ
 - **Scene navigation:** `0 8px 35px rgb(25 36 24 / 14%)` — the floating wayfinding rail.
 - **Case dialog:** `0 25px 100px rgb(15 24 18 / 30%)` — separation for the modal top layer.
 
-**The Selective Elevation Rule.** Use floating shadows for scene navigation and the native case dialog; keep the main page open and flat.
+**The Selective Elevation Rule.** Use restrained elevation for the compact navigation panel and native case dialog; keep the main page open and flat.
 
 ## Shapes
 
-Main controls use gently rounded corners (12px). Compact buttons use (9px); mobile controls and scene-nav links use (8px). The desktop dialog uses (16px) and the toast (10px). The live instruments and knowledge/payment galleries use their scoped control and content geometry below. Catalog search and catalog rows remain square and open. Dividers are generally (1px); selected filters use a (2px) bottom rule.
+Main controls use gently rounded corners (12px). Compact buttons use (9px); mobile controls and compact navigation use (8px). The desktop dialog uses (16px) and the toast (10px). The live instruments and knowledge/payment galleries use their scoped control and content geometry below. Catalog search and catalog rows remain square and open. Dividers are generally (1px); selected filters use a (2px) bottom rule.
 
 Case dioramas can extend beyond their nominal column behind a framed instrument inside a clipped chapter. The wildlife sample viewport has modest rounded corners (6px) within its forest instrument. This scene composition does not require every future surface to adopt an image frame.
 
@@ -1227,9 +1225,9 @@ The main page uses open areas and divider-separated rows. The featured cases hav
 
 ### Navigation
 
-The fixed header holds identity, primary anchors, theme control, and contact. Links reduce opacity on hover. The skip link appears on focus and moves both viewport and keyboard focus to the main content. Theme selection persists when storage is available.
+The global top header remains removed. The overlay starts hidden, appears on fine-pointer hover in the rightmost 72px and hides 180ms after the cursor leaves its area. Touch devices use the «Разделы» launcher; keyboard focus also exposes it. Width only controls the panel styling. No case width is reserved.
 
-The floating scene rail uses a neutral ground and olive active chapter, with `aria-current="step"`. Its availability follows actual pinning eligibility, not width alone. Native anchors and the compact header remain the mobile wayfinding.
+The current topic automatically expands its cases. Current section and case text gain opacity and weight, with aria-current="location" on the exact stop. Palette follows the scene. The current topic remains visible in the upper-right launcher even while the list is hidden. Wheel input over the menu drives the page or case paging; only touch and keyboard scrolling remain internal to the list. Keyboard focus inside the list keeps it accessible until focus leaves or Escape is pressed. Hover does not move focus or block desktop paging. Saved or operating-system theme preference remains in effect.
 
 ### Marketing Case Slots
 
@@ -1412,3 +1410,7 @@ The final intro and idle frames share the particle renderer: symbols emerge from
 ## Project topics — portfolio structure
 
 Use the single membership/order registry in `src/data/project-topics.js` for all 47 cases, the eight hero topic links, section indexes and catalog filters. The hero index uses four columns on desktop and two on phones. Topic dividers retain Manrope, large plain headings, counts and thin-rule case indexes; every topic, including advertising and marketing, has the same full-page index before its projects. Catalog result groups have 20px headings, subdued visible/total counts and the original project row geometry. Pagination focuses the first newly revealed row. Case IDs, slugs, source details, native product screenshots and the removed global-header decision remain unchanged.
+
+## Project navigation
+
+The right-side list uses 14px topic labels and 13px case labels, a fine left rule and a subtle scene-colored translucent ground. Active locations use full opacity; the current topic uses 92 percent opacity while other headings remain subdued. The overlay reserves no space and may cover native controls, as requested. Preserve every case’s original dimensions, positions, typography, backgrounds and physical interface geometry. Moving the pointer away exposes covered content without moving the page. The explicit collapse control remains available. At widths below 1440px, the compact panel uses larger touch targets. Wheel input over the menu continues page navigation; its internal overflow remains available for touch and keyboard browsing. Verification and capture provenance: `assets/project-navigation.json`.

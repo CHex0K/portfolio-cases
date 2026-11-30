@@ -10,6 +10,7 @@ export function nextCaseStop(stops, position, direction) {
 
 function ownsInnerScroll(target) {
   if (!(target instanceof Element)) return false;
+  if (target.closest('.project-navigation')) return false;
   if (target.closest('dialog[open], select, textarea, [contenteditable]:not([contenteditable="false"])')) return true;
   // Only real scroll areas keep wheel input. A non-scrolling demo panel still pages the case.
   for (let node = target; node && node !== document.body; node = node.parentElement) {

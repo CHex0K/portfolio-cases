@@ -23,7 +23,7 @@
         "url": "https://drive.google.com/file/d/1PR6TCY0kiab82wXvxbbNeZv_b69RvO2k/view"
       },
       "sourceRecordingRange": [
-        14.0,
+        14,
         41.35
       ],
       "sourceCrop": {
@@ -115,7 +115,7 @@
       },
       "sourceRecordingRange": [
         22.5,
-        41.0
+        41
       ],
       "sourceCrop": {
         "x": 620,
@@ -153,7 +153,7 @@
           "bytes": 229164,
           "sha256": "75a409cbe04d6a2060683879b044aac407cef35f99759e426d3d58be72f45d40",
           "time": 0.5,
-          "sourceRecordingTime": 23.0,
+          "sourceRecordingTime": 23,
           "detail": {
             "file": "public/media/unauthorized-trade/square-detail.webp",
             "bytes": 31354,
@@ -177,20 +177,20 @@
           "bytes": 229276,
           "sha256": "d1f0539157a4f47cf04c7ee0d17de7ff3bf8c6e9fa6ca5e280405e509e16a5a7",
           "time": 1.5,
-          "sourceRecordingTime": 24.0
+          "sourceRecordingTime": 24
         },
         {
           "file": "public/media/unauthorized-trade/square-03.webp",
           "bytes": 229490,
           "sha256": "5f67a3dc38b5c75f45526bb308a452c336507e8c040f5222c2acc6175f9e56ce",
           "time": 2.5,
-          "sourceRecordingTime": 25.0
+          "sourceRecordingTime": 25
         },
         {
           "file": "public/media/unauthorized-trade/square-04.webp",
           "bytes": 229628,
           "sha256": "c8a96cf1089e9ad4f75aa1eb66374103d18c4ed5c3ea61889d841dd1284b1f1c",
-          "time": 4.0,
+          "time": 4,
           "sourceRecordingTime": 26.5
         }
       ]

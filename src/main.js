@@ -24,8 +24,10 @@ import './tender-pricing.css';
 import './tender-grounded.css';
 import './case-paging.css';
 import './project-topics.css';
+import './project-navigation.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
+import { initProjectNavigation } from './project-navigation.js';
 import { initPersonalHero } from './hero-personal.js';
 import { initCatalog } from './catalog.js';
 import { initCaseDialog } from './dialog.js';
@@ -45,7 +47,7 @@ import { initVideoTagging } from './video-tagging.js';
 import { initUnauthorizedTrade } from './unauthorized-trade.js';
 import { initTenderPricing } from './tender-pricing.js';
 
-renderChapters();
+const projectTopics = renderChapters();
 const motion = initMotion();
 initPersonalHero();
 initCaseDialog(motion);
@@ -65,6 +67,7 @@ initSemanticVideoSearch();
 initVideoTagging();
 initUnauthorizedTrade();
 initTenderPricing(motion);
+initProjectNavigation(projectTopics, motion);
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');

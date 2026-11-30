@@ -7,7 +7,7 @@
   "copy": {
     "name": "Александр Зеленцов",
     "role": "Team Lead / Senior AI Engineer",
-    "description": "Разрабатываю AI-системы и руковожу командой в Media Direction Group. Работаю с LLM, компьютерным зрением и аналитикой данных.",
+    "description": "Разрабатываю AI-системы и руковожу ИИ-отделом в группе маркетинговых агентств.",
     "facts": [
       "4+ года опыта в AI и Data Science",
       "47 кейсов в портфолио"
@@ -121,18 +121,18 @@
   "sourceFiles": [
     {
       "file": "index.html",
-      "bytes": 10304,
-      "sha256": "d64a8af2b6dd0f54e16c75e068f353689cd6aa7ff6219ce63bd7bd9bf4abb3d5"
+      "bytes": 10126,
+      "sha256": "216c3e117c4c5c801367bc26517425508b77af2725de1911868383c4fc110b94"
     },
     {
       "file": "src/main.js",
-      "bytes": 2816,
-      "sha256": "1483017e117e460cff1b9a1e28a71f0decaa6219a85c80278cbd4e0fb78c1404"
+      "bytes": 2984,
+      "sha256": "e8093ecbf3cb96e065964ec5da5866c0ae576421adb0ba954c54da03b7c500c1"
     },
     {
       "file": "src/motion.js",
-      "bytes": 5981,
-      "sha256": "7d722bb683f9d61e6eeb1de0b860136a692a38aeca297409f62caf297bcab5e5"
+      "bytes": 5852,
+      "sha256": "2cb5a200e9460ed5cb98eafbd7db8c2574d8fd35be68cebf59eea64cd321babe"
     },
     {
       "file": "src/hero-personal.css",
@@ -146,8 +146,8 @@
     },
     {
       "file": "src/hero-binary.css",
-      "bytes": 4532,
-      "sha256": "37b1acbf2915b129f5a31ff75853e93328c416901023ae4d428a43ef51dc24d0"
+      "bytes": 4425,
+      "sha256": "ecf05943028a9c760a365bdf1fd89dfd7f9096892083931c5f6f9eedf52ff6dc"
     },
     {
       "file": "src/hero-binary.js",
@@ -156,8 +156,8 @@
     },
     {
       "file": "src/styles.css",
-      "bytes": 26666,
-      "sha256": "3a0be8b7c2be940abafaebe617e0cfa52cd8804d14fb55018e24308e4b901783"
+      "bytes": 25875,
+      "sha256": "d92277c40f16d435694715de21b70fde748b9ab94e2a91df0ad983689c119a4c"
     },
     {
       "file": "src/data/project-topics.js",
@@ -176,8 +176,8 @@
     },
     {
       "file": "src/render.js",
-      "bytes": 6694,
-      "sha256": "dd080e71c1ee7be87a418257350872e3ec837d39ba7bba3051792fe840d001a3"
+      "bytes": 6832,
+      "sha256": "97e473cdefe3fad8ad7855b19aa4e83ee45d39c2e06244c59b64195c1d82f2f5"
     },
     {
       "file": "src/case-slots.js",
@@ -201,16 +201,16 @@
     },
     {
       "file": "src/case-paging.js",
-      "bytes": 5811,
-      "sha256": "1ed6415c44bb24d262a91a6e5c4d12ef2b5722f81d4d906375334ca267f0ad29"
+      "bytes": 5870,
+      "sha256": "5c1e2dd77663bddf46ee9cd626573bd387fbbc5cfb1fcc777f128221e7553a5c"
     }
   ],
   "validation": {
     "reports": [
       {
         "file": ".impeccable/review/personal-hero/qa.json",
-        "bytes": 12498,
-        "sha256": "d9643f62fc757cfa76b3b3a762534199cf450dd9d30331c89c21ca32af01407a"
+        "bytes": 5080,
+        "sha256": "b964a8b58cae051b09bf318171161403087d3d19965e26ce18f6d8178ed407ef"
       },
       {
         "file": ".impeccable/review/binary-hero/qa.json",
@@ -290,23 +290,23 @@
     "captures": [
       {
         "file": ".impeccable/review/personal-hero/hero-2525x1185-dark.png",
-        "bytes": 1207468,
-        "sha256": "a3e8030b8794fb3f9cdbe8ea91d6ed2e96bc2d5a1d2f4e44ca34faefc630266d"
+        "bytes": 1257779,
+        "sha256": "1359c15b4ee01f6c9cddaeea6881906907e71d831ae4233cd4292cc10b6ab4b0"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1920x1080-dark.png",
-        "bytes": 982827,
-        "sha256": "c62841612bf239a3c9bf9d9032ac165f61a433d30c71d57cac3e97895aed57b6"
+        "bytes": 981234,
+        "sha256": "11aab6138b8d33746828da4cb5b2427f0ac389af79311f5409c29c12a7e7dc38"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1440x900-light.png",
-        "bytes": 690338,
-        "sha256": "d914fb56535d08ddd6020f95b366b12307374891c2f0b9eac40ebc7eb399e504"
+        "bytes": 692416,
+        "sha256": "7cb506c270d54aed4878d53572348086b1333ecbe3f3fdf51d7f2a58934374e3"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1366x768-dark.png",
-        "bytes": 530294,
-        "sha256": "a5ab62525adb04b306310cf37c761b6f04c531e52247f7d55bbbade639413729"
+        "bytes": 526865,
+        "sha256": "070aae7b396e0bd45692872fdca04c2732acb3ced356caa5e7bf260155e4ce6e"
       },
       {
         "file": ".impeccable/review/personal-hero/hero-1101x700-light.png",
@@ -527,7 +527,7 @@
   "navigation": {
     "globalHeader": false,
     "theme": "Previously saved preference or operating-system preference; no header toggle",
-    "anchors": "Project links in the hero, existing case controls and the footer return-to-top link",
+    "anchors": "Right-side topic/case navigation, hero project links, existing case controls and footer return-to-top link",
     "anchorOffset": 0,
     "heroTopPadding": {
       "desktop": 24,
@@ -545,6 +545,7 @@
       "finance-automation",
       "hr-learning"
     ],
-    "primaryAction": "#marketing-slots"
+    "primaryAction": "#marketing-slots",
+    "sidebar": "assets/project-navigation.json"
   }
 }

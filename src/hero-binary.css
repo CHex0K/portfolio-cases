@@ -47,7 +47,6 @@
 :root[data-hero-boot='pending'] .hero-binary-seed { display: flex; }
 :root[data-hero-boot='pending'] .hero-binary .hero-main,
 :root[data-hero-boot='pending'] .hero-binary .hero-bottom { opacity: 0; }
-body:has(.hero-binary[data-binary-state='intro']) .scene-nav { visibility: hidden; pointer-events: none; }
 .hero-binary .hero-materialize-copy { opacity: var(--binary-copy); transform: translateY(calc((1 - var(--binary-copy)) * 20px)); }
 .hero-binary .hero-role { color: var(--binary-accent); }
 .hero-binary .hero-name-period { color: var(--binary-accent); }

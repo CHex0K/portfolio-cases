@@ -152,10 +152,6 @@ button, a, input { outline-offset: 5px; }
 .chapter-payments .chapter-copy { align-self: center; }
 .chapter-payments h2 { width: min(690px, 54vw); }
 .chapter-payments .chapter-visual { min-height: 430px; padding-top: 30px; }
-.scene-nav { position: fixed; z-index: 20; bottom: 18px; left: 50%; transform: translate(-50%, 18px); width: max-content; max-width: calc(100% - 32px); display: flex; align-items: center; gap: 4px; padding: 7px; border-radius: 12px; background: var(--ground); color: var(--ink); box-shadow: 0 8px 35px rgb(25 36 24 / 14%); opacity: 0; pointer-events: none; transition: opacity .3s, transform .4s var(--ease); }
-.scene-nav.is-visible { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
-.scene-nav a { padding: 10px 13px; min-height: 40px; font-size: 12px; white-space: nowrap; border-radius: 8px; }
-.scene-nav a[aria-current='step'] { background: var(--accent); color: #202720; }
 
 .catalog { position: relative; z-index: 7; background: var(--ground); }
 .catalog-heading { margin-bottom: 55px; }
@@ -241,7 +237,6 @@ button, a, input { outline-offset: 5px; }
   .hero-preview a { gap: 12px; }
   .hero-preview img { width: 86px; }
   .hero-preview small { max-width: 145px; }
-  .scene-nav a { padding-inline: 9px; font-size: 11px; }
   .about-grid { gap: 45px; }
 }
 
@@ -330,7 +325,6 @@ button, a, input { outline-offset: 5px; }
   .chapter-wildlife .chapter-visual { height: 410px; min-height: 0; margin-top: 35px; aspect-ratio: auto; }
   .chapter-wildlife .scene-image { object-position: 57% center; }
   .chapter-payments .chapter-visual { min-height: 370px; padding-top: 0; margin-top: 35px; aspect-ratio: auto; }
-  .scene-nav { display: none; }
   .section-space { padding-block: 70px; }
   .catalog-heading { margin-bottom: 35px; }
   .catalog-heading h2 { font-size: 3.5rem; margin-bottom: 20px; }

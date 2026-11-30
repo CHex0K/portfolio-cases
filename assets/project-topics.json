@@ -328,7 +328,7 @@
   "behavior": {
     "registry": "src/data/project-topics.js is the single membership/order source.",
     "showcase": "All 47 cases appear once in eight topic blocks. All eight topics have the same full hub before their projects.",
-    "navigation": "The main project action and first hero topic link open the advertising and marketing hub with ten case links. All hubs and cases remain desktop wheel stops.",
+    "navigation": "The main project action and first hero topic link open the advertising and marketing hub with ten case links. All hubs and cases remain desktop wheel stops. Right-side navigation follows all topics/cases, automatically opens the active topic, and uses a compact panel below 1440px.",
     "catalog": "The same eight topic filters and grouped row headings; search spans themes; show-more focuses the first new row.",
     "paging": "Topic indexes and projects remain desktop wheel stops. Scene events retain case IDs and topic navigation follows group membership.",
     "preserved": "Source paragraphs, technical detail categories, all case dialogs and process diagrams, native product interfaces and their screenshots. No global header."
@@ -351,8 +351,8 @@
     },
     {
       "file": "src/render.js",
-      "bytes": 6694,
-      "sha256": "dd080e71c1ee7be87a418257350872e3ec837d39ba7bba3051792fe840d001a3"
+      "bytes": 6832,
+      "sha256": "97e473cdefe3fad8ad7855b19aa4e83ee45d39c2e06244c59b64195c1d82f2f5"
     },
     {
       "file": "src/case-slots.js",
@@ -376,23 +376,23 @@
     },
     {
       "file": "src/case-paging.js",
-      "bytes": 5811,
-      "sha256": "1ed6415c44bb24d262a91a6e5c4d12ef2b5722f81d4d906375334ca267f0ad29"
+      "bytes": 5870,
+      "sha256": "5c1e2dd77663bddf46ee9cd626573bd387fbbc5cfb1fcc777f128221e7553a5c"
     },
     {
       "file": "src/motion.js",
-      "bytes": 5981,
-      "sha256": "7d722bb683f9d61e6eeb1de0b860136a692a38aeca297409f62caf297bcab5e5"
+      "bytes": 5852,
+      "sha256": "2cb5a200e9460ed5cb98eafbd7db8c2574d8fd35be68cebf59eea64cd321babe"
     },
     {
       "file": "src/main.js",
-      "bytes": 2816,
-      "sha256": "1483017e117e460cff1b9a1e28a71f0decaa6219a85c80278cbd4e0fb78c1404"
+      "bytes": 2984,
+      "sha256": "e8093ecbf3cb96e065964ec5da5866c0ae576421adb0ba954c54da03b7c500c1"
     },
     {
       "file": "index.html",
-      "bytes": 10304,
-      "sha256": "d64a8af2b6dd0f54e16c75e068f353689cd6aa7ff6219ce63bd7bd9bf4abb3d5"
+      "bytes": 10126,
+      "sha256": "216c3e117c4c5c801367bc26517425508b77af2725de1911868383c4fc110b94"
     }
   ],
   "verification": {
@@ -417,8 +417,8 @@
     "errors": [],
     "report": {
       "file": ".impeccable/review/project-topics/qa.json",
-      "bytes": 11978,
-      "sha256": "ed76af3ead9f454aa0e75966ad877ed5e1a5a30bc313d50ff64f4733b17689ee"
+      "bytes": 11981,
+      "sha256": "93d554c1446d7742c15f5d1cb451bbba46b2a9d7d2d2d1e216b3e9ccb83e8131"
     },
     "script": {
       "file": ".impeccable/review/project-topics/qa.mjs",
@@ -428,66 +428,67 @@
     "captures": [
       {
         "file": ".impeccable/review/project-topics/hero-1440-dark.png",
-        "bytes": 659333,
-        "sha256": "b01b91959ce8520469486089442764c111adecfd89e4dba1532465252099cbea"
+        "bytes": 650889,
+        "sha256": "be1fa489e19a9a8c593132f008c1c4c00595e7bb02a59ccb30fa86ecacec34d5"
       },
       {
         "file": ".impeccable/review/project-topics/marketing-1440-dark.png",
-        "bytes": 58182,
-        "sha256": "47eba606d0992e8e603deb15964de006e07a89a0d220e1c1bce0a48850115fbb"
+        "bytes": 211443,
+        "sha256": "9fb57b783fa61f273f35bdb95e1905498c2398835e515ea17900f0e2bd9bb61e"
       },
       {
         "file": ".impeccable/review/project-topics/assistants-1440-dark.png",
-        "bytes": 42219,
-        "sha256": "aa073c2ebe2546bf17731161fdfaf8e6e47999d794a9f0e4790a8ddf934dcf5a"
+        "bytes": 181770,
+        "sha256": "14d0c6c584fbe8f34e8831c7eea48a093d844d5217a4f24856c56d9a04775781"
       },
       {
         "file": ".impeccable/review/project-topics/video-1440-dark.png",
-        "bytes": 987425,
-        "sha256": "8ac8a83b138113ef11a0d0a662b0c34586126660b0f8e25ab6774a6e1912d5e6"
+        "bytes": 1012434,
+        "sha256": "7baaeaca640799e34a7efc435b5143bbf347c220ed4fa3a98c40f3ac492b0d27"
       },
       {
         "file": ".impeccable/review/project-topics/hero-1366-light.png",
-        "bytes": 558901,
-        "sha256": "83847ac836b992525efea02b62584d0f14cb647f6df7c481e0bef7458b8f885f"
+        "bytes": 560108,
+        "sha256": "186145ff403136d4c0da701685a62c752a946e2726f3194ac674c52167a458e8"
       },
       {
         "file": ".impeccable/review/project-topics/marketing-1366-light.png",
-        "bytes": 57081,
-        "sha256": "66938e2c700962ea5274f7d750bb2fc8093d6836f3acf676e5ea11fbb4c1affd"
+        "bytes": 58512,
+        "sha256": "e585f978f64fd1228dee7d8e326aaa829d2fc00539c97701d110182455ba1e69"
       },
       {
         "file": ".impeccable/review/project-topics/assistants-1366-light.png",
-        "bytes": 40786,
-        "sha256": "bcbbc26e60e640b5790116f062b04a52d3e96a85f11010611c208446c44dcc78"
+        "bytes": 42341,
+        "sha256": "ab3a6db9add71e06ef17669a5a2da12f18d02b3a5af2eb3170800d68da89fb1c"
       },
       {
         "file": ".impeccable/review/project-topics/video-1366-light.png",
-        "bytes": 838026,
-        "sha256": "b553b548a0202b21b41dba4133f4daca0acd2c9bb5779d24f5933ca7f4712adf"
+        "bytes": 835879,
+        "sha256": "fdebe43e2a61a78594a45579e02581a43fee52cd8abe1eca25118a1ff311590f"
       },
       {
         "file": ".impeccable/review/project-topics/hero-390-dark.png",
-        "bytes": 203707,
-        "sha256": "28d836417c0a75bfea3be531eca708d23041e2b5e346371518dacb73f4e02637"
+        "bytes": 205104,
+        "sha256": "2421eb6307377f76f344295f63fe5466fe224e6f2cefdec38b27f58c12a1bca5"
       },
       {
         "file": ".impeccable/review/project-topics/marketing-390-dark.png",
-        "bytes": 51032,
-        "sha256": "9a64ed4127b8c1fb7e8e16d7c70625f1c9f6fc15ed575bb8b67358966463d1a5"
+        "bytes": 52384,
+        "sha256": "d91ec39513b630542679a02609ea5ff1653346675790c3794851fb304ab39b9b"
       },
       {
         "file": ".impeccable/review/project-topics/assistants-390-dark.png",
-        "bytes": 49413,
-        "sha256": "311d0f374f2a9d72d89b1d889537381f400365d7c3b2f5f689c76428dc27e05a"
+        "bytes": 50726,
+        "sha256": "a7ac89f0359ce37fca9cebe5f7fffb625494a75eee8e6f1c2cdf15aee21bc93c"
       },
       {
         "file": ".impeccable/review/project-topics/video-390-dark.png",
-        "bytes": 189814,
-        "sha256": "416d1d79004a4c5eb17669d2febebd9c6aced434550a557647cd3be50d8de857"
+        "bytes": 189375,
+        "sha256": "5f1314d376b1cb4fa554bb677b5580f62e4863535b0cbf11a641dd1223bb1780"
       }
     ],
     "heroRegressionChecks": 150,
     "build": "npm run build passed; existing main-chunk size advisory remains."
-  }
+  },
+  "navigation": "assets/project-navigation.json"
 }

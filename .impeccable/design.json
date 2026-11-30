@@ -5713,7 +5713,35 @@
         "profiles": 3,
         "errors": 0
       },
-      "hubs": "Eight equivalent full-page indexes, including marketing with ten projects"
+      "hubs": "Eight equivalent full-page indexes, including marketing with ten projects",
+      "navigation": "Viewport-tracked right rail with active-topic expansion; compact panel below 1440px"
+    },
+    "projectNavigation": {
+      "provenance": "assets/project-navigation.json",
+      "brief": ".impeccable/surface-briefs/project-navigation.md",
+      "topics": 8,
+      "cases": 47,
+      "wideMin": 1440,
+      "railWidth": 228,
+      "reservedWidth": 0,
+      "layout": "Initially hidden translucent overlay; fine-pointer right-edge hover at every width, button for touch and keyboard",
+      "selection": "Current topic auto-expands; current case or hub uses full opacity and aria-current=location",
+      "input": "Wheel over the menu drives page/case navigation; touch and keyboard retain menu overflow access",
+      "validation": {
+        "checks": 137,
+        "profiles": 6,
+        "geometryChanges": 0,
+        "errors": 0
+      },
+      "collapse": "Auto-hide 180ms after leaving its area, explicit collapse and Escape remain available",
+      "hover": {
+        "media": "(hover: hover) and (pointer: fine)",
+        "edgePx": 72,
+        "exitGraceMs": 180,
+        "panelGapPx": 18,
+        "focus": "Hover does not move keyboard focus. Keyboard interaction keeps the panel available until focus leaves or Escape is pressed."
+      },
+      "currentSection": "Persistent scene-colored 14px label above the list, also the launcher"
     }
   },
   "components": [
@@ -5814,7 +5842,7 @@
       },
       {
         "name": "The Selective Elevation Rule",
-        "body": "Use floating shadows for scene navigation and the native case dialog; keep the main page open and flat.",
+        "body": "Use restrained elevation for the compact navigation panel and native case dialog; keep the main page open and flat.",
         "section": "elevation"
       },
       {
@@ -5828,7 +5856,7 @@
       "Do preserve the six thematic atmospheres and the shared olive chapter action.",
       "Do keep the 47 original case texts and their contribution and estimate qualifications readable in detail views.",
       "Do label generated scenes, sample values, and interactive diagrams as illustrations.",
-      "Do keep chapter navigation conditional on actual pinning eligibility and preserve native vertical scrolling when chapters do not fit.",
+      "Do retain accessible topic and case navigation independently of chapter-paging eligibility.",
       "Do retain visible focus, keyboard and touch access, reduced motion, and responsive WebP variants."
     ],
     "donts": [

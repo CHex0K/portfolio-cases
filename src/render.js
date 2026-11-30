@@ -85,6 +85,10 @@ export function renderChapters() {
   }
   const topicLinks = projectTopics.map(topic => `<a href="#${topic.id}" data-topic="${topic.id}">${escapeHtml(topic.title)}</a>`).join('');
   document.querySelector('.hero-topic-links').innerHTML = topicLinks;
-  document.querySelector('.scene-nav').innerHTML = topicLinks;
+  return projectTopics.map(topic => ({
+    id: topic.id,
+    title: topic.title,
+    projects: topic.cases.map(id => ({ id, slug: byId.get(id).project.slug, title: sourceById.get(id).title })),
+  }));
 }
 

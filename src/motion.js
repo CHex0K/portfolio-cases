@@ -7,7 +7,6 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function initMotion() {
   const media = gsap.matchMedia();
-  const sceneNav = document.querySelector('.scene-nav');
   const chapters = [...document.querySelectorAll('[data-project-id], .project-topic-header')];
   const anchors = new Map();
   let lenis = null;
@@ -20,11 +19,6 @@ export function initMotion() {
   function selectChapter(id) {
     if (selectedChapter === id) return;
     selectedChapter = id;
-    const topicId = document.getElementById(id)?.closest('[data-project-topic]')?.id;
-    sceneNav.querySelectorAll('a').forEach((link) => {
-      if (link.dataset.topic === topicId) link.setAttribute('aria-current', 'step');
-      else link.removeAttribute('aria-current');
-    });
     document.dispatchEvent(new CustomEvent('portfolio:chapterchange', { detail: { id } }));
   }
 
@@ -46,7 +40,7 @@ export function initMotion() {
     scrollTo: (top, onComplete, immediate = false) => scrollToPosition(top, { immediate, onComplete }),
     interruptScroll: () => { fallbackScroll?.kill(); lenis?.scrollTo(window.scrollY, { immediate: true, force: true }); },
     selectChapter,
-    isSuspended: () => paused || Boolean(document.querySelector('dialog[open]')),
+    isSuspended: () => paused || Boolean(document.querySelector('dialog[open]')) || document.documentElement.classList.contains('project-navigation-open'),
   });
 
   media.add({
@@ -66,8 +60,6 @@ export function initMotion() {
       });
       anchors.set(chapter.id, marker);
     });
-    sceneNav.classList.remove('is-visible');
-    sceneNav.inert = true;
 
     if (desktop && !reduceMotion) {
       lenis = new Lenis({ lerp: .095, smoothWheel: true, syncTouch: false });
@@ -86,12 +78,10 @@ export function initMotion() {
         gsap.ticker.remove(tick);
         lenis?.destroy();
         lenis = null;
-        sceneNav.classList.remove('is-visible');
-        sceneNav.inert = true;
         anchors.clear();
       };
     }
-    return () => { sceneNav.classList.remove('is-visible'); sceneNav.inert = true; anchors.clear(); };
+    return () => { anchors.clear(); };
   });
 
   function goTo(hash, immediate = false) {
@@ -102,7 +92,7 @@ export function initMotion() {
     if (marker) selectChapter(target.id);
     const isCaseStop = target.matches('.chapter, .case-slot, .case-slots, .case-slots-header');
     const top = paging.enabled() && isCaseStop ? target.getBoundingClientRect().top + window.scrollY : marker ? marker.start + 16 : target.getBoundingClientRect().top + window.scrollY;
-    scrollToPosition(top, { immediate });
+    scrollToPosition(top, { immediate: immediate || Math.abs(top - window.scrollY) > innerHeight * 2 });
   }
 
   document.addEventListener('click', (event) => {
@@ -138,6 +128,12 @@ export function initMotion() {
   window.addEventListener('resize', handleResize);
 
   return {
+    scrollBy: (delta) => {
+      if (paused || !Number.isFinite(delta) || !delta) return;
+      fallbackScroll?.kill();
+      if (lenis) lenis.scrollTo(lenis.targetScroll + delta, { programmatic: false, lerp: .095 });
+      else window.scrollBy({ top: delta, behavior: 'instant' });
+    },
     stop: () => { paused = true; paging.cancel(); fallbackScroll?.kill(); lenis?.stop(); },
     start: () => { paused = false; lenis?.start(); },
     destroy: () => { paging.destroy(); fallbackScroll?.kill(); clearTimeout(resizeTimer); window.removeEventListener('resize', handleResize); media.revert(); },
