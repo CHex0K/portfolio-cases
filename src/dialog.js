@@ -21,7 +21,8 @@ export function initCaseDialog(motion) {
     const project = projects.find((item) => item.id === id);
     if (!project) return;
     if (!dialog.open) {
-      returnHash = location.hash.startsWith('#case-') ? '#catalog' : location.hash;
+      const section = document.querySelector(`[data-project-id="${id}"]`);
+      returnHash = location.hash.startsWith('#case-') ? `#${section?.id || 'catalog'}` : location.hash;
       returnFocus = document.activeElement;
     }
     const category = categories.find((item) => item.id === project.category).label;
@@ -75,7 +76,10 @@ export function initCaseDialog(motion) {
   content.addEventListener('click', async (event) => {
     if (!event.target.closest('#copy-case')) return;
     try {
-      await navigator.clipboard.writeText(location.href);
+      const section = document.querySelector(`[data-project-id="${dialog.dataset.caseId}"]`);
+      const link = new URL(location.href);
+      if (section) link.hash = section.id;
+      await navigator.clipboard.writeText(link.href);
       event.target.textContent = 'Ссылка скопирована';
     }
     catch { notify('Скопируйте ссылку из адресной строки браузера'); }

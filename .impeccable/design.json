@@ -5423,7 +5423,12 @@
         "timelineRows": 1
       },
       "overallVideoClass": "активные развлечения",
-      "presentation": "Source-title badge and category legend removed; bottom caption uses a colon and a purple #ba9fea class name."
+      "presentation": "Source-title badge and category legend removed; bottom caption uses a colon and a purple #ba9fea class name.",
+      "delivery": {
+        "provenance": "assets/video-tagging-drive.json",
+        "buildSource": "User-supplied Google Drive file",
+        "runtime": "Same-origin MP4, native controls and class synchronization unchanged"
+      }
     },
     "unauthorizedTrade": {
       "scope": "case-20 / #unauthorized-trade, fourth additional-case scene",
@@ -5742,6 +5747,18 @@
         "focus": "Hover does not move keyboard focus. Keyboard interaction keeps the panel available until focus leaves or Escape is pressed."
       },
       "currentSection": "Persistent scene-colored 14px label above the list, also the launcher"
+    },
+    "caseLinks": {
+      "provenance": "assets/case-links.json",
+      "brief": ".impeccable/surface-briefs/case-deep-links.md",
+      "initialEntry": "Immediate existing-case anchor alignment before revealing the first frame; binary intro skipped",
+      "copy": "Case section slug URL",
+      "legacy": "Case-ID dialog links retain matching case as their background and close destination",
+      "validation": {
+        "checks": 337,
+        "profiles": 3,
+        "errors": 0
+      }
     }
   },
   "components": [

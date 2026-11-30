@@ -121,8 +121,8 @@
   "sourceFiles": [
     {
       "file": "index.html",
-      "bytes": 10126,
-      "sha256": "216c3e117c4c5c801367bc26517425508b77af2725de1911868383c4fc110b94"
+      "bytes": 10429,
+      "sha256": "658bba33d7a44b9cc8f64f7c32af33a66b03798a629227fc1fd8099cff43a501"
     },
     {
       "file": "src/main.js",
@@ -131,8 +131,8 @@
     },
     {
       "file": "src/motion.js",
-      "bytes": 5852,
-      "sha256": "2cb5a200e9460ed5cb98eafbd7db8c2574d8fd35be68cebf59eea64cd321babe"
+      "bytes": 6186,
+      "sha256": "47d3854ab55125380673c04188f2820a10f5716dc5277af86942e215fe6c9589"
     },
     {
       "file": "src/hero-personal.css",
@@ -547,5 +547,6 @@
     ],
     "primaryAction": "#marketing-slots",
     "sidebar": "assets/project-navigation.json"
-  }
+  },
+  "caseLinks": "assets/case-links.json"
 }

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "caseId": "case-33",
+  "sourceUrl": "https://drive.google.com/file/d/1WE7UtAj2_xu7mWN5wbxGiFJsV53nczpD/view",
+  "media": {
+    "path": "public/media/video-tagging/mrbeast-laser-maze.mp4",
+    "bytes": 176967876,
+    "sha256": "279b36982c5b5236bf37a3b17ca7c85068b15747f0e037ec436cc91e33c5f50f",
+    "duration": 1558.841,
+    "width": 960,
+    "height": 540
+  },
+  "delivery": {
+    "source": "Google Drive public file, anonymous download",
+    "runtime": "Original same-origin MP4 URL, served by the deployed site",
+    "prepare": "predev and prebuild run tools/fetch-remote-media.mjs",
+    "download": "Explicit Range request, streaming to a temporary file; validate MIME, MP4 signature, size and SHA-256 before rename",
+    "cache": "A matching local file skips network; differing local data is never overwritten",
+    "browserObservation": "Direct download URL was blocked by Chrome ERR_BLOCKED_BY_ORB, so it is not used as the native video src",
+    "permissions": "No sharing permissions or account settings changed"
+  },
+  "git": {
+    "ignored": true,
+    "removedFromCurrentIndex": true,
+    "localOriginalPreserved": true,
+    "history": "Existing blobs and commits unchanged; historical large-file cleanup remains necessary before the first GitLab Free push"
+  },
+  "ci": {
+    "configuration": ".gitlab-ci.yml",
+    "publish": "dist",
+    "node": 22,
+    "deployed": false
+  },
+  "sourceFiles": [
+    {
+      "file": "tools/remote-media.json",
+      "bytes": 404,
+      "sha256": "a1029da4a5c8b8248783114199810d600fef63ea4ce07d23ac4cf8acdcff8b6a"
+    },
+    {
+      "file": "tools/fetch-remote-media.mjs",
+      "bytes": 4879,
+      "sha256": "3c5c01d437eb9e3d80a466580df3b035c4286d07bcb4506726caca5c8b9578ad"
+    },
+    {
+      "file": "package.json",
+      "bytes": 569,
+      "sha256": "21b35c93020d87b922ef84ad01fc5336bf7bc86353f40b82e1ff155a2e5bea9b"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 346,
+      "sha256": "12c796df6162ecf485c47af741b45fafddce9c3966ad3d3baa673713bc5637b8"
+    },
+    {
+      "file": ".gitlab-ci.yml",
+      "bytes": 267,
+      "sha256": "83611b4addc1d25413d6e09d4b032a873c900d2f987ec85c0b04cb7d382eb44d"
+    }
+  ],
+  "verification": {
+    "downloadChecks": 13,
+    "playerChecks": 31,
+    "profiles": [
+      {
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "reports": [
+      {
+        "file": ".impeccable/review/remote-media/qa.json",
+        "bytes": 367,
+        "sha256": "7719e4799c865dbe062503fcbc5c04f4dff14ce2101a341e2bf93eaeb3327de6"
+      },
+      {
+        "file": ".impeccable/review/remote-media/player-qa.json",
+        "bytes": 949,
+        "sha256": "0e19509e069757ab85c6b8cf471c4969e818b39d5b7fd3d499db22f433b370c9"
+      }
+    ],
+    "scripts": [
+      {
+        "file": ".impeccable/review/remote-media/qa.mjs",
+        "bytes": 3404,
+        "sha256": "eccf74bacbe1244ddd78048673a63fff6c7c767981b2e7e28355cf8a9f7c521d"
+      },
+      {
+        "file": ".impeccable/review/remote-media/player-qa.mjs",
+        "bytes": 3647,
+        "sha256": "58b71f23469e5d218cb110409f09eb8d3afd7ce845343cad8f75b5bbba7943e1"
+      }
+    ],
+    "captures": [
+      {
+        "file": ".impeccable/review/remote-media/player-1920.png",
+        "bytes": 993789,
+        "sha256": "cd789a2799dd9a109f58741cf9235710d840ee91a153dd91b4b1d98db93617be"
+      },
+      {
+        "file": ".impeccable/review/remote-media/player-1366.png",
+        "bytes": 591550,
+        "sha256": "8fb64db6cf8b63248bf470c40ea121928bdfade61ece29e6b6fbc90ed4173fc7"
+      },
+      {
+        "file": ".impeccable/review/remote-media/player-390.png",
+        "bytes": 264671,
+        "sha256": "eb69683f64d4e3114efdadf7831a60e2d987fd515f59ebe9a31906b3a80d1bec"
+      }
+    ],
+    "errors": [],
+    "build": "npm run build passed with the verified local cache; anonymous fresh download verified separately"
+  }
+}

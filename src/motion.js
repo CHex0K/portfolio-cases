@@ -85,7 +85,10 @@ export function initMotion() {
   });
 
   function goTo(hash, immediate = false) {
-    const target = document.getElementById(hash.slice(1));
+    let id;
+    try { id = decodeURIComponent(hash.slice(1)); }
+    catch { return; }
+    const target = document.getElementById(id) || chapters.find(chapter => chapter.dataset.projectId === id);
     if (!target) return;
     paging.cancel();
     const marker = anchors.get(target.id);
@@ -110,11 +113,17 @@ export function initMotion() {
     }
   });
   window.addEventListener('popstate', () => {
-    if (location.hash && !location.hash.startsWith('#case-')) goTo(location.hash);
+    if (location.hash) goTo(location.hash);
   });
   document.fonts.ready.then(() => {
     ScrollTrigger.refresh();
-    if (location.hash && !location.hash.startsWith('#case-')) goTo(location.hash, true);
+    if (location.hash) goTo(location.hash, true);
+    // Scene fitting and font metrics must settle before exposing a shared-link destination.
+    requestAnimationFrame(() => {
+      ScrollTrigger.refresh();
+      if (location.hash) goTo(location.hash, true);
+      delete document.documentElement.dataset.routeBoot;
+    });
   });
   window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
   // A viewport can become too short for a chapter without crossing a width breakpoint.

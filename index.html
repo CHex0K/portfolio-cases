@@ -11,7 +11,12 @@
     <title>Александр Зеленцов — AI Engineer</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/images/alexander-portrait-800.webp" as="image" imagesrcset="/images/alexander-portrait-480.webp 480w, /images/alexander-portrait-800.webp 800w, /images/alexander-portrait-1200.webp 1200w" imagesizes="(max-width: 700px) 75vw, 38vw" />
+    <style>html[data-route-boot="pending"] body { visibility: hidden; }</style>
     <script>
+      if (location.hash && location.hash !== '#home') {
+        document.documentElement.dataset.routeBoot = 'pending';
+        window.setTimeout(() => { delete document.documentElement.dataset.routeBoot; }, 3500);
+      }
       try {
         const savedTheme = localStorage.getItem('portfolio-theme');
         if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;

@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "request": "Shared case URLs open their case immediately without exposing the home introduction.",
+  "behavior": {
+    "url": "Existing section slug fragment",
+    "copy": "The dialog copy action resolves its case ID to the rendered section ID and copies that full URL",
+    "initialEntry": "Head visibility gate, fonts and scene fitting refresh, immediate target positioning before first visible frame",
+    "legacy": "Existing case-ID fragments retain detail dialogs with the matching case behind them; closing retains its slug",
+    "fallback": "Malformed or unknown anchors release the gate; 3500ms startup timeout remains as failure fallback"
+  },
+  "sourceCases": {
+    "file": "src/data/cases.json",
+    "bytes": 80335,
+    "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  },
+  "sourceFiles": [
+    {
+      "file": "index.html",
+      "bytes": 10429,
+      "sha256": "658bba33d7a44b9cc8f64f7c32af33a66b03798a629227fc1fd8099cff43a501"
+    },
+    {
+      "file": "src/motion.js",
+      "bytes": 6186,
+      "sha256": "47d3854ab55125380673c04188f2820a10f5716dc5277af86942e215fe6c9589"
+    },
+    {
+      "file": "src/dialog.js",
+      "bytes": 4520,
+      "sha256": "23aeeb86c0fd9702f5fb1e37b43d356958b1f502fffefa5e9b82b92d41eda2ba"
+    }
+  ],
+  "verification": {
+    "checks": 337,
+    "profiles": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "reduced": false,
+        "caseLinks": 47
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "reduced": true,
+        "caseLinks": 8
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "reduced": false,
+        "caseLinks": 8
+      }
+    ],
+    "errors": [],
+    "report": {
+      "file": ".impeccable/review/case-deep-links/qa.json",
+      "bytes": 356,
+      "sha256": "dee95bb8401d9a5ea3c616012b4888bcfdb6467e85361cd617de57c1b739cde5"
+    },
+    "script": {
+      "file": ".impeccable/review/case-deep-links/qa.mjs",
+      "bytes": 4630,
+      "sha256": "88bbf9412a5c28f921ae9ff577b4d547b6b12adfd4a07ab3715689bbb4587c8f"
+    },
+    "captures": [
+      {
+        "file": ".impeccable/review/case-deep-links/knowledge-1920.png",
+        "bytes": 908801,
+        "sha256": "ac85c9a8fe132b58212815f04fe7aa33689e40cad55ecd63ce73d9fae36a41ae"
+      },
+      {
+        "file": ".impeccable/review/case-deep-links/knowledge-1366.png",
+        "bytes": 567896,
+        "sha256": "615f1bef42951b3e44fea952e6819c80ee6586922d3e4f1094681a2c3603a0b4"
+      },
+      {
+        "file": ".impeccable/review/case-deep-links/knowledge-390.png",
+        "bytes": 143968,
+        "sha256": "c7e4dbf37c1783f77d102d37ad0c74a5ecc0b02793cc5e0b2883e5d5c871a427"
+      }
+    ],
+    "build": "npm run build passed; existing main-chunk size advisory remains."
+  }
+}
