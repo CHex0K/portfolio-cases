@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tektorg",
+    "file": "public/images/tender-sources/tektorg.webp",
+    "bytes": 50482,
+    "sha256": "bcb2f50f1044eb5276ca7d7cf87ca7c67c0dbdc9610b53b727a9ee440e48868b",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "captureDimensions": [
+      1440,
+      1000
+    ],
+    "thumbnail": {
+      "file": "public/images/tender-sources/thumbs/tektorg.webp",
+      "bytes": 5790,
+      "sha256": "f7cf15de3d42a313dbe9e076202fce1d9502a7dacdd6548eef4675d042020228"
+    },
+    "preparation": "Lossless format conversion only"
+  },
+  {
+    "id": "b2b",
+    "file": "public/images/tender-sources/b2b.webp",
+    "bytes": 23732,
+    "sha256": "89ad774689bd0a25360a81ee7e53d7c7719bfb4c6e60e97edfbcd641f6704589",
+    "dimensions": [
+      1220,
+      590
+    ],
+    "captureDimensions": [
+      1220,
+      590
+    ],
+    "thumbnail": {
+      "file": "public/images/tender-sources/thumbs/b2b.webp",
+      "bytes": 2850,
+      "sha256": "cb1176b0ad69d2499d532bd5e7a69b400da11f40a7aacfce4c59e9c79d2b4c03"
+    },
+    "preparation": "Lossless format conversion only"
+  },
+  {
+    "id": "officemag",
+    "file": "public/images/tender-sources/officemag.webp",
+    "bytes": 167630,
+    "sha256": "e1cf6fdead0202581c61e2057b339f8a97629517dc241e8a0ee0dd5a4ea1a46b",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "captureDimensions": [
+      1440,
+      1000
+    ],
+    "thumbnail": {
+      "file": "public/images/tender-sources/thumbs/officemag.webp",
+      "bytes": 8680,
+      "sha256": "32957b32e947d8b210f178d81a4b9c0c7c6cd7fd62244f46acfa85293078665c"
+    },
+    "preparation": "Lossless format conversion only"
+  },
+  {
+    "id": "iskra",
+    "file": "public/images/tender-sources/iskra.webp",
+    "bytes": 84466,
+    "sha256": "4db08b845b9def79e14a1da77ff16de61ffcf80d5ce7cc23cf6c90c22c6d9ae8",
+    "dimensions": [
+      800,
+      510
+    ],
+    "captureDimensions": [
+      800,
+      510
+    ],
+    "thumbnail": {
+      "file": "public/images/tender-sources/thumbs/iskra.webp",
+      "bytes": 7802,
+      "sha256": "6f633481cd33196883d4f73a69fd5c0edbd0bc4cffa5d7483354b6db78f4b0ed"
+    },
+    "preparation": "Lossless format conversion only"
+  },
+  {
+    "id": "space",
+    "file": "public/images/tender-sources/space.webp",
+    "bytes": 1694560,
+    "sha256": "8cda68a111e3f049f142e3b1aae908b060dc98f390c350207e6c6f22b03e15be",
+    "dimensions": [
+      1741,
+      1800
+    ],
+    "captureDimensions": [
+      3530,
+      3650
+    ],
+    "thumbnail": {
+      "file": "public/images/tender-sources/thumbs/space.webp",
+      "bytes": 11122,
+      "sha256": "eff60a8a0e61710458b8888f9a18fca31698638852b4bda1e0af5bd01885266b"
+    },
+    "preparation": "Uniform downsampling and WebP quality 95"
+  }
+]

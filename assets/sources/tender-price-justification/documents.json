@@ -1,0 +1,58 @@
+[
+  {
+    "id": "iskra",
+    "url": "https://agregatoreat.ru/integration/ecom/rest/api/file/1/300916501/f500a1a1-5f5a-4569-bf12-7de3b20e28be/14/d0340590-d9ad-455a-b5b1-8246bf7d783d",
+    "source": {
+      "file": ".impeccable/cache/tender-price-justification/svetocopy-350.pdf",
+      "bytes": 239586,
+      "sha256": "c7cfe9e70f1af58c4cad8aba3007dbacc475148036572e7d4fde4cf8c07f1aec"
+    },
+    "capture": {
+      "file": "assets/sources/tender-price-justification/iskra.png",
+      "bytes": 159111,
+      "sha256": "1a50e4603ec9c32b8e7e3af7dd927cf904a83404ddb547b14d000d676bb8ced5"
+    },
+    "page": 1,
+    "pagePoints": [
+      595.2000122070312,
+      841.6799926757812
+    ],
+    "renderScale": 1.5,
+    "pixelCrop": [
+      50,
+      50,
+      850,
+      560
+    ],
+    "renderer": "PyMuPDF 2.2",
+    "preparation": "Exact rendering of the public EAT attachment, with a recorded crop; no rewriting, redaction or generation."
+  },
+  {
+    "id": "space",
+    "url": "https://agregatoreat.ru/integration/ecom/rest/api/file/1/300916501/e8a00a72-d169-4832-9bd8-4398cfa116e4/14/423abaee-3748-44b0-b1e6-fa3a94ef3b36",
+    "source": {
+      "file": ".impeccable/cache/tender-price-justification/svetocopy-2026.pdf",
+      "bytes": 1014558,
+      "sha256": "1c05d3f71b1e4f95c98e8bdd75fc752284e039cbedbbdc80b13b1a53831ef30b"
+    },
+    "capture": {
+      "file": "assets/sources/tender-price-justification/space.png",
+      "bytes": 20686104,
+      "sha256": "ee7cf9943095e6cb1dd0acf6dbed335dc92ac65a3eb7cb345dd49dd0372e1f10"
+    },
+    "page": 1,
+    "pagePoints": [
+      2480.0,
+      3507.0
+    ],
+    "renderScale": 1.5,
+    "pixelCrop": [
+      140,
+      0,
+      3670,
+      3650
+    ],
+    "renderer": "PyMuPDF 2.2",
+    "preparation": "Exact rendering of the public EAT attachment, with a recorded crop; no rewriting, redaction or generation."
+  }
+]

@@ -1,0 +1,315 @@
+{
+  "caseId": "case-19",
+  "generationMode": "built-in image_gen",
+  "concept": "Full-bleed graphite video-library contact prints with a native search window",
+  "selection": "Assistant-selected within the user's delegated case-design scope.",
+  "prompts": [
+    {
+      "id": "frame",
+      "prompt": "Use case: product-mockup.\nAsset type: photographic material scenery/frame for an interactive video search interface in a portfolio website.\nPrimary request: a contemporary video-library search desk, a large flat rectangular off-white search surface surrounded by a very slim graphite rim and smoked clear acrylic, resting on a warm gray stone desk. A few physical photographic video index cards are tucked UNDER the upper and right outer edges, visible only as quiet layered corners, giving the idea of browsing a video library.\nComposition: exact straight orthographic overhead view, wide landscape 3:2, no perspective or tilted central screen. Central completely blank warm-white area #f8f8f5 is bounded by x=6% to94% and y=7% to90%, all four rectangular corners visible. Slim charcoal aluminum and translucent smoked acrylic surround it. Keep every distinctive object OUTSIDE this central blank area. Behind the outer right and top edges are three partly visible photographic contact-sheet corners: green forest trail, piano keyboard, and a quiet old-town street, without text or borders. One small cobalt-blue translucent index tab near the lower-left perimeter. Warm gray desk fills outer margins. No pen, no clipboard clips, no screws, no retro electronics.\nStyle: refined contemporary industrial design photographed in natural side daylight, tactile honed stone, graphite anodized aluminum, believable clear acrylic edge reflections, subtle grounded contact shadows, realistic material imperfections. Quiet, restrained, professional.\nConstraints: central area must be fully empty and uniformly light for real HTML controls. NO words, letters, numbers, logos, UI, charts, icons, decorative networks, neon glow, floating objects or people. Keep frame details in narrow outer edges so this image can be nine-sliced. No oversized rounded corners. High resolution."
+    },
+    {
+      "id": "piano",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape video-thumbnail photograph for a native video-library interface. Close crop of an adult beginner's hands learning on a compact digital piano beside a window in a lived-in bright room. Natural imperfect hand placement, a few simple blank sheet-music pages blurred in the background, focus on keys and hands, no visible faces. Composition: wide 16:9, editorial still from a well-made tutorial video, strong readable subject at thumbnail scale, realistic materials, gentle natural daylight, ordinary believable environment, no cinematic fantasy. No titles, no captions, no overlays, no logos, no watermarks, no readable text."
+    },
+    {
+      "id": "guitar",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape video-thumbnail photograph for a native video-library interface. An adult seated on a plain stool holding a natural wood acoustic guitar, close crop from chest to knees showing hands forming a simple chord, casual navy sleeves, softly lit home music corner, credible anatomy and real instrument construction, no visible face. Composition: wide 16:9, editorial still from a well-made tutorial video, strong readable subject at thumbnail scale, realistic materials, gentle natural daylight, ordinary believable environment, no cinematic fantasy. No titles, no captions, no overlays, no logos, no watermarks, no readable text."
+    },
+    {
+      "id": "budget",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape video-thumbnail photograph for a native video-library interface. Overhead candid view of a person planning household expenses at a kitchen table: hands, a plain notebook with small illegible handwritten rows, a few neutral coins and a simple calculator, mug, warm everyday daylight. No bank branding, no readable numbers or text. Composition: wide 16:9, editorial still from a well-made tutorial video, strong readable subject at thumbnail scale, realistic materials, gentle natural daylight, ordinary believable environment, no cinematic fantasy. No titles, no captions, no overlays, no logos, no watermarks, no readable text."
+    },
+    {
+      "id": "shopping",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape video-thumbnail photograph for a native video-library interface. Candid overhead view of a reusable shopping bag with fresh vegetables, bread and simple grocery items being unpacked on a modest kitchen counter, adult hands comparing an unbranded plain receipt, believable everyday daylight. No visible faces and no readable text. Composition: wide 16:9, editorial still from a well-made everyday tutorial or travel video, clear subject at thumbnail scale, realistic detail and gently imperfect light, no fantasy. No titles, no captions, no overlays, no logos, no watermarks, no readable text."
+    },
+    {
+      "id": "forest",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape video-thumbnail photograph for a native video-library interface. A peaceful accessible forest footpath along a small lake in central Russia, birch and pine trees, wooden walkway in the foreground and warm early-autumn sunlight through leaves. First-person travel-video still, no people, no dramatic mountains, natural ordinary landscape. Composition: wide 16:9, editorial still from a well-made everyday tutorial or travel video, clear subject at thumbnail scale, realistic detail and gently imperfect light, no fantasy. No titles, no captions, no overlays, no logos, no watermarks, no readable text."
+    },
+    {
+      "id": "town",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape video-thumbnail photograph for a native video-library interface. A quiet pedestrian street in a small historic Russian town in daylight, modest nineteenth-century plaster houses with muted cream and soft ochre facades, paving stones, a distant small church dome, leafy trees and a few tiny distant pedestrians. Human-scale travel-video still, no readable shop signs or identifiable city claims. Composition: wide 16:9, editorial still from a well-made everyday tutorial or travel video, clear subject at thumbnail scale, realistic detail and gently imperfect light, no fantasy. No titles, no captions, no overlays, no logos, no watermarks, no readable text."
+    },
+    {
+      "id": "scene-v2",
+      "prompt": "Use case: product-mockup.\nAsset type: FULL-BLEED photographic website background, modern video-library/search case. Panoramic 16:9 composition, high resolution.\nReference image 1 is a subject reference only: six existing video thumbnails (piano, guitar, household budgeting, grocery shopping, forest walk, old-town street). Reuse their subject matter and photographic character in physical printed video stills, NOT their contact-sheet arrangement.\nPrimary request: an overhead editorial photograph of a dark graphite video-archive worktable covered with overlapping LARGE photographic contact prints and a few translucent negative sleeves. Real printed stills from those six video themes, varied landscape sizes, all correct undistorted 16:9 proportions, slightly different rotations, thin paper borders, subtle manufacturing wear and believable shadows. Several large prints are partly cropped by the image edges. A broad forest print at upper left, piano keys along the top, budget and grocery imagery at lower right, guitar detail at lower left, a quiet old-town street toward the outer right. Contact prints continue beyond all four edges, so this feels like a large immersive video library, not one decorative frame pasted onto a plain color.\nThe foreground website interface will be HTML placed over the middle-right 65% of this image. DO NOT draw that interface, any frame, monitor, tablet, white rectangle or hole for it. This is the ENTIRE background scene, with continuous photographic material across the center as well. Keep the middle subdued enough to sit behind a light foreground interface. Leave the left-central copy zone darker: deep charcoal tabletop texture and darker portions of photographs rather than a blank smooth block. Visual richness must remain visible at the top, bottom, far left and far right of the canvas.\nStyle: refined real-world product/editorial photography, contemporary, tactile matte graphite and paper, cool charcoal with muted forest greens, warm human skin tones and small cobalt accents. Soft natural side daylight, real contact shadows, controlled contrast. No retro cameras, film reels, pen, giant machinery, floating objects, screens, glowing network lines, neon or generic AI art.\nConstraints: NO text, labels, letters, numbers, logos, UI, arrows, icons or watermarks. No big empty beige area. No repeated identical prints. Do not stretch any photograph. No central blank white sheet. Perfect overhead geometry.",
+      "reference": "semantic-thumbnail-pool.jpg, contact sheet of six existing project thumbnails"
+    }
+  ],
+  "frameSlices": {
+    "top": 97,
+    "right": 111,
+    "bottom": 97,
+    "left": 111
+  },
+  "dataProvenance": "Six authored library records and three suggested queries. Illustrative topic-space cosine retrieval and a transparent local metadata reranking formula, not the original FAISS index or a trained CatBoostRanker. Thumbnails and scene are generated illustrations, not footage from the original project. Original team/hackathon attribution and scenario estimate remain in the source dialog.",
+  "assets": [
+    {
+      "id": "frame",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-1680216d-9a87-490c-81bd-154e68ddf924.png",
+      "original": "assets/plates/semantic-search/frame.png",
+      "image": "public/images/semantic-search-frame.webp",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/frame.png",
+          "bytes": 1780717,
+          "sha256": "ecd22e50f63a1ef3600fb59fb57b8bfe3b04f2144ac13c623076184f95b47fc1"
+        },
+        {
+          "file": "public/images/semantic-search-frame.webp",
+          "bytes": 157666,
+          "sha256": "d6aaf3be833d9cca58d317a3c092f1cdad2491e38259cf96e228becb76580bb6"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-d27c0b2a-cc8d-46b4-9e50-d0e09c72ee84.png",
+      "original": "assets/plates/semantic-search/piano.png",
+      "image": "public/images/semantic-search/piano.webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/piano.png",
+          "bytes": 1897636,
+          "sha256": "1896d064007c6a51098f8d0f4c17a6ff143a5687cebbb2ce35acd4c0f5c2df52"
+        },
+        {
+          "file": "public/images/semantic-search/piano.webp",
+          "bytes": 32346,
+          "sha256": "c2a780bae06c2eb74fb28f3e02a24a58a20a6447a9f2481a154a17751e4fc7c8"
+        }
+      ]
+    },
+    {
+      "id": "guitar",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-8017fbe7-3b5b-4764-9543-faa9da9b68ee.png",
+      "original": "assets/plates/semantic-search/guitar.png",
+      "image": "public/images/semantic-search/guitar.webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/guitar.png",
+          "bytes": 2590027,
+          "sha256": "605fdd5e4df839b52d818875a359398e1790023244df6f3a66ead6ef00c1c79b"
+        },
+        {
+          "file": "public/images/semantic-search/guitar.webp",
+          "bytes": 53004,
+          "sha256": "71e1cea136779c5e545ef4819c1876bac5fa41567320e4f1e04e11d4417bd15d"
+        }
+      ]
+    },
+    {
+      "id": "budget",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-f8f1eaa1-3e33-44cf-8c47-0d1a2e8c9b03.png",
+      "original": "assets/plates/semantic-search/budget.png",
+      "image": "public/images/semantic-search/budget.webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/budget.png",
+          "bytes": 2576682,
+          "sha256": "a9faa773537c6ba8f55bfcf40a44e61dd897c20e3f164d379d25e176febee8f1"
+        },
+        {
+          "file": "public/images/semantic-search/budget.webp",
+          "bytes": 63898,
+          "sha256": "62bb76d21eb60372e0902531c33eb5e82bac3f969d255b39f6f6f0956104f257"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-7fde6151-cc50-4123-a355-774049d6a08f.png",
+      "original": "assets/plates/semantic-search/shopping.png",
+      "image": "public/images/semantic-search/shopping.webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/shopping.png",
+          "bytes": 3043199,
+          "sha256": "52be3a93bc273fa1758daae6a3f883cb1fab337997687a209ca858299835bd20"
+        },
+        {
+          "file": "public/images/semantic-search/shopping.webp",
+          "bytes": 69782,
+          "sha256": "1043b9336fba9797eb8fadb1c0941412b5b019c7ed716fb36710703474fff8f9"
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-180f9b0a-ffc8-4e41-845b-dfab16183e50.png",
+      "original": "assets/plates/semantic-search/forest.png",
+      "image": "public/images/semantic-search/forest.webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/forest.png",
+          "bytes": 3665912,
+          "sha256": "b2ef3f095c39ad23fb62c5bf90f824b4cb65f580c8b34f85f64678af163cd04f"
+        },
+        {
+          "file": "public/images/semantic-search/forest.webp",
+          "bytes": 106780,
+          "sha256": "7ef87d5b4366f8a7d0cafc56e7ced2189601bfbcd9526ba998a5d74c08932eb5"
+        }
+      ]
+    },
+    {
+      "id": "town",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-029c6025-53dd-473f-94e6-f739b7eaba4b.png",
+      "original": "assets/plates/semantic-search/town.png",
+      "image": "public/images/semantic-search/town.webp",
+      "dimensions": [
+        640,
+        360
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/town.png",
+          "bytes": 3067623,
+          "sha256": "9873f43b4f9dcb62ce7d46e2d441c1af1825632c28aa86380c7e76da7d91f055"
+        },
+        {
+          "file": "public/images/semantic-search/town.webp",
+          "bytes": 88492,
+          "sha256": "6a1683436b4e542758c52b5c2bb740e8e65e5b782a5269e39adbd10b747b6cc6"
+        }
+      ]
+    },
+    {
+      "id": "scene-v2",
+      "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-932c33f8-839c-43ad-aee8-096bb1f58d50.png",
+      "original": "assets/plates/semantic-search/scene-v2.png",
+      "image": "public/images/semantic-search-scene-v2.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "files": [
+        {
+          "file": "assets/plates/semantic-search/scene-v2.png",
+          "bytes": 3249149,
+          "sha256": "bebb921f13f04e93b391ca7486147ee899a1438c0edf28eb36fd5a6887831d43"
+        },
+        {
+          "file": "public/images/semantic-search-scene-v2.webp",
+          "bytes": 550906,
+          "sha256": "14b4c840a40ab7c6624ff2396a7d88e8e0fbd73357ce56cc12505482752f49be"
+        }
+      ]
+    }
+  ],
+  "presentation": {
+    "revision": 4,
+    "background": "public/images/semantic-search-scene-v2.webp",
+    "imageFit": "cover, uniform scaling only",
+    "frame": "Native CSS frame around the interface; the generated 3:2 border image is retired from display.",
+    "reason": "User supplied a RUTUBE screenshot and requested that the search interface resemble it. The full-bleed photographic scene and uniform image scaling remain.",
+    "originalAssetsPreserved": true,
+    "interfaceTheme": "Fixed dark interface based on the user-supplied RUTUBE screenshot",
+    "interface": "Official local wordmark, header search, collapsible icon rail, white mode pills, dark result cards and matching explanation pane. Six-entry local catalog and topic navigation are functional.",
+    "previousReason": "User reported a monotonous background, squeezed illustration and poor title wrapping.",
+    "playmarks": {
+      "source": "Native SVG overlays in src/semantic-video-search.js; raster originals are unchanged.",
+      "backgroundViewBox": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "backgroundFit": "xMidYMid slice, matching the centered cover image",
+      "coordinates": [
+        {
+          "subject": "forest",
+          "x": 320,
+          "y": 235,
+          "rotation": -10
+        },
+        {
+          "subject": "piano",
+          "x": 985,
+          "y": 170,
+          "rotation": 8
+        },
+        {
+          "subject": "town",
+          "x": 1490,
+          "y": 310,
+          "rotation": -7
+        },
+        {
+          "subject": "guitar",
+          "x": 230,
+          "y": 690,
+          "rotation": 13
+        },
+        {
+          "subject": "budget",
+          "x": 1020,
+          "y": 540,
+          "rotation": -8
+        },
+        {
+          "subject": "shopping",
+          "x": 1340,
+          "y": 780,
+          "rotation": -12
+        }
+      ],
+      "thumbnailPlacement": "Centered SVG mark, separate bottom-right duration label",
+      "interaction": "Decorative, aria-hidden, pointer-events none; result selection still shows its explanation.",
+      "captureEvidence": ".impeccable/review/semantic-playmarks-{2525,2000,390}.png"
+    }
+  },
+  "generationReference": {
+    "file": "assets/plates/semantic-search/scene-v2-reference.jpg",
+    "role": "Six project thumbnail subjects for the scene-v2 composition, not an edit target.",
+    "sha256": "2c7afe2aa8d1c26261d03bf7999c00bfc676651b6dc17a6cafd9066409f0e999",
+    "bytes": 132336
+  },
+  "previousConcept": "Video-library contact sheets on a stone search desk",
+  "activeAssets": [
+    "scene-v2",
+    "piano",
+    "guitar",
+    "budget",
+    "shopping",
+    "forest",
+    "town"
+  ],
+  "frameSlicesHistoricalOnly": true,
+  "activeImageBytes": 965208,
+  "brandAsset": {
+    "file": "public/images/rutube-wordmark.svg",
+    "source": "https://rutube.ru/",
+    "retrievedOn": "2026-11-29",
+    "derivation": "Official desktop inline SVG group, seven graphic paths. White inherited fill and a tight viewBox; original red accent path preserved. No scripts or external references.",
+    "generationMode": "Native vector asset extracted from the official public homepage, not image generation.",
+    "bytes": 3632,
+    "sha256": "50153b9a15ebfb61df04a4b28a6ed6208b989234e621d7ea5e3d1f09a0999256"
+  }
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "officemag-brand-v2",
+    "source": {
+      "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-header-and-price.png",
+      "bytes": 322277,
+      "sha256": "79f032a27db1412fdbe1951c213ac1f4a908c3558ad1a63459476c9965a02b17"
+    },
+    "public": {
+      "file": "public/images/tender-sources/officemag-brand-v2.webp",
+      "bytes": 244744,
+      "sha256": "757fa2b3529c279d4ac7ca45a08757d64cb6258fb6a11d8af17c97714e803fdf"
+    },
+    "dimensions": [
+      1410,
+      1050
+    ],
+    "browserClip": {
+      "x": 15,
+      "y": 160,
+      "width": 1410,
+      "height": 1050
+    },
+    "url": "https://www.officemag.ru/catalog/goods/110086/",
+    "preparation": "Lossless format conversion of the real browser capture."
+  },
+  {
+    "id": "officemag-identity-v2",
+    "source": {
+      "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-identity.png",
+      "bytes": 3706,
+      "sha256": "11046d61b06609d5a3853a0991bb4bd0ff42d6c1183091788bab8ee29881f633"
+    },
+    "public": {
+      "file": "public/images/tender-sources/officemag-identity-v2.webp",
+      "bytes": 1694,
+      "sha256": "e0230391a28b0d6dd912ecca79b2fbadd451e6c5041bbc585c8b6069b5288fa3"
+    },
+    "dimensions": [
+      400,
+      75
+    ],
+    "browserClip": {
+      "x": 15,
+      "y": 175,
+      "width": 400,
+      "height": 75
+    },
+    "url": "https://www.officemag.ru/catalog/goods/110086/",
+    "preparation": "Lossless format conversion of the real browser capture."
+  },
+  {
+    "id": "officemag-product-v2",
+    "source": {
+      "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-product.png",
+      "bytes": 230489,
+      "sha256": "78bb070479de53613172f4aceb899ef6f1c19c618b8aadd3cd10e87fc76b1eef"
+    },
+    "public": {
+      "file": "public/images/tender-sources/officemag-product-v2.webp",
+      "bytes": 176920,
+      "sha256": "cff41f9290ac335d3f1d7eedd1b30652b3bd282544b5d8f98265b5f36431cf82"
+    },
+    "dimensions": [
+      1410,
+      650
+    ],
+    "browserClip": {
+      "x": 15,
+      "y": 475,
+      "width": 1410,
+      "height": 650
+    },
+    "url": "https://www.officemag.ru/catalog/goods/110086/",
+    "preparation": "Lossless format conversion of the real browser capture."
+  },
+  {
+    "id": "space-identity-v2",
+    "sourcePdf": {
+      "file": ".impeccable/cache/tender-price-justification/svetocopy-2026.pdf",
+      "bytes": 1014558,
+      "sha256": "1c05d3f71b1e4f95c98e8bdd75fc752284e039cbedbbdc80b13b1a53831ef30b"
+    },
+    "rendering": {
+      "file": "assets/sources/tender-price-justification/brand-visible-v2/space-identity-v2.png",
+      "bytes": 755164,
+      "sha256": "079fa69d915e12b51f091623d83199cd34ba35c0ca0cbd30d94ad6818c24ae7d"
+    },
+    "public": {
+      "file": "public/images/tender-sources/space-identity-v2.webp",
+      "bytes": 163810,
+      "sha256": "e9dfb2e424e72801d9973da338733ba1c5235f333607e6d611611e592182a131"
+    },
+    "dimensions": [
+      1800,
+      256
+    ],
+    "page": 1,
+    "renderScale": 1.5,
+    "pixelCrop": [
+      1820,
+      50,
+      3650,
+      310
+    ],
+    "renderer": "PyMuPDF 2.2",
+    "preparation": "Exact original PDF excerpt, proportionally downsampled only. No rewriting or image generation."
+  },
+  {
+    "id": "space-price-v2",
+    "sourcePdf": {
+      "file": ".impeccable/cache/tender-price-justification/svetocopy-2026.pdf",
+      "bytes": 1014558,
+      "sha256": "1c05d3f71b1e4f95c98e8bdd75fc752284e039cbedbbdc80b13b1a53831ef30b"
+    },
+    "rendering": {
+      "file": "assets/sources/tender-price-justification/brand-visible-v2/space-price-v2.png",
+      "bytes": 4756527,
+      "sha256": "82b9464c9aea03144075c886432b4c1dfbd2b9b353e4fd4fd029a1d5ae1a2fb1"
+    },
+    "public": {
+      "file": "public/images/tender-sources/space-price-v2.webp",
+      "bytes": 441606,
+      "sha256": "77a3b418474ff3c24d8e26433d2375e2a319203503258e9d82f679576a150c12"
+    },
+    "dimensions": [
+      1800,
+      409
+    ],
+    "page": 1,
+    "renderScale": 1.5,
+    "pixelCrop": [
+      280,
+      1950,
+      3670,
+      2720
+    ],
+    "renderer": "PyMuPDF 2.2",
+    "preparation": "Exact original PDF excerpt, proportionally downsampled only. No rewriting or image generation."
+  }
+]

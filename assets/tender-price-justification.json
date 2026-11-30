@@ -1,0 +1,1085 @@
+{
+  "case": "case-23",
+  "slug": "tender-price-justification",
+  "revision": 6,
+  "materialPolicy": "Actual browser captures and exact public PDF renderings only. No generated source websites, generated supplier quotes, invented prices or altered source text.",
+  "sources": {
+    "browserCaptures": [
+      {
+        "id": "tektorg",
+        "url": "https://www.tektorg.ru/procedures?name=%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8+%D0%B4%D0%BB%D1%8F+%D0%BE%D1%84%D0%B8%D1%81%D0%BD%D0%BE%D0%B9+%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8&datePublished=&dateEndRegistration=&sumPrice_start=&sumPrice_end=",
+        "requestedUrl": "https://www.tektorg.ru/procedures",
+        "title": "Поиск тендеров, коммерческих закупок, электронных торгов по 223-ФЗ, госзакупок и госзаказов по 44-ФЗ на ЭТП ТЭК-Торг",
+        "capturedAt": "2026-11-29T11:57:44.059Z",
+        "timezone": "Europe/Moscow",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "deviceScaleFactor": 1,
+        "scrollY": 0,
+        "clip": null,
+        "query": "бумаги для офисной техники",
+        "httpStatus": 200,
+        "file": "assets/sources/tender-price-justification/tektorg.png",
+        "bytes": 129454,
+        "sha256": "a5adb3377b8394b6022a3b836674717371dc057907c4372b90e71ef25be01b4c",
+        "preparation": "Real Chrome screenshot. Normal search or scroll only; page content unchanged."
+      },
+      {
+        "id": "b2b",
+        "url": "https://www.b2b-center.ru/search/number/l32616592545-1/",
+        "requestedUrl": "https://www.b2b-center.ru/search/number/l32616592545-1/",
+        "title": "Тендер 32616592545 - Поставка бумаги для офисной техники - АО \"СБЕРБАНК-АВТОМАТИЗИРОВАННАЯ СИСТЕМА ТОРГОВ\" - Свердловская область - B2B-Center",
+        "capturedAt": "2026-11-29T11:57:41.284Z",
+        "timezone": "Europe/Moscow",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "deviceScaleFactor": 1,
+        "scrollY": 0,
+        "clip": {
+          "x": 110,
+          "y": 318,
+          "width": 1220,
+          "height": 590
+        },
+        "query": null,
+        "httpStatus": 200,
+        "file": "assets/sources/tender-price-justification/b2b.png",
+        "bytes": 48502,
+        "sha256": "6834a66ccc2c410fb207ed5abfecadad32513c023caf3a44e5794f98463f786d",
+        "preparation": "Real Chrome screenshot. Normal search or scroll only; page content unchanged."
+      },
+      {
+        "id": "officemag",
+        "url": "https://www.officemag.ru/catalog/goods/110086/",
+        "requestedUrl": "https://www.officemag.ru/catalog/goods/110086/",
+        "title": "Бумага офисная А4, 80 г/м2, 500 л., марка С, SVETOCOPY CLASSIC, Россия, 146% (CIE) - купить на cайте ОфисМаг. Недорого, доставка.",
+        "capturedAt": "2026-11-29T11:59:16.140Z",
+        "timezone": "Europe/Moscow",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "deviceScaleFactor": 1,
+        "scrollY": 334,
+        "clip": null,
+        "query": null,
+        "httpStatus": 200,
+        "file": "assets/sources/tender-price-justification/officemag.png",
+        "bytes": 215278,
+        "sha256": "a5b5bec8dce52efbeae363de63e1b09aa3a79c2858e725a104c8411ebead7940",
+        "preparation": "Real Chrome screenshot. Normal search or scroll only; page content unchanged."
+      }
+    ],
+    "documents": [
+      {
+        "id": "iskra",
+        "url": "https://agregatoreat.ru/integration/ecom/rest/api/file/1/300916501/f500a1a1-5f5a-4569-bf12-7de3b20e28be/14/d0340590-d9ad-455a-b5b1-8246bf7d783d",
+        "source": {
+          "file": ".impeccable/cache/tender-price-justification/svetocopy-350.pdf",
+          "bytes": 239586,
+          "sha256": "c7cfe9e70f1af58c4cad8aba3007dbacc475148036572e7d4fde4cf8c07f1aec"
+        },
+        "capture": {
+          "file": "assets/sources/tender-price-justification/iskra.png",
+          "bytes": 159111,
+          "sha256": "1a50e4603ec9c32b8e7e3af7dd927cf904a83404ddb547b14d000d676bb8ced5"
+        },
+        "page": 1,
+        "pagePoints": [
+          595.2000122070312,
+          841.6799926757812
+        ],
+        "renderScale": 1.5,
+        "pixelCrop": [
+          50,
+          50,
+          850,
+          560
+        ],
+        "renderer": "PyMuPDF 2.2",
+        "preparation": "Exact rendering of the public EAT attachment, with a recorded crop; no rewriting, redaction or generation."
+      },
+      {
+        "id": "space",
+        "url": "https://agregatoreat.ru/integration/ecom/rest/api/file/1/300916501/e8a00a72-d169-4832-9bd8-4398cfa116e4/14/423abaee-3748-44b0-b1e6-fa3a94ef3b36",
+        "source": {
+          "file": ".impeccable/cache/tender-price-justification/svetocopy-2026.pdf",
+          "bytes": 1014558,
+          "sha256": "1c05d3f71b1e4f95c98e8bdd75fc752284e039cbedbbdc80b13b1a53831ef30b"
+        },
+        "capture": {
+          "file": "assets/sources/tender-price-justification/space.png",
+          "bytes": 20686104,
+          "sha256": "ee7cf9943095e6cb1dd0acf6dbed335dc92ac65a3eb7cb345dd49dd0372e1f10"
+        },
+        "page": 1,
+        "pagePoints": [
+          2480,
+          3507
+        ],
+        "renderScale": 1.5,
+        "pixelCrop": [
+          140,
+          0,
+          3670,
+          3650
+        ],
+        "renderer": "PyMuPDF 2.2",
+        "preparation": "Exact rendering of the public EAT attachment, with a recorded crop; no rewriting, redaction or generation."
+      }
+    ],
+    "publicImages": [
+      {
+        "id": "tektorg",
+        "file": "public/images/tender-sources/tektorg.webp",
+        "bytes": 50482,
+        "sha256": "bcb2f50f1044eb5276ca7d7cf87ca7c67c0dbdc9610b53b727a9ee440e48868b",
+        "dimensions": [
+          1440,
+          1000
+        ],
+        "captureDimensions": [
+          1440,
+          1000
+        ],
+        "thumbnail": {
+          "file": "public/images/tender-sources/thumbs/tektorg.webp",
+          "bytes": 5790,
+          "sha256": "f7cf15de3d42a313dbe9e076202fce1d9502a7dacdd6548eef4675d042020228"
+        },
+        "preparation": "Lossless format conversion only"
+      },
+      {
+        "id": "b2b",
+        "file": "public/images/tender-sources/b2b.webp",
+        "bytes": 23732,
+        "sha256": "89ad774689bd0a25360a81ee7e53d7c7719bfb4c6e60e97edfbcd641f6704589",
+        "dimensions": [
+          1220,
+          590
+        ],
+        "captureDimensions": [
+          1220,
+          590
+        ],
+        "thumbnail": {
+          "file": "public/images/tender-sources/thumbs/b2b.webp",
+          "bytes": 2850,
+          "sha256": "cb1176b0ad69d2499d532bd5e7a69b400da11f40a7aacfce4c59e9c79d2b4c03"
+        },
+        "preparation": "Lossless format conversion only"
+      },
+      {
+        "id": "officemag",
+        "file": "public/images/tender-sources/officemag.webp",
+        "bytes": 167630,
+        "sha256": "e1cf6fdead0202581c61e2057b339f8a97629517dc241e8a0ee0dd5a4ea1a46b",
+        "dimensions": [
+          1440,
+          1000
+        ],
+        "captureDimensions": [
+          1440,
+          1000
+        ],
+        "thumbnail": {
+          "file": "public/images/tender-sources/thumbs/officemag.webp",
+          "bytes": 8680,
+          "sha256": "32957b32e947d8b210f178d81a4b9c0c7c6cd7fd62244f46acfa85293078665c"
+        },
+        "preparation": "Lossless format conversion only"
+      },
+      {
+        "id": "iskra",
+        "file": "public/images/tender-sources/iskra.webp",
+        "bytes": 84466,
+        "sha256": "4db08b845b9def79e14a1da77ff16de61ffcf80d5ce7cc23cf6c90c22c6d9ae8",
+        "dimensions": [
+          800,
+          510
+        ],
+        "captureDimensions": [
+          800,
+          510
+        ],
+        "thumbnail": {
+          "file": "public/images/tender-sources/thumbs/iskra.webp",
+          "bytes": 7802,
+          "sha256": "6f633481cd33196883d4f73a69fd5c0edbd0bc4cffa5d7483354b6db78f4b0ed"
+        },
+        "preparation": "Lossless format conversion only"
+      },
+      {
+        "id": "space",
+        "file": "public/images/tender-sources/space.webp",
+        "bytes": 1694560,
+        "sha256": "8cda68a111e3f049f142e3b1aae908b060dc98f390c350207e6c6f22b03e15be",
+        "dimensions": [
+          1741,
+          1800
+        ],
+        "captureDimensions": [
+          3530,
+          3650
+        ],
+        "thumbnail": {
+          "file": "public/images/tender-sources/thumbs/space.webp",
+          "bytes": 11122,
+          "sha256": "eff60a8a0e61710458b8888f9a18fca31698638852b4bda1e0af5bd01885266b"
+        },
+        "preparation": "Uniform downsampling and WebP quality 95"
+      }
+    ]
+  },
+  "subject": {
+    "title": "Бумага SvetoCopy, А4",
+    "specification": "80 г/м², 500 листов, класс C",
+    "capturedDate": "29.11.2026",
+    "initialQuantity": 100
+  },
+  "observations": [
+    {
+      "id": "tektorg",
+      "label": "ТЭК-Торг",
+      "kind": "Закупка",
+      "domain": "tektorg.ru",
+      "url": "https://www.tektorg.ru/procedures?name=%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8+%D0%B4%D0%BB%D1%8F+%D0%BE%D1%84%D0%B8%D1%81%D0%BD%D0%BE%D0%B9+%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8&datePublished=&dateEndRegistration=&sumPrice_start=&sumPrice_end=",
+      "title": "Поиск закупок офисной бумаги",
+      "caption": "Закупка № 0869200000226009811, начальная цена 518 934,25 ₽.",
+      "image": "/images/tender-sources/tektorg.webp",
+      "thumbnail": "/images/tender-sources/thumbs/tektorg.webp",
+      "supplier": "ТЭК-Торг",
+      "detail": "Закупка 0869…9811",
+      "date": "20.11.2026",
+      "rawTotalKopecks": 51893425,
+      "quantity": null,
+      "eligible": false,
+      "reason": "Начальная цена, количество не извлечено"
+    },
+    {
+      "id": "b2b",
+      "label": "B2B-Center",
+      "kind": "Закупка",
+      "domain": "b2b-center.ru",
+      "url": "https://www.b2b-center.ru/search/number/l32616592545-1/",
+      "title": "Карточка закупки со Сбербанк-АСТ",
+      "caption": "НМЦД 125 167 ₽ на 350 упаковок. Деление даёт 357,62 ₽ за упаковку.",
+      "image": "/images/tender-sources/b2b.webp",
+      "thumbnail": "/images/tender-sources/thumbs/b2b.webp",
+      "supplier": "B2B-Center",
+      "detail": "Закупка 32616592545",
+      "date": "18.11.2026",
+      "rawTotalKopecks": 12516700,
+      "quantity": 350,
+      "eligible": false,
+      "reason": "Начальная цена закупки, не предложение поставщика"
+    },
+    {
+      "id": "space",
+      "label": "КП, ЕАТ",
+      "kind": "КП",
+      "domain": "agregatoreat.ru",
+      "url": "https://agregatoreat.ru/integration/ecom/rest/api/file/1/300916501/e8a00a72-d169-4832-9bd8-4398cfa116e4/14/423abaee-3748-44b0-b1e6-fa3a94ef3b36",
+      "title": "Коммерческое предложение № 48979",
+      "caption": "Шесть упаковок SvetoCopy: 2 160 ₽ с НДС. Цена упаковки: 360 ₽.",
+      "image": "/images/tender-sources/space.webp",
+      "thumbnail": "/images/tender-sources/thumbs/space.webp",
+      "supplier": "Компания Спейс",
+      "detail": "КП № 48979",
+      "date": "16.02.2026",
+      "rawTotalKopecks": 216000,
+      "quantity": 6,
+      "priceKopecks": 36000,
+      "rawUnitWithoutVatKopecks": 29508,
+      "vatPercent": 22,
+      "eligible": true,
+      "selected": true,
+      "reason": "С НДС, цена из строки КП"
+    },
+    {
+      "id": "officemag",
+      "label": "ОФИСМАГ",
+      "kind": "Каталог",
+      "domain": "officemag.ru",
+      "url": "https://www.officemag.ru/catalog/goods/110086/",
+      "title": "Карточка товара SvetoCopy Classic",
+      "caption": "Артикул 110086. Цена зависит от количества: 394 ₽, 384 ₽ или 379 ₽ за упаковку.",
+      "image": "/images/tender-sources/officemag.webp",
+      "thumbnail": "/images/tender-sources/thumbs/officemag.webp",
+      "supplier": "ОФИСМАГ",
+      "detail": "Артикул 110086",
+      "date": "29.11.2026",
+      "priceTiers": [
+        {
+          "from": 1,
+          "kopecks": 39400
+        },
+        {
+          "from": 5,
+          "kopecks": 38400
+        },
+        {
+          "from": 10,
+          "kopecks": 37900
+        }
+      ],
+      "vatPercent": 22,
+      "eligible": true,
+      "selected": true,
+      "reason": "С НДС, цена по объёму партии"
+    },
+    {
+      "id": "iskra",
+      "label": "КП, ИП Искра",
+      "kind": "КП",
+      "domain": "agregatoreat.ru",
+      "url": "https://agregatoreat.ru/integration/ecom/rest/api/file/1/300916501/f500a1a1-5f5a-4569-bf12-7de3b20e28be/14/d0340590-d9ad-455a-b5b1-8246bf7d783d",
+      "title": "Ценовое предложение ИП Искра",
+      "caption": "SvetoCopy, А4, 80 г/м², 500 листов: 350 ₽. Дата и сведения о НДС в документе отсутствуют.",
+      "image": "/images/tender-sources/iskra.webp",
+      "thumbnail": "/images/tender-sources/thumbs/iskra.webp",
+      "supplier": "ИП Искра А. П.",
+      "detail": "Ценовое предложение",
+      "date": "Не указана",
+      "priceKopecks": 35000,
+      "rawTotalKopecks": 35000,
+      "quantity": 1,
+      "eligible": false,
+      "reason": "Проверить дату и НДС"
+    }
+  ],
+  "calculation": {
+    "type": "Arithmetic over the explicitly selected source observations, not a claim of a finalized compliant procurement justification",
+    "defaultQuantity": 100,
+    "defaultSelected": [
+      "space",
+      "officemag"
+    ],
+    "pricesKopecks": [
+      36000,
+      37900
+    ],
+    "meanKopecks": 36950,
+    "totalKopecks": 3695000,
+    "rounding": "Mean is rounded once to whole kopecks; the party estimate multiplies that mean by quantity",
+    "normalization": "Space quote: 2160 RUB with VAT / 6 packs = 360 RUB per pack. The raw 295.08 RUB column excludes VAT. OfficeMag has actual 1/5/10-pack price tiers of 394/384/379 RUB. Procurement starting prices remain separately typed and excluded from the mean; the undated Iskra quote with unspecified VAT is also excluded.",
+    "bounds": "No assertion of contract execution, absence of penalties, source compliance, current quote validity or an implemented live crawler. Original project contribution and qualified estimate stay in the source case dialog."
+  },
+  "accessAudit": {
+    "unavailable": [
+      "zakupki.gov.ru: connection timeout",
+      "zakupki.mos.ru: connection timeout",
+      "gisp.gov.ru: HTTP 403",
+      "roseltorg.ru: access blocked",
+      "rts-tender.ru: browser protection",
+      "utp.sberbank-ast.ru: connection timeout",
+      "komus.ru: browser protection"
+    ],
+    "usedInstead": "Actual accessible TEK-Torg search, B2B-Center purchase card, OfficeMag product page and original commercial offers hosted by EAT. No error/protection screen is published."
+  },
+  "pdfRendering": {
+    "preferred": "Poppler checked locally, unavailable; portable Windows release discovery hit a provider rate limit",
+    "used": "PyMuPDF in the ignored task-local package directory, actual version stored per document; original PDFs preserved unmodified"
+  },
+  "background": {
+    "mode": "built-in image_gen",
+    "originalToolOutput": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-7436aa34-3a0a-4b22-81da-e63f6a0ebfd8.png",
+    "plate": {
+      "file": "assets/plates/tender-price-justification/desk-v1.png",
+      "bytes": 2459322,
+      "sha256": "0627fa04a17df7e6b77d6e656e59406b8f5ef50b20cd18fd588bea41621dbfed"
+    },
+    "public": {
+      "file": "public/images/tender-desk-v1.webp",
+      "bytes": 219632,
+      "sha256": "df11be0dcff1cfc26963664e617ee454a89ccab068f167663350bbb7ec538ac8"
+    },
+    "dimensions": [
+      1672,
+      941
+    ],
+    "prompt": "assets/plates/tender-price-justification/prompt-v1.txt",
+    "preparation": "Format-only WebP conversion; generated imagery is decorative only",
+    "usage": "Historical desk retained only in readable narrow/short-screen fallback. Wide screens use the entire opaque unified-desk-v4 photograph, without compositing another tabletop behind it."
+  },
+  "verification": {
+    "script": ".impeccable/review/tender-price-justification/qa.mjs",
+    "report": ".impeccable/review/tender-price-justification/qa.json",
+    "checks": 134,
+    "profiles": 8,
+    "browserErrors": []
+  },
+  "interface": {
+    "revision": 6,
+    "nativeSources": [
+      "src/tender-pricing.js",
+      "src/tender-pricing.css",
+      "src/tender-grounded.js",
+      "src/tender-grounded.css",
+      "src/surface-projection.js",
+      "src/data/tender-pricing.js"
+    ],
+    "flow": [
+      "Browse the physical source-document stack",
+      "Inspect actual supplier identity and price excerpts",
+      "Read source count and supplier result on banknote-counter LCD",
+      "Inspect receipt or edit calculation"
+    ],
+    "documentOrder": [
+      "officemag",
+      "space",
+      "b2b",
+      "tektorg",
+      "iskra"
+    ],
+    "stackInteraction": "Five visible file tabs, previous/next controls, physical machine keys and LCD supplier names select the corresponding sheet. Inactive sheets are inert and aria-hidden. Keyboard arrows/Home/End work on file tabs. No timed switching or scrolling.",
+    "sourceImagery": "Source identities and prices remain actual browser/PDF excerpts; complete originals remain exact in source modals. Only the native printed content is multiply-blended into the photographed paper. File tabs have a separate projected plane to preserve readability.",
+    "analysisPresentation": "LCD count includes all five observed materials. Named suppliers are the two eligible VAT-specified observations requested by the user. No production parser, executed-contract check or formal procurement-compliance claim is introduced.",
+    "screenshots": [
+      {
+        "file": ".impeccable/review/tender-price-justification/stack-2000x1024.png",
+        "bytes": 1653443,
+        "sha256": "a3a2ce5567ac36178f9a46e205a522519fad70c3ac221a03fa0d9a2f7c23671f"
+      },
+      {
+        "file": ".impeccable/review/tender-price-justification/stack-1101x700.png",
+        "bytes": 725156,
+        "sha256": "2628bcdce61997fc7c6894c0ad9faff8635459f6bdaef3efc8aa4b46ec8a1794"
+      },
+      {
+        "file": ".impeccable/review/tender-price-justification/stack-space.png",
+        "bytes": 1787796,
+        "sha256": "5f6e87b9162507e59eca433e67d09675baabe65de42b2c105443a7a94c223294"
+      },
+      {
+        "file": ".impeccable/review/tender-price-justification/stack-mobile-full.png",
+        "bytes": 429904,
+        "sha256": "c576cf9668c6fda71f515cb256520c5cc0ab25562ca7393d5194279986c77a9a"
+      }
+    ],
+    "captureProvenance": "Actual Chrome renders after fonts, scene photo and visible source images decode. Default OfficeMag sheet, quantity 100, both eligible sources selected; stack-space selects the actual Space PDF. qa.json records viewport, natural case height, cover-crop geometry, LCD text containment and all four surface calibration errors. Every physical control remains inside the viewport. Original source-capture coordinates and hashes are unchanged.",
+    "verifiedAt": "2026-11-30T04:46:42.083Z",
+    "physicalComposition": "One opaque full-scene photograph supplies the desk, all props, paper planes, counter feet and their actual contact shadows. Native source ink, LCD, four physical keys and receipt use measured surface projection synchronized with object-fit: cover. No separate background camera or independent desktop prop cutouts remain.",
+    "loading": "The final camera geometry is reserved before the photograph loads, and the stage becomes interactive when ready. Responsive transitions clear or restore the homographies. A bitmap load failure logs a diagnostic and retains the functional conventional layout.",
+    "reviewedOn": "2026-11-30",
+    "timezone": "Europe/Moscow",
+    "calculationDialog": {
+      "screenshot": {
+        "file": ".impeccable/review/tender-price-justification/calculation-dialog.png",
+        "bytes": 233427,
+        "sha256": "28269b57241e837c5970eb20bd1adbcad41cd9650a4520a78be773ec5addac51"
+      },
+      "capturedAt": "2026-11-30T04:48:26.265Z",
+      "url": "http://127.0.0.1:5173/#tender-price-justification",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "state": "Physical calculation key opened, quantity 100, both eligible supplier prices selected. Removed excluded-source disclosure; arithmetic and source data remain unchanged.",
+      "observation": {
+        "removedDisclosure": true,
+        "supplierChoices": 2,
+        "mean": "369,50 ₽",
+        "total": "36 950,00 ₽"
+      }
+    }
+  },
+  "sourceIdentity": {
+    "capture": {
+      "id": "officemag",
+      "url": "https://www.officemag.ru/catalog/goods/110086/",
+      "capturedAt": "2026-11-29T18:34:34.566Z",
+      "timezone": "Europe/Moscow",
+      "viewport": {
+        "width": 1440,
+        "height": 1500
+      },
+      "deviceScaleFactor": 1,
+      "scrollY": 0,
+      "clip": {
+        "x": 15,
+        "y": 160,
+        "width": 1410,
+        "height": 1050
+      },
+      "fragments": [
+        {
+          "id": "identity",
+          "file": "officemag-identity.png",
+          "clip": {
+            "x": 15,
+            "y": 175,
+            "width": 400,
+            "height": 75
+          }
+        },
+        {
+          "id": "product",
+          "file": "officemag-product.png",
+          "clip": {
+            "x": 15,
+            "y": 475,
+            "width": 1410,
+            "height": 650
+          }
+        }
+      ],
+      "httpStatus": 200,
+      "title": "Бумага офисная А4, 80 г/м2, 500 л., марка С, SVETOCOPY CLASSIC, Россия, 146% (CIE) - купить на cайте ОфисМаг. Недорого, доставка.",
+      "identity": [
+        {
+          "src": "https://upload.s3.officemag.ru/rk/ee7/ee73babb2a89fbb992129c8b660cc569/pribory.png",
+          "alt": "Одноразовые столовые приборами WELDAY",
+          "rect": {
+            "x": 450.875,
+            "y": 587.625,
+            "width": 310,
+            "height": 60,
+            "top": 587.625,
+            "right": 760.875,
+            "bottom": 647.625,
+            "left": 450.875
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/rk/38b/38b7c50e236d1ab52c2d716dd140055e/310kh60_NV_kantstovary.gif",
+          "alt": "Канц. товары! ",
+          "rect": {
+            "x": 778.53125,
+            "y": 587.625,
+            "width": 310,
+            "height": 60,
+            "top": 587.625,
+            "right": 1088.53125,
+            "bottom": 647.625,
+            "left": 778.53125
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/rk/2d8/2d80b7d31d3121fd0b962f704898e415/spetstsena.gif",
+          "alt": "Зарегистрируйся и получи! ",
+          "rect": {
+            "x": 1106.171875,
+            "y": 587.625,
+            "width": 310,
+            "height": 60,
+            "top": 587.625,
+            "right": 1416.171875,
+            "bottom": 647.625,
+            "left": 1106.171875
+          }
+        },
+        {
+          "src": "https://www.officemag.ru/catalog/goods/110086/",
+          "alt": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/iblock/5ea/Kak-povysit-kachestvo-pechati_.jpeg",
+          "alt": "Как повысить качество печати: рекомендации по хранению и использованию бумаги А4",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/iblock/ef4/Bumaga-a4_-kak-vybrat-i-zakazat.jpeg",
+          "alt": "Бумага А4 оптом от производителя: как выбрать и заказать?",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/uf/37a/PP.jpeg",
+          "alt": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/uf/c01/Beryezka.jpeg",
+          "alt": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "src": "https://upload.s3.officemag.ru/uf/e31/e31602fb54fbc74fa5bafa7b97d01a11/EASUZ.jpeg",
+          "alt": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      ],
+      "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-header-and-price.png",
+      "bytes": 322277,
+      "sha256": "79f032a27db1412fdbe1951c213ac1f4a908c3558ad1a63459476c9965a02b17",
+      "preparation": "Actual Chrome screenshot at the top of the product page, with original shop header and product price. No DOM or text changes."
+    },
+    "derivatives": [
+      {
+        "id": "officemag-brand-v2",
+        "source": {
+          "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-header-and-price.png",
+          "bytes": 322277,
+          "sha256": "79f032a27db1412fdbe1951c213ac1f4a908c3558ad1a63459476c9965a02b17"
+        },
+        "public": {
+          "file": "public/images/tender-sources/officemag-brand-v2.webp",
+          "bytes": 244744,
+          "sha256": "757fa2b3529c279d4ac7ca45a08757d64cb6258fb6a11d8af17c97714e803fdf"
+        },
+        "dimensions": [
+          1410,
+          1050
+        ],
+        "browserClip": {
+          "x": 15,
+          "y": 160,
+          "width": 1410,
+          "height": 1050
+        },
+        "url": "https://www.officemag.ru/catalog/goods/110086/",
+        "preparation": "Lossless format conversion of the real browser capture."
+      },
+      {
+        "id": "officemag-identity-v2",
+        "source": {
+          "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-identity.png",
+          "bytes": 3706,
+          "sha256": "11046d61b06609d5a3853a0991bb4bd0ff42d6c1183091788bab8ee29881f633"
+        },
+        "public": {
+          "file": "public/images/tender-sources/officemag-identity-v2.webp",
+          "bytes": 1694,
+          "sha256": "e0230391a28b0d6dd912ecca79b2fbadd451e6c5041bbc585c8b6069b5288fa3"
+        },
+        "dimensions": [
+          400,
+          75
+        ],
+        "browserClip": {
+          "x": 15,
+          "y": 175,
+          "width": 400,
+          "height": 75
+        },
+        "url": "https://www.officemag.ru/catalog/goods/110086/",
+        "preparation": "Lossless format conversion of the real browser capture."
+      },
+      {
+        "id": "officemag-product-v2",
+        "source": {
+          "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-product.png",
+          "bytes": 230489,
+          "sha256": "78bb070479de53613172f4aceb899ef6f1c19c618b8aadd3cd10e87fc76b1eef"
+        },
+        "public": {
+          "file": "public/images/tender-sources/officemag-product-v2.webp",
+          "bytes": 176920,
+          "sha256": "cff41f9290ac335d3f1d7eedd1b30652b3bd282544b5d8f98265b5f36431cf82"
+        },
+        "dimensions": [
+          1410,
+          650
+        ],
+        "browserClip": {
+          "x": 15,
+          "y": 475,
+          "width": 1410,
+          "height": 650
+        },
+        "url": "https://www.officemag.ru/catalog/goods/110086/",
+        "preparation": "Lossless format conversion of the real browser capture."
+      },
+      {
+        "id": "space-identity-v2",
+        "sourcePdf": {
+          "file": ".impeccable/cache/tender-price-justification/svetocopy-2026.pdf",
+          "bytes": 1014558,
+          "sha256": "1c05d3f71b1e4f95c98e8bdd75fc752284e039cbedbbdc80b13b1a53831ef30b"
+        },
+        "rendering": {
+          "file": "assets/sources/tender-price-justification/brand-visible-v2/space-identity-v2.png",
+          "bytes": 755164,
+          "sha256": "079fa69d915e12b51f091623d83199cd34ba35c0ca0cbd30d94ad6818c24ae7d"
+        },
+        "public": {
+          "file": "public/images/tender-sources/space-identity-v2.webp",
+          "bytes": 163810,
+          "sha256": "e9dfb2e424e72801d9973da338733ba1c5235f333607e6d611611e592182a131"
+        },
+        "dimensions": [
+          1800,
+          256
+        ],
+        "page": 1,
+        "renderScale": 1.5,
+        "pixelCrop": [
+          1820,
+          50,
+          3650,
+          310
+        ],
+        "renderer": "PyMuPDF 2.2",
+        "preparation": "Exact original PDF excerpt, proportionally downsampled only. No rewriting or image generation."
+      },
+      {
+        "id": "space-price-v2",
+        "sourcePdf": {
+          "file": ".impeccable/cache/tender-price-justification/svetocopy-2026.pdf",
+          "bytes": 1014558,
+          "sha256": "1c05d3f71b1e4f95c98e8bdd75fc752284e039cbedbbdc80b13b1a53831ef30b"
+        },
+        "rendering": {
+          "file": "assets/sources/tender-price-justification/brand-visible-v2/space-price-v2.png",
+          "bytes": 4756527,
+          "sha256": "82b9464c9aea03144075c886432b4c1dfbd2b9b353e4fd4fd029a1d5ae1a2fb1"
+        },
+        "public": {
+          "file": "public/images/tender-sources/space-price-v2.webp",
+          "bytes": 441606,
+          "sha256": "77a3b418474ff3c24d8e26433d2375e2a319203503258e9d82f679576a150c12"
+        },
+        "dimensions": [
+          1800,
+          409
+        ],
+        "page": 1,
+        "renderScale": 1.5,
+        "pixelCrop": [
+          280,
+          1950,
+          3670,
+          2720
+        ],
+        "renderer": "PyMuPDF 2.2",
+        "preparation": "Exact original PDF excerpt, proportionally downsampled only. No rewriting or image generation."
+      }
+    ],
+    "policy": "OfficeMag name and product area are literal fresh Chrome clips of the actual page. Its normal buyer-type popup was dismissed with the existing close button. Space name and price table are exact clips of its unchanged original PDF. Fragments are labeled as source excerpts; complete originals are available in zoom. No source text is generated or rewritten.",
+    "captureHelper": "tools/capture_tender_brands.mjs",
+    "renderHelper": "tools/prepare_tender_identity.py"
+  },
+  "moneyCounter": {
+    "mode": "built-in image_gen",
+    "originalToolOutput": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-e05ccfb4-a94f-4ef0-98da-a42fe8d09125.png",
+    "plate": {
+      "file": "assets/plates/tender-price-justification/money-counter-v1.png",
+      "bytes": 1729000,
+      "sha256": "de773ce403831661fb3482a435869b4a0a48d6ae70537908c908132d49e72198"
+    },
+    "public": {
+      "file": "public/images/tender-money-counter-v1.webp",
+      "bytes": 198094,
+      "sha256": "07e9223c94344e5e0c58ed117e2a0a0ddfb39bc2fcd7c79886fc7a37e3b31cea"
+    },
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "transparent": true,
+    "prompt": "assets/plates/tender-price-justification/money-counter-prompt-v1.txt",
+    "preparation": "Format-only WebP conversion preserving alpha. Generated housing only; no generated source documents.",
+    "display": {
+      "implementation": "Native HTML overlays the blank LCD and reports five observed sources plus the requested OfficeMag/Space result. Four native keys align with the physical buttons.",
+      "rectangle": {
+        "leftPercent": 21.1,
+        "topPercent": 35.1,
+        "widthPercent": 57.5,
+        "heightPercent": 19.5
+      }
+    },
+    "usage": "Standalone photographed housing retained for the narrow/short-screen layout. Wide screens use the integrated grounded stage."
+  },
+  "groundedStage": {
+    "mode": "Built-in image_gen, one opaque reference-guided photograph; format-only WebP conversion",
+    "originalToolOutput": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-92a8a148-e616-422f-ad9e-201e3bb0c4b7.png",
+    "plate": {
+      "file": "assets/plates/tender-price-justification/unified-desk-v4.png",
+      "bytes": 2148161,
+      "sha256": "0a1d08049fd22e21e27240c22b6ee585c448d8625f6310af93e3d63c2f3287fb"
+    },
+    "public": {
+      "file": "public/images/tender-unified-desk-v4.webp",
+      "bytes": 212704,
+      "sha256": "5207ecb91fc01d7926972c548061a90eca4da9e0cab2fe8b60a071b974f439ae"
+    },
+    "dimensions": [
+      1774,
+      887
+    ],
+    "transparent": false,
+    "prompt": {
+      "file": "assets/plates/tender-price-justification/unified-desk-prompt-v4.txt",
+      "bytes": 3112,
+      "sha256": "a9c469ee4a954614693b4bf93c4e1215dfb8ae0e3b7d7c436ce8879a0089deab"
+    },
+    "references": [
+      ".impeccable/review/tender-price-justification/realism-audit-2026-11-30.jpg",
+      "assets/plates/tender-price-justification/grounded-stage-v3.png"
+    ],
+    "surfaces": {
+      "width": 1774,
+      "height": 887,
+      "paper": [
+        [
+          270,
+          359
+        ],
+        [
+          867,
+          361
+        ],
+        [
+          883,
+          743
+        ],
+        [
+          184,
+          733
+        ]
+      ],
+      "display": [
+        [
+          1040,
+          382
+        ],
+        [
+          1435,
+          383
+        ],
+        [
+          1441,
+          480
+        ],
+        [
+          1038,
+          479
+        ]
+      ],
+      "keys": [
+        [
+          1110,
+          505
+        ],
+        [
+          1370,
+          505
+        ],
+        [
+          1370,
+          533
+        ],
+        [
+          1110,
+          533
+        ]
+      ],
+      "receipt": [
+        [
+          1003,
+          751
+        ],
+        [
+          1476,
+          751
+        ],
+        [
+          1489,
+          817
+        ],
+        [
+          1002,
+          816
+        ]
+      ],
+      "labels": {
+        "caption": [
+          252,
+          317,
+          628
+        ],
+        "navigation": [
+          170,
+          813,
+          720
+        ]
+      }
+    },
+    "fitting": "Full-width desktop below the fixed header. Image object-fit: cover, centered; native surface homographies and labels include the same scale and crop offsets. Separate file-tab plane preserves opaque tab colors while document ink uses multiply blending.",
+    "policy": "The tabletop, paper edges, receipt, counter and peripheral props are generated together with a shared camera and light. All source evidence, supplier names, prices, calculation and interactions remain actual browser/PDF pixels or native HTML. No source document is replaced by generated text."
+  },
+  "groundedStageHistory": [
+    {
+      "mode": "built-in image_gen, then built-in alpha-edge refinement",
+      "originalToolOutput": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-eb2effab-7536-4b6b-9053-3bae08098fa1.png",
+      "plate": {
+        "file": "assets/plates/tender-price-justification/grounded-stage-v3.png",
+        "bytes": 1542280,
+        "sha256": "ce952b09342630767a6ef9f1287a54fc11568806dd8091a0b1f7abba7a5733dc"
+      },
+      "public": {
+        "file": "public/images/tender-grounded-stage-v3.webp",
+        "bytes": 209164,
+        "sha256": "a298405c5a150ce114d9878153508f5d1bd25ed9e8b5fd7c85bbd2d948e667fe"
+      },
+      "previousPlate": {
+        "file": "assets/plates/tender-price-justification/grounded-stage-v2.png",
+        "bytes": 1681850,
+        "sha256": "b8037311f3cb5155215813b2772600fcca488fa17b6e3c361bd3d933cd9b0967"
+      },
+      "dimensions": [
+        1774,
+        887
+      ],
+      "transparent": true,
+      "prompts": "assets/plates/tender-price-justification/grounded-stage-prompts-v3.json",
+      "surfaces": {
+        "width": 1774,
+        "height": 887,
+        "paper": [
+          [
+            158,
+            264
+          ],
+          [
+            895,
+            263
+          ],
+          [
+            940,
+            736
+          ],
+          [
+            65,
+            727
+          ]
+        ],
+        "display": [
+          [
+            1107,
+            297
+          ],
+          [
+            1608,
+            299
+          ],
+          [
+            1610,
+            423
+          ],
+          [
+            1105,
+            423
+          ]
+        ],
+        "keys": [
+          [
+            1142,
+            450
+          ],
+          [
+            1389,
+            450
+          ],
+          [
+            1389,
+            485
+          ],
+          [
+            1142,
+            485
+          ]
+        ],
+        "receipt": [
+          [
+            1069,
+            733
+          ],
+          [
+            1616,
+            735
+          ],
+          [
+            1635,
+            835
+          ],
+          [
+            1061,
+            834
+          ]
+        ],
+        "logicalSurfaces": {
+          "paper": [
+            900,
+            610
+          ],
+          "display": [
+            560,
+            140
+          ],
+          "keys": [
+            450,
+            55
+          ],
+          "receipt": [
+            620,
+            100
+          ]
+        },
+        "asset": "/images/tender-grounded-stage-v3.webp",
+        "desktopQuery": "(min-width: 1101px) and (min-height: 700px)"
+      },
+      "surfaceProvenance": "Measured original-plate pixel quadrilaterals. src/tender-grounded.js reuses the existing projectToSurface helper to map native source ink, LCD text, physical keys and receipt into the photographed planes. Source images are unchanged, and their complete originals remain available in the modal.",
+      "preparation": "Format-only WebP conversion preserving alpha. One photograph supplies the blank flat paper stack, counter, blank receipt, shared camera, lighting and contact/cast shadows. No source names, screenshots, quotations or result text are generated."
+    }
+  ]
+}

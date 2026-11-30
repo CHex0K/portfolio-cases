@@ -1,0 +1,174 @@
+{
+  "id": "officemag",
+  "url": "https://www.officemag.ru/catalog/goods/110086/",
+  "capturedAt": "2026-11-29T18:34:34.566Z",
+  "timezone": "Europe/Moscow",
+  "viewport": {
+    "width": 1440,
+    "height": 1500
+  },
+  "deviceScaleFactor": 1,
+  "scrollY": 0,
+  "clip": {
+    "x": 15,
+    "y": 160,
+    "width": 1410,
+    "height": 1050
+  },
+  "fragments": [
+    {
+      "id": "identity",
+      "file": "officemag-identity.png",
+      "clip": {
+        "x": 15,
+        "y": 175,
+        "width": 400,
+        "height": 75
+      }
+    },
+    {
+      "id": "product",
+      "file": "officemag-product.png",
+      "clip": {
+        "x": 15,
+        "y": 475,
+        "width": 1410,
+        "height": 650
+      }
+    }
+  ],
+  "httpStatus": 200,
+  "title": "Бумага офисная А4, 80 г/м2, 500 л., марка С, SVETOCOPY CLASSIC, Россия, 146% (CIE) - купить на cайте ОфисМаг. Недорого, доставка.",
+  "identity": [
+    {
+      "src": "https://upload.s3.officemag.ru/rk/ee7/ee73babb2a89fbb992129c8b660cc569/pribory.png",
+      "alt": "Одноразовые столовые приборами WELDAY",
+      "rect": {
+        "x": 450.875,
+        "y": 587.625,
+        "width": 310,
+        "height": 60,
+        "top": 587.625,
+        "right": 760.875,
+        "bottom": 647.625,
+        "left": 450.875
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/rk/38b/38b7c50e236d1ab52c2d716dd140055e/310kh60_NV_kantstovary.gif",
+      "alt": "Канц. товары! ",
+      "rect": {
+        "x": 778.53125,
+        "y": 587.625,
+        "width": 310,
+        "height": 60,
+        "top": 587.625,
+        "right": 1088.53125,
+        "bottom": 647.625,
+        "left": 778.53125
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/rk/2d8/2d80b7d31d3121fd0b962f704898e415/spetstsena.gif",
+      "alt": "Зарегистрируйся и получи! ",
+      "rect": {
+        "x": 1106.171875,
+        "y": 587.625,
+        "width": 310,
+        "height": 60,
+        "top": 587.625,
+        "right": 1416.171875,
+        "bottom": 647.625,
+        "left": 1106.171875
+      }
+    },
+    {
+      "src": "https://www.officemag.ru/catalog/goods/110086/",
+      "alt": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/iblock/5ea/Kak-povysit-kachestvo-pechati_.jpeg",
+      "alt": "Как повысить качество печати: рекомендации по хранению и использованию бумаги А4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/iblock/ef4/Bumaga-a4_-kak-vybrat-i-zakazat.jpeg",
+      "alt": "Бумага А4 оптом от производителя: как выбрать и заказать?",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/uf/37a/PP.jpeg",
+      "alt": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/uf/c01/Beryezka.jpeg",
+      "alt": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    {
+      "src": "https://upload.s3.officemag.ru/uf/e31/e31602fb54fbc74fa5bafa7b97d01a11/EASUZ.jpeg",
+      "alt": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    }
+  ],
+  "file": "assets/sources/tender-price-justification/brand-visible-v2/officemag-header-and-price.png",
+  "bytes": 322277,
+  "sha256": "79f032a27db1412fdbe1951c213ac1f4a908c3558ad1a63459476c9965a02b17",
+  "preparation": "Actual Chrome screenshot at the top of the product page, with original shop header and product price. No DOM or text changes."
+}

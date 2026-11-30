@@ -1,0 +1,268 @@
+{
+  "caseId": "case-33",
+  "title": "Автоматическое тегирование видеоконтента для Rutube",
+  "media": {
+    "file": "public/media/video-tagging/five-scenes.mp4",
+    "bytes": 4240875,
+    "sha256": "5471dcb44e2cf6cbdbc156a4e37b92433337065213375c0bb2b578830499f747",
+    "duration": 30.0,
+    "width": 960,
+    "height": 540,
+    "hasAudio": false
+  },
+  "mediaDerivation": "Five six-second public stock excerpts in the recorded order, normalized to 960x540 at 25 fps and joined without transitions. Silent editorial montage assembled for this local interface; not source footage or inference from the original project.",
+  "dataProvenance": "Five authored categories and paths, ten manually inspected visual evidence cues. All intervals come from the prepared edit. No production taxonomy, running classifier, probabilities, quality scores or measured business results are claimed. Original source case attribution and qualified scenario remain in its dialog.",
+  "sources": [
+    {
+      "key": "sport",
+      "sourcePage": "https://www.pexels.com/video/female-athlete-warming-up-on-a-running-track-8459963/",
+      "author": "Mikhail Nilov",
+      "license": "https://www.pexels.com/license/",
+      "downloadMethod": "yt-dlp using the official public download redirect to videos.pexels.com; no account session",
+      "source": {
+        "file": ".impeccable/cache/video-tagging/sport-source.mp4",
+        "bytes": 5673770,
+        "sha256": "1392636a1c3dae16a4dcc04baa0b816e4b3a561526c4ec7b6b702b12565389fc"
+      },
+      "sourceDuration": 9.2,
+      "sourceExcerpt": [
+        0,
+        6
+      ],
+      "preparedClip": {
+        "file": ".impeccable/cache/video-tagging/sport-prepared.mp4",
+        "bytes": 497982,
+        "sha256": "a39f495ffd1e59929ada1313b0519b392c409da98b73ae90d624c5fa1a80eabf"
+      },
+      "frames": [
+        {
+          "file": "public/media/video-tagging/sport-1.webp",
+          "bytes": 7116,
+          "sha256": "533e7f25769088580f1e79ca043ce294a0ddf71500bfa80530e009b412febf05",
+          "clipTime": 1.0
+        },
+        {
+          "file": "public/media/video-tagging/sport-2.webp",
+          "bytes": 10040,
+          "sha256": "bf3bb95efab03bf8d821484064e5ffb6359bf47635457ef79c5ac2969827f757",
+          "clipTime": 4.0
+        }
+      ],
+      "publicDownloadUrl": "https://videos.pexels.com/video-files/8459963/8459963-hd_1920_1080_25fps.mp4",
+      "retrievedOn": "2026-11-29"
+    },
+    {
+      "key": "travel",
+      "sourcePage": "https://www.pexels.com/video/a-group-of-people-walking-down-a-city-street-27546197/",
+      "author": "Sururi Ballıdağ",
+      "license": "https://www.pexels.com/license/",
+      "downloadMethod": "yt-dlp using the official public download redirect to videos.pexels.com; no account session",
+      "source": {
+        "file": ".impeccable/cache/video-tagging/travel-source.mp4",
+        "bytes": 119520325,
+        "sha256": "c0ae8603d216c1b065261341bd2a0ebf1bf66e06c8b74f1021ecfe3ca0f8cd70"
+      },
+      "sourceDuration": 16.81337,
+      "sourceExcerpt": [
+        0,
+        6
+      ],
+      "preparedClip": {
+        "file": ".impeccable/cache/video-tagging/travel-prepared.mp4",
+        "bytes": 1962459,
+        "sha256": "6dc14d10e9158140e361259b44a65ff29f84c8780e553cff6c0ceba439844f81"
+      },
+      "frames": [
+        {
+          "file": "public/media/video-tagging/travel-1.webp",
+          "bytes": 60312,
+          "sha256": "af4d9ff15935bf988d861f7ee2c434959eebbfe7cc6ae40a006d5c0cdc4b913b",
+          "clipTime": 1.0
+        },
+        {
+          "file": "public/media/video-tagging/travel-2.webp",
+          "bytes": 45186,
+          "sha256": "fc371f1a15bbb73818cdd19808ded91f1f146a26d4cf13adaf7ca3ee85145e0e",
+          "clipTime": 4.0
+        }
+      ],
+      "publicDownloadUrl": "https://videos.pexels.com/video-files/27546197/12164290_3840_2160_30fps.mp4",
+      "retrievedOn": "2026-11-29"
+    },
+    {
+      "key": "food",
+      "sourcePage": "https://www.pexels.com/video/food-preparation-1341925/",
+      "author": "BuildWith Angga",
+      "license": "https://www.pexels.com/license/",
+      "downloadMethod": "yt-dlp using the official public download redirect to videos.pexels.com; no account session",
+      "source": {
+        "file": ".impeccable/cache/video-tagging/food-source.mp4",
+        "bytes": 16674489,
+        "sha256": "abce34edd2628e51d35b1e613910b1b46259da65b941df50022c91e8e7c5e59d"
+      },
+      "sourceDuration": 35.135,
+      "sourceExcerpt": [
+        0,
+        6
+      ],
+      "preparedClip": {
+        "file": ".impeccable/cache/video-tagging/food-prepared.mp4",
+        "bytes": 319267,
+        "sha256": "97192fefa00acebd2fc828abf4be773c01455539d9377455e19496ecd0b105c4"
+      },
+      "frames": [
+        {
+          "file": "public/media/video-tagging/food-1.webp",
+          "bytes": 9276,
+          "sha256": "c46b1e6d80036b98a491c76c12f65693a15637c85c8a9f5add36c0ee937896a5",
+          "clipTime": 1.0
+        },
+        {
+          "file": "public/media/video-tagging/food-2.webp",
+          "bytes": 10016,
+          "sha256": "5edf2109991fc97ea3746c1f99e76c8e017ce8077062b016e765febacfc80b83",
+          "clipTime": 4.0
+        }
+      ],
+      "publicDownloadUrl": "https://videos.pexels.com/video-files/1341925/1341925-hd_1920_1080_30fps.mp4",
+      "retrievedOn": "2026-11-29"
+    },
+    {
+      "key": "music",
+      "sourcePage": "https://www.pexels.com/video/person-playing-piano-7571454/",
+      "author": "Mikhail Nilov",
+      "license": "https://www.pexels.com/license/",
+      "downloadMethod": "yt-dlp using the official public download redirect to videos.pexels.com; no account session",
+      "source": {
+        "file": ".impeccable/cache/video-tagging/music-source.mp4",
+        "bytes": 9026846,
+        "sha256": "5b18d2a3ba81a0186a96892ff28ca26802420d3e425f7b8324c1d5210ca3471f"
+      },
+      "sourceDuration": 17.36,
+      "sourceExcerpt": [
+        0,
+        6
+      ],
+      "preparedClip": {
+        "file": ".impeccable/cache/video-tagging/music-prepared.mp4",
+        "bytes": 593869,
+        "sha256": "9cbdc27950e3090942c319bc5d9d79b94af3f4797663dd3aa7eb0d9cca55a974"
+      },
+      "frames": [
+        {
+          "file": "public/media/video-tagging/music-1.webp",
+          "bytes": 21886,
+          "sha256": "e5008a2de6b080255163594ea3fd9e6b4a1901c4519243a328ec1d5c20dde0ec",
+          "clipTime": 1.0
+        },
+        {
+          "file": "public/media/video-tagging/music-2.webp",
+          "bytes": 22488,
+          "sha256": "10fe4f5280ce3dda87236a7266596f9c11dc43e0e3a921cde5ad79fa24ee50c5",
+          "clipTime": 4.0
+        }
+      ],
+      "publicDownloadUrl": "https://videos.pexels.com/video-files/7571454/7571454-hd_1920_1080_25fps.mp4",
+      "retrievedOn": "2026-11-29"
+    },
+    {
+      "key": "technology",
+      "sourcePage": "https://www.pexels.com/video/person-walking-outdoors-while-using-her-cellphone-5665074/",
+      "author": "Taryn Elliott",
+      "license": "https://www.pexels.com/license/",
+      "downloadMethod": "yt-dlp using the official public download redirect to videos.pexels.com; no account session",
+      "source": {
+        "file": ".impeccable/cache/video-tagging/technology-source.mp4",
+        "bytes": 4377345,
+        "sha256": "5292c2b1a97ec5b0a0e121d2e479b4c9f780e0a396d8e780147862d190f0b835"
+      },
+      "sourceDuration": 6.96,
+      "sourceExcerpt": [
+        0,
+        6
+      ],
+      "preparedClip": {
+        "file": ".impeccable/cache/video-tagging/technology-prepared.mp4",
+        "bytes": 870586,
+        "sha256": "c749d51f4da0f88d5634ae2ffb30c364ba89f479aa38f645b73351a6ed47930a"
+      },
+      "frames": [
+        {
+          "file": "public/media/video-tagging/technology-1.webp",
+          "bytes": 7974,
+          "sha256": "18d098f48a808ca2bdb0a23951adad8368debb2fb4643670b8204d94394eb373",
+          "clipTime": 1.0
+        },
+        {
+          "file": "public/media/video-tagging/technology-2.webp",
+          "bytes": 7324,
+          "sha256": "a12ee8debad767a4b44698e1bd2af8dfd46248e9e94c8c4fcb688fb113460173",
+          "clipTime": 4.0
+        }
+      ],
+      "publicDownloadUrl": "https://videos.pexels.com/video-files/5665074/5665074-hd_1920_1080_25fps.mp4",
+      "retrievedOn": "2026-11-29"
+    }
+  ],
+  "generationMode": "built-in image_gen",
+  "prompt": "Use case: compositing.\nAsset type: full-bleed photographic background for a sophisticated video classification portfolio case, landscape 16:9.\nInput images 1 through 5 are reference stills from the exact five source videos. Use their visible subjects in the SAME LEFT-TO-RIGHT ORDER: 1 outdoor female runner, 2 busy Istanbul pedestrian street, 3 hands cutting vegetables, 4 hands on piano keyboard, 5 close-up of hands using a smartphone. These are visual references, not an interface screenshot to copy.\nPrimary request: a cinematic five-way split-screen, like an editorial opening frame of a documentary about ordinary life. Five tall neighboring photographic areas cover the ENTIRE canvas from top to bottom with crisp mostly vertical seams and slight alternating diagonal cuts. Each panel has a different immersive close-cropped moment from its reference footage. All five topics must remain identifiable above and below a foreground interface that will be added later in HTML. No central rectangle, frame or empty area. No repeated photos.\nComposition: each panel occupies approximately one fifth of the image width. The subjects should be large, with the running woman in the first panel, the street extending in perspective in the second, a knife and red/green vegetables in the third, piano hands and black-and-white keys in the fourth, a smartphone and its user's hands in the fifth. Keep real photographic texture and natural human anatomy. An editorial still collage, NOT a retro desk or physical paper prints.\nColor: a restrained distinct color grade for each region, left to right: soft coral-red #ef8275, sky-blue #77b5ee, warm amber #e9bb61, lavender #ba9fea, mint-teal #74cbb1. Preserve the recognizable natural subjects under these color casts. Dark graphite shadows throughout, sophisticated low-key lighting and controlled saturation, no neon. The central and lower-middle regions may be quieter/darker behind native controls, but keep all five photographic areas continuous.\nConstraints: NO text, category labels, logos, numbers, UI, charts, diagrams, borders, white blocks, play buttons, watermarks, generated dashboards, cameras or additional props. Not illustration, not 3D render, not a generic AI collage. One clean realistic photographic background, all five image regions visible with their assigned colors.",
+  "referenceImages": [
+    "public/media/video-tagging/sport-1.webp",
+    "public/media/video-tagging/travel-1.webp",
+    "public/media/video-tagging/food-1.webp",
+    "public/media/video-tagging/music-1.webp",
+    "public/media/video-tagging/technology-1.webp"
+  ],
+  "background": {
+    "generatedSource": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-76b72369-5be3-48ab-8fb6-094b34a89368.png",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "derivation": "Format-only WebP conversion; no compositing or retouching after generation. A native registered SVG layer supplies category colors and highlighting.",
+    "original": {
+      "file": "assets/plates/video-tagging/world.png",
+      "bytes": 2076315,
+      "sha256": "38d3209d5af37f1e264ec9a028cc3f88cfda000b40fc085c88f354fef21fe133"
+    },
+    "public": {
+      "file": "public/images/video-tagging-world.webp",
+      "bytes": 143592,
+      "sha256": "689669e1c3e018f06fda96fb66838d2ed51afce5f7cb849b57ae2015d00aa305"
+    }
+  },
+  "palette": {
+    "sport": "#ef8275",
+    "travel": "#77b5ee",
+    "food": "#e9bb61",
+    "music": "#ba9fea",
+    "technology": "#74cbb1"
+  },
+  "interface": {
+    "source": [
+      "src/video-tagging.js",
+      "src/video-tagging.css",
+      "src/data/video-tagging.js"
+    ],
+    "taxonomy": "Five authored top-level classes, each with an intermediate class and a leaf. All five apply to the complete edited video; the selected path follows the current interval.",
+    "evidence": "Ten consecutive three-second intervals, manually inspected in the moving source footage and captured frames. No classifier inference, probabilities or measured accuracy.",
+    "backgroundOverlay": {
+      "viewBox": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "fit": "xMidYMid slice",
+      "polygons": [
+        "0,0 387,0 248,941 0,941",
+        "387,0 714,0 604,941 248,941",
+        "714,0 1054,0 936,941 604,941",
+        "1054,0 1394,0 1265,941 936,941",
+        "1394,0 1672,0 1672,941 1265,941"
+      ]
+    },
+    "mobileBackground": "Five stacked actual source-frame images, object-fit cover, with matching native category tints.",
+    "verification": ".impeccable/review/video-tagging-qa.json"
+  }
+}

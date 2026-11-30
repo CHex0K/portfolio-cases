@@ -1,0 +1,291 @@
+{
+  "case": "case-20",
+  "slug": "unauthorized-trade",
+  "revision": 2,
+  "provenance": "Two user-supplied recordings of their algorithm. Drive metadata and authenticated raw fetch were used; no sharing changes.",
+  "preparation": "Camera pane cropped from the screen recording. Editor/restart intervals removed with a single continuous excerpt per file. Original frame order, burned-in red rectangles and audio preserved. No new detections, confidence scores or accuracy claims.",
+  "originals": "Complete unmodified source recordings remain in the ignored task cache and on the user's Drive. Only camera excerpts are public assets.",
+  "detailStills": "Source pixels surrounding the existing red rectangle, not generated evidence. The rectangle locator is a preparation helper, not the original CV model.",
+  "playback": {
+    "autoplay": false,
+    "initialVolume": 0.05,
+    "pauseOffscreen": true,
+    "pauseWhenHidden": true
+  },
+  "recordings": [
+    {
+      "id": "embankment",
+      "source": {
+        "file": ".impeccable/cache/unauthorized-trade/CARDS_demo_01.mp4",
+        "bytes": 23287834,
+        "sha256": "10d37d2a04b5463c7e97f4207db397030fe220ecfa4a2f2572e56d89d9a8473e",
+        "driveId": "1PR6TCY0kiab82wXvxbbNeZv_b69RvO2k",
+        "url": "https://drive.google.com/file/d/1PR6TCY0kiab82wXvxbbNeZv_b69RvO2k/view"
+      },
+      "sourceRecordingRange": [
+        14.0,
+        41.35
+      ],
+      "sourceCrop": {
+        "x": 620,
+        "y": 90,
+        "width": 934,
+        "height": 702
+      },
+      "video": {
+        "file": "public/media/unauthorized-trade/embankment.mp4",
+        "bytes": 7700079,
+        "sha256": "fc2151c68c3179f2438bb9f9282d771e4f89827df9bb66f8448813a65e1b8e5f",
+        "probe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 934,
+              "height": 702
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio"
+            }
+          ],
+          "format": {
+            "duration": "27.366341"
+          }
+        }
+      },
+      "frames": [
+        {
+          "file": "public/media/unauthorized-trade/embankment-01.webp",
+          "bytes": 143532,
+          "sha256": "5ceda2b1fd8aeb72a98886564c0acc6c594b8f34df2de734a484d4c42481c5fa",
+          "time": 0.25,
+          "sourceRecordingTime": 14.25,
+          "detail": {
+            "file": "public/media/unauthorized-trade/embankment-detail.webp",
+            "bytes": 22148,
+            "sha256": "c5cbe8fbc52d562ca669fe620182434dbd76c8150de1ef5efa0df6a3a5f7dac5",
+            "originalRectangle": [
+              236,
+              432,
+              362,
+              562
+            ],
+            "crop": [
+              175,
+              373,
+              422,
+              620
+            ]
+          }
+        },
+        {
+          "file": "public/media/unauthorized-trade/embankment-02.webp",
+          "bytes": 137052,
+          "sha256": "a241403d831515ffa8ba1b7cd46277ab496eb73c99bb2d42bb4950cb65edaca7",
+          "time": 5.25,
+          "sourceRecordingTime": 19.25
+        },
+        {
+          "file": "public/media/unauthorized-trade/embankment-03.webp",
+          "bytes": 144824,
+          "sha256": "dd6a61e2737e00109e9896e68b600a25a07f13a66bd041fff430280b5bb67a4c",
+          "time": 16.25,
+          "sourceRecordingTime": 30.25
+        },
+        {
+          "file": "public/media/unauthorized-trade/embankment-04.webp",
+          "bytes": 145496,
+          "sha256": "6d32497cfdaf226f8ac2491a38b86ec71825772bd08d84a80972cc97cc6ad1f9",
+          "time": 25.25,
+          "sourceRecordingTime": 39.25
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "source": {
+        "file": ".impeccable/cache/unauthorized-trade/CARDS_demo_02.mp4",
+        "bytes": 17647602,
+        "sha256": "5f5ca5d03e9ebfbd3d49696e68f388a814fc69a0a18b5589abf350fbe3d69a7a",
+        "driveId": "1IrT858IODA77qciGvAwUqWeiW-asuKY4",
+        "url": "https://drive.google.com/file/d/1IrT858IODA77qciGvAwUqWeiW-asuKY4/view"
+      },
+      "sourceRecordingRange": [
+        22.5,
+        41.0
+      ],
+      "sourceCrop": {
+        "x": 620,
+        "y": 90,
+        "width": 934,
+        "height": 702
+      },
+      "video": {
+        "file": "public/media/unauthorized-trade/square.mp4",
+        "bytes": 1824407,
+        "sha256": "b70a6bd40dce395bf9e0188646b2297eac5f8f9022f1e4269f43c8b5d3ef97be",
+        "probe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 934,
+              "height": 702
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio"
+            }
+          ],
+          "format": {
+            "duration": "18.500000"
+          }
+        }
+      },
+      "frames": [
+        {
+          "file": "public/media/unauthorized-trade/square-01.webp",
+          "bytes": 229164,
+          "sha256": "75a409cbe04d6a2060683879b044aac407cef35f99759e426d3d58be72f45d40",
+          "time": 0.5,
+          "sourceRecordingTime": 23.0,
+          "detail": {
+            "file": "public/media/unauthorized-trade/square-detail.webp",
+            "bytes": 31354,
+            "sha256": "e55e6d1a9080ed5c5e293090f10cbabe8d45f4caf96c10d6a690345a4314ca1e",
+            "originalRectangle": [
+              482,
+              166,
+              536,
+              248
+            ],
+            "crop": [
+              431,
+              129,
+              586,
+              284
+            ]
+          }
+        },
+        {
+          "file": "public/media/unauthorized-trade/square-02.webp",
+          "bytes": 229276,
+          "sha256": "d1f0539157a4f47cf04c7ee0d17de7ff3bf8c6e9fa6ca5e280405e509e16a5a7",
+          "time": 1.5,
+          "sourceRecordingTime": 24.0
+        },
+        {
+          "file": "public/media/unauthorized-trade/square-03.webp",
+          "bytes": 229490,
+          "sha256": "5f67a3dc38b5c75f45526bb308a452c336507e8c040f5222c2acc6175f9e56ce",
+          "time": 2.5,
+          "sourceRecordingTime": 25.0
+        },
+        {
+          "file": "public/media/unauthorized-trade/square-04.webp",
+          "bytes": 229628,
+          "sha256": "c8a96cf1089e9ad4f75aa1eb66374103d18c4ed5c3ea61889d841dd1284b1f1c",
+          "time": 4.0,
+          "sourceRecordingTime": 26.5
+        }
+      ]
+    }
+  ],
+  "background": {
+    "mode": "built-in image_gen, cleanup edit of user-selected Panoramic Console",
+    "originalToolOutput": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-cc724c93-6ffd-4e42-a508-827bf8002411.png",
+    "selectedConcept": {
+      "file": "assets/plates/unauthorized-trade/panoramic-selected-v1.png",
+      "bytes": 2274625,
+      "sha256": "54a6518beacd0733e4ef5b4c31cd3836953546d341702fedffdce20d62438dbe",
+      "prompt": "assets/plates/unauthorized-trade/panoramic-selected-v1.txt",
+      "selection": "Explicitly chosen by user",
+      "references": [
+        "public/media/unauthorized-trade/embankment-01.webp",
+        "public/media/unauthorized-trade/square-01.webp",
+        ".impeccable/review/unauthorized-trade/embankment-desktop.png"
+      ]
+    },
+    "plate": {
+      "file": "assets/plates/unauthorized-trade/panoramic-room-v2.png",
+      "bytes": 1769096,
+      "sha256": "9325f9dc3ccc16895a3e1d1576e38ddb41fa827d485bb5c7b06aea562afb8e51"
+    },
+    "public": {
+      "file": "public/images/trade-panorama-room-v2.webp",
+      "bytes": 172756,
+      "sha256": "f3e99eb5b4a6fd5be3db080a4a989f60dab7e5a0528c88f419b3f56dbc9f247c"
+    },
+    "dimensions": [
+      1672,
+      941
+    ],
+    "prompt": "assets/plates/unauthorized-trade/panoramic-cleanup-v2.txt",
+    "preparation": "Built-in image edit removed website copy and all four screen interiors, preserving room and monitor positions. Format-only WebP conversion. Real native video/UI overlays are registered to these empty screen planes.",
+    "registration": {
+      "source": "src/data/unauthorized-trade.js, tradeRoomLayout",
+      "coordinateSystem": [
+        1672,
+        941
+      ],
+      "console": {
+        "left": 552,
+        "top": 373,
+        "width": 996,
+        "height": 380
+      },
+      "embankment": {
+        "left": 500,
+        "top": 79,
+        "width": 357,
+        "height": 202
+      },
+      "square": {
+        "left": 899,
+        "top": 79,
+        "width": 360,
+        "height": 202
+      },
+      "standby": {
+        "left": 1304,
+        "top": 79,
+        "width": 345,
+        "height": 202
+      }
+    }
+  },
+  "backgroundHistory": [
+    {
+      "mode": "built-in image_gen",
+      "originalToolOutput": "C:\\Users\\alexz\\.codex\\generated_images\\01a21767-a5ec-7fb1-909a-bb19eea9c58f\\exec-f33b1e34-7cd6-41c0-8431-5c53e8c64434.png",
+      "plate": {
+        "file": "assets/plates/unauthorized-trade/monitoring-world-v1.png",
+        "bytes": 1971012,
+        "sha256": "7f67dd7f256113e34d9680571039cbcdc977693e457c936f644f54e0f6c6fd5c"
+      },
+      "public": {
+        "file": "public/images/trade-monitoring-world.webp",
+        "bytes": 125988,
+        "sha256": "dfa766743c2022a2ab42d51c70216a70791fdd6abb3132d07f81694d5d66aaa5"
+      },
+      "dimensions": [
+        1672,
+        941
+      ],
+      "prompt": "assets/plates/unauthorized-trade/prompt.txt",
+      "preparation": "Format-only WebP conversion, no retouching. Native interactive interface is HTML/CSS, camera footage is supplied by user."
+    }
+  ],
+  "presentation": {
+    "concept": "Panoramic Console",
+    "nativeInterface": "Main working player, synchronized wall and inspector selectors, source keyframes and first-frame object details.",
+    "wallPreviews": "Two actual supplied recordings, lazy loaded and silent. They only play after manual main-player start, pause together with it, and do not imply a live feed. Third standby screen is decorative.",
+    "responsive": "Single registered photographic coordinate plane on desktops above 1100px. Phones and tablets use a native stacked console with preserved source-video proportions.",
+    "processCaption": "Removed and remains absent."
+  }
+}

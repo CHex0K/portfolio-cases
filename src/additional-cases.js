@@ -1,8 +1,12 @@
 import { additionalCaseGroups, additionalCaseCount } from './data/additional-cases.js';
 import { escapeHtml } from './utils.js';
 import { renderVideoEntities } from './video-entities.js';
+import { renderSemanticVideoSearch } from './semantic-video-search.js';
+import { renderVideoTagging } from './video-tagging.js';
+import { renderUnauthorizedTrade } from './unauthorized-trade.js';
+import { renderTenderPricing } from './tender-pricing.js';
 
-const caseRenderers = { 'case-11': renderVideoEntities };
+const caseRenderers = { 'case-11': renderVideoEntities, 'case-19': renderSemanticVideoSearch, 'case-20': renderUnauthorizedTrade, 'case-23': renderTenderPricing, 'case-33': renderVideoTagging };
 
 function renderCaseSlot(project) {
   if (caseRenderers[project.id]) return caseRenderers[project.id](project);

@@ -1,0 +1,118 @@
+{
+  "mode": "Built-in image_gen, one opaque reference-guided photograph; format-only WebP conversion",
+  "originalToolOutput": "C:/Users/alexz/.codex/generated_images/01a21767-a5ec-7fb1-909a-bb19eea9c58f/exec-92a8a148-e616-422f-ad9e-201e3bb0c4b7.png",
+  "plate": {
+    "file": "assets/plates/tender-price-justification/unified-desk-v4.png",
+    "bytes": 2148161,
+    "sha256": "0a1d08049fd22e21e27240c22b6ee585c448d8625f6310af93e3d63c2f3287fb"
+  },
+  "public": {
+    "file": "public/images/tender-unified-desk-v4.webp",
+    "bytes": 212704,
+    "sha256": "5207ecb91fc01d7926972c548061a90eca4da9e0cab2fe8b60a071b974f439ae"
+  },
+  "dimensions": [
+    1774,
+    887
+  ],
+  "transparent": false,
+  "prompt": {
+    "file": "assets/plates/tender-price-justification/unified-desk-prompt-v4.txt",
+    "bytes": 3112,
+    "sha256": "a9c469ee4a954614693b4bf93c4e1215dfb8ae0e3b7d7c436ce8879a0089deab"
+  },
+  "references": [
+    ".impeccable/review/tender-price-justification/realism-audit-2026-11-30.jpg",
+    "assets/plates/tender-price-justification/grounded-stage-v3.png"
+  ],
+  "surfaces": {
+    "width": 1774,
+    "height": 887,
+    "paper": [
+      [
+        270,
+        359
+      ],
+      [
+        867,
+        361
+      ],
+      [
+        883,
+        743
+      ],
+      [
+        184,
+        733
+      ]
+    ],
+    "display": [
+      [
+        1040,
+        382
+      ],
+      [
+        1435,
+        383
+      ],
+      [
+        1441,
+        480
+      ],
+      [
+        1038,
+        479
+      ]
+    ],
+    "keys": [
+      [
+        1110,
+        505
+      ],
+      [
+        1370,
+        505
+      ],
+      [
+        1370,
+        533
+      ],
+      [
+        1110,
+        533
+      ]
+    ],
+    "receipt": [
+      [
+        1003,
+        751
+      ],
+      [
+        1476,
+        751
+      ],
+      [
+        1489,
+        817
+      ],
+      [
+        1002,
+        816
+      ]
+    ],
+    "labels": {
+      "caption": [
+        252,
+        317,
+        628
+      ],
+      "navigation": [
+        170,
+        813,
+        720
+      ]
+    }
+  },
+  "fitting": "Full-width desktop below the fixed header. Image object-fit: cover, centered; native surface homographies and labels include the same scale and crop offsets. Separate file-tab plane preserves opaque tab colors while document ink uses multiply blending.",
+  "policy": "The tabletop, paper edges, receipt, counter and peripheral props are generated together with a shared camera and light. All source evidence, supplier names, prices, calculation and interactions remain actual browser/PDF pixels or native HTML. No source document is replaced by generated text."
+}

@@ -1,0 +1,73 @@
+.tender-physical-stage { display: none; }
+
+/* The entire desktop is one opaque photograph. Native ink follows its cover crop. */
+.chapter.tender-pricing[data-grounded='true'] { display: block; padding: 0; background: #5a5b48; }
+.tender-pricing[data-grounded='true'] .tender-world { position: relative; width: 100%; height: 100%; margin: 0; }
+.tender-pricing[data-grounded='true'] .tender-case-copy { position: absolute; z-index: 4; top: clamp(92px, 9svh, 118px); left: 50%; width: min(1800px, calc(100% - var(--gutter) * 2)); margin: 0; transform: translateX(-50%); align-items: start; }
+.tender-pricing[data-grounded='true'] .tender-case-stage {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: calc(100% - 60px);
+  aspect-ratio: auto;
+  margin: 0;
+  isolation: isolate;
+}
+.tender-pricing[data-grounded='true'][data-grounded-ready='false'] .tender-case-stage { opacity: 0; }
+.tender-pricing[data-grounded='true'] .tender-physical-stage { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center; pointer-events: none; }
+.tender-pricing[data-grounded='true'] .tender-archive,
+.tender-pricing[data-grounded='true'] .tender-source-stack,
+.tender-pricing[data-grounded='true'] .tender-counter-column,
+.tender-pricing[data-grounded='true'] .tender-counter-machine { display: contents; filter: none; }
+.tender-pricing[data-grounded='true'] .tender-counter-housing { display: none; }
+.tender-pricing[data-grounded='true'] .tender-paper-deck,
+.tender-pricing[data-grounded='true'] .tender-counter-display,
+.tender-pricing[data-grounded='true'] .tender-machine-keys,
+.tender-pricing[data-grounded='true'] .tender-calculation-slip {
+  position: absolute;
+  inset: auto;
+  top: 0;
+  left: 0;
+  min-height: 0;
+  margin: 0;
+  transform-origin: 0 0;
+}
+.tender-pricing[data-grounded='true'] .tender-paper-deck { z-index: 2; isolation: auto; mix-blend-mode: multiply; }
+.tender-pricing[data-grounded='true'] .tender-paper { inset: 0; padding: 22px 27px 18px; border: 0; border-radius: 0; box-shadow: none; background: transparent; transform: none; transition: none; }
+.tender-pricing[data-grounded='true'] .tender-paper[data-active='false'] { visibility: hidden; }
+.tender-pricing[data-grounded='true'] .tender-paper-header { font-size: 13px; padding-bottom: 11px; }
+.tender-pricing[data-grounded='true'] .tender-document-proof { background: transparent; }
+.tender-pricing[data-grounded='true'] .tender-proof-identity { height: 58px; }
+.tender-pricing[data-grounded='true'] .tender-paper-space .tender-proof-identity { max-height: 90px; }
+.tender-pricing[data-grounded='true'] .tender-paper-price > strong { font-size: 29px; }
+.tender-pricing[data-grounded='true'] .tender-paper-stamp { font-size: 13px; }
+.tender-pricing[data-grounded='true'] .tender-paper-note { font-size: 14px; min-height: 36px; margin: 9px 0 12px; }
+.tender-pricing[data-grounded='true'] .tender-paper-footer { font-size: 12px; }
+.tender-pricing[data-grounded='true'] .tender-document-tabs { width: 106px; top: 0; left: 0; right: auto; gap: 8px; transform-origin: 0 0; }
+.tender-pricing[data-grounded='true'] .tender-document-tabs button { min-height: 47px; font-size: 12px; box-shadow: 1px 1px 2px #22321524; }
+.tender-pricing[data-grounded='true'] .tender-document-tabs button > span { font-size: 10px; }
+.tender-pricing[data-grounded='true'] .tender-document-tabs [aria-pressed='true'] { transform: translateX(4px); }
+.tender-pricing[data-grounded='true'] .tender-archive-caption { position: absolute; left: 14%; top: 35%; width: 35%; margin: 0; padding: 0; }
+.tender-pricing[data-grounded='true'] .tender-document-navigation { position: absolute; left: 10%; top: 93%; width: 40%; padding: 0; }
+.tender-pricing[data-grounded='true'] .tender-counter-display { z-index: 2; padding: 11px 16px; gap: 14px; }
+.tender-pricing[data-grounded='true'] .tender-counter-count > span,
+.tender-pricing[data-grounded='true'] .tender-counter-winners > span { font-size: 13px; }
+.tender-pricing[data-grounded='true'] .tender-counter-count > strong { font-size: 64px; }
+.tender-pricing[data-grounded='true'] .tender-counter-count > strong small { font-size: 12px; }
+.tender-pricing[data-grounded='true'] .tender-counter-winners button { font-size: 25px; }
+.tender-pricing[data-grounded='true'] .tender-machine-keys { z-index: 3; }
+.tender-pricing[data-grounded='true'] .tender-machine-keys button { font-size: 25px; }
+.tender-pricing[data-grounded='true'] .tender-calculation-slip { z-index: 2; padding: 13px 17px; border: 0; box-shadow: none; background: transparent; mix-blend-mode: multiply; gap: 17px; }
+.tender-pricing[data-grounded='true'] .tender-calculation-slip span { font-size: 12px; }
+.tender-pricing[data-grounded='true'] .tender-calculation-slip strong { font-size: 29px; }
+.tender-pricing[data-grounded='true'] .tender-calculation-slip button { font-size: 12px; }
+
+/* The narrow-screen layout keeps the same tabletop cues without shrinking source text. */
+.tender-pricing[data-grounded='false'] .tender-paper-deck { transform: perspective(1600px) rotateX(18deg) rotateZ(-2deg); transform-origin: 50% 65%; }
+.tender-pricing[data-grounded='false'] .tender-paper { box-shadow: 0 1px 1px #17251b36, 3px 4px 7px -4px #17251b80; }
+.tender-pricing[data-grounded='false'] .tender-paper[data-active='true'] { box-shadow: 0 1px 1px #17251b40, 3px 4px 8px -4px #17251b80; }
+.tender-pricing[data-grounded='false'] .tender-counter-machine { filter: none; isolation: isolate; }
+.tender-pricing[data-grounded='false'] .tender-counter-machine::before { content: ''; position: absolute; z-index: -1; left: 8%; width: 84%; bottom: -.2%; height: 5%; background: radial-gradient(ellipse at 11% 45%, #131b17a6, transparent 25%), radial-gradient(ellipse at 89% 45%, #131b17a6, transparent 25%), radial-gradient(ellipse at center, #131b176e, transparent 69%); filter: blur(3px); }
+.tender-pricing[data-grounded='false'] .tender-calculation-slip { transform: perspective(1000px) rotateX(18deg) rotateZ(1.5deg); box-shadow: 0 1px 1px #18251a40, 2px 3px 5px -3px #18251a70; }

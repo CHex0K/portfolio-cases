@@ -1,0 +1,620 @@
+{
+  "caseId": "case-33",
+  "revision": 2,
+  "sourceUrl": "https://www.youtube.com/watch?v=QjvpjXdgugA",
+  "source": {
+    "file": ".impeccable/cache/video-tagging/mrbeast-source.mp4",
+    "bytes": 181004573,
+    "sha256": "4d34d64feacab9860a3790fd67d32bb891b1c5751a86d5d3533200690da08e83"
+  },
+  "download": "yt-dlp, anonymous public YouTube request, formats 398+251-25. No cookies or account session.",
+  "media": {
+    "file": "public/media/video-tagging/mrbeast-laser-maze.mp4",
+    "bytes": 176967876,
+    "sha256": "279b36982c5b5236bf37a3b17ca7c85068b15747f0e037ec436cc91e33c5f50f",
+    "duration": 1558.841,
+    "width": 960,
+    "height": 540,
+    "fps": 25,
+    "hasAudio": true
+  },
+  "mediaDerivation": "Complete source, no scene rearrangement or excerpts. H.264 CRF 27 at 960x540/25 fps, original audio converted to AAC 96 kbps, faststart. Source retained in the task cache.",
+  "taxonomy": [
+    {
+      "id": "entertainment",
+      "label": "Развлечения",
+      "color": "#ef8275",
+      "parent": "Шоу",
+      "leaf": "Челленджи",
+      "background": "intro"
+    },
+    {
+      "id": "activity",
+      "label": "Активность",
+      "color": "#77b5ee",
+      "parent": "Полосы препятствий",
+      "leaf": "Лазерный лабиринт",
+      "background": "platforms"
+    },
+    {
+      "id": "drinks",
+      "label": "Еда и напитки",
+      "color": "#e9bb61",
+      "parent": "Напитки",
+      "leaf": "PRIME",
+      "background": "prime-product"
+    },
+    {
+      "id": "advertising",
+      "label": "Реклама",
+      "color": "#ba9fea",
+      "parent": "Брендовые интеграции",
+      "leaf": "PRIME",
+      "background": "prime-partner"
+    },
+    {
+      "id": "cars",
+      "label": "Авто",
+      "color": "#74cbb1",
+      "parent": "Электромобили",
+      "leaf": "Tesla",
+      "background": "tesla"
+    }
+  ],
+  "segments": [
+    {
+      "id": "intro",
+      "category": "entertainment",
+      "start": 0,
+      "end": 24,
+      "frameTime": 6,
+      "label": "Шоу",
+      "title": "Условия испытания",
+      "evidence": "Ведущий представляет лазерную полосу, участников и денежный приз. Это завязка соревновательного шоу.",
+      "image": "/media/video-tagging/mrbeast/intro.webp"
+    },
+    {
+      "id": "first-maze",
+      "category": "activity",
+      "start": 24,
+      "end": 123,
+      "frameTime": 60,
+      "label": "Лазеры",
+      "title": "Прохождение лазерной полосы",
+      "evidence": "Участники наклоняются, переступают и проползают между лучами, стараясь не коснуться препятствий.",
+      "image": "/media/video-tagging/mrbeast/first-maze.webp"
+    },
+    {
+      "id": "unclassified-123",
+      "category": null,
+      "start": 123,
+      "end": 136,
+      "label": "Без класса",
+      "title": "Фрагмент без класса",
+      "evidence": "Для этого интервала класс не назначен."
+    },
+    {
+      "id": "moving-maze",
+      "category": "activity",
+      "start": 136,
+      "end": 223,
+      "frameTime": 172,
+      "label": "Полоса",
+      "title": "Движение между препятствиями",
+      "evidence": "Сцена сосредоточена на физическом прохождении комнаты с лазерными преградами.",
+      "image": "/media/video-tagging/mrbeast/moving-maze.webp"
+    },
+    {
+      "id": "replay",
+      "category": "entertainment",
+      "start": 223,
+      "end": 278,
+      "frameTime": 240,
+      "label": "Разбор",
+      "title": "Обсуждение результатов",
+      "evidence": "Ведущий и участники обсуждают прохождение уровня. Разбор и реакции продолжают сюжет шоу.",
+      "image": "/media/video-tagging/mrbeast/replay.webp"
+    },
+    {
+      "id": "platforms",
+      "category": "activity",
+      "start": 278,
+      "end": 404,
+      "frameTime": 330,
+      "label": "Платформы",
+      "title": "Движущиеся платформы",
+      "evidence": "Участники удерживают равновесие и переходят по платформам среди лазерных препятствий.",
+      "image": "/media/video-tagging/mrbeast/platforms.webp"
+    },
+    {
+      "id": "unclassified-404",
+      "category": null,
+      "start": 404,
+      "end": 430,
+      "label": "Без класса",
+      "title": "Фрагмент без класса",
+      "evidence": "Для этого интервала класс не назначен."
+    },
+    {
+      "id": "treadmills",
+      "category": "activity",
+      "start": 430,
+      "end": 525,
+      "frameTime": 480,
+      "label": "Дорожки",
+      "title": "Бег и уклонение от лучей",
+      "evidence": "В кадре дорожки и лазерная полоса. Испытание требует движения и координации.",
+      "image": "/media/video-tagging/mrbeast/treadmills.webp"
+    },
+    {
+      "id": "unclassified-525",
+      "category": null,
+      "start": 525,
+      "end": 543,
+      "label": "Без класса",
+      "title": "Фрагмент без класса",
+      "evidence": "Для этого интервала класс не назначен."
+    },
+    {
+      "id": "waiting",
+      "category": "entertainment",
+      "start": 543,
+      "end": 618,
+      "frameTime": 570,
+      "label": "Ожидание",
+      "title": "Ожидание внутри испытания",
+      "evidence": "Участники остаются в лазерной комнате и реагируют на условия задания. Фрагмент развивает историю соревнования.",
+      "image": "/media/video-tagging/mrbeast/waiting.webp"
+    },
+    {
+      "id": "prime-break",
+      "category": "drinks",
+      "start": 618,
+      "end": 634,
+      "frameTime": 623,
+      "label": "Напиток",
+      "title": "Напиток во время перерыва",
+      "evidence": "Участникам приносят PRIME. В кадре появляется напиток, а в речи обсуждается его употребление.",
+      "image": "/media/video-tagging/mrbeast/prime-break.webp"
+    },
+    {
+      "id": "reactions",
+      "category": "entertainment",
+      "start": 634,
+      "end": 748,
+      "frameTime": 720,
+      "label": "Реакции",
+      "title": "Реакции и продолжение шоу",
+      "evidence": "Разговоры участников и комментарии ведущего связывают этапы испытания.",
+      "image": "/media/video-tagging/mrbeast/reactions.webp"
+    },
+    {
+      "id": "prime-intro",
+      "category": "advertising",
+      "start": 748,
+      "end": 753,
+      "frameTime": 749,
+      "label": "PRIME",
+      "title": "Начало брендовой интеграции",
+      "evidence": "Ведущий выделяет PRIME в отдельный рассказ перед следующим заданием. Бренд становится предметом презентации.",
+      "image": "/media/video-tagging/mrbeast/prime-intro.webp"
+    },
+    {
+      "id": "prime-product",
+      "category": "drinks",
+      "start": 753,
+      "end": 769,
+      "frameTime": 757,
+      "label": "Продукт",
+      "title": "Бутылки и свойства напитка",
+      "evidence": "Крупные планы бутылок PRIME и рассказ о напитке дают предметные признаки категории напитков.",
+      "image": "/media/video-tagging/mrbeast/prime-product.webp"
+    },
+    {
+      "id": "prime-partner",
+      "category": "advertising",
+      "start": 769,
+      "end": 789,
+      "frameTime": 772,
+      "label": "Интеграция",
+      "title": "Бренд включён в условия задания",
+      "evidence": "Названы основатели PRIME, а прохождение с бутылкой связывается с дополнительным денежным призом. Это рекламная интеграция внутри шоу.",
+      "image": "/media/video-tagging/mrbeast/prime-partner.webp"
+    },
+    {
+      "id": "jumping",
+      "category": "activity",
+      "start": 789,
+      "end": 950,
+      "frameTime": 805,
+      "label": "Прыжки",
+      "title": "Прыжки между платформами",
+      "evidence": "Участники перепрыгивают между платформами, избегая лазеров внизу. Основное действие фрагмента — прохождение препятствий.",
+      "image": "/media/video-tagging/mrbeast/jumping.webp"
+    },
+    {
+      "id": "unclassified-950",
+      "category": null,
+      "start": 950,
+      "end": 957,
+      "label": "Без класса",
+      "title": "Фрагмент без класса",
+      "evidence": "Для этого интервала класс не назначен."
+    },
+    {
+      "id": "tesla",
+      "category": "cars",
+      "start": 957,
+      "end": 1031,
+      "frameTime": 980,
+      "label": "Tesla",
+      "title": "Электромобили Tesla",
+      "evidence": "В кадре показаны автомобили Tesla. Ведущий предлагает участникам машину в обмен на выход из игры.",
+      "image": "/media/video-tagging/mrbeast/tesla.webp"
+    },
+    {
+      "id": "green-maze",
+      "category": "activity",
+      "start": 1031,
+      "end": 1134,
+      "frameTime": 1080,
+      "label": "Лабиринт",
+      "title": "Прохождение зелёных лазеров",
+      "evidence": "Участники перемещаются через комнату с зелёными лазерными преградами и стараются не задеть лучи.",
+      "image": "/media/video-tagging/mrbeast/green-maze.webp"
+    },
+    {
+      "id": "unclassified-1134",
+      "category": null,
+      "start": 1134,
+      "end": 1162,
+      "label": "Без класса",
+      "title": "Фрагмент без класса",
+      "evidence": "Для этого интервала класс не назначен."
+    },
+    {
+      "id": "final-course",
+      "category": "activity",
+      "start": 1162,
+      "end": 1333,
+      "frameTime": 1220,
+      "label": "Финальная полоса",
+      "title": "Продолжение полосы препятствий",
+      "evidence": "Соревнующиеся проходят финальную последовательность физических препятствий и лазерных ловушек.",
+      "image": "/media/video-tagging/mrbeast/final-course.webp"
+    },
+    {
+      "id": "final-talk",
+      "category": "entertainment",
+      "start": 1333,
+      "end": 1376,
+      "frameTime": 1350,
+      "label": "Финал",
+      "title": "Обсуждение финального этапа",
+      "evidence": "Ведущий и оставшиеся участники обсуждают финальное испытание. Это сюжетная часть шоу.",
+      "image": "/media/video-tagging/mrbeast/final-talk.webp"
+    },
+    {
+      "id": "final-race",
+      "category": "activity",
+      "start": 1376,
+      "end": 1513,
+      "frameTime": 1445,
+      "label": "Последний этап",
+      "title": "Последнее прохождение",
+      "evidence": "Финалисты продолжают двигаться по полосе и обходить ловушки в борьбе за приз.",
+      "image": "/media/video-tagging/mrbeast/final-race.webp"
+    },
+    {
+      "id": "outcome",
+      "category": "entertainment",
+      "start": 1513,
+      "end": 1558.841,
+      "frameTime": 1530,
+      "label": "Итоги",
+      "title": "Завершение соревнования",
+      "evidence": "Ведущий подводит итоги и обсуждает призы. Фрагмент завершает историю испытания.",
+      "image": "/media/video-tagging/mrbeast/outcome.webp"
+    }
+  ],
+  "frames": [
+    {
+      "file": "public/media/video-tagging/mrbeast/intro.webp",
+      "bytes": 39664,
+      "sha256": "8385b897eff03a71746546b7784e654cf2e75e0fb49146f177cbc6676f34afa6",
+      "sourceTime": 6,
+      "interval": [
+        0,
+        24
+      ],
+      "category": "entertainment"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/first-maze.webp",
+      "bytes": 21546,
+      "sha256": "d67c87bf7316a035e829d86245eeea59d61329f39b31132e6ecc08b0a6af19cc",
+      "sourceTime": 60,
+      "interval": [
+        24,
+        123
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/moving-maze.webp",
+      "bytes": 49454,
+      "sha256": "c5ea1666c00491cb7648277f1626ff98f7528bb0838914d9b3377255e92a90d4",
+      "sourceTime": 172,
+      "interval": [
+        136,
+        223
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/replay.webp",
+      "bytes": 28998,
+      "sha256": "dbfc395557335e2ba9b346d5f18d123ac46118e5bdaef6dfb3d786f4b73f2e67",
+      "sourceTime": 240,
+      "interval": [
+        223,
+        278
+      ],
+      "category": "entertainment"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/platforms.webp",
+      "bytes": 19902,
+      "sha256": "f9a61c3179fabf02a6fa898801ad052bc92a3f79bd00e945ab0c57fded795cf0",
+      "sourceTime": 330,
+      "interval": [
+        278,
+        404
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/treadmills.webp",
+      "bytes": 25700,
+      "sha256": "875f865c089d6c19d7d8fc7b86b4e30f8727821e014f2e8b9d1bd32fe8700bb2",
+      "sourceTime": 480,
+      "interval": [
+        430,
+        525
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/waiting.webp",
+      "bytes": 54340,
+      "sha256": "fcc536adf07e5c3988524194cf1afca17dc5e0ac9ebb364bcf2db6cb5cc7b8f8",
+      "sourceTime": 570,
+      "interval": [
+        543,
+        618
+      ],
+      "category": "entertainment"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/prime-break.webp",
+      "bytes": 31606,
+      "sha256": "b709aa977c1976f4dab5578787afde13c402961841a9e6746ed0f841c13c46b4",
+      "sourceTime": 623,
+      "interval": [
+        618,
+        634
+      ],
+      "category": "drinks"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/reactions.webp",
+      "bytes": 20484,
+      "sha256": "dbe16cc76c172e3d101e735f146ce24c07f2e48807870bd31f5df81943c6c1a3",
+      "sourceTime": 720,
+      "interval": [
+        634,
+        748
+      ],
+      "category": "entertainment"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/prime-intro.webp",
+      "bytes": 27078,
+      "sha256": "638598d08aa22ff9fe15ea4e06319496c130583c85588755ed84dd3653451135",
+      "sourceTime": 749,
+      "interval": [
+        748,
+        753
+      ],
+      "category": "advertising"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/prime-product.webp",
+      "bytes": 22984,
+      "sha256": "d0569b266614fe78d0fcf4ae4ece1921d0c95995c90c96bef478bccf36474752",
+      "sourceTime": 757,
+      "interval": [
+        753,
+        769
+      ],
+      "category": "drinks"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/prime-partner.webp",
+      "bytes": 96298,
+      "sha256": "683659fe3bb99dab1d5bbe49b1787bbf9381b9d51324c8d6040169a490aced0e",
+      "sourceTime": 772,
+      "interval": [
+        769,
+        789
+      ],
+      "category": "advertising"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/jumping.webp",
+      "bytes": 51246,
+      "sha256": "d9f592b79e5b99943ef254e794470941262badae625738185a529e23827b2313",
+      "sourceTime": 805,
+      "interval": [
+        789,
+        950
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/tesla.webp",
+      "bytes": 26306,
+      "sha256": "3b4830ea7a88a314ee36295610f8f2c3dc41dcec104be9e1670df1676e3dd5b0",
+      "sourceTime": 980,
+      "interval": [
+        957,
+        1031
+      ],
+      "category": "cars"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/green-maze.webp",
+      "bytes": 36330,
+      "sha256": "d6a0e5e1201318a428dbaafcb006a4e85ac50f8675d4e90a5c153e67b6484efc",
+      "sourceTime": 1080,
+      "interval": [
+        1031,
+        1134
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/final-course.webp",
+      "bytes": 25722,
+      "sha256": "a69792d40a983877c4b8e8252b8c63db4f451b7420bd2b589bca41ccde8ebabe",
+      "sourceTime": 1220,
+      "interval": [
+        1162,
+        1333
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/final-talk.webp",
+      "bytes": 12846,
+      "sha256": "29db682e8abf1a01c831a42da7dbba3a92600067ccf4ddb22287f92234e885f2",
+      "sourceTime": 1350,
+      "interval": [
+        1333,
+        1376
+      ],
+      "category": "entertainment"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/final-race.webp",
+      "bytes": 8154,
+      "sha256": "96010b0f5c5e6534ad6ae4d04d35dc477166e99d03357101c7988b1003c78c8a",
+      "sourceTime": 1445,
+      "interval": [
+        1376,
+        1513
+      ],
+      "category": "activity"
+    },
+    {
+      "file": "public/media/video-tagging/mrbeast/outcome.webp",
+      "bytes": 16750,
+      "sha256": "7cb32b7ef6731c6674b74c87d1744d1d5408983c6d401467547d35ed77a07112",
+      "sourceTime": 1530,
+      "interval": [
+        1513,
+        1558.841
+      ],
+      "category": "entertainment"
+    }
+  ],
+  "dataProvenance": "Manually authored illustrative category assignments on the actual full MrBeast footage. Nineteen classified intervals and five unassigned gaps; not production Rutube classes or live model output. Segment boundaries describe dominant topics and may include reaction shots or cutaways. Source case and qualified benefit scenario retained.",
+  "analysis": {
+    "report": "assets/reports/video-tagging-mrbeast/QjvpjXdgugA.md",
+    "json": "assets/reports/video-tagging-mrbeast/QjvpjXdgugA.json",
+    "model": "google/gemini-3-flash-preview",
+    "videoAccessClaim": "YES",
+    "generationId": "gen-1795933884-XFXWxBPwlmisJEndkpyG",
+    "usage": {
+      "prompt_tokens": 142382,
+      "completion_tokens": 1448,
+      "total_tokens": 143830,
+      "cost": 0.075535,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 141865
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.075535,
+        "upstream_inference_prompt_cost": 0.071191,
+        "upstream_inference_completions_cost": 0.004344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "costUsd": "0.075535",
+    "reviewNote": "Model access claim YES. Raw report has inaccurate approximate timing: PRIME is placed around 11:11 instead of the verified 12:28 introduction, and its reported ending is shorter than the downloaded 25:58.841 source. The UI does not copy those timestamps. Selected evidence frames and local source captions were checked separately; raw report preserved without alteration."
+  },
+  "background": {
+    "mode": "Native SVG composition of five actual source-video frames; no new image generation.",
+    "viewBox": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "fit": "xMidYMid slice; each source frame is cropped uniformly within its category region",
+    "mobile": "Five stacked actual frames with category-color overlays",
+    "frames": [
+      {
+        "category": "entertainment",
+        "file": "public/media/video-tagging/mrbeast/intro.webp",
+        "color": "#ef8275"
+      },
+      {
+        "category": "activity",
+        "file": "public/media/video-tagging/mrbeast/platforms.webp",
+        "color": "#77b5ee"
+      },
+      {
+        "category": "drinks",
+        "file": "public/media/video-tagging/mrbeast/prime-product.webp",
+        "color": "#e9bb61"
+      },
+      {
+        "category": "advertising",
+        "file": "public/media/video-tagging/mrbeast/prime-partner.webp",
+        "color": "#ba9fea"
+      },
+      {
+        "category": "cars",
+        "file": "public/media/video-tagging/mrbeast/tesla.webp",
+        "color": "#74cbb1"
+      }
+    ]
+  },
+  "history": [
+    {
+      "revision": 1,
+      "manifest": "assets/video-tagging-stock-v1.json",
+      "status": "Retired stock montage and generated photographic background; all original files retained.",
+      "brief": ".impeccable/surface-briefs/video-tagging-stock-v1.md"
+    }
+  ],
+  "interface": {
+    "sources": [
+      "src/video-tagging.js",
+      "src/video-tagging.css",
+      "src/data/video-tagging.js"
+    ],
+    "timeline": "One chronological row for 24 segments, including five unclassified gaps. Internal horizontal zoom at 1x, 2x, 4x and 8x; paused/current position stays visible on zoom or resize.",
+    "playback": "Manual native playback of the complete source with audio, initial volume 5 percent, no autoplay.",
+    "verification": ".impeccable/review/video-tagging-qa.json"
+  }
+}

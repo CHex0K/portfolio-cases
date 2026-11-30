@@ -1,0 +1,8 @@
+Use case: precise-object-edit.
+Edit target: the attached panoramic security-console concept image. Produce a production-ready architectural background plate for the same website composition.
+KEEP THE EXACT CAMERA POSITION, image aspect ratio, architecture, furniture, lighting, material texture, perspective, monitor hardware, desk, chair, plant, keyboard, joystick, overhead lights and EVERY monitor bezel in exactly the same pixel positions. This is a cleanup pass, not a redesign. The image must still be the selected realistic modern security room.
+Change ONLY the following:
+1. Remove ALL website heading text, paragraph and lime button from the left wall. Reconstruct the uninterrupted existing dark wall texture behind them, without changing furniture or lighting.
+2. Replace all displayed pixels INSIDE the three upper wall-monitor screens with flat near-black charcoal (#0c1116), with no images, labels, symbols, reflections over the central screen area or UI. Preserve physical glass edge reflections and all bezels in exactly their original positions.
+3. Replace all displayed pixels INSIDE the large lower foreground console monitor with the SAME flat near-black charcoal (#0c1116). Remove all software UI, video, annotations, controls, text, thumbnails and internal dividers from that screen. Keep its outer metal bezel, lower speaker grille, screws, perspective and highlights EXACTLY as the input.
+Important: The four screen interiors are empty placeholders for native interactive website overlays. They must be clean flat dark planes, not a new generated interface. Do not add any new object or redesign the screens. Do not put text anywhere. Preserve the original room as closely as possible. Full-bleed landscape, photographic realism.
