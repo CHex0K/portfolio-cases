@@ -5499,6 +5499,27 @@
         "profiles": 8,
         "browserErrors": []
       }
+    },
+    "videoCaseProcess": {
+      "scope": "case-01 detail dialog only",
+      "brief": ".impeccable/surface-briefs/case-video-process.md",
+      "assets": "assets/case-video-process.json",
+      "nativeSources": [
+        "src/case-video-process.js",
+        "src/case-process.css",
+        "src/dialog.js",
+        "src/main.js"
+      ],
+      "composition": "Original narrative left; three-channel processing flow with concrete output right. Adaptive single column.",
+      "generationMode": "Native HTML/SVG. Existing Apple poster reused. No new generated imagery or unsupported production metrics.",
+      "verification": {
+        "script": ".impeccable/review/case-video-process/qa.mjs",
+        "report": ".impeccable/review/case-video-process/qa.json",
+        "checks": 88,
+        "profiles": 6,
+        "browserErrors": [],
+        "build": "npm run build passed"
+      }
     }
   },
   "components": [

@@ -1,5 +1,6 @@
 import { projects, categories } from './data/projects.js';
 import { escapeHtml, notify } from './utils.js';
+import { renderVideoCaseProcess } from './case-video-process.js';
 
 export function initCaseDialog(motion) {
   const dialog = document.querySelector('#case-dialog');
@@ -17,7 +18,10 @@ export function initCaseDialog(motion) {
     const category = categories.find((item) => item.id === project.category).label;
     const paragraphs = (items) => items.map((text) => `<p>${escapeHtml(text)}</p>`).join('');
     const hasEstimate = project.result.some((text) => /расчет|расчёт|сценар|потенциаль|по оценке/i.test(text));
-    content.innerHTML = `
+    const hasProcess = id === 'case-01';
+    dialog.classList.toggle('has-process', hasProcess);
+    dialog.dataset.caseId = id;
+    const narrative = `
       <p class="case-domain">${escapeHtml(project.domain)} / ${escapeHtml(category)}</p>
       <h2 id="case-title">${escapeHtml(project.title)}</h2>
       <section><h3>Задача</h3>${paragraphs(project.challenge)}</section>
@@ -27,6 +31,9 @@ export function initCaseDialog(motion) {
       ${project.technologies.length ? `<div class="case-technologies"><h3>Технологии</h3><p>${project.technologies.map(escapeHtml).join(', ')}</p></div>` : ''}
       <div class="case-bottom"><button class="text-link" type="button" id="copy-case">Скопировать ссылку на кейс</button><span>По материалам портфолио Александра Зеленцова</span></div>
     `;
+    content.innerHTML = hasProcess
+      ? `<div class="case-detail-layout"><div class="case-narrative">${narrative}</div>${renderVideoCaseProcess()}</div>`
+      : narrative;
     if (!dialog.open) {
       motion.stop();
       dialog.showModal();
