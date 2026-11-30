@@ -1,21 +1,24 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { initBinaryPortrait } from './hero-binary.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function initPersonalHero() {
   const hero = document.querySelector('.hero-personal');
   if (!hero) return;
+  const binary = initBinaryPortrait(hero);
   const media = gsap.matchMedia();
   media.add({ all: 'all', desktop: '(min-width: 901px)', fine: '(hover: hover) and (pointer: fine)', reduce: '(prefers-reduced-motion: reduce)' }, context => {
     const { desktop, fine, reduce } = context.conditions;
+    binary.setReducedMotion(reduce);
     hero.dataset.heroMotion = reduce ? 'reduced' : 'active';
     if (reduce) return;
 
     const strength = desktop ? 1 : .35;
     const timeline = gsap.timeline({
       defaults: { ease: 'none', duration: 1 },
-      scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: .25, invalidateOnRefresh: true },
+      scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: .25, invalidateOnRefresh: true, onUpdate: self => binary.setExit(self.progress) },
     });
     // Pointer movement is applied to inner wrappers, leaving scroll transforms independent.
     timeline.to(hero.querySelector('.hero-copy-inner'), { y: -95 * strength, opacity: 0, duration: .55 }, 0)
@@ -36,7 +39,7 @@ export function initPersonalHero() {
       y: gsap.quickTo(element, 'y', { duration: .7, ease: 'power3.out' }),
     }));
     function move(event) {
-      if (event.pointerType === 'touch' || document.querySelector('dialog[open]')) return;
+      if (event.pointerType === 'touch' || hero.dataset.binaryState === 'intro' || document.querySelector('dialog[open]')) return;
       const bounds = art.getBoundingClientRect();
       if (!bounds.width || !bounds.height) return;
       const x = gsap.utils.clamp(-1, 1, (event.clientX - bounds.left) / bounds.width * 2 - 1);
@@ -52,5 +55,5 @@ export function initPersonalHero() {
       layers.forEach(layer => { layer.x.tween.kill(); layer.y.tween.kill(); });
     };
   }, hero);
-  return { destroy: () => media.revert() };
+  return { destroy: () => { media.revert(); binary.destroy(); } };
 }

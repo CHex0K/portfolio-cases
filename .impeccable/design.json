@@ -5614,6 +5614,7 @@
       "surface": "#home",
       "brief": ".impeccable/surface-briefs/personal-hero.md",
       "provenance": "assets/personal-hero.json",
+      "direction": "User-selected Digital Zoom and Digital Skin",
       "layout": {
         "desktopMaxWidth": 1800,
         "desktopHeight": "100svh",
@@ -5626,19 +5627,28 @@
         "role": "12–14px"
       },
       "colors": {
-        "lightMat": "#d9d6c7",
-        "darkMat": "#bfc1ad",
+        "lightGround": "#e8eeeb",
+        "lightInk": "#18302d",
+        "darkGround": "#11191a",
+        "darkInk": "#eaf1ec",
         "transition": "#a8422b"
       },
       "motion": {
-        "pointer": "Layered depth, fine pointer only",
-        "scroll": "Scrubbed photographic drift and copper film transition",
-        "reducedMotion": "Disabled, with context cleanup"
+        "openingMs": 2900,
+        "repeat": "Automatic once per session, visible manual replay, immediately interruptible",
+        "pointer": "Binary repulsion and photographic depth, fine pointer only for photo parallax",
+        "scroll": "Digits align into rows before copper film handoff",
+        "reducedMotion": "Static native photographs, canvas renderer stopped",
+        "lifecycle": "Offscreen, hidden document and modal pause",
+        "binaryOnlyHoldMs": 406,
+        "handoff": "Overlapping source-lattice particles and compensated native-photo alpha, identical renderer across the intro endpoint"
       },
       "validation": {
-        "checks": 92,
+        "checks": 150,
         "profiles": 9,
-        "errors": 0
+        "introStages": 6,
+        "errors": 0,
+        "continuityProfiles": 3
       }
     }
   },

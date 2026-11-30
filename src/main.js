@@ -2,6 +2,7 @@ import '@fontsource-variable/manrope';
 import 'lenis/dist/lenis.css';
 import './styles.css';
 import './hero-personal.css';
+import './hero-binary.css';
 import './case-process.css';
 import './case-knowledge-process.css';
 import './case-telemetry-process.css';

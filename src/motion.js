@@ -75,8 +75,10 @@ export function initMotion() {
       gsap.ticker.add(tick);
       gsap.ticker.lagSmoothing(0);
       if (!introPlayed) {
-        gsap.from('.hero-copy', { y: 20, opacity: .65, duration: 1, ease: 'power3.out', clearProps: 'all' });
-        gsap.from('.hero-art', { y: 35, scale: .97, duration: 1.4, ease: 'power3.out', clearProps: 'all' });
+        if (!document.querySelector('.hero-binary')) {
+          gsap.from('.hero-copy', { y: 20, opacity: .65, duration: 1, ease: 'power3.out', clearProps: 'all' });
+          gsap.from('.hero-art', { y: 35, scale: .97, duration: 1.4, ease: 'power3.out', clearProps: 'all' });
+        }
         introPlayed = true;
       }
       return () => {

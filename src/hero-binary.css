@@ -1,0 +1,84 @@
+/* The photograph stays native HTML; the decorative canvas progressively enhances it. */
+#home.hero-binary {
+  --binary-ground: #e8eeeb;
+  --binary-rgb: 232, 238, 235;
+  --binary-ink: #18302d;
+  --binary-muted: #4e6561;
+  --binary-line: #18302d28;
+  --binary-accent: #477f6e;
+  --binary-photo: 1;
+  --binary-copy: 1;
+  --ground: var(--binary-ground);
+  --ink: var(--binary-ink);
+  --muted: var(--binary-muted);
+  --line: var(--binary-line);
+  isolation: isolate;
+  background: var(--binary-ground);
+  color: var(--binary-ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) #home.hero-binary {
+    --binary-ground: #11191a;
+    --binary-rgb: 17, 25, 26;
+    --binary-ink: #eaf1ec;
+    --binary-muted: #a6b8b1;
+    --binary-line: #b7d1c02b;
+    --binary-accent: #a7d5bc;
+  }
+}
+:root[data-theme='dark'] #home.hero-binary {
+  --binary-ground: #11191a;
+  --binary-rgb: 17, 25, 26;
+  --binary-ink: #eaf1ec;
+  --binary-muted: #a6b8b1;
+  --binary-line: #b7d1c02b;
+  --binary-accent: #a7d5bc;
+}
+.hero-binary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 77% 46%, #7db8981c, transparent 48%);
+}
+.hero-binary-canvas { position: absolute; inset: 0; z-index: 6; width: 100%; height: 100%; pointer-events: none; }
+.hero-binary-seed { display: none; position: absolute; inset: 0; z-index: 7; align-items: center; justify-content: center; gap: 8vw; background: var(--binary-ground); color: var(--binary-ink); font: 500 clamp(180px, 28vw, 500px)/1 ui-monospace, monospace; pointer-events: none; }
+:root[data-hero-boot='pending'] .hero-binary-seed { display: flex; }
+:root[data-hero-boot='pending'] .hero-binary .hero-main,
+:root[data-hero-boot='pending'] .hero-binary .hero-bottom { opacity: 0; }
+body:has(.hero-binary[data-binary-state='intro']) .scene-nav { visibility: hidden; pointer-events: none; }
+.hero-binary .hero-materialize-copy { opacity: var(--binary-copy); transform: translateY(calc((1 - var(--binary-copy)) * 20px)); }
+.hero-binary .hero-role { color: var(--binary-accent); }
+.hero-binary .hero-name-period { color: var(--binary-accent); }
+.hero-binary .hero-art { opacity: var(--binary-photo); }
+.hero-binary .hero-actions { flex-wrap: wrap; gap: 10px 18px; }
+.hero-replay { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--binary-muted); font: inherit; font-size: 14px; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--binary-line); cursor: pointer; }
+.hero-replay:hover { color: var(--binary-ink); text-decoration-color: currentColor; }
+.hero-replay:disabled { opacity: .55; cursor: default; }
+.hero-replay[hidden] { display: none; }
+.hero-binary .hero-bottom > * { opacity: var(--binary-copy); }
+.hero-binary .hero-layer--mat { left: 13%; bottom: 0; width: 82%; height: 98%; }
+.hero-binary .hero-portrait-mat { border-radius: 50%; background: radial-gradient(ellipse, #89b79b1a 0%, #89b79b08 42%, transparent 70%); }
+.hero-binary .hero-portrait-mat::after { inset: 8% 1% 6%; border: 1px solid var(--binary-line); border-radius: 50%; mask-image: linear-gradient(130deg, transparent 12%, #000 35%, #000 54%, transparent 78%); }
+.hero-binary .hero-layer--portrait { mask-image: linear-gradient(#000 89%, transparent 100%); }
+.hero-binary .hero-photo-print { padding: 0; background: transparent; border: 1px solid #b4c7bb54; box-shadow: 0 14px 40px -20px #0008; }
+.hero-binary .hero-photo-print img { filter: saturate(.55); }
+.hero-binary .hero-layer--outside { opacity: .8; width: 23%; height: 31%; top: 14%; left: 0; }
+.hero-binary .hero-layer--working { opacity: .85; width: 24%; height: 25%; right: 0; top: 51%; }
+.hero-binary .hero-exit-wash { z-index: 0; }
+.hero-binary .hero-handoff { z-index: 7; }
+@media (max-width: 1100px) and (min-width: 701px) {
+  .hero-binary .hero-layer--outside { left: 10%; width: 24%; height: 24%; }
+  .hero-binary .hero-layer--working { width: 27%; height: 20%; top: 56%; }
+}
+@media (max-width: 700px) {
+  .hero-binary .hero-layer--outside { left: 1%; top: 9%; width: 26%; height: 32%; }
+  .hero-binary .hero-layer--working { right: 0; top: 50%; width: 27%; height: 28%; }
+  .hero-binary .hero-layer--mat { left: 13%; bottom: 0; width: 85%; height: 96%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-binary-canvas, .hero-binary-seed { display: none !important; }
+  .hero-binary .hero-main, .hero-binary .hero-bottom { opacity: 1 !important; }
+  .hero-binary .hero-materialize-copy { transform: none; }
+}
