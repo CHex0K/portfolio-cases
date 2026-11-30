@@ -3,7 +3,7 @@
 - User-selected direction: Digital Zoom combined with persistent binary skin, pointer response and a cinematic transition to the first case.
 - Sequence: giant digits, camera pullback, increasingly dense colored portrait samples, a clear hold on the binary portrait, then the native high-resolution photo and readable HTML. Duration 2.9 seconds, automatic playback once per session. A visible «Повторить вступление» control restarts it. Original supplied support photos remain.
 - Interaction: digits drift and repel from the cursor, then ease back. Face opacity stays lower. Existing photographic parallax remains.
-- Handoff: binary particles align into horizontal rows while the copper ellipse and film ribbon introduce the advertising-video case.
+- Handoff: binary particles align into horizontal rows while a theme-matched reveal and film ribbon introduce the advertising and marketing hub.
 - Navigation: wheel, touch, focus and navigation clicks preempt or end the intro. Deep links skip it. No scroll locking or automatic case changes.
 - Rendering: local Canvas 2D, pre-rendered glyph atlas for materialization, actual portrait sampling, capped backing-store size and bounded particle count. No runtime dependency or network service added.
 - Lifecycle: pause outside the viewport, in hidden documents and behind dialogs. GSAP media conditions and native preference events synchronize reduced motion. Native text/photos remain usable without canvas or on decode failure.

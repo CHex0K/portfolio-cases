@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 export function initMotion() {
   const media = gsap.matchMedia();
   const sceneNav = document.querySelector('.scene-nav');
-  const chapters = [...document.querySelectorAll('.chapter')];
+  const chapters = [...document.querySelectorAll('[data-project-id], .project-topic-header')];
   const anchors = new Map();
   let lenis = null;
   let introPlayed = false;
@@ -20,8 +20,9 @@ export function initMotion() {
   function selectChapter(id) {
     if (selectedChapter === id) return;
     selectedChapter = id;
+    const topicId = document.getElementById(id)?.closest('[data-project-topic]')?.id;
     sceneNav.querySelectorAll('a').forEach((link) => {
-      if (link.dataset.scene === id) link.setAttribute('aria-current', 'step');
+      if (link.dataset.topic === topicId) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     });
     document.dispatchEvent(new CustomEvent('portfolio:chapterchange', { detail: { id } }));

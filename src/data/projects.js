@@ -1,4 +1,5 @@
 import sourceCases from './cases.json';
+import { topicByProjectId } from './project-topics.js';
 
 export const categories = [
   { id: 'all', label: 'Все проекты' },
@@ -44,9 +45,14 @@ const technologies = {
   'case-06': ['Python', 'LangChain', 'PGvector', 'PostgreSQL'],
 };
 
+if (sourceCases.length !== topicByProjectId.size || sourceCases.some(project => !topicByProjectId.has(project.id))) {
+  throw new Error('Every source project must belong to exactly one topic');
+}
+
 export const projects = sourceCases.map((project, index) => ({
   ...project,
   category: taxonomy[index][0],
+  topicId: topicByProjectId.get(project.id).id,
   domain: taxonomy[index][1],
   technologies: technologies[project.id] || [],
 }));

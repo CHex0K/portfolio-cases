@@ -9,7 +9,7 @@ import { renderBrandMentions } from './brand-mentions.js';
 import { renderCreativeTrends } from './creative-trends.js';
 import { renderOutdoorLocations } from './outdoor-locations.js';
 
-const slots = [
+export const marketingSlots = [
   {
     id: 'case-03', slug: 'banner-ab-tests', tone: 'blue',
     description: 'Извлекаю признаки рекламных баннеров, связываю их с показателями эффективности и проверяю значимость различий в A/B-тестах.',
@@ -56,7 +56,6 @@ const slots = [
   return { ...slot, title: project.title };
 });
 
-const arrow = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const caseRenderers = {
   'case-03': renderBannerCity,
   'case-04': renderPaletteFan,
@@ -68,14 +67,8 @@ const caseRenderers = {
   'case-29': renderOutdoorLocations,
 };
 
-export function renderCaseSlots() {
-  return `<section class="case-slots" id="marketing-slots" aria-labelledby="marketing-slots-title">
-    <header class="case-slots-header page-width">
-      <h2 id="marketing-slots-title">Реклама и маркетинг.</h2>
-      <p>8 кейсов: анализ рекламы, контент и медиапланирование.</p>
-      <nav aria-label="Кейсы рекламы и маркетинга"><ul class="case-slots-index">${slots.map((slot) => `<li><a href="#${slot.slug}"><span>${escapeHtml(slot.title)}</span>${arrow}</a></li>`).join('')}</ul></nav>
-    </header>
-    ${slots.map((slot) => caseRenderers[slot.id]?.(slot) ?? `<section class="case-slot tone-${slot.tone}" id="${slot.slug}" aria-labelledby="title-${slot.slug}">
+export function renderMarketingCase(slot) {
+  return caseRenderers[slot.id]?.(slot) ?? `<section class="case-slot tone-${slot.tone}" id="${slot.slug}" aria-labelledby="title-${slot.slug}">
       <div class="case-slot-inner page-width">
         <div class="case-slot-copy">
           <h3 id="title-${slot.slug}">${escapeHtml(slot.title)}</h3>
@@ -87,6 +80,5 @@ export function renderCaseSlots() {
           <p>${escapeHtml(slot.materials)}</p>
         </div>
       </div>
-    </section>`).join('')}
-  </section>`;
+    </section>`;
 }

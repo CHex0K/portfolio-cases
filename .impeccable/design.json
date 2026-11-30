@@ -5621,7 +5621,8 @@
         "smallScreen": "Natural height, copy before photographs",
         "portrait": "480w, 800w and 1200w transparent WebP",
         "globalHeader": false,
-        "topPadding": "24px, 20px on short desktops"
+        "topPadding": "24px, 20px on short desktops",
+        "projectLinks": "Eight topical links in four desktop columns and two phone columns"
       },
       "typography": {
         "display": "Manrope 550, two-line personal name",
@@ -5633,13 +5634,13 @@
         "lightInk": "#18302d",
         "darkGround": "#11191a",
         "darkInk": "#eaf1ec",
-        "transition": "#a8422b"
+        "transition": "var(--project-hub-ground)"
       },
       "motion": {
         "openingMs": 2900,
         "repeat": "Automatic once per session, visible manual replay, immediately interruptible",
         "pointer": "Binary repulsion and photographic depth, fine pointer only for photo parallax",
-        "scroll": "Digits align into rows before copper film handoff",
+        "scroll": "Theme-matched film handoff to the marketing hub",
         "reducedMotion": "Static native photographs, canvas renderer stopped",
         "lifecycle": "Offscreen, hidden document and modal pause",
         "binaryOnlyHoldMs": 406,
@@ -5652,6 +5653,67 @@
         "errors": 0,
         "continuityProfiles": 3
       }
+    },
+    "projectTopics": {
+      "registry": "src/data/project-topics.js",
+      "provenance": "assets/project-topics.json",
+      "brief": ".impeccable/surface-briefs/project-topics.md",
+      "topicCount": 8,
+      "projectCount": 47,
+      "topics": [
+        {
+          "id": "marketing-slots",
+          "title": "Реклама и маркетинг",
+          "count": 10
+        },
+        {
+          "id": "ai-assistants",
+          "title": "ИИ-помощники",
+          "count": 7
+        },
+        {
+          "id": "video-search",
+          "title": "Поиск и организация видео",
+          "count": 3
+        },
+        {
+          "id": "recognition",
+          "title": "Компьютерное зрение и речь",
+          "count": 6
+        },
+        {
+          "id": "predictive-analytics",
+          "title": "Прогнозирование и аналитика",
+          "count": 8
+        },
+        {
+          "id": "documents-industry",
+          "title": "Документы и промышленность",
+          "count": 7
+        },
+        {
+          "id": "finance-automation",
+          "title": "Финтех и интеграции",
+          "count": 3
+        },
+        {
+          "id": "hr-learning",
+          "title": "HR и обучение",
+          "count": 3
+        }
+      ],
+      "heroIndex": {
+        "desktopColumns": 4,
+        "phoneColumns": 2
+      },
+      "catalog": "Shared topic filters and grouped project rows",
+      "paging": "Preserved case and topic-index stops",
+      "validation": {
+        "checks": 290,
+        "profiles": 3,
+        "errors": 0
+      },
+      "hubs": "Eight equivalent full-page indexes, including marketing with ten projects"
     }
   },
   "components": [

@@ -23,6 +23,7 @@ import './unauthorized-trade.css';
 import './tender-pricing.css';
 import './tender-grounded.css';
 import './case-paging.css';
+import './project-topics.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
 import { initPersonalHero } from './hero-personal.js';

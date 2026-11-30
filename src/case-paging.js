@@ -76,7 +76,7 @@ export function initCasePaging({ scrollTo, interruptScroll, selectChapter, isSus
     landingTop = destination.top;
     root.setAttribute('data-case-transition', '');
     const token = ++revision;
-    if (destination.element.matches('.chapter')) selectChapter(destination.element.id);
+    if (destination.element.matches('.chapter, .case-slot, .case-slots-header')) selectChapter(destination.element.id);
     scrollTo(destination.top, () => {
       if (token !== revision) return;
       busy = false;

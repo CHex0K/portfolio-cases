@@ -1,0 +1,493 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "request": "Organize the portfolio by meaningful topic blocks such as ИИ-помощники.",
+  "source": {
+    "file": "src/data/cases.json",
+    "bytes": 80335,
+    "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  },
+  "total": 47,
+  "topics": [
+    {
+      "id": "marketing-slots",
+      "title": "Реклама и маркетинг",
+      "tone": "copper",
+      "cases": [
+        "case-01",
+        "case-03",
+        "case-04",
+        "case-07",
+        "case-09",
+        "case-12",
+        "case-24",
+        "case-25",
+        "case-26",
+        "case-29"
+      ],
+      "count": 10,
+      "projects": [
+        {
+          "id": "case-01",
+          "title": "AI сервис анализа рекламных видеороликов"
+        },
+        {
+          "id": "case-03",
+          "title": "Анализ рекламных баннеров и результатов A/B тестов"
+        },
+        {
+          "id": "case-04",
+          "title": "Анализ цветовых стратегий рекламных баннеров"
+        },
+        {
+          "id": "case-07",
+          "title": "Оценка качества языковых моделей для маркетинговых задач"
+        },
+        {
+          "id": "case-09",
+          "title": "Парсинг и аналитика отзывов о продуктах Газпромбанка"
+        },
+        {
+          "id": "case-12",
+          "title": "Аналитика товаров и создание контента для маркетплейсов"
+        },
+        {
+          "id": "case-24",
+          "title": "Сбор YouTube роликов брендов и обнаружение рекламы"
+        },
+        {
+          "id": "case-25",
+          "title": "Анализ постов и комментариев с упоминаниями компаний"
+        },
+        {
+          "id": "case-26",
+          "title": "Сбор трендовых роликов для разработки рекламных креативов"
+        },
+        {
+          "id": "case-29",
+          "title": "Подбор локаций наружной рекламы"
+        }
+      ]
+    },
+    {
+      "id": "ai-assistants",
+      "title": "ИИ-помощники",
+      "tone": "blue",
+      "cases": [
+        "case-02",
+        "case-32",
+        "case-06",
+        "case-10",
+        "case-34",
+        "case-38",
+        "case-05"
+      ],
+      "count": 7,
+      "projects": [
+        {
+          "id": "case-02",
+          "title": "Поиск по корпоративным документам с учетом прав доступа"
+        },
+        {
+          "id": "case-32",
+          "title": "AI секретарь для протоколирования и анализа совещаний"
+        },
+        {
+          "id": "case-06",
+          "title": "RAG бот для адаптации новых сотрудников"
+        },
+        {
+          "id": "case-10",
+          "title": "AI помощник для поддержки студентов GeekBrains"
+        },
+        {
+          "id": "case-34",
+          "title": "Интеллектуальный помощник оператора поддержки Rutube"
+        },
+        {
+          "id": "case-38",
+          "title": "Чат бот по нормативным документам и льготам сотрудников РЖД"
+        },
+        {
+          "id": "case-05",
+          "title": "Telegram бот для мониторинга новостей"
+        }
+      ]
+    },
+    {
+      "id": "video-search",
+      "title": "Поиск и организация видео",
+      "tone": "ice",
+      "cases": [
+        "case-11",
+        "case-19",
+        "case-33"
+      ],
+      "count": 3,
+      "projects": [
+        {
+          "id": "case-11",
+          "title": "Извлечение сущностей из названий и описаний видео Rutube"
+        },
+        {
+          "id": "case-19",
+          "title": "Семантический поиск видео для Rutube"
+        },
+        {
+          "id": "case-33",
+          "title": "Автоматическое тегирование видеоконтента для Rutube"
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "title": "Компьютерное зрение и речь",
+      "tone": "sage",
+      "cases": [
+        "case-20",
+        "case-27",
+        "case-21",
+        "case-35",
+        "case-41",
+        "case-42"
+      ],
+      "count": 6,
+      "projects": [
+        {
+          "id": "case-20",
+          "title": "Компьютерное зрение для выявления несанкционированной торговли"
+        },
+        {
+          "id": "case-27",
+          "title": "Анализ животных на записях с фотоловушек"
+        },
+        {
+          "id": "case-21",
+          "title": "Распознавание видов лебедей по фотографиям"
+        },
+        {
+          "id": "case-35",
+          "title": "Распознавание голосовых команд для интеллектуального пульта составителя"
+        },
+        {
+          "id": "case-41",
+          "title": "Распознавание маркировки изделий на Петрозаводскмаше"
+        },
+        {
+          "id": "case-42",
+          "title": "Выявление нарушений ПДД по записям видеорегистраторов РЖД"
+        }
+      ]
+    },
+    {
+      "id": "predictive-analytics",
+      "title": "Прогнозирование и аналитика",
+      "tone": "blue",
+      "cases": [
+        "case-15",
+        "case-13",
+        "case-14",
+        "case-17",
+        "case-22",
+        "case-28",
+        "case-30",
+        "case-39"
+      ],
+      "count": 8,
+      "projects": [
+        {
+          "id": "case-15",
+          "title": "Анализ телеметрии и оценка состояния трактора"
+        },
+        {
+          "id": "case-13",
+          "title": "Прогнозирование лояльности клиентов пенсионного фонда"
+        },
+        {
+          "id": "case-14",
+          "title": "Обнаружение аномалий в работе веб-сервиса"
+        },
+        {
+          "id": "case-17",
+          "title": "Прогнозирование продуктового кластера клиентов Альфа Банка"
+        },
+        {
+          "id": "case-22",
+          "title": "Оценка кредитных рейтингов по текстам пресс релизов"
+        },
+        {
+          "id": "case-28",
+          "title": "Анализ качества сна и нарушений дыхания по полисомнографии"
+        },
+        {
+          "id": "case-30",
+          "title": "Прогнозирование отказов серверных дисков"
+        },
+        {
+          "id": "case-39",
+          "title": "Прогнозирование оттока клиентов грузовых перевозок РЖД"
+        }
+      ]
+    },
+    {
+      "id": "documents-industry",
+      "title": "Документы и промышленность",
+      "tone": "sage",
+      "cases": [
+        "case-23",
+        "case-18",
+        "case-36",
+        "case-37",
+        "case-40",
+        "case-43",
+        "case-44"
+      ],
+      "count": 7,
+      "projects": [
+        {
+          "id": "case-23",
+          "title": "Обоснование начальной максимальной цены договора для тендеров"
+        },
+        {
+          "id": "case-18",
+          "title": "Автоматическое редактирование и форматирование текстов"
+        },
+        {
+          "id": "case-36",
+          "title": "Преобразование каталога товаров РЖД в параметрическую базу"
+        },
+        {
+          "id": "case-37",
+          "title": "Проверка требований автомобиля на соответствие регламентам для Атом"
+        },
+        {
+          "id": "case-40",
+          "title": "Анализ документов предприятия и подготовка экологической документации"
+        },
+        {
+          "id": "case-43",
+          "title": "Сопоставление технической документации и контроль изменений для Атом"
+        },
+        {
+          "id": "case-44",
+          "title": "Извлечение показателей компаний из документов для РЖД"
+        }
+      ]
+    },
+    {
+      "id": "finance-automation",
+      "title": "Финтех и интеграции",
+      "tone": "ice",
+      "cases": [
+        "case-46",
+        "case-47",
+        "case-45"
+      ],
+      "count": 3,
+      "projects": [
+        {
+          "id": "case-46",
+          "title": "Умный роутинг выплат между платежными провайдерами"
+        },
+        {
+          "id": "case-47",
+          "title": "Генератор интеграций с платежными провайдерами по API спецификации"
+        },
+        {
+          "id": "case-45",
+          "title": "Автономный ИИ агент для биржевых торгов в тестовом контуре"
+        }
+      ]
+    },
+    {
+      "id": "hr-learning",
+      "title": "HR и обучение",
+      "tone": "peach",
+      "cases": [
+        "case-16",
+        "case-31",
+        "case-08"
+      ],
+      "count": 3,
+      "projects": [
+        {
+          "id": "case-16",
+          "title": "Обработка резюме для сопоставления с вакансиями"
+        },
+        {
+          "id": "case-31",
+          "title": "Прогноз профессии и зарплатных перспектив по резюме"
+        },
+        {
+          "id": "case-08",
+          "title": "Обучение сотрудников и клиентов работе с ИИ"
+        }
+      ]
+    }
+  ],
+  "behavior": {
+    "registry": "src/data/project-topics.js is the single membership/order source.",
+    "showcase": "All 47 cases appear once in eight topic blocks. All eight topics have the same full hub before their projects.",
+    "navigation": "The main project action and first hero topic link open the advertising and marketing hub with ten case links. All hubs and cases remain desktop wheel stops.",
+    "catalog": "The same eight topic filters and grouped row headings; search spans themes; show-more focuses the first new row.",
+    "paging": "Topic indexes and projects remain desktop wheel stops. Scene events retain case IDs and topic navigation follows group membership.",
+    "preserved": "Source paragraphs, technical detail categories, all case dialogs and process diagrams, native product interfaces and their screenshots. No global header."
+  },
+  "sourceFiles": [
+    {
+      "file": "src/data/project-topics.js",
+      "bytes": 1706,
+      "sha256": "4e5398de4e744d2110cc3254f2427c5c1d6bf4efea485e74046492cb9380cd25"
+    },
+    {
+      "file": "src/data/projects.js",
+      "bytes": 7491,
+      "sha256": "b98df3e32afc67acd564da4abdb9d288e535ce6ec83f762db0cc47d41e806ffc"
+    },
+    {
+      "file": "src/data/additional-cases.js",
+      "bytes": 1681,
+      "sha256": "4299361d7f10f2618db5590dd0c6de8c92d0fca3a04145369ed0a2693d5a1943"
+    },
+    {
+      "file": "src/render.js",
+      "bytes": 6694,
+      "sha256": "dd080e71c1ee7be87a418257350872e3ec837d39ba7bba3051792fe840d001a3"
+    },
+    {
+      "file": "src/case-slots.js",
+      "bytes": 5256,
+      "sha256": "6b68501e156e0ade81e8ff13c3dabf4678fe90d98646493bd1ff74342ffa2e7e"
+    },
+    {
+      "file": "src/additional-cases.js",
+      "bytes": 1430,
+      "sha256": "92c0ff5ab90513036ebb2fb6905f172d6571450fad8ffb16d8cfea5a177174ab"
+    },
+    {
+      "file": "src/catalog.js",
+      "bytes": 3944,
+      "sha256": "d944c6b54791048c3d1f920791b022b038819a4c7ccec657a1d3c491ea05e8ab"
+    },
+    {
+      "file": "src/project-topics.css",
+      "bytes": 1590,
+      "sha256": "ff886faeb2f16a421e31aa2da632328b6b5362ada44513beca85ca50b52abb12"
+    },
+    {
+      "file": "src/case-paging.js",
+      "bytes": 5811,
+      "sha256": "1ed6415c44bb24d262a91a6e5c4d12ef2b5722f81d4d906375334ca267f0ad29"
+    },
+    {
+      "file": "src/motion.js",
+      "bytes": 5981,
+      "sha256": "7d722bb683f9d61e6eeb1de0b860136a692a38aeca297409f62caf297bcab5e5"
+    },
+    {
+      "file": "src/main.js",
+      "bytes": 2816,
+      "sha256": "1483017e117e460cff1b9a1e28a71f0decaa6219a85c80278cbd4e0fb78c1404"
+    },
+    {
+      "file": "index.html",
+      "bytes": 10304,
+      "sha256": "d64a8af2b6dd0f54e16c75e068f353689cd6aa7ff6219ce63bd7bd9bf4abb3d5"
+    }
+  ],
+  "verification": {
+    "checks": 290,
+    "profiles": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "dark"
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "theme": "light"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "theme": "dark"
+      }
+    ],
+    "errors": [],
+    "report": {
+      "file": ".impeccable/review/project-topics/qa.json",
+      "bytes": 11978,
+      "sha256": "ed76af3ead9f454aa0e75966ad877ed5e1a5a30bc313d50ff64f4733b17689ee"
+    },
+    "script": {
+      "file": ".impeccable/review/project-topics/qa.mjs",
+      "bytes": 8519,
+      "sha256": "1443f2c8857d35c03f9c36b6bc98c108b47a49ee363e596505679c830bc0058b"
+    },
+    "captures": [
+      {
+        "file": ".impeccable/review/project-topics/hero-1440-dark.png",
+        "bytes": 659333,
+        "sha256": "b01b91959ce8520469486089442764c111adecfd89e4dba1532465252099cbea"
+      },
+      {
+        "file": ".impeccable/review/project-topics/marketing-1440-dark.png",
+        "bytes": 58182,
+        "sha256": "47eba606d0992e8e603deb15964de006e07a89a0d220e1c1bce0a48850115fbb"
+      },
+      {
+        "file": ".impeccable/review/project-topics/assistants-1440-dark.png",
+        "bytes": 42219,
+        "sha256": "aa073c2ebe2546bf17731161fdfaf8e6e47999d794a9f0e4790a8ddf934dcf5a"
+      },
+      {
+        "file": ".impeccable/review/project-topics/video-1440-dark.png",
+        "bytes": 987425,
+        "sha256": "8ac8a83b138113ef11a0d0a662b0c34586126660b0f8e25ab6774a6e1912d5e6"
+      },
+      {
+        "file": ".impeccable/review/project-topics/hero-1366-light.png",
+        "bytes": 558901,
+        "sha256": "83847ac836b992525efea02b62584d0f14cb647f6df7c481e0bef7458b8f885f"
+      },
+      {
+        "file": ".impeccable/review/project-topics/marketing-1366-light.png",
+        "bytes": 57081,
+        "sha256": "66938e2c700962ea5274f7d750bb2fc8093d6836f3acf676e5ea11fbb4c1affd"
+      },
+      {
+        "file": ".impeccable/review/project-topics/assistants-1366-light.png",
+        "bytes": 40786,
+        "sha256": "bcbbc26e60e640b5790116f062b04a52d3e96a85f11010611c208446c44dcc78"
+      },
+      {
+        "file": ".impeccable/review/project-topics/video-1366-light.png",
+        "bytes": 838026,
+        "sha256": "b553b548a0202b21b41dba4133f4daca0acd2c9bb5779d24f5933ca7f4712adf"
+      },
+      {
+        "file": ".impeccable/review/project-topics/hero-390-dark.png",
+        "bytes": 203707,
+        "sha256": "28d836417c0a75bfea3be531eca708d23041e2b5e346371518dacb73f4e02637"
+      },
+      {
+        "file": ".impeccable/review/project-topics/marketing-390-dark.png",
+        "bytes": 51032,
+        "sha256": "9a64ed4127b8c1fb7e8e16d7c70625f1c9f6fc15ed575bb8b67358966463d1a5"
+      },
+      {
+        "file": ".impeccable/review/project-topics/assistants-390-dark.png",
+        "bytes": 49413,
+        "sha256": "311d0f374f2a9d72d89b1d889537381f400365d7c3b2f5f689c76428dc27e05a"
+      },
+      {
+        "file": ".impeccable/review/project-topics/video-390-dark.png",
+        "bytes": 189814,
+        "sha256": "416d1d79004a4c5eb17669d2febebd9c6aced434550a557647cd3be50d8de857"
+      }
+    ],
+    "heroRegressionChecks": 150,
+    "build": "npm run build passed; existing main-chunk size advisory remains."
+  }
+}

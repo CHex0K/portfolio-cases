@@ -1,10 +1,13 @@
-import { featured } from './data/projects.js';
+import { featured, projects } from './data/projects.js';
+import { projectTopics } from './data/project-topics.js';
+import { additionalCases } from './data/additional-cases.js';
+import { escapeHtml } from './utils.js';
 import { renderDemo } from './demos.js';
 import { renderVideoDemo, videoDemoDisclosure } from './video-demo.js';
 import { renderPaymentGallery } from './payment-gallery.js';
 import { renderFeedbackRain } from './feedback-rain.js';
-import { renderCaseSlots } from './case-slots.js';
-import { renderAdditionalCases } from './additional-cases.js';
+import { marketingSlots, renderMarketingCase } from './case-slots.js';
+import { renderAdditionalCase } from './additional-cases.js';
 
 function renderVisual(project) {
   const artwork = project.image && !['wildlife', 'knowledge', 'agro'].includes(project.slug) ? `<img class="case-scene-art" src="${project.image}" srcset="${project.image.replace('.webp', '-640.webp')} 640w, ${project.image.replace('.webp', '-1024.webp')} 1024w, ${project.image} 1536w" sizes="(max-width: 640px) 100vw, 65vw" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async" />` : '';
@@ -41,9 +44,47 @@ function renderChapter(project, index) {
 }
 
 export function renderChapters() {
-  document.querySelector('#showcase').innerHTML = featured.map(renderChapter).join('') + renderCaseSlots() + renderAdditionalCases();
-  document.querySelector('.scene-nav').innerHTML = featured.map((project) =>
-    `<a href="#${project.slug}" data-scene="${project.slug}">${project.name}</a>`
-  ).join('');
+  const displays = [
+    ...featured.map(project => ({ project, render: index => renderChapter(project, index) })),
+    ...marketingSlots.map(project => ({ project, render: () => renderMarketingCase(project) })),
+    ...additionalCases.map(project => ({ project, render: () => renderAdditionalCase(project) })),
+  ];
+  const byId = new Map(displays.map(display => [display.project.id, display]));
+  const sourceById = new Map(projects.map(project => [project.id, project]));
+  if (byId.size !== projects.length || displays.length !== projects.length) throw new Error('Showcase must contain every project exactly once');
+  const plural = new Intl.PluralRules('ru-RU');
+  const countLabel = count => `${count} ${{ one: 'проект', few: 'проекта', many: 'проектов', other: 'проекта' }[plural.select(count)]}`;
+  let sceneIndex = 0;
+
+  function renderTopic(topic) {
+    const entries = topic.cases.map(id => {
+      const entry = byId.get(id);
+      if (!entry) throw new Error(`Missing showcase renderer for ${id}`);
+      return entry;
+    });
+    const titleId = `title-${topic.id}`;
+    return `<section class="case-slots project-topic" id="${topic.id}" data-project-topic="${topic.id}" aria-labelledby="${titleId}">
+      <header class="case-slots-header project-topic-header page-width" id="${topic.id}-heading">
+        <h2 id="${titleId}">${escapeHtml(topic.title)}</h2>
+        <p class="project-topic-count">${countLabel(entries.length)}</p>
+        <nav aria-label="${escapeHtml(topic.title)}"><ul class="case-slots-index">${entries.map(({ project }) => `<li><a href="#${project.slug}"><span>${escapeHtml(sourceById.get(project.id).title)}</span></a></li>`).join('')}</ul></nav>
+      </header>
+      ${entries.map(entry => entry.render(sceneIndex++)).join('')}
+    </section>`;
+  }
+
+  const showcase = document.querySelector('#showcase');
+  showcase.innerHTML = renderTopic(projectTopics[0]) + `<div id="additional-cases">${projectTopics.slice(1).map(renderTopic).join('')}</div>`;
+  for (const topic of projectTopics) {
+    for (const id of topic.cases) {
+      const element = document.getElementById(byId.get(id).project.slug);
+      if (!element || !showcase.contains(element)) throw new Error(`Missing project surface: ${id}`);
+      element.dataset.projectId = id;
+      element.dataset.topicId = topic.id;
+    }
+  }
+  const topicLinks = projectTopics.map(topic => `<a href="#${topic.id}" data-topic="${topic.id}">${escapeHtml(topic.title)}</a>`).join('');
+  document.querySelector('.hero-topic-links').innerHTML = topicLinks;
+  document.querySelector('.scene-nav').innerHTML = topicLinks;
 }
 
