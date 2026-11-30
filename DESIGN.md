@@ -1,5 +1,5 @@
 ---
-name: "Александр Зеленцов · AI Engineer"
+name: "Александр Зеленцов — AI Engineer"
 description: "Applied AI made tangible through material dioramas and readable project evidence."
 colors:
   marketplace-scene-ground: "#dce6ed"
@@ -1147,7 +1147,7 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 
 ### Hierarchy
 
-- **Display:** the hero role in frontmatter. Balanced lines and tight tracking establish the entry view. On phones it becomes `clamp(2.7rem, 10.3vw, 4rem)`; at the smallest width it is (2.55rem).
+- **Display:** the personal hero uses a two-line name in Manrope 550, `clamp(66px, 6.2vw, 118px)` on desktop. Phone and short-screen rules reduce the display before the 16px reading text.
 - **Headline:** the chapter role in frontmatter. On phones it becomes `clamp(2.65rem, 10vw, 3.6rem)`. Short desktop viewports receive a smaller display scale before reading text is compressed.
 - **Title:** case dialog headings. Catalog rows have a quieter `project-title` role.
 - **Marketing slots:** the scoped `marketing-slots-header` and `marketing-slot-title` roles and their responsive variants apply only to the temporary advertising and marketing extension. They retain Manrope and the shared heading character.
@@ -1161,7 +1161,7 @@ Silver neutrals and olive actions support thematic color fields. The frontmatter
 
 ## Layout
 
-The canvas is open and editorial. Content is centered at a maximum width (1400px), with fluid side gutters from `spacing.gutter`. Large sections use responsive vertical space (`clamp(80px, 10vw, 150px)`); mobile sections use (70px). The hero combines copy with oversized artwork and a three-part preview strip. Desktop chapters use two columns (`.95fr 1.05fr`) and a proof row spanning both columns.
+The canvas is open and editorial. Content is centered at a maximum width (1400px), with fluid side gutters from `spacing.gutter`. Large sections use responsive vertical space (`clamp(80px, 10vw, 150px)`); mobile sections use (70px). The personal hero has a separate maximum width of 1800px, factual personal copy, a layered portrait and original photographic prints, followed by three project links. Desktop chapters use two columns (`.95fr 1.05fr`) and a proof row spanning both columns.
 
 The fixed header is (80px), becomes (72px) at widths up to (900px), and (68px) at widths up to (640px). The middle breakpoint condenses identity to its monogram. On phones, copy precedes artwork; the preview retains three short text links while thumbnails and secondary lines are hidden. Chapters, catalog, about, and case details simplify to vertical reading. Catalog rows become a title/domain stack with a compact action column. Mobile gutters are (22px), then (18px) at widths up to (360px).
 
@@ -1169,7 +1169,7 @@ The optional global chapter stacking requires width at least (901px), height at 
 
 Where enabled, desktop scrolling uses Lenis (lerp .095). Pinned transitions gently scale outgoing content (.965), lower opacity (.28), and lift it (-22px), with scrubbed artwork drift. Anchors retain real chapter positions. Reduced motion disables pinning, smooth-wheel enhancement, intro animation, and hover transforms; reduced transparency removes header and backdrop blur. Ordinary links, focus, and native touch scrolling remain the foundation.
 
-Hero and chapter images use responsive WebP sources at (640w), (1024w), and (1536w), with intrinsic dimensions. The hero is prioritized; chapter images are lazy loaded and decoded asynchronously. Preserve descriptive alternative text and the intended containment or wildlife crop when adapting layouts.
+Chapter images use responsive WebP sources at (640w), (1024w), and (1536w), with intrinsic dimensions. The personal hero prioritizes its transparent portrait at (480w), (800w), and (1200w); chapter images are lazy loaded and decoded asynchronously. Preserve descriptive alternative text and the intended containment or wildlife crop when adapting layouts.
 
 ## Elevation & Depth
 
@@ -1400,3 +1400,7 @@ The Creative Wall backdrop now uses vertically looping TikTok-style cards across
 The final marketing slot uses a full-bleed Moscow cartographic field in soft sage, warm gray, cream and muted water blue. A compact project note sits on the left, audience controls below it, and a light location inspector floats on the right. Ten miniature advertising structures have photo faces, support posts, contact shadows, selected halos and priority badges; imagery includes both classic landscape billboards and portrait city formats. Selected location photos and quantitative information are native, with no interface pixels generated into the map. The map is a local derivative of Kirill Shrayber's CC0 Moscow vector artwork and its OpenStreetMap source, with visible credits. Completed land, water and street layers are used; the last interrupted layer and later highway/label layers are omitted. Placements are approximate, metrics user-authorized fiction, and ranking is a deterministic weighted calculation.
 
 Desktop inspector content fits beneath the fixed header; short screens omit duplicate headings and secondary prose. Phone content flows naturally and a billboard tap opens a native dialog with the complete selected card. Close, Escape, dropdown selection, keyboard zoom/pan and all-points reset preserve normal page navigation. Nearby phone markers receive small offsets so each remains clickable. Exact prompts, map provenance, file hashes and shipping derivatives: `assets/outdoor-locations.json`; source and behavioral brief: `.impeccable/surface-briefs/outdoor-locations.md`.
+
+## Personal introduction — scoped home extension
+
+Use the supplied photographs and the factual role, employer and specialties. A warm arch supports the extracted portrait; two tilted prints retain the original photos. Outer wrappers carry scroll movement while inner wrappers carry pointer depth. The copper ellipse and reused film ribbon connect the hero to the advertising-video case. Keep the existing chapter paging, anchors and source case facts. Phone layouts stack the content, and reduced motion disables both effects with GSAP context cleanup. Exact prompts, image provenance and 92 checks across nine static profiles are recorded in `assets/personal-hero.json`.

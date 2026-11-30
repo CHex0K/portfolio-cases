@@ -6,11 +6,11 @@
     <meta name="theme-color" content="#f3f4f0" />
     <meta name="description" content="Александр Зеленцов, Team Lead / Senior AI Engineer. Портфолио проектов: LLM, компьютерное зрение, аналитика данных и автоматизация." />
     <meta property="og:title" content="Александр Зеленцов — AI Engineer" />
-    <meta property="og:description" content="От сложных данных к работающим AI-системам. 47 кейсов в рекламе, финансах, промышленности и других отраслях." />
+    <meta property="og:description" content="Александр Зеленцов, Team Lead / Senior AI Engineer. Разработка AI-систем, руководство командой и 47 кейсов в портфолио." />
     <meta property="og:type" content="website" />
     <title>Александр Зеленцов — AI Engineer</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="/images/hero-1024.webp" as="image" imagesrcset="/images/hero-640.webp 640w, /images/hero-1024.webp 1024w, /images/hero.webp 1536w" imagesizes="(max-width: 640px) 100vw, 65vw" />
+    <link rel="preload" href="/images/alexander-portrait-800.webp" as="image" imagesrcset="/images/alexander-portrait-480.webp 480w, /images/alexander-portrait-800.webp 800w, /images/alexander-portrait-1200.webp 1200w" imagesizes="(max-width: 700px) 75vw, 38vw" />
     <script>
       try {
         const savedTheme = localStorage.getItem('portfolio-theme');
@@ -37,23 +37,31 @@
     </header>
 
     <main id="main">
-      <section class="hero" id="home" aria-labelledby="hero-title">
+      <section class="hero hero-personal" id="home" aria-labelledby="hero-title">
+        <div class="hero-exit-wash" aria-hidden="true"></div>
         <div class="hero-main page-width">
           <div class="hero-copy">
-            <h1 id="hero-title">AI-инженер.<br />Портфолио.</h1>
-            <p class="hero-intro">Александр Зеленцов<br /><span>Team Lead / Senior AI Engineer</span></p>
-            <p class="hero-description">Разрабатываю AI-системы<br class="desktop-break" /> и руковожу командой инженеров.</p>
-            <a class="button button-solid" href="#video">Смотреть проекты</a>
+            <div class="hero-copy-inner">
+              <p class="hero-role">Team Lead / Senior AI Engineer</p>
+              <h1 id="hero-title"><span>Александр</span><span>Зеленцов<span class="hero-name-period">.</span></span></h1>
+              <p class="hero-description">Разрабатываю AI-системы и руковожу командой в Media Direction Group. Работаю с LLM, компьютерным зрением и аналитикой данных.</p>
+              <div class="hero-actions"><a class="button button-solid" href="#video">Смотреть проекты</a><a class="hero-resume" href="/resume.pdf" download="Александр_Зеленцов_резюме.pdf">Резюме, PDF</a></div>
+              <dl class="hero-personal-facts"><div><dt>Опыт в AI и Data Science</dt><dd>4+ года</dd></div><div><dt>Кейсы в портфолио</dt><dd>47</dd></div></dl>
+            </div>
           </div>
           <div class="hero-art">
-            <img src="/images/hero.webp" srcset="/images/hero-640.webp 640w, /images/hero-1024.webp 1024w, /images/hero.webp 1536w" sizes="(max-width: 640px) 100vw, 65vw" alt="Парящий остров с живым деревом и хромированной лентой данных" width="1536" height="1024" fetchpriority="high" />
+            <div class="hero-layer hero-layer--mat" aria-hidden="true"><div class="hero-pointer-layer" data-hero-depth="7"><div class="hero-portrait-mat"></div></div></div>
+            <div class="hero-layer hero-layer--outside"><div class="hero-pointer-layer" data-hero-depth="25"><figure class="hero-photo-print"><img src="/images/alexander-outside-v1.webp" width="640" height="853" alt="Александр в розовой рубашке на открытом воздухе" decoding="async" /></figure></div></div>
+            <div class="hero-layer hero-layer--working"><div class="hero-pointer-layer" data-hero-depth="18"><figure class="hero-photo-print"><img src="/images/alexander-working-v1.webp" width="640" height="640" alt="Александр за ноутбуком на хакатоне" decoding="async" /></figure></div></div>
+            <div class="hero-layer hero-layer--portrait"><div class="hero-pointer-layer" data-hero-depth="11"><img class="hero-person-image" src="/images/alexander-portrait-800.webp" srcset="/images/alexander-portrait-480.webp 480w, /images/alexander-portrait-800.webp 800w, /images/alexander-portrait-1200.webp 1200w" sizes="(max-width: 700px) 75vw, 38vw" width="1024" height="1536" alt="Александр Зеленцов" fetchpriority="high" decoding="async" /></div></div>
           </div>
         </div>
-        <div class="hero-preview page-width" aria-label="Некоторые направления проектов">
-          <a href="#video"><img src="/images/film-thumb.webp" alt="" width="160" height="100" /><span>Видеоаналитика<small>Сцены и признаки ролика</small></span></a>
-          <a href="#agro"><img src="/images/farm-thumb.webp" alt="" width="160" height="100" /><span>Агротех<small>Данные датчиков трактора</small></span></a>
-          <a href="#wildlife"><img src="/images/forest-thumb.webp" alt="" width="120" height="86" /><span>Компьютерное зрение<small>Животные на фотоловушках</small></span></a>
+        <div class="hero-bottom page-width">
+          <span class="hero-projects-label">Избранные проекты</span>
+          <nav class="hero-project-links" aria-label="Перейти к кейсам"><a href="#video">Анализ видео</a><a href="#knowledge">Поиск по документам</a><a href="#agro">Телеметрия</a></nav>
+          <span class="hero-scroll-track" aria-hidden="true"><span></span></span>
         </div>
+        <div class="hero-handoff" aria-hidden="true"><img src="/images/video-film-ribbon.png" width="1717" height="916" alt="" decoding="async" /></div>
       </section>
 
       <div class="showcase" id="showcase" aria-label="Избранные проекты"></div>

@@ -1,0 +1,115 @@
+/* Personal introduction, using the supplied photos and the established site typography. */
+#home.hero-personal {
+  --portrait-paper: #d9d6c7;
+  --portrait-border: #b9b8a8;
+  position: relative;
+  min-height: 100svh;
+  height: 100svh;
+  padding: 88px 0 0;
+  background: var(--ground);
+  overflow: clip;
+}
+.hero-personal .page-width { width: min(1800px, calc(100% - var(--gutter) * 2)); }
+#home.hero-personal .hero-main { position: relative; z-index: 1; display: flex; align-items: center; flex: 1; min-height: 0; padding: 28px 0 22px; }
+#home.hero-personal .hero-copy { z-index: 4; width: 49%; padding-block: 12px; }
+.hero-copy-inner { transform-origin: left center; }
+.hero-personal .hero-role { margin: 0 0 24px; font-size: 14px; color: var(--muted); letter-spacing: .04em; }
+#home.hero-personal h1 { font-size: clamp(66px, 6.2vw, 118px); line-height: .99; margin: 0 0 30px; letter-spacing: -.065em; font-weight: 550; }
+.hero-personal h1 > span { display: block; }
+.hero-name-period { color: #8a9560; }
+#home.hero-personal .hero-description { max-width: 48ch; font-size: clamp(16px, 1.08vw, 19px); line-height: 1.75; margin: 0 0 28px; color: var(--muted); }
+.hero-actions { display: flex; align-items: center; gap: 27px; }
+#home.hero-personal .button-solid { background: var(--ink); color: var(--ground); min-height: 55px; padding: 15px 23px; }
+#home.hero-personal .button-solid:hover { background: color-mix(in srgb, var(--ink) 85%, var(--ground)); }
+.hero-resume { font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--line); }
+.hero-resume:hover { color: var(--ink); text-decoration-color: currentColor; }
+.hero-personal-facts { display: flex; gap: 34px; margin: 30px 0 0; padding-top: 22px; width: fit-content; border-top: 1px solid var(--line); }
+.hero-personal-facts > div { display: flex; flex-direction: column-reverse; gap: 5px; }
+.hero-personal-facts > div + div { border-left: 1px solid var(--line); padding-left: 34px; }
+.hero-personal-facts dt { font-size: 12px; color: var(--muted); }
+.hero-personal-facts dd { margin: 0; font-size: 29px; line-height: 1.2; font-weight: 550; letter-spacing: -.045em; }
+#home.hero-personal .hero-art { position: absolute; inset: 18px -2% 0 auto; width: 56%; height: auto; pointer-events: auto; }
+.hero-layer { position: absolute; }
+.hero-pointer-layer { width: 100%; height: 100%; }
+.hero-layer--mat { z-index: 0; left: 20%; bottom: 3%; width: 65%; height: 85%; }
+.hero-portrait-mat { width: 100%; height: 100%; position: relative; border-radius: 46% 46% 2px 2px; background: var(--portrait-paper); }
+.hero-portrait-mat::after { content: ''; position: absolute; inset: -16px 18px 14px -18px; border: 1px solid var(--portrait-border); border-radius: inherit; }
+.hero-layer--portrait { z-index: 3; bottom: 3%; left: 9%; width: 88%; height: 99%; overflow: hidden; }
+#home.hero-personal .hero-person-image { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.hero-layer--outside { z-index: 1; width: 25%; height: 34%; left: 2%; top: 13%; }
+.hero-layer--working { z-index: 2; width: 27%; height: 29%; right: -1%; top: 46%; }
+.hero-photo-print { width: 100%; height: 100%; padding: 7px 7px 24px; margin: 0; background: #eeeee6; box-shadow: 0 9px 25px -15px #10181085, 0 1px 1px #10181025; transform: rotate(-10deg); }
+.hero-layer--working .hero-photo-print { transform: rotate(9deg); }
+#home.hero-personal .hero-photo-print img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+#home.hero-personal .hero-layer--outside img { object-position: 50% 30%; }
+.hero-bottom { position: relative; z-index: 3; display: flex; align-items: center; gap: 38px; min-height: 96px; padding-block: 18px; border-top: 1px solid var(--line); }
+.hero-projects-label { font-size: 12px; color: var(--muted); }
+.hero-project-links { display: flex; align-items: center; gap: 34px; }
+.hero-project-links a { padding-block: 13px; font-size: 14px; color: var(--ink); }
+.hero-project-links a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.hero-scroll-track { display: block; position: relative; width: 1px; height: 38px; margin-left: auto; background: var(--line); }
+.hero-scroll-track > span { display: block; width: 1px; height: 18px; background: var(--ink); transform-origin: top; }
+.hero-exit-wash { position: absolute; z-index: 0; inset: 0; background: #a8422b; clip-path: ellipse(90% 0% at 72% 100%); pointer-events: none; }
+.hero-handoff { position: absolute; z-index: 2; bottom: -145px; left: -7%; width: 114%; height: 300px; opacity: 0; pointer-events: none; mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 85%, transparent 100%); }
+.hero-handoff img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) #home.hero-personal { --portrait-paper: #bfc1ad; --portrait-border: #4b574c; }
+}
+:root[data-theme='dark'] #home.hero-personal { --portrait-paper: #bfc1ad; --portrait-border: #4b574c; }
+
+@media (min-width: 1101px) and (max-height: 850px) {
+  #home.hero-personal { padding-top: 82px; }
+  #home.hero-personal .hero-main { padding-top: 15px; padding-bottom: 10px; }
+  #home.hero-personal h1 { font-size: clamp(62px, 5.3vw, 88px); margin-bottom: 22px; }
+  .hero-personal .hero-role { margin-bottom: 17px; font-size: 12px; }
+  #home.hero-personal .hero-description { font-size: 16px; margin-bottom: 21px; max-width: 47ch; }
+  .hero-personal-facts { margin-top: 22px; padding-top: 17px; }
+  .hero-personal-facts dd { font-size: 25px; }
+  .hero-bottom { min-height: 75px; }
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  #home.hero-personal { height: auto; min-height: 100svh; }
+  #home.hero-personal .hero-main { min-height: 650px; padding-block: 35px; }
+  #home.hero-personal .hero-copy { width: 56%; }
+  #home.hero-personal h1 { font-size: clamp(58px, 7.2vw, 78px); }
+  #home.hero-personal .hero-description { font-size: 16px; max-width: 38ch; }
+  #home.hero-personal .hero-art { width: 53%; inset: 50px -7% 0 auto; }
+  .hero-layer--outside { left: 9%; top: 12%; width: 27%; height: 25%; }
+  .hero-layer--working { right: -1%; top: 54%; width: 29%; height: 21%; }
+  .hero-bottom { gap: 25px; }
+  .hero-project-links { gap: 23px; }
+  .hero-project-links a { font-size: 13px; }
+}
+@media (max-width: 700px) {
+  #home.hero-personal { height: auto; min-height: 100svh; padding-top: 83px; }
+  #home.hero-personal .hero-main { display: flex; flex-direction: column; align-items: stretch; padding: 14px 0 0; min-height: 0; }
+  #home.hero-personal .hero-copy { width: 100%; padding: 0; }
+  .hero-personal .hero-role { font-size: 12px; margin-bottom: 15px; }
+  #home.hero-personal h1 { font-size: clamp(44px, 12.3vw, 76px); line-height: 1; margin-bottom: 20px; letter-spacing: -.06em; }
+  #home.hero-personal .hero-description { max-width: none; font-size: 16px; line-height: 1.7; margin-bottom: 22px; }
+  .hero-actions { gap: 22px; }
+  #home.hero-personal .button-solid { min-height: 48px; padding: 12px 18px; font-size: 14px; }
+  .hero-resume { font-size: 14px; }
+  .hero-personal-facts { display: none; }
+  #home.hero-personal .hero-art { position: relative; width: 100%; height: clamp(330px, 86vw, 490px); min-height: 0; inset: auto; aspect-ratio: auto; margin: 8px 0 0; }
+  .hero-layer--mat { left: 21%; bottom: 0; width: 65%; height: 87%; }
+  .hero-portrait-mat::after { inset: -9px 9px 7px -10px; }
+  .hero-layer--portrait { bottom: 0; left: 7%; width: 91%; height: 100%; }
+  .hero-layer--outside { left: 0; top: 8%; width: 27%; height: 35%; }
+  .hero-layer--working { right: -1%; top: 48%; width: 29%; height: 30%; }
+  .hero-photo-print { padding: 4px 4px 14px; }
+  .hero-bottom { min-height: 72px; gap: 0; padding-block: 9px; margin-top: 18px; }
+  .hero-projects-label, .hero-scroll-track { display: none; }
+  .hero-project-links { justify-content: space-between; width: 100%; gap: 14px; }
+  .hero-project-links a { min-height: 44px; display: flex; align-items: center; font-size: 13px; line-height: 1.5; }
+  .hero-project-links a:nth-child(2) { max-width: 90px; }
+  .hero-handoff { height: 180px; bottom: -110px; }
+}
+@media (max-height: 650px) and (min-width: 701px) {
+  #home.hero-personal { height: auto; }
+  #home.hero-personal .hero-main { min-height: 560px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-exit-wash, .hero-handoff { display: none; }
+}

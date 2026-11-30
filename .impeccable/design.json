@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-11-27T14:20:26.485Z",
-  "title": "Design System: Александр Зеленцов · AI Engineer",
+  "title": "Design System: Александр Зеленцов — AI Engineer",
   "extensions": {
     "marketplaceWorkbench": {
       "scope": "case-12 / #marketplace-analytics and public/mockups/marketplace only; incumbent entries preserved",
@@ -5608,6 +5608,37 @@
         "renderedCaseProfiles": 282,
         "browserErrors": [],
         "build": "npm run build passed"
+      }
+    },
+    "personalHero": {
+      "surface": "#home",
+      "brief": ".impeccable/surface-briefs/personal-hero.md",
+      "provenance": "assets/personal-hero.json",
+      "layout": {
+        "desktopMaxWidth": 1800,
+        "desktopHeight": "100svh",
+        "smallScreen": "Natural height, copy before photographs",
+        "portrait": "480w, 800w and 1200w transparent WebP"
+      },
+      "typography": {
+        "display": "Manrope 550, two-line personal name",
+        "body": "16–19px",
+        "role": "12–14px"
+      },
+      "colors": {
+        "lightMat": "#d9d6c7",
+        "darkMat": "#bfc1ad",
+        "transition": "#a8422b"
+      },
+      "motion": {
+        "pointer": "Layered depth, fine pointer only",
+        "scroll": "Scrubbed photographic drift and copper film transition",
+        "reducedMotion": "Disabled, with context cleanup"
+      },
+      "validation": {
+        "checks": 92,
+        "profiles": 9,
+        "errors": 0
       }
     }
   },

@@ -1,0 +1,34 @@
+{
+  "mode": "built-in image_gen",
+  "date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "steps": [
+    {
+      "id": "portrait-v1",
+      "prompt": "Use case: background-extraction, identity-preserve.\nEdit target: the supplied real photograph of Alexander at a hackathon, wearing glasses, a black T-shirt, a magenta lanyard and blue jeans.\nTask: remove the entire event background and extract ONLY the photographed man as an exact realistic photographic cutout with true transparent background. Preserve the actual person's identity, original facial geometry, eyes, glasses, hair, skin texture, expression, body proportions, pose, both hands and fingers, all clothing and the existing lanyard. Preserve his original light and colors. This is a background-removal task, not a new portrait or reinterpretation. Do not beautify or change age. Do not invent facial details or clothing. Do not change the original badge.\nFraming: a vertical portrait canvas, roughly 2:3. Include the entire head and hairstyle, shoulders, torso, both arms and hands, and the visible jeans down to exactly the source photograph's lower crop. Fit the existing subject into the canvas with a modest transparent margin around hair and hands. Do not invent legs below the source crop. Remove the stage screen, all background text/logos, speaker/monitor, floor and all environment pixels, including background visible through gaps between the arms and body. Natural hair edges, sharp glasses and no white/colored halo. No new shadow, no backdrop, no added graphics or text. True alpha transparency.",
+      "references": [
+        "мои фото/02e0b49d-b10f-4678-91dd-9a034a502482.jpg"
+      ],
+      "output": {
+        "file": "assets/plates/personal-hero/portrait-draft-v1.png",
+        "bytes": 1784692,
+        "sha256": "2b7cf8c97db60fb4169b91c5ac879850b0e686831c8e0298726d7e28d9321c36"
+      },
+      "transparentBackground": true
+    },
+    {
+      "id": "portrait-cleanup-v2",
+      "prompt": "Use case: precise-object-edit, background-extraction.\nImage 1 is the edit target: the existing extracted portrait. Image 2 is the original real photo, supporting reference for identity and original badge.\nMake ONLY two corrections:\n1. Remove ALL brown, blue and gray background haze and every outer glow around the man. There must be complete alpha=0 transparency everywhere outside the exact silhouette of hair, skin and clothing. The transparent space must be empty with no shadows, feathered colored clouds, blurry background remnants or backdrop. Keep sharp natural hair edges, clean shirt/arm edges and fully opaque natural foreground.\n2. The name on the badge must read exactly on two lines \"Александр\" and \"Зеленцов\" (surname letters: З е л е н ц о в). Keep its existing magenta/white shape and the rest of the badge small print. Do not invent another surname.\nKeep the man's FACE, identity, expression, glasses, hair, skin texture, all body geometry, clothes, lanyard, hands, pose, framing and image dimensions precisely unchanged from Image 1. Do not regenerate or beautify the person. This is edge cleanup and correction of tiny badge text only. Preserve true alpha transparency.",
+      "references": [
+        "assets/plates/personal-hero/portrait-draft-v1.png",
+        "мои фото/02e0b49d-b10f-4678-91dd-9a034a502482.jpg"
+      ],
+      "output": {
+        "file": "assets/plates/personal-hero/portrait-cutout-v2.png",
+        "bytes": 1755432,
+        "sha256": "4f8bd52f6dc4a3e428bf326e3dd3876b303f801b8db3616e5a41c33f1dde0984"
+      },
+      "transparentBackground": true
+    }
+  ]
+}

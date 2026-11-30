@@ -1,0 +1,6 @@
+Use case: precise-object-edit, background-extraction.
+Image 1 is the edit target: the existing extracted portrait. Image 2 is the original real photo, supporting reference for identity and original badge.
+Make ONLY two corrections:
+1. Remove ALL brown, blue and gray background haze and every outer glow around the man. There must be complete alpha=0 transparency everywhere outside the exact silhouette of hair, skin and clothing. The transparent space must be empty with no shadows, feathered colored clouds, blurry background remnants or backdrop. Keep sharp natural hair edges, clean shirt/arm edges and fully opaque natural foreground.
+2. The name on the badge must read exactly on two lines "Александр" and "Зеленцов" (surname letters: З е л е н ц о в). Keep its existing magenta/white shape and the rest of the badge small print. Do not invent another surname.
+Keep the man's FACE, identity, expression, glasses, hair, skin texture, all body geometry, clothes, lanyard, hands, pose, framing and image dimensions precisely unchanged from Image 1. Do not regenerate or beautify the person. This is edge cleanup and correction of tiny badge text only. Preserve true alpha transparency.

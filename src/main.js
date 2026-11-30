@@ -1,6 +1,7 @@
 import '@fontsource-variable/manrope';
 import 'lenis/dist/lenis.css';
 import './styles.css';
+import './hero-personal.css';
 import './case-process.css';
 import './case-knowledge-process.css';
 import './case-telemetry-process.css';
@@ -23,6 +24,7 @@ import './tender-grounded.css';
 import './case-paging.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
+import { initPersonalHero } from './hero-personal.js';
 import { initCatalog } from './catalog.js';
 import { initCaseDialog } from './dialog.js';
 import { initDemos } from './demos.js';
@@ -43,6 +45,7 @@ import { initTenderPricing } from './tender-pricing.js';
 
 renderChapters();
 const motion = initMotion();
+initPersonalHero();
 initCaseDialog(motion);
 initCatalog();
 initDemos(motion);

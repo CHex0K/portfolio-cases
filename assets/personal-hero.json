@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "surface": "#home",
+  "direction": "Personal photographic introduction, layered prints and arched portrait ground",
+  "authorization": "User requested a short personal introduction, supplied local photographs, optional portrait extraction, parallax and a transition into the cases. Composition chosen within that scope.",
+  "copy": {
+    "name": "Александр Зеленцов",
+    "role": "Team Lead / Senior AI Engineer",
+    "description": "Разрабатываю AI-системы и руковожу командой в Media Direction Group. Работаю с LLM, компьютерным зрением и аналитикой данных.",
+    "facts": [
+      "4+ года опыта в AI и Data Science",
+      "47 кейсов в портфолио"
+    ],
+    "basis": "Existing resume-backed About content and the source case catalog. The 47 cases are not represented as 47 deployed products."
+  },
+  "sourcePhotos": [
+    {
+      "file": "мои фото/02e0b49d-b10f-4678-91dd-9a034a502482.jpg",
+      "bytes": 157975,
+      "sha256": "5ee08d2743ab51b67ec8a5b5f91e5013f444c12d32c7559f46d5afc5597ca701"
+    },
+    {
+      "file": "мои фото/20260922_134431.jpg",
+      "bytes": 383336,
+      "sha256": "1fd7523686e7ddd965a7d4eaefe26cba2781ae2e74624f72fc631dd5cd00c2ce"
+    },
+    {
+      "file": "мои фото/e634dfaa-d63d-4aca-9c27-152e6b03da3a.jpg",
+      "bytes": 61650,
+      "sha256": "bac9d66b90be25490a1e158cccdac5cafc1a8c77dfd8f20fdd426d264107daf6"
+    }
+  ],
+  "imageGeneration": {
+    "mode": "built-in image_gen",
+    "promptSet": "assets/plates/personal-hero/portrait-prompts.json",
+    "activePortrait": "assets/plates/personal-hero/portrait-cutout-v2.png",
+    "identityNote": "Generated photographic extraction based on the supplied real photograph; not a pixel-identical original. Secondary photos retain original pixels with format-only resize and EXIF orientation handling.",
+    "originalsPreserved": true
+  },
+  "shipping": [
+    {
+      "file": "public/images/alexander-portrait-480.webp",
+      "bytes": 53142,
+      "sha256": "4fc021111c29f85d381343778626214f9d437861dcc9b104f8e70009dded8752"
+    },
+    {
+      "file": "public/images/alexander-portrait-800.webp",
+      "bytes": 123784,
+      "sha256": "e2b9d24529741d430292b53827ab01f78ea6e371721a1e840bfd374f10560483"
+    },
+    {
+      "file": "public/images/alexander-portrait-1200.webp",
+      "bytes": 231788,
+      "sha256": "36dd7cdea949253331119960ead6eab823b258849002ff8e3a0bc7823977cde1"
+    },
+    {
+      "file": "public/images/alexander-working-v1.webp",
+      "bytes": 48446,
+      "sha256": "cd7fa944ed8fc5ac426e4738638f000f355699c2ce391aff3f703974d7858881"
+    },
+    {
+      "file": "public/images/alexander-outside-v1.webp",
+      "bytes": 235796,
+      "sha256": "d34ec2a884d5b16ac18a52562c420dff1d03176d9a92de2efa745d6e623d467e"
+    }
+  ],
+  "motion": {
+    "implementation": "Existing GSAP and ScrollTrigger; independent outer scroll and inner pointer wrappers",
+    "pointerDepth": [
+      7,
+      25,
+      18,
+      11
+    ],
+    "scroll": "Portrait and prints drift at different rates, copy fades, a copper ellipse and reused film ribbon lead into the first case.",
+    "paging": "Existing wheel paging and anchors retained. No new pinning or section height mutation.",
+    "reducedMotion": "No scroll or pointer effects; media-query cleanup reverts existing transforms.",
+    "dependenciesAdded": []
+  },
+  "sourceFiles": [
+    {
+      "file": "index.html",
+      "bytes": 10521,
+      "sha256": "44f6ad4fe398080881b1e3d3fd40e03adfb59637afde14d40a699532e25b3426"
+    },
+    {
+      "file": "src/main.js",
+      "bytes": 3375,
+      "sha256": "7d6be80d4b09b54a5e52af6326ce51e854860899d8cefbb578c0fe03de7364d8"
+    },
+    {
+      "file": "src/hero-personal.css",
+      "bytes": 8488,
+      "sha256": "3a95ff83aece5e704288cf0b413d8eea604872204c4eb44a29af5f033138ab42"
+    },
+    {
+      "file": "src/hero-personal.js",
+      "bytes": 3062,
+      "sha256": "da8e5e03e770baf55b219ff25f8786022a291fa463cf41667047a1556fa83dba"
+    }
+  ],
+  "validation": {
+    "report": {
+      "file": ".impeccable/review/personal-hero/qa.json",
+      "bytes": 12606,
+      "sha256": "0f51b128df8428e89a4c263eeff8a492dcbea6210ab9590e5e1a08eaa5e61380"
+    },
+    "script": {
+      "file": ".impeccable/review/personal-hero/qa.mjs",
+      "bytes": 7681,
+      "sha256": "6122fae5f5cb942b116ae31654e8e01fc018a454c7abd8bb2c4e5658511b2a79"
+    },
+    "checks": 92,
+    "staticProfiles": 9,
+    "errors": [],
+    "captures": [
+      {
+        "file": ".impeccable/review/personal-hero/hero-1101x700-light.png",
+        "bytes": 282516,
+        "sha256": "12f65af939652fbcd314009b47fe7df44358ef5b3358b4dff3e528d4fa00c97d"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-1366x600-light.png",
+        "bytes": 321398,
+        "sha256": "92e91ce66c918c3cc79174fd3d5a5e4439fd89b9e3b3da1f46510576e202d551"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-1366x768-dark.png",
+        "bytes": 366591,
+        "sha256": "0a9ac5136426def9e3bcce2d2b02a9440dd3fb6dd09ed2b0526077978f7774b3"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-1440x900-light.png",
+        "bytes": 466209,
+        "sha256": "c28bcbe50d606f004773da8500ccd6b7b7f6d8d4555194dd6140f9c40ebc5d30"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-1920x1080-dark.png",
+        "bytes": 701477,
+        "sha256": "4eb5973f10b339c94b4928843781b5d2607e7337b6109f27f7cf03d23f789d1f"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-2525x1185-dark.png",
+        "bytes": 830092,
+        "sha256": "46d507095f4cf803b7334b3feaa7443b5223dc98402d16089195d992f3009b02"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-320x740-light.png",
+        "bytes": 117325,
+        "sha256": "e1efdfc5e359a0a4b5234b4ffb3a2faf714556bc126983fe2d224682c5809482"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-390x844-dark.png",
+        "bytes": 145601,
+        "sha256": "f95db381d9b6045e94b7f34cbd52963fd460c946090d9789ba54bc8e2f2c4226"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-768x1024-light.png",
+        "bytes": 238732,
+        "sha256": "dd8eb6d3a41c28ec59008ff01d4120a61702dd4021548c2301b30d6923f153ed"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-full-320-light.png",
+        "bytes": 133624,
+        "sha256": "875df880b5acf7a157dd64c289542ca0a0465b3a983eb1b7f318685c9c8870cc"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-full-390-dark.png",
+        "bytes": 147100,
+        "sha256": "21a1103207a3417be01d8941b8151737b9bb4ae14cc029c4c878ca2f181a2c9c"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-pointer.png",
+        "bytes": 466397,
+        "sha256": "ae49db942eb115bb39abb4033b1c6ebe8d943ceb568a7fb196d894a8ac280e68"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/hero-transition-midpoint.png",
+        "bytes": 647460,
+        "sha256": "c79bbed8d7bc442899c5539cb2b5d3737e0de385925d9920c368241d76e18c7b"
+      },
+      {
+        "file": ".impeccable/review/personal-hero/first-case-after-wheel.png",
+        "bytes": 932505,
+        "sha256": "c75f015e5e71ad872dee731b53d8e564d0476d45af08a7755e0c634b268d675f"
+      }
+    ]
+  },
+  "sourceCases": {
+    "file": "src/data/cases.json",
+    "bytes": 80335,
+    "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  }
+}
