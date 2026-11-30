@@ -1,0 +1,74 @@
+.telemetry-case-flow { --telemetry-flow-accent: #87955f; }
+.telemetry-flow-input, .telemetry-flow-preparation, .telemetry-flow-model, .telemetry-flow-analysis, .telemetry-flow-result { border: 1px solid var(--line); background: var(--ground); }
+.telemetry-flow-input { padding: 17px 18px 7px; }
+.telemetry-flow-input > header { display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }
+.telemetry-flow-input > header > svg { width: 27px; height: 27px; flex-shrink: 0; color: var(--telemetry-flow-accent); }
+.telemetry-flow-input h4 { margin-top: 3px; }
+.telemetry-flow-machine { margin-left: auto; color: var(--muted); font-size: 12px; }
+.telemetry-flow-input table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.telemetry-flow-input th, .telemetry-flow-input td { padding: 10px 8px; border-top: 1px solid var(--line); text-align: right; font-weight: 450; }
+.telemetry-flow-input th:first-child { text-align: left; padding-left: 0; }
+.telemetry-flow-input th:last-child, .telemetry-flow-input td:last-child { padding-right: 0; }
+.telemetry-flow-input thead th { font-size: 12px; color: var(--muted); }
+.telemetry-flow-preparation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding: 17px 18px; }
+.telemetry-flow-preparation > div { min-width: 0; }
+.telemetry-flow-preparation > div + div { border-left: 1px solid var(--line); padding-left: 18px; }
+.telemetry-flow-preparation svg, .telemetry-flow-analysis-paths svg { display: block; width: 23px; height: 23px; margin-bottom: 10px; color: var(--telemetry-flow-accent); }
+.telemetry-flow-preparation h4, .telemetry-flow-analysis-paths h4 { margin-bottom: 6px; font-size: 14px; }
+.telemetry-flow-preparation p, .telemetry-flow-analysis-paths p { font-size: 14px; }
+.telemetry-flow-model { display: flex; align-items: center; gap: 17px; padding: 20px 18px; border-left: 3px solid var(--telemetry-flow-accent); }
+.telemetry-flow-model > svg { width: 34px; height: 34px; flex-shrink: 0; color: var(--telemetry-flow-accent); }
+.telemetry-flow-model h4 { margin-bottom: 5px; }
+.telemetry-flow-analysis { padding: 17px 18px 0; }
+.telemetry-flow-analysis-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding-bottom: 16px; }
+.telemetry-flow-analysis-paths > div + div { padding-left: 18px; border-left: 1px solid var(--line); }
+.telemetry-flow-journal { display: flex; align-items: center; gap: 10px; padding-block: 13px; border-top: 1px solid var(--line); }
+.telemetry-flow-journal > svg { width: 21px; height: 21px; color: var(--muted); flex-shrink: 0; }
+.telemetry-flow-journal p { font-size: 14px; }
+.telemetry-flow-result { padding: 18px 20px 15px; border-top: 3px solid var(--telemetry-flow-accent); }
+.telemetry-flow-result > header { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.telemetry-flow-result h4 { margin-top: 4px; }
+.telemetry-flow-event { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin: 15px 0 7px; font-size: 14px; line-height: 1.5; }
+.telemetry-flow-event strong { font-weight: 550; }
+.telemetry-flow-event > span { flex-shrink: 0; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.telemetry-flow-chart { display: block; width: 100%; height: auto; overflow: visible; }
+.telemetry-flow-chart text { font: 12px 'Manrope Variable', sans-serif; fill: var(--muted); }
+.telemetry-flow-window { fill: color-mix(in srgb, var(--telemetry-flow-accent) 18%, transparent); }
+.telemetry-flow-grid { fill: none; stroke: var(--line); stroke-width: .8; }
+.telemetry-flow-line { fill: none; stroke: var(--telemetry-flow-accent); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.telemetry-flow-peak { fill: var(--ground); stroke: var(--telemetry-flow-accent); stroke-width: 2; }
+.telemetry-flow-result dl { display: grid; grid-template-columns: 1fr 1.3fr .7fr; gap: 16px; padding-top: 13px; margin: 12px 0 0; border-top: 1px solid var(--line); }
+.telemetry-flow-result dt { color: var(--muted); font-size: 12px; line-height: 1.5; margin-bottom: 5px; }
+.telemetry-flow-result dd { margin: 0; font-size: 19px; font-weight: 550; line-height: 1.4; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+@media (min-width: 1151px) and (max-width: 1300px) {
+  .telemetry-flow-input { padding-inline: 13px; }
+  .telemetry-flow-input td, .telemetry-flow-input th { padding-inline: 5px; }
+  .telemetry-flow-result dd { font-size: 17px; }
+}
+@media (max-width: 600px) {
+  .telemetry-flow-input { padding: 15px 12px 5px; }
+  .telemetry-flow-input > header { gap: 9px; flex-wrap: wrap; }
+  .telemetry-flow-input > header > svg { width: 23px; height: 23px; }
+  .telemetry-flow-machine { margin-left: 32px; }
+  .telemetry-flow-input table { font-size: 12px; }
+  .telemetry-flow-input thead th { font-size: 10px; }
+  .telemetry-flow-input td, .telemetry-flow-input th { padding: 9px 3px; }
+  .telemetry-flow-preparation, .telemetry-flow-analysis-paths { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .telemetry-flow-preparation { padding: 15px 12px; }
+  .telemetry-flow-preparation > div, .telemetry-flow-analysis-paths > div { display: grid; grid-template-columns: 25px minmax(0, 1fr); column-gap: 10px; }
+  .telemetry-flow-preparation > div + div, .telemetry-flow-analysis-paths > div + div { border-left: 0; padding-left: 0; }
+  .telemetry-flow-preparation svg, .telemetry-flow-analysis-paths svg { grid-row: 1 / 3; margin: 2px 0 0; }
+  .telemetry-flow-preparation h4, .telemetry-flow-analysis-paths h4 { grid-column: 2; margin-bottom: 4px; }
+  .telemetry-flow-preparation p, .telemetry-flow-analysis-paths p { grid-column: 2; }
+  .telemetry-flow-model { padding: 17px 13px; gap: 12px; }
+  .telemetry-flow-model > svg { width: 28px; height: 28px; }
+  .telemetry-flow-model h4 { font-size: 15px; }
+  .telemetry-flow-analysis { padding: 15px 12px 0; }
+  .telemetry-flow-result { padding: 17px 13px 14px; }
+  .telemetry-flow-event { display: block; }
+  .telemetry-flow-event > span { display: block; margin-top: 4px; }
+  .telemetry-flow-result dl { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .telemetry-flow-result dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .telemetry-flow-result dt { margin-bottom: 0; }
+  .telemetry-flow-result dd { flex-shrink: 0; font-size: 18px; }
+}

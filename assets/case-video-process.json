@@ -5,7 +5,8 @@
     "src/case-video-process.js",
     "src/case-process.css",
     "src/dialog.js",
-    "src/main.js"
+    "src/main.js",
+    "src/case-process-shared.js"
   ],
   "facts": {
     "file": "src/data/cases.json",
@@ -37,12 +38,12 @@
       },
       "theme": "dark",
       "file": ".impeccable/review/case-video-process/dialog-1920x1080-dark.png",
-      "bytes": 226656,
-      "sha256": "fd44c83671f5e40201cb83d90ac946cd0acc075fb346ffafc33edcc32b762c27",
+      "bytes": 221420,
+      "sha256": "bdaa48699dd6314bc8fd6e2d4bed38ab454da85e7612beb003c3234692ce02a0",
       "diagram": {
         "file": ".impeccable/review/case-video-process/flow-1920-dark.png",
-        "bytes": 173642,
-        "sha256": "6669d8dfcb1a97642b5e196d5630f22ddd20ed38598ec3744ac60534b36e49f4"
+        "bytes": 169063,
+        "sha256": "a40af05b7ef983a4fb6bf441f0e2103a467cd3b7c554b6a0845ed01c339ae7be"
       }
     },
     {
@@ -52,12 +53,12 @@
       },
       "theme": "light",
       "file": ".impeccable/review/case-video-process/dialog-1440x900-light.png",
-      "bytes": 171120,
-      "sha256": "76e2f8e5f712bb509e4914c69b1eafd4d99a7cb1d4edc39df8da9d525f608525",
+      "bytes": 168328,
+      "sha256": "5e25f721052ce6187b6bca5899e22838b1a7504d23263075987380dcccb8ca29",
       "diagram": {
         "file": ".impeccable/review/case-video-process/flow-1440-light.png",
-        "bytes": 255933,
-        "sha256": "fa6ef754e4850271f598c676c99654a9479494b9239d3e7c6779aea82131d044"
+        "bytes": 256586,
+        "sha256": "9a952c6b84839513f2cd98667e57c27a037ca64c4190f31b49e55302a5c77d42"
       }
     },
     {
@@ -67,12 +68,12 @@
       },
       "theme": "dark",
       "file": ".impeccable/review/case-video-process/dialog-1280x800-dark.png",
-      "bytes": 147252,
-      "sha256": "5c1538c5e643136af84dd0f12db130fcc20c9cbdaa8e5eca9c73ac5157d83c92",
+      "bytes": 144173,
+      "sha256": "fef1d96542219fd08de7da879b3548237a8cd42c8ba74b1582c388a2572f51a5",
       "diagram": {
         "file": ".impeccable/review/case-video-process/flow-1280-dark.png",
-        "bytes": 266376,
-        "sha256": "1f5ef8364116cebedb2d960eefbcad21c1f1ed167ea33afbf43f3e4f6848e2aa"
+        "bytes": 263816,
+        "sha256": "f4164b1e5162e2c6881b89750f3b49fb3f8f1c14b66bc2b4e45b99e7751bf928"
       }
     },
     {
@@ -86,8 +87,8 @@
       "sha256": "30c6e8428609e3c866d17bd197dcbb6191fb44c59831cfa51f200a7d68c53ada",
       "diagram": {
         "file": ".impeccable/review/case-video-process/flow-1024-light.png",
-        "bytes": 134933,
-        "sha256": "e099f607a330df41903dc1c37bd3dfad7c494dd4ae9ab535a2d8354055ca0843"
+        "bytes": 125979,
+        "sha256": "c4c2fd31a9624507dd44ade3ca95c6b4e6b55060ae7cb5e90448233d0c93df51"
       }
     },
     {
@@ -101,8 +102,8 @@
       "sha256": "5c4aa9e4e4171f4a2dfd136410f6d55a1d17920cf3140509ff255fb29e009b70",
       "diagram": {
         "file": ".impeccable/review/case-video-process/flow-390-dark.png",
-        "bytes": 121368,
-        "sha256": "89c426e3cf237cdc2de08ee6f9886b423f8ca95c499d04c3f37e26ba8e631669"
+        "bytes": 114778,
+        "sha256": "42de1a84b0eba6ddff5f9ab6a7e1cf5019e23ab119ebd4015e101458cc8f610c"
       }
     },
     {
@@ -116,8 +117,8 @@
       "sha256": "3c3ac18a8883ce52e5e2bd9aaa1c63b1c16818940f16e3165738bb2e7be27e34",
       "diagram": {
         "file": ".impeccable/review/case-video-process/flow-320-light.png",
-        "bytes": 128541,
-        "sha256": "405d8fbf97c4fae986d7537be2075f7799f6a5b5471ed5fd93c790f2ebd9d5a9"
+        "bytes": 120765,
+        "sha256": "112f994d95e233f8d9df87709811af098b25213daec92fbf0df18c48f8238ffe"
       }
     }
   ],
@@ -125,7 +126,7 @@
     "url": "http://127.0.0.1:5173/#case-01",
     "browser": "Chrome through Playwright",
     "state": "First project modal open at its top. Full diagram captures scroll the modal as needed. Fonts and poster decoded before capture. Theme explicitly selected. Viewport dimensions validated against each PNG header; dialog width is recorded separately.",
-    "capturedAt": "2026-11-30T05:10:09.118Z"
+    "capturedAt": "2026-11-30T05:36:41.473Z"
   },
   "verification": {
     "script": ".impeccable/review/case-video-process/qa.mjs",
@@ -134,5 +135,6 @@
     "profiles": 6,
     "browserErrors": [],
     "build": "npm run build passed"
-  }
+  },
+  "heading": "Схема проекта"
 }

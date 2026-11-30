@@ -1,4 +1,4 @@
-/* Only the first case gets this wider editorial layout; other case dialogs keep their size. */
+/* Cases with a process diagram use this wider layout; remaining dialogs keep their base size. */
 #case-dialog.has-process { width: min(1520px, calc(100% - 48px)); max-height: calc(100dvh - 48px); }
 #case-dialog.has-process .dialog-bar { z-index: 5; padding-inline: 36px; }
 #case-dialog.has-process #case-content { padding: 0; }
@@ -9,13 +9,12 @@
 #case-dialog.has-process .case-narrative section p { font-size: 16px; line-height: 1.8; }
 #case-dialog.has-process .estimate-note { border-radius: 4px; padding: 14px 16px; }
 .case-process { min-width: 0; padding: 36px 30px; border-left: 1px solid var(--line); background: color-mix(in srgb, var(--ground) 94%, var(--ink)); }
-.video-case-flow { margin: 0; color: var(--ink); --flow-line: color-mix(in srgb, var(--muted) 50%, transparent); }
-.video-flow-heading { margin-bottom: 24px; }
-.video-flow-heading > span { color: var(--muted); font-size: 13px; }
-#case-content .video-flow-heading h3 { margin: 8px 0 0; font-size: clamp(22px, 1.9vw, 29px); line-height: 1.25; font-weight: 650; letter-spacing: -.035em; }
-.video-flow-label { display: block; color: var(--muted); font-size: 12px; font-weight: 450; line-height: 1.5; }
-.video-case-flow h4 { margin: 0; font-size: 16px; line-height: 1.45; font-weight: 650; letter-spacing: -.015em; }
-.video-case-flow p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--muted); }
+.case-process-flow { margin: 0; color: var(--ink); --flow-line: color-mix(in srgb, var(--muted) 50%, transparent); }
+.case-process-heading { margin-bottom: 24px; }
+#case-content .case-process-heading h3 { margin: 0; font-size: clamp(22px, 1.9vw, 29px); line-height: 1.25; font-weight: 650; letter-spacing: -.035em; }
+.process-flow-label { display: block; color: var(--muted); font-size: 12px; font-weight: 450; line-height: 1.5; }
+.case-process-flow h4 { margin: 0; font-size: 16px; line-height: 1.45; font-weight: 650; letter-spacing: -.015em; }
+.case-process-flow p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--muted); }
 .video-flow-input { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: 20px; padding: 18px; border: 1px solid var(--line); background: var(--ground); }
 .video-flow-input h4 { margin: 3px 0 5px; }
 .video-flow-input small { display: block; margin-top: 7px; color: var(--muted); font-size: 12px; }
@@ -23,9 +22,9 @@
 .video-flow-source-image > img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .video-flow-source-image > span { position: absolute; right: 7px; bottom: 7px; display: grid; place-items: center; padding: 4px; color: #fff; background: #101310b8; }
 .video-flow-source-image svg { width: 19px; height: 19px; }
-.video-flow-connector { height: 30px; padding: 0; }
-.video-flow-connector svg { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--flow-line); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
-.video-flow-connector .flow-arrow { stroke: var(--muted); }
+.process-flow-connector { height: 30px; padding: 0; }
+.process-flow-connector svg { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--flow-line); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.process-flow-connector .flow-arrow { stroke: var(--muted); }
 .video-flow-channels { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .video-flow-channel { min-width: 0; display: flex; flex-direction: column; padding: 15px 12px 12px; border: 1px solid var(--line); border-top: 3px solid var(--channel-color); background: var(--ground); }
 .video-flow-channel--audio { --channel-color: #c58f6c; }
@@ -73,7 +72,7 @@
   .case-narrative { padding: 26px 20px; }
   #case-dialog.has-process #case-title { font-size: 29px; }
   .case-process { padding: 26px 18px; }
-  #case-content .video-flow-heading h3 { font-size: 24px; }
+  #case-content .case-process-heading h3 { font-size: 24px; }
   .video-flow-input { grid-template-columns: 85px minmax(0, 1fr); padding: 14px 12px; gap: 12px; }
   .video-flow-input h4 { font-size: 15px; }
   .video-flow-input p { font-size: 13px; }
@@ -85,9 +84,9 @@
   .video-flow-channel > strong { min-height: 0; margin: 0; }
   .video-flow-channel > p { grid-column: 1; font-size: 14px; margin-top: 5px; }
   .video-flow-channel-output { grid-column: 2; grid-row: 2 / 4; align-self: center; margin: 0; padding: 0 0 0 12px; border-top: 0; border-left: 1px solid var(--line); }
-  .video-flow-connector--split svg, .video-flow-connector--merge svg { display: none; }
-  .video-flow-connector--split, .video-flow-connector--merge { position: relative; height: 24px; }
-  .video-flow-connector--split::before, .video-flow-connector--merge::before { content: ''; position: absolute; left: 50%; height: 100%; border-left: 1px solid var(--flow-line); }
+  .process-flow-connector--split svg, .process-flow-connector--merge svg { display: none; }
+  .process-flow-connector--split, .process-flow-connector--merge { position: relative; height: 24px; }
+  .process-flow-connector--split::before, .process-flow-connector--merge::before { content: ''; position: absolute; left: 50%; height: 100%; border-left: 1px solid var(--flow-line); }
   .video-flow-fusion { padding: 15px 12px; gap: 10px; }
   .video-flow-fusion > svg { width: 21px; height: 21px; }
   .video-flow-result { padding: 16px 13px; }
