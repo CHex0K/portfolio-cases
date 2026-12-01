@@ -1,5 +1,4 @@
 import { escapeHtml } from './utils.js';
-import { creativeTrends } from './data/creative-trends.js';
 import { trendFeed } from './data/trend-feed.js';
 
 const heart = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6Z"/></svg>';
@@ -27,8 +26,6 @@ export function initTrendFeed(root) {
   if (!backdrop || !control) return;
   const columns = [...backdrop.querySelectorAll('[data-feed-column]')];
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const clips = new Map(creativeTrends.map(record => [record.username, record.video]));
-  const previews = new Map();
   let visible = false;
   let chapterActive = true;
   let pageActive = true;
@@ -38,15 +35,6 @@ export function initTrendFeed(root) {
   let reaction = 0;
   const enabled = () => preference ?? !motion.matches;
   const running = () => enabled() && visible && chapterActive && pageActive && !document.hidden;
-
-  function clearPreview(card, video) {
-    if (previews.get(card) !== video) return;
-    previews.delete(card);
-    video.pause();
-    video.removeAttribute('src');
-    video.load();
-    video.remove();
-  }
 
   function exposedCards() {
     const bounds = root.getBoundingClientRect();
@@ -60,36 +48,9 @@ export function initTrendFeed(root) {
     });
   }
 
-  function updatePreviews(cards) {
-    const maximum = innerWidth <= 700 ? 1 : 2;
-    const candidates = cards.filter(card => clips.has(card.dataset.feedUser));
-    const retained = [...previews.keys()].filter(card => candidates.includes(card));
-    const targets = [...retained, ...candidates.filter(card => !previews.has(card))].slice(0, maximum);
-    for (const [card, video] of previews) {
-      if (!targets.includes(card)) clearPreview(card, video);
-    }
-    for (const card of targets) {
-      if (previews.has(card)) continue;
-      const video = document.createElement('video');
-      video.muted = true;
-      video.defaultMuted = true;
-      video.volume = 0;
-      video.loop = true;
-      video.playsInline = true;
-      video.tabIndex = -1;
-      video.preload = 'none';
-      video.src = clips.get(card.dataset.feedUser);
-      video.addEventListener('error', () => clearPreview(card, video), { once: true });
-      card.prepend(video);
-      previews.set(card, video);
-      video.play().catch(() => clearPreview(card, video));
-    }
-  }
-
   function tick() {
     if (!running()) return;
     const cards = exposedCards();
-    updatePreviews(cards);
     if (!cards.length) return;
     const card = cards[(reaction * 7 + 2) % cards.length];
     reaction += 1;
@@ -121,8 +82,6 @@ export function initTrendFeed(root) {
     if (active) {
       timer = setInterval(tick, 1700);
       tick();
-    } else {
-      for (const [card, video] of previews) clearPreview(card, video);
     }
     backdrop.getAnimations({ subtree: true }).forEach(animation => active ? animation.play() : animation.pause());
   }
@@ -135,7 +94,6 @@ export function initTrendFeed(root) {
     const nextSignature = `${count}/${rows}`;
     if (signature === nextSignature) return;
     signature = nextSignature;
-    for (const [card, video] of previews) clearPreview(card, video);
     columns.forEach((column, index) => {
       const track = column.firstElementChild;
       if (index >= count) { track.replaceChildren(); return; }

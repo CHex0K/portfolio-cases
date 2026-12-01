@@ -30,7 +30,7 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
-      - name: Build website and restore remote video
+      - name: Build website
         env:
           PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
         run: npm run build

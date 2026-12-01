@@ -2,6 +2,7 @@ import apple from './data/apple-video-demo.json';
 import nasa from './data/video-demo.json';
 import { escapeHtml } from './utils.js';
 import { initRobotEmotions } from './video-robots.js';
+import { initDrivePlayer, renderDrivePlayer } from './drive-player.js';
 import './video-demo.css';
 
 const examples = [apple, nasa];
@@ -35,12 +36,9 @@ function renderExample(example) {
         ${examples.map(item => `<button type="button" data-video-example="${item.id}" aria-pressed="${item.id === example.id}"><span>${escapeHtml(item.shortLabel)}</span><small>${formatTime(item.duration)}</small></button>`).join('')}
       </div>
     </header>
-        <video id="analysis-video" controls playsinline preload="metadata" poster="${example.poster}" width="640" height="360" aria-label="${escapeHtml(example.author)} — ${escapeHtml(example.title)}, со звуком">
-          <source src="${example.media}" type="video/mp4" />
-          <p>Ваш браузер не поддерживает этот плеер. <a href="${example.media}">Скачать видео</a>.</p>
-        </video>
-        <p class="video-status visually-hidden" id="video-playback-status" role="status" aria-live="polite">Нажмите воспроизведение</p>
-        <div class="tv-keyframes"><span>Ключевые кадры</span><div class="keyframes" role="group" aria-label="Ключевые кадры: нажмите для перехода к моменту">
+        ${renderDrivePlayer(example.id, { id: 'analysis-video', title: `${example.author} — ${example.title}`, poster: example.poster })}
+        <p class="video-status visually-hidden" id="video-playback-status" role="status" aria-live="polite"></p>
+        <div class="tv-keyframes"><span>Ключевые кадры</span><div class="keyframes" role="group" aria-label="Ключевые кадры: выберите описание фрагмента">
           ${example.frames.map(frame => `<button class="keyframe" type="button" data-seek="${frame.time}" aria-label="${escapeHtml(frame.label)}, ${formatTime(frame.time)}"><img src="/media/${frame.file}" width="320" height="180" alt="${escapeHtml(frame.label)}" loading="lazy" /><span>${formatTime(frame.time)}</span></button>`).join('')}
         </div></div>
       </div><img class="mobile-device tv-device" src="/images/video-graphite-tv.png" width="764" height="514" alt="" aria-hidden="true" loading="lazy" /></div>
@@ -52,7 +50,7 @@ function renderExample(example) {
         <div id="transcript-panel" class="analysis-panel" role="tabpanel" aria-labelledby="transcript-tab" data-lenis-prevent>
           <div class="transcript-tools"><span id="transcript-language-label">${scenes ? 'Сцены, RU' : 'Перевод речи'}</span><div role="group" aria-label="Язык ${scenes ? 'описания' : 'транскрипта'}"><button type="button" data-transcript-language="ru" aria-label="RU: русский" aria-pressed="true">RU</button><button type="button" data-transcript-language="en" aria-label="EN: English" aria-pressed="false">EN</button></div></div>
           <ol class="transcript-cues" aria-label="${scenes ? 'Описание сцен' : 'Фразы'} с таймкодами"></ol>
-          <p class="analysis-hint">${scenes ? 'Краткое описание происходящего, не дословная речь. Нажмите на сцену, чтобы посмотреть её в ролике.' : 'Нажмите на фразу, чтобы воспроизвести её в ролике.'}</p>
+          <p class="analysis-hint">${scenes ? 'Выберите сцену для просмотра её описания и признаков.' : 'Выберите фразу для просмотра связанного фрагмента разбора.'}</p>
         </div>
         <div id="features-panel" class="analysis-panel" role="tabpanel" aria-labelledby="features-tab" data-lenis-prevent hidden><ul class="analysis-features">${featureRows(example)}</ul></div>
         <div class="feature-summary">
@@ -86,17 +84,16 @@ export function initVideoDemo() {
   const workspace = document.querySelector('#video-workspace');
   if (!workspace) return;
   let example = examples[0];
-  let video;
+  let player;
+  let selectedTime = 0;
   let list;
   let status;
   let language = 'ru';
   let activeCue = -2;
-  let playbackStarted = false;
-  let mediaEvents;
   let transcriptResizeObserver;
 
   function sync() {
-    const current = video.currentTime;
+    const current = selectedTime;
     const nextCue = example.cues.findIndex(cue => current >= cue.start && current < cue.end);
     if (nextCue !== activeCue) {
       list.querySelectorAll('button').forEach((button, index) => {
@@ -138,7 +135,7 @@ export function initVideoDemo() {
 
   function renderTranscript() {
     list.innerHTML = example.cues.map(cue => `
-      <li><button type="button" class="transcript-cue" data-seek="${cue.start}" data-play="true"><time>${formatTime(cue.start)}</time><span>${escapeHtml(cue[language])}</span></button></li>
+      <li><button type="button" class="transcript-cue" data-seek="${cue.start}"><time>${formatTime(cue.start)}</time><span>${escapeHtml(cue[language])}</span></button></li>
     `).join('');
     activeCue = -2;
     sync();
@@ -147,53 +144,27 @@ export function initVideoDemo() {
   function mountExample(id, restoreFocus = false) {
     const next = examples.find(item => item.id === id);
     if (!next) return;
-    // Retire old event handlers before replacing the media source.
     transcriptResizeObserver?.disconnect();
-    mediaEvents?.abort();
-    video?.pause();
+    player?.dispose();
     example = next;
     language = 'ru';
-    playbackStarted = false;
+    selectedTime = 0;
     workspace.querySelector('[data-video-content]').innerHTML = renderExample(example);
     workspace.dataset.analysisView = 'transcript';
-    video = workspace.querySelector('video');
-    video.volume = 0.05;
-    const bounds = workspace.getBoundingClientRect();
-    if (bounds.top < innerHeight && bounds.bottom > 0) video.preload = 'auto';
+    player = initDrivePlayer(workspace.querySelector('[data-drive-player]'));
     list = workspace.querySelector('.transcript-cues');
     status = workspace.querySelector('#video-playback-status');
-    mediaEvents = new AbortController();
-    const options = { signal: mediaEvents.signal };
-    video.addEventListener('timeupdate', sync, options);
-    video.addEventListener('seeked', () => {
-      sync();
-      revealCurrentCue();
-      if (video.paused) status.textContent = `Кадр ${formatTime(video.currentTime)}`;
-    }, options);
-    video.addEventListener('playing', () => { playbackStarted = true; status.textContent = 'Воспроизведение'; }, options);
-    video.addEventListener('pause', () => { if (playbackStarted && !video.ended) status.textContent = 'Пауза'; }, options);
-    video.addEventListener('waiting', () => { status.textContent = video.paused ? 'Подготавливаем кадр…' : 'Загружаем видео…'; }, options);
-    video.addEventListener('canplay', () => {
-      if (video.paused && status.textContent.endsWith('…')) status.textContent = 'Готово к воспроизведению';
-    }, options);
-    video.addEventListener('ended', () => { status.textContent = 'Ролик завершён'; }, options);
-    video.addEventListener('error', () => { status.textContent = 'Не удалось загрузить видео. Обновите страницу или выберите другой ролик.'; }, options);
     renderTranscript();
     transcriptResizeObserver = new ResizeObserver(revealCurrentCue);
     transcriptResizeObserver.observe(workspace.querySelector('#transcript-panel'));
     if (restoreFocus) workspace.querySelector(`[data-video-example="${id}"]`).focus({ preventScroll: true });
   }
 
-  function seek(time, play) {
+  function seek(time) {
     if (!Number.isFinite(time)) return;
-    video.currentTime = Math.min(time, Number.isFinite(video.duration) ? video.duration : example.duration);
+    selectedTime = Math.max(0, Math.min(time, example.duration));
     sync();
-    if (play) {
-      const currentVideo = video;
-      currentVideo.play().catch(error => {
-        if (currentVideo === video && error.name !== 'AbortError') status.textContent = 'Запустите воспроизведение кнопкой в плеере.';
-      });
-    }
+    status.textContent = `Выбран фрагмент разбора: ${formatTime(selectedTime)}`;
   }
 
   function selectTab(name, focus = false) {
@@ -216,7 +187,7 @@ export function initVideoDemo() {
       return;
     }
     const timestamp = event.target.closest('[data-seek]');
-    if (timestamp) seek(Number(timestamp.dataset.seek), timestamp.dataset.play === 'true');
+    if (timestamp) seek(Number(timestamp.dataset.seek));
     const tab = event.target.closest('[data-analysis-tab]');
     if (tab) selectTab(tab.dataset.analysisTab);
     if (event.target.closest('[data-more-features]')) {
@@ -239,16 +210,6 @@ export function initVideoDemo() {
     event.preventDefault();
     const current = workspace.querySelector('[data-analysis-tab][aria-selected="true"]').dataset.analysisTab;
     selectTab(event.key === 'Home' ? 'transcript' : event.key === 'End' ? 'features' : current === 'transcript' ? 'features' : 'transcript', true);
-  });
-  document.addEventListener('portfolio:chapterchange', event => {
-    if (event.detail.id !== 'video') video.pause();
-  });
-  new IntersectionObserver(entries => {
-    if (!entries[0].isIntersecting) video.pause();
-    else video.preload = 'auto';
-  }, { threshold: 0 }).observe(workspace);
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) video.pause();
   });
   mountExample(example.id);
   initRobotEmotions(workspace);

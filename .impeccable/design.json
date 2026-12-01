@@ -5770,6 +5770,17 @@
         "profiles": 3,
         "errors": 0
       }
+    },
+    "driveVideoPlayers": {
+      "provenance": "assets/drive-video-players.json",
+      "brief": ".impeccable/surface-briefs/drive-video-players.md",
+      "layout": "Existing case compositions with visible-only Google Drive frames",
+      "validation": {
+        "checks": 123,
+        "profiles": 3,
+        "localVideoRequests": 0,
+        "errors": 0
+      }
     }
   },
   "components": [

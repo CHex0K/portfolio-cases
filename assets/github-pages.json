@@ -3,14 +3,14 @@
   "timezone": "Europe/Moscow",
   "repository": "https://github.com/CHex0K/portfolio-cases",
   "branch": "main",
-  "state": "published",
+  "state": "publishing",
   "siteUrl": "https://chex0k.github.io/portfolio-cases/",
   "expectedBase": "/portfolio-cases/",
   "workflow": ".github/workflows/pages.yml",
   "behavior": {
     "base": "Configure Pages output sets PUBLIC_BASE_PATH; root development retains /",
     "rewriting": "Build-time public asset prefixes in source module literals and copied prototype HTML/CSS/JS/JSON/SVG, original source files unchanged",
-    "media": "Existing integrity-checked Google Drive prebuild restores MP4 without tracking the binary in Git",
+    "media": "Public Google Drive preview iframes, visible case only; no MP4 download at build time and no local video copies in the published artifact",
     "directLinks": "Existing hash anchors and copied links retain the repository prefix",
     "deployment": "Only compiled dist is uploaded"
   },
@@ -170,5 +170,6 @@
     "limitations": [
       "Full application video metadata did not arrive within 60 seconds on a cold browser load; isolated player metadata loaded successfully."
     ]
-  }
+  },
+  "pendingChange": "Replace native media delivery with Drive players; verification in assets/drive-video-players.json"
 }

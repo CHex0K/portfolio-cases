@@ -72,13 +72,13 @@
 .youtube-interval-fact dd > span { display: block; margin-left: 0; }
 .youtube-evidence-heading { margin-block: 15px 7px; font-size: 13px; font-weight: 600; }
 .youtube-evidence { display: grid; gap: 1px; }
-.youtube-evidence-item { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; align-items: center; gap: 9px; padding: 8px 0; border: 0; border-bottom: 1px solid #d9e5ed16; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.youtube-evidence-item { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; align-items: center; gap: 9px; padding: 8px 0; border: 0; border-bottom: 1px solid #d9e5ed16; background: transparent; color: inherit; text-align: left; cursor: default; }
 .youtube-evidence-item:last-child { border-bottom: 0; }
 .youtube-evidence-item img { display: block; width: 62px; height: 40px; object-fit: cover; border-radius: 2px; }
 .youtube-evidence-item strong { display: block; font-size: 14px; font-weight: 550; }
 .youtube-evidence-item > span > span { display: none; }
 .youtube-evidence-item time { color: #b5c3cc; font-size: 11px; font-variant-numeric: tabular-nums; }
-.youtube-evidence-item:hover strong, .youtube-evidence-item[aria-current] strong { color: #f4a78f; }
+.youtube-evidence-item[aria-current] strong { color: #f4a78f; }
 .youtube-evidence-item[aria-current] img { outline: 1px solid #f4a78f; outline-offset: 2px; }
 .youtube-console-footer { display: flex; align-items: center; gap: 14px; min-height: 50px; padding: 8px 18px; border-top: 1px solid #d9e5ed20; background: #11191e; flex-shrink: 0; }
 .youtube-play { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 34px; padding: 6px 12px 6px 8px; border: 1px solid #687b8780; border-radius: 4px; background: #2b3b46; color: #f0f3f2; font: inherit; font-size: 12px; cursor: pointer; white-space: nowrap; }

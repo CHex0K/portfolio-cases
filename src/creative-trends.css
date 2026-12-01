@@ -43,9 +43,9 @@
 .trend-main-play svg { width: 100%; height: 100%; }
 .is-trend-playing .trend-main-play { visibility: hidden; pointer-events: none; }
 .trend-keyframes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; flex: 0 0 auto; padding: 7px 7px 0; }
-.trend-keyframes button { position: relative; display: block; min-width: 0; height: clamp(48px, 5.2vw, 88px); padding: 0; overflow: hidden; border: 1px solid #c4c7bc; border-radius: 3px; background: #252920; color: #fff; }
+.trend-keyframes figure { position: relative; display: block; min-width: 0; height: clamp(48px, 5.2vw, 88px); margin: 0; padding: 0; overflow: hidden; border: 1px solid #c4c7bc; border-radius: 3px; background: #252920; color: #fff; }
 .trend-keyframes img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.trend-keyframes span { position: absolute; right: 4px; bottom: 3px; padding: 1px 4px; border-radius: 2px; background: #141814b0; font-size: 11px; }
+.trend-keyframes figcaption { position: absolute; right: 4px; bottom: 3px; padding: 1px 4px; border-radius: 2px; background: #141814b0; font-size: 11px; }
 .trend-selected-label { display: grid; gap: 5px; flex: 0 0 auto; min-height: 43px; padding: 8px 9px; }
 .trend-selected-label strong { font-size: 14px; font-weight: 650; line-height: 1.3; }
 .trend-source-author, .trend-source-metrics, .trend-source-links { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; min-width: 0; }
@@ -146,7 +146,7 @@
   .trend-analysis-explanation > p { font-size: 16px; }
   .trend-frequency-numbers > p { font-size: 16px; }
   .trend-frequency-numbers > strong { font-size: 48px; }
-  .trend-keyframes button { height: 70px; }
+  .trend-keyframes figure { height: 70px; }
   .trend-error { position: static; }
 }
 @media (max-width: 700px) {
@@ -165,7 +165,7 @@
   .trend-save { font-size: 13px; }
   .trend-selected-label { min-height: 47px; }
   .trend-selected-label strong { font-size: 15px; }
-  .trend-keyframes button { height: 78px; }
+  .trend-keyframes figure { height: 78px; }
   .trend-reference-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); flex: none; gap: 22px 12px; min-height: 0; }
   .trend-reference { max-width: none; height: 190px; }
   .trend-reference-image { height: 145px; flex: none; }

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-01",
+  "delivery": "Google Drive preview iframe",
+  "state": "validated_locally",
+  "folderUrl": "https://drive.google.com/drive/folders/132EfyW-wVjaHhKHr5DBvfQ0BVoQg1mx4",
+  "folderAccess": "Anyone with the link, reader; enabled by the user and verified through Drive metadata",
+  "sources": [
+    {
+      "key": "apple",
+      "id": "1T8FYytiIzu22oyaU_9XMp_P2RCLOnME0",
+      "viewUrl": "https://drive.google.com/file/d/1T8FYytiIzu22oyaU_9XMp_P2RCLOnME0/view",
+      "previewUrl": "https://drive.google.com/file/d/1T8FYytiIzu22oyaU_9XMp_P2RCLOnME0/preview",
+      "localOriginal": {
+        "file": "public/media/apple-dont-blink.mp4",
+        "bytes": 4940074,
+        "sha256": "6ffcc59f37e6a261374db5a2e7f728917a070455d1f25915efabf80794de7ecc"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "nasa",
+      "id": "19CXJY-tiU6n_gKK0thufxwBg5nIcQNK8",
+      "viewUrl": "https://drive.google.com/file/d/19CXJY-tiU6n_gKK0thufxwBg5nIcQNK8/view",
+      "previewUrl": "https://drive.google.com/file/d/19CXJY-tiU6n_gKK0thufxwBg5nIcQNK8/preview",
+      "localOriginal": {
+        "file": "public/media/nasa-we-are-going.mp4",
+        "bytes": 987045,
+        "sha256": "270a736b81286e2c7cd3538ef990865de18f05e496cf1812a267e4d7d4b1f68d"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "mrbeast",
+      "id": "1WE7UtAj2_xu7mWN5wbxGiFJsV53nczpD",
+      "viewUrl": "https://drive.google.com/file/d/1WE7UtAj2_xu7mWN5wbxGiFJsV53nczpD/view",
+      "previewUrl": "https://drive.google.com/file/d/1WE7UtAj2_xu7mWN5wbxGiFJsV53nczpD/preview",
+      "localOriginal": {
+        "file": "public/media/video-tagging/mrbeast-laser-maze.mp4",
+        "bytes": 176967876,
+        "sha256": "279b36982c5b5236bf37a3b17ca7c85068b15747f0e037ec436cc91e33c5f50f"
+      },
+      "origin": "Existing user-provided Drive file"
+    },
+    {
+      "key": "youtube-prime",
+      "id": "1Xjvq5DmfAZ38DWbYAHWwQoQvYyxcPJ0w",
+      "viewUrl": "https://drive.google.com/file/d/1Xjvq5DmfAZ38DWbYAHWwQoQvYyxcPJ0w/view",
+      "previewUrl": "https://drive.google.com/file/d/1Xjvq5DmfAZ38DWbYAHWwQoQvYyxcPJ0w/preview",
+      "localOriginal": {
+        "file": "public/media/youtube-prime/integration.mp4",
+        "bytes": 10712777,
+        "sha256": "041f729dab0162409ff81f9e03523fee2d59152372ce5e4e89f81abcb40f9a1d"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "zachking",
+      "id": "1edZFG2wREyTEM6ZnrX_iArIN9q1DiMgR",
+      "viewUrl": "https://drive.google.com/file/d/1edZFG2wREyTEM6ZnrX_iArIN9q1DiMgR/view",
+      "previewUrl": "https://drive.google.com/file/d/1edZFG2wREyTEM6ZnrX_iArIN9q1DiMgR/preview",
+      "localOriginal": {
+        "file": "public/media/creative-trends/zachking.mp4",
+        "bytes": 4961899,
+        "sha256": "cd094a659f2fb0526e7fbd9b336b4fb6690913d4b71da270f2d1b913da9118df"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "bellapoarch",
+      "id": "13QmaqHKX4wdf9HD0D4R3WDIikdqxHQpK",
+      "viewUrl": "https://drive.google.com/file/d/13QmaqHKX4wdf9HD0D4R3WDIikdqxHQpK/view",
+      "previewUrl": "https://drive.google.com/file/d/13QmaqHKX4wdf9HD0D4R3WDIikdqxHQpK/preview",
+      "localOriginal": {
+        "file": "public/media/creative-trends/bellapoarch.mp4",
+        "bytes": 386051,
+        "sha256": "1c6a010a018f022a6f0c6ebb93f7f1f212b0d44e106e9292f4e223f740430e15"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "billieeilish",
+      "id": "1uSQK1avogkU1X4baUmW-9J1ws-A1umeq",
+      "viewUrl": "https://drive.google.com/file/d/1uSQK1avogkU1X4baUmW-9J1ws-A1umeq/view",
+      "previewUrl": "https://drive.google.com/file/d/1uSQK1avogkU1X4baUmW-9J1ws-A1umeq/preview",
+      "localOriginal": {
+        "file": "public/media/creative-trends/billieeilish.mp4",
+        "bytes": 542677,
+        "sha256": "3393adc0197177e30bbeb64609723217136ed6f231a00f29334609db556019cb"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "embankment",
+      "id": "1_Dj6_03prVmUtVP08tEWdfYDu4xIHfWY",
+      "viewUrl": "https://drive.google.com/file/d/1_Dj6_03prVmUtVP08tEWdfYDu4xIHfWY/view",
+      "previewUrl": "https://drive.google.com/file/d/1_Dj6_03prVmUtVP08tEWdfYDu4xIHfWY/preview",
+      "localOriginal": {
+        "file": "public/media/unauthorized-trade/embankment.mp4",
+        "bytes": 7700079,
+        "sha256": "fc2151c68c3179f2438bb9f9282d771e4f89827df9bb66f8448813a65e1b8e5f"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "square",
+      "id": "1sE-3n0iNLWyLBthJbBuQ3thdDK8s1QEe",
+      "viewUrl": "https://drive.google.com/file/d/1sE-3n0iNLWyLBthJbBuQ3thdDK8s1QEe/view",
+      "previewUrl": "https://drive.google.com/file/d/1sE-3n0iNLWyLBthJbBuQ3thdDK8s1QEe/preview",
+      "localOriginal": {
+        "file": "public/media/unauthorized-trade/square.mp4",
+        "bytes": 1824407,
+        "sha256": "b70a6bd40dce395bf9e0188646b2297eac5f8f9022f1e4269f43c8b5d3ef97be"
+      },
+      "origin": "Prepared website clip uploaded to the public video folder"
+    },
+    {
+      "key": "feedback",
+      "id": "14fYtDX0tuuCPMwi6VKtQwujRsSEW5pfA",
+      "viewUrl": "https://drive.google.com/file/d/14fYtDX0tuuCPMwi6VKtQwujRsSEW5pfA/view",
+      "previewUrl": "https://drive.google.com/file/d/14fYtDX0tuuCPMwi6VKtQwujRsSEW5pfA/preview",
+      "origin": "Existing user-provided Drive file"
+    }
+  ],
+  "behavior": {
+    "loading": "Only visible case players load; leaving a case, opening details or hiding the page unloads the cross-origin frame",
+    "sourceSwitching": "Changing an example or camera replaces the Drive iframe source",
+    "annotationSelection": "Manual selection of scenes, features and class-tree annotations; no simulated playback clock or undocumented postMessage control",
+    "volume": "Controlled inside the Google Drive player; no promised initial 5% preset",
+    "background": "Trend columns keep scrolling images and reaction animations; no local MP4 background previews",
+    "localSources": "All original recordings and prepared excerpts remain unchanged; only output copies are excluded from publication",
+    "build": "No automatic media download; dist omits local MP4/MOV/WebM copies"
+  },
+  "publication": {
+    "files": 549,
+    "bytes": 39315510,
+    "localVideos": 0,
+    "previousBytes": 258770905
+  },
+  "verification": {
+    "application": {
+      "file": ".impeccable/review/drive-players/qa.json",
+      "bytes": 262,
+      "sha256": "ff710e9dc906c7842a3c4d28591c3e161b1019540946e99f9bd6defcfd59a8b8"
+    },
+    "script": {
+      "file": ".impeccable/review/drive-players/qa.mjs",
+      "bytes": 7917,
+      "sha256": "070def7e2b31fd32cb295df31f81c28f956a69a4b43e9d42fc5e5a44aea59308"
+    },
+    "sourceFiles": [
+      {
+        "file": "src/drive-player.js",
+        "bytes": 3326,
+        "sha256": "be53f6c9a17cb962999832c7124a70809df00aa9cb4260dd013042a99ad74fbd"
+      },
+      {
+        "file": "src/drive-player.css",
+        "bytes": 1960,
+        "sha256": "601bbfabe95019ff09d5017990c6e31f5225f703a283d8e4a2ecf9c3bcae7bd7"
+      },
+      {
+        "file": "src/data/drive-videos.json",
+        "bytes": 517,
+        "sha256": "a6a26c0ab05a88e89b32ff2bc89aac2f6f759b10a6f421446a71f4213485512e"
+      },
+      {
+        "file": "tools/hosted-video-build.mjs",
+        "bytes": 1935,
+        "sha256": "72cb49ec871c2b3f4f3aeb57c866930a53e7b9c5f6140662f1ce56d788b59174"
+      },
+      {
+        "file": "vite.config.js",
+        "bytes": 311,
+        "sha256": "92b8234a0d805719152c5fb42199acd7c14dc7b181837589bae1dfe5c4593bb3"
+      },
+      {
+        "file": ".github/workflows/pages.yml",
+        "bytes": 904,
+        "sha256": "bb365758379e70da3ec020da7a1e8bd548ad43860e7619a002690e1bc7e92889"
+      }
+    ]
+  },
+  "originalCases": {
+    "file": "src/data/cases.json",
+    "bytes": 80335,
+    "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  }
+}

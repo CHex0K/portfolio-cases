@@ -1,4 +1,5 @@
 import { escapeHtml } from './utils.js';
+import { initDrivePlayer, renderDrivePlayer } from './drive-player.js';
 import { taggingCategories, taggingClasses, taggingCues, taggingSegments, taggingCueAtTime, taggingCategoryIds, taggingVideo } from './data/video-tagging.js';
 
 const timestamp = seconds => `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
@@ -32,7 +33,7 @@ function renderEvidence(segment) {
 
 function renderTimeline() {
   const ticks = [0, 300, 600, 900, 1200, taggingVideo.duration];
-  return `<div class="tagging-timeline" aria-label="Сегменты на временной шкале"><div class="tagging-timeline-heading"><h4>Сегменты видео</h4><div class="tagging-zoom-controls" role="group" aria-label="Масштаб временной шкалы"><button type="button" data-tagging-zoom="-1" aria-label="Уменьшить масштаб" disabled>−</button><output data-tagging-zoom-level aria-label="Текущий масштаб">1×</output><button type="button" data-tagging-zoom="1" aria-label="Увеличить масштаб">+</button></div><output data-tagging-time>00:00 / ${timestamp(taggingVideo.duration)}</output></div><div class="tagging-timeline-scroll" data-tagging-scroll data-lenis-prevent><div class="tagging-timeline-content" data-tagging-timeline-content><div class="tagging-ruler" aria-hidden="true">${ticks.map((time, index) => `<span style="left:${time / taggingVideo.duration * 100}%;${index === 0 ? 'transform:none' : index === ticks.length - 1 ? 'transform:translateX(-100%)' : ''}">${timestamp(time)}</span>`).join('')}</div><input class="tagging-scrubber" data-tagging-scrubber type="range" min="0" max="${taggingVideo.duration}" step="0.1" value="0" aria-label="Позиция в видео" aria-valuetext="00:00 из ${timestamp(taggingVideo.duration)}" /><div class="tagging-track-plot" data-tagging-plot style="--playhead:0%"><div class="tagging-track">${taggingSegments.map(segment => {
+  return `<div class="tagging-timeline" aria-label="Сегменты на временной шкале"><div class="tagging-timeline-heading"><h4>Сегменты видео</h4><div class="tagging-zoom-controls" role="group" aria-label="Масштаб временной шкалы"><button type="button" data-tagging-zoom="-1" aria-label="Уменьшить масштаб" disabled>−</button><output data-tagging-zoom-level aria-label="Текущий масштаб">1×</output><button type="button" data-tagging-zoom="1" aria-label="Увеличить масштаб">+</button></div><output data-tagging-time>Фрагмент ${interval(taggingSegments[0].start, taggingSegments[0].end)}</output></div><div class="tagging-timeline-scroll" data-tagging-scroll data-lenis-prevent><div class="tagging-timeline-content" data-tagging-timeline-content><div class="tagging-ruler" aria-hidden="true">${ticks.map((time, index) => `<span style="left:${time / taggingVideo.duration * 100}%;${index === 0 ? 'transform:none' : index === ticks.length - 1 ? 'transform:translateX(-100%)' : ''}">${timestamp(time)}</span>`).join('')}</div><input class="tagging-scrubber" data-tagging-scrubber type="range" min="0" max="${taggingVideo.duration}" step="0.1" value="0" aria-label="Выбрать время разметки" aria-valuetext="00:00 из ${timestamp(taggingVideo.duration)}" /><div class="tagging-track-plot" data-tagging-plot style="--playhead:0%"><div class="tagging-track">${taggingSegments.map(segment => {
     const category = categoryById.get(segment.category);
     return `<button type="button" class="tagging-cue${category ? '' : ' tagging-unclassified'}" data-tagging-cue="${segment.id}" aria-pressed="${segment.id === taggingSegments[0].id}" aria-label="${interval(segment.start, segment.end)}: ${escapeHtml(segment.title)}, ${category?.label ?? 'без класса'}" title="${interval(segment.start, segment.end)}: ${category?.label ?? 'Без класса'} — ${escapeHtml(segment.title)}" style="--category-color:${category?.color ?? '#56616f'};left:${segment.start / taggingVideo.duration * 100}%;width:${(segment.end - segment.start) / taggingVideo.duration * 100}%"><span>${segment.label}</span></button>`;
   }).join('')}</div><span class="tagging-playhead" aria-hidden="true"></span></div></div></div><div class="tagging-timeline-key"><i aria-hidden="true"></i>Без класса</div></div>`;
@@ -43,7 +44,7 @@ function renderClassTree() {
   const initialCategories = new Set(taggingCategoryIds(taggingSegments[0]));
   return `<aside class="tagging-tree" data-lenis-prevent aria-labelledby="tagging-tree-title"><div class="tagging-tree-heading"><h4 id="tagging-tree-title">Дерево классов</h4><span>${classCount(taggingClasses.length)}</span></div><div class="tagging-tree-root"><span aria-hidden="true"></span>Видеоконтент</div><ul class="tagging-branches">${taggingCategories.map(category => `<li class="tagging-branch" data-tagging-branch="${category.id}" data-active="${initialCategories.has(category.id)}" style="--category-color:${category.color}"><button class="tagging-category-node" data-tagging-category="${category.id}" type="button" aria-pressed="${initialCategories.has(category.id)}"><span aria-hidden="true"></span>${category.label}<small>${categoryCues(category.id).length} фрагм.</small></button><ul><li class="tagging-parent-node">${category.parent}<ul class="tagging-leaf-grid">${category.classes.map(item => {
     const count = taggingCues.filter(cue => cue.classes.includes(item.id)).length;
-    return `<li><button class="tagging-leaf-node" data-tagging-class="${item.id}" type="button" aria-pressed="${initialClasses.has(item.id)}" aria-label="${item.label}: ${count} фрагм., перейти к первому" title="${item.label}: ${count} фрагм."><span class="tagging-leaf-label">${item.label}</span><small>${count}</small><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 8 3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>`;
+    return `<li><button class="tagging-leaf-node" data-tagging-class="${item.id}" type="button" aria-pressed="${initialClasses.has(item.id)}" aria-label="${item.label}: ${count} фрагм., показать разметку первого" title="${item.label}: ${count} фрагм."><span class="tagging-leaf-label">${item.label}</span><small>${count}</small><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 8 3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>`;
   }).join('')}</ul></li></ul></li>`).join('')}</ul></aside>`;
 }
 
@@ -57,10 +58,9 @@ export function renderVideoTagging(project) {
       <div class="tagging-case-copy"><span class="tagging-eyebrow">Классификация / Rutube</span><h3 id="title-${project.slug}">Категории<br />видео.</h3><p>Разметка по содержанию ролика с временными привязками и иерархией тегов.</p><button class="button button-scene" type="button" data-case="${project.id}">Разобрать кейс <span aria-hidden="true">+</span></button></div>
       <div class="tagging-app" aria-label="Тематическая разметка видеоконтента">
         <header class="tagging-app-header"><img src="/images/rutube-wordmark.svg" alt="RUTUBE" width="148" height="28" /><span>Тегирование видео</span></header>
-        <div class="tagging-workspace"><div class="tagging-player-column"><div class="tagging-video-stage"><video data-tagging-video controls playsinline preload="metadata" poster="${taggingVideo.poster}" aria-label="${taggingVideo.title}"><source src="${taggingVideo.src}" type="video/mp4" /></video><span class="tagging-current-class" data-tagging-current-class style="--category-color:${firstCategory.color}">${firstCategory.label} / ${classCount(taggingSegments[0].classes.length)}</span></div>
+        <div class="tagging-workspace"><div class="tagging-player-column"><div class="tagging-video-stage">${renderDrivePlayer('mrbeast', { title: taggingVideo.title, poster: taggingVideo.poster })}<span class="tagging-current-class" data-tagging-current-class style="--category-color:${firstCategory.color}">Разметка: ${firstCategory.label} / ${classCount(taggingSegments[0].classes.length)}</span></div>
           ${renderTimeline()}
           <div class="tagging-evidence" data-tagging-evidence>${renderEvidence(taggingSegments[0])}</div>
-          <p class="tagging-video-error" data-tagging-error hidden>Видео не загрузилось. Обновите страницу и попробуйте ещё раз.</p>
         </div>${renderClassTree()}</div>
       </div>
     </div>
@@ -72,7 +72,7 @@ export function renderVideoTagging(project) {
 export function initVideoTagging() {
   const root = document.querySelector('.video-tagging');
   if (!root) return;
-  const video = root.querySelector('[data-tagging-video]');
+  initDrivePlayer(root.querySelector('[data-drive-player]'));
   const scrubber = root.querySelector('[data-tagging-scrubber]');
   const evidence = root.querySelector('[data-tagging-evidence]');
   const plot = root.querySelector('[data-tagging-plot]');
@@ -82,7 +82,7 @@ export function initVideoTagging() {
   const zoomLevels = [1, 2, 4, 8];
   let zoomIndex = 0;
   let currentSegment = null;
-  let pendingSeek = null;
+  let selectedTime = 0;
 
   function keepPlayheadVisible(time) {
     if (!zoomIndex) return;
@@ -94,6 +94,7 @@ export function initVideoTagging() {
 
   function update(time, announce = false) {
     const clamped = Math.max(0, Math.min(Number.isFinite(time) ? time : 0, taggingVideo.duration));
+    selectedTime = clamped;
     const segment = taggingCueAtTime(clamped);
     const category = categoryById.get(segment.category);
     const activeClasses = new Set(segment.classes);
@@ -101,14 +102,14 @@ export function initVideoTagging() {
     scrubber.value = clamped;
     scrubber.setAttribute('aria-valuetext', `${timestamp(clamped)} из ${timestamp(taggingVideo.duration)}`);
     plot.style.setProperty('--playhead', `${clamped / taggingVideo.duration * 100}%`);
-    root.querySelector('[data-tagging-time]').textContent = `${timestamp(clamped)} / ${timestamp(taggingVideo.duration)}`;
+    root.querySelector('[data-tagging-time]').textContent = `Фрагмент ${interval(segment.start, segment.end)}`;
     if (currentSegment !== segment.id) {
       currentSegment = segment.id;
       evidence.innerHTML = renderEvidence(segment);
       root.dataset.activeCategory = category?.id ?? 'unclassified';
       root.dataset.activeCategories = [...activeCategories].join(' ');
       currentClass.style.setProperty('--category-color', category?.color ?? '#a3adba');
-      currentClass.textContent = category ? `${category.label} / ${classCount(activeClasses.size)}` : 'Без класса';
+      currentClass.textContent = category ? `Разметка: ${category.label} / ${classCount(activeClasses.size)}` : 'Разметка: без класса';
       root.querySelectorAll('[data-tagging-cue]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.taggingCue === segment.id)));
       root.querySelectorAll('[data-tagging-category]').forEach(button => button.setAttribute('aria-pressed', String(activeCategories.has(button.dataset.taggingCategory))));
       root.querySelectorAll('[data-tagging-class]').forEach(button => button.setAttribute('aria-pressed', String(activeClasses.has(button.dataset.taggingClass))));
@@ -119,20 +120,19 @@ export function initVideoTagging() {
     if (announce) root.querySelector('[data-tagging-status]').textContent = `${interval(segment.start, segment.end)}. ${segment.title}. ${category ? segment.classes.map(id => classById.get(id).label).join(', ') : 'Класс не назначен'}.`;
   }
 
-  function seek(time) {
+  function selectTime(time) {
     const target = Math.max(0, Math.min(time, taggingVideo.duration));
-    if (video.readyState >= 1) video.currentTime = target;
-    else { pendingSeek = target; video.load(); }
+    // The controls select annotations; the embedded Drive player owns playback.
     update(target, true);
   }
 
   root.addEventListener('click', event => {
     const cueButton = event.target.closest('[data-tagging-cue]');
-    if (cueButton) seek(segmentById.get(cueButton.dataset.taggingCue).start + 0.05);
+    if (cueButton) selectTime(segmentById.get(cueButton.dataset.taggingCue).start + 0.05);
     const categoryButton = event.target.closest('[data-tagging-category]');
-    if (categoryButton) seek(categoryCues(categoryButton.dataset.taggingCategory)[0].start + 0.05);
+    if (categoryButton) selectTime(categoryCues(categoryButton.dataset.taggingCategory)[0].start + 0.05);
     const classButton = event.target.closest('[data-tagging-class]');
-    if (classButton) seek(taggingCues.find(cue => cue.classes.includes(classButton.dataset.taggingClass)).start + 0.05);
+    if (classButton) selectTime(taggingCues.find(cue => cue.classes.includes(classButton.dataset.taggingClass)).start + 0.05);
     const zoomButton = event.target.closest('[data-tagging-zoom]');
     if (zoomButton) {
       zoomIndex = Math.max(0, Math.min(zoomLevels.length - 1, zoomIndex + Number(zoomButton.dataset.taggingZoom)));
@@ -140,20 +140,10 @@ export function initVideoTagging() {
       root.querySelector('[data-tagging-zoom-level]').textContent = `${zoomLevels[zoomIndex]}×`;
       root.querySelector('[data-tagging-zoom="-1"]').disabled = zoomIndex === 0;
       root.querySelector('[data-tagging-zoom="1"]').disabled = zoomIndex === zoomLevels.length - 1;
-      keepPlayheadVisible(video.currentTime);
+      keepPlayheadVisible(selectedTime);
     }
   });
-  scrubber.addEventListener('input', () => seek(Number(scrubber.value)));
-  video.addEventListener('loadedmetadata', () => {
-    if (pendingSeek !== null) { video.currentTime = pendingSeek; pendingSeek = null; }
-    update(video.currentTime);
-  });
-  video.addEventListener('timeupdate', () => update(video.currentTime));
-  video.addEventListener('seeked', () => update(video.currentTime));
-  video.addEventListener('error', () => { root.querySelector('[data-tagging-error]').hidden = false; });
-  video.volume = 0.05;
-  new ResizeObserver(() => keepPlayheadVisible(video.currentTime)).observe(plot);
-  new IntersectionObserver(entries => { if (!entries[0].isIntersecting) video.pause(); }, { threshold: 0.05 }).observe(root);
-  document.addEventListener('visibilitychange', () => { if (document.hidden) video.pause(); });
+  scrubber.addEventListener('input', () => selectTime(Number(scrubber.value)));
+  new ResizeObserver(() => keepPlayheadVisible(selectedTime)).observe(plot);
   update(0);
 }
