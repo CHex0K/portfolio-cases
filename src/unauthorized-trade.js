@@ -7,7 +7,7 @@ const cameraIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
 const screenStyle = rectangle => `left:${rectangle.left}px;top:${rectangle.top}px;width:${rectangle.width}px;height:${rectangle.height}px`;
 
 function renderWallMonitors() {
-  return `<div class="trade-wall-monitors" role="group" aria-label="Камеры на стене, выберите эпизод">${tradeRecordings.map((recording, index) => `<button type="button" class="trade-wall-monitor" style="${screenStyle(tradeRoomLayout.cameras[recording.id])}" data-trade-record="${recording.id}" aria-pressed="${index === 0}" aria-label="Открыть запись: ${recording.title}"><img src="${recording.poster}" data-trade-preview="${recording.id}" alt="" loading="lazy" /><span><b>${recording.number}</b>${recording.title}</span></button>`).join('')}
+  return `<div class="trade-wall-monitors" role="group" aria-label="Камеры на стене, выберите эпизод">${tradeRecordings.map((recording, index) => `<button type="button" class="trade-wall-monitor" style="${screenStyle(tradeRoomLayout.cameras[recording.id])}" data-trade-record="${recording.id}" aria-pressed="${index === 0}" aria-label="Открыть запись: ${recording.title}"><img src="${recording.poster}" data-trade-preview="${recording.id}" alt="" width="934" height="702" loading="eager" /><span><b>${recording.number}</b>${recording.title}</span></button>`).join('')}
     <div class="trade-wall-standby" style="${screenStyle(tradeRoomLayout.standby)}" aria-hidden="true"><svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M29 11H7v20h26V17l9-5v18l-9-5M5 36 42 3"/></svg></div></div>`;
 }
 
