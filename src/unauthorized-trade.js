@@ -55,11 +55,17 @@ export function initUnauthorizedTrade() {
   let recording = tradeRecordings[0];
 
   function fitRoom() {
-    if (root.clientWidth <= 1100) return;
+    if (root.clientWidth <= 1100) {
+      root.style.setProperty('--trade-player-scale', '1');
+      return;
+    }
     const scale = Math.max(root.clientWidth / tradeRoomLayout.width, root.clientHeight / tradeRoomLayout.height);
     root.style.setProperty('--trade-room-scale', scale);
     root.style.setProperty('--trade-room-top', `${Math.max(0, 92 - tradeRoomLayout.cameras.embankment.top * scale)}px`);
     root.style.setProperty('--trade-screen-unit', `${1 / scale}px`);
+    // Drive's desktop controls need more height than the physical console pane.
+    const playerHeight = root.querySelector('.trade-video-wrap').clientHeight;
+    root.style.setProperty('--trade-player-scale', String(Math.min(1, playerHeight / 360)));
   }
 
   function chooseRecording(id) {
@@ -101,6 +107,8 @@ export function initUnauthorizedTrade() {
     const moment = event.target.closest('[data-trade-moment]');
     if (moment) chooseMoment(Number(moment.dataset.tradeMoment));
   });
-  new ResizeObserver(fitRoom).observe(root);
+  const layoutObserver = new ResizeObserver(fitRoom);
+  layoutObserver.observe(root);
+  layoutObserver.observe(root.querySelector('.trade-video-wrap'));
   fitRoom();
 }
