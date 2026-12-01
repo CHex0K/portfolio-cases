@@ -3,7 +3,7 @@
   "timezone": "Europe/Moscow",
   "repository": "https://github.com/CHex0K/portfolio-cases",
   "branch": "main",
-  "state": "publishing",
+  "state": "published",
   "siteUrl": "https://chex0k.github.io/portfolio-cases/",
   "expectedBase": "/portfolio-cases/",
   "workflow": ".github/workflows/pages.yml",
@@ -112,5 +112,63 @@
   "pagesSettings": {
     "buildType": "workflow",
     "httpsEnforced": true
+  },
+  "deployment": {
+    "commit": "d41f9966797352090761e20a372d29da75079f1a",
+    "runId": 46580554826,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46580554826",
+    "conclusion": "success",
+    "completedAt": "2026-12-01T05:07:20Z"
+  },
+  "liveVerification": {
+    "homeHttpStatus": 200,
+    "casesRendered": 47,
+    "directCase": "https://chex0k.github.io/portfolio-cases/#knowledge",
+    "directCaseAligned": true,
+    "copiedCaseLinkRetainsBase": true,
+    "mediaHttpStatus": 206,
+    "mediaContentType": "video/mp4",
+    "mediaBytes": 176967876,
+    "standaloneBrowserMediaDuration": 1558.841,
+    "standaloneBrowserMediaReadyState": 3,
+    "captures": [
+      {
+        "file": ".impeccable/review/github-pages/live-knowledge-1920.png",
+        "bytes": 908801,
+        "sha256": "ac85c9a8fe132b58212815f04fe7aa33689e40cad55ecd63ce73d9fae36a41ae"
+      },
+      {
+        "file": ".impeccable/review/github-pages/live-knowledge-390.png",
+        "bytes": 66549,
+        "sha256": "46cf0e2abb47f85325ba60c84fb9274b5b0510c728fd67ad52c2af729cadc7bd"
+      }
+    ],
+    "report": {
+      "file": ".impeccable/review/github-pages/live-final-check.json",
+      "bytes": 806,
+      "sha256": "647efe5e31776ce34a5692b1822dad9818f60ede4eace7ba7304c5dc34b61d9a"
+    },
+    "script": {
+      "file": ".impeccable/review/github-pages/live-final-check.mjs",
+      "bytes": 2934,
+      "sha256": "be0a1122093bf62515cf2969fdbd1dfcfe680da1b6742c6ff20f49a71bb091cc"
+    },
+    "checks": [
+      "Live mobile document returns HTTP 200",
+      "All 47 cases render on mobile",
+      "Direct link aligns the mobile case",
+      "Mobile layout has no horizontal overflow",
+      "Published resume PDF downloads",
+      "Published knowledge product interface renders",
+      "Published payments product interface renders",
+      "Published marketplace product interface renders",
+      "Published mentions product interface renders",
+      "Home screen renders",
+      "No JavaScript errors during live interface checks"
+    ],
+    "errors": [],
+    "limitations": [
+      "Full application video metadata did not arrive within 60 seconds on a cold browser load; isolated player metadata loaded successfully."
+    ]
   }
 }

@@ -7,3 +7,6 @@
 - Preservation: project text, layouts, native controls, original assets, source documents and historical image prompts are unchanged. No source product screenshot text changes.
 - Validation: the production build was mounted under `/portfolio-cases/`, covering all 47 cases on desktop, nine responsive scenes on laptop/phone, four standalone products, direct links, clipboard URLs, media metadata and the resume. There were no unprefixed local requests, local HTTP errors or JavaScript errors.
 - Release state and evidence: `assets/github-pages.json`.
+
+- Published on 2026-12-01 at https://chex0k.github.io/portfolio-cases/ by successful workflow run 46580554826, deployment commit d41f9966797352090761e20a372d29da75079f1a. Live checks cover direct links, desktop captures, all 47 rendered cases on mobile, horizontal fit, resume download and four standalone product interfaces without JavaScript errors.
+- Observed limitation: the 177 MB video has slow metadata loading in the full application on a cold public-page visit (over 60 seconds in browser checks). Its isolated native player loaded metadata, and the server supports byte ranges. This remains a performance follow-up; publication itself succeeded.
