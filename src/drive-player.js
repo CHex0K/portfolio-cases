@@ -28,6 +28,8 @@ export function initDrivePlayer(host) {
   let pageActive = true;
 
   function unload() {
+    // Release child-document focus before navigation can move the parent viewport.
+    if (document.activeElement === frame) frame.blur();
     host.dataset.loaded = 'false';
     host.setAttribute('aria-busy', 'false');
     if (frame.getAttribute('src') !== 'about:blank') frame.src = 'about:blank';
