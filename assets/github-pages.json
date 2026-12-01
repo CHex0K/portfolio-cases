@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Moscow",
+  "repository": "https://github.com/CHex0K/portfolio-cases",
+  "branch": "main",
+  "state": "publishing",
+  "siteUrl": "https://chex0k.github.io/portfolio-cases/",
+  "expectedBase": "/portfolio-cases/",
+  "workflow": ".github/workflows/pages.yml",
+  "behavior": {
+    "base": "Configure Pages output sets PUBLIC_BASE_PATH; root development retains /",
+    "rewriting": "Build-time public asset prefixes in source module literals and copied prototype HTML/CSS/JS/JSON/SVG, original source files unchanged",
+    "media": "Existing integrity-checked Google Drive prebuild restores MP4 without tracking the binary in Git",
+    "directLinks": "Existing hash anchors and copied links retain the repository prefix",
+    "deployment": "Only compiled dist is uploaded"
+  },
+  "sourceCases": {
+    "file": "src/data/cases.json",
+    "bytes": 80335,
+    "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  },
+  "sourceFiles": [
+    {
+      "file": "vite.config.js",
+      "bytes": 214,
+      "sha256": "66955e0181b46d8b4c16f2c8cbb66deaab08765445977ec426965d26e823f73f"
+    },
+    {
+      "file": "tools/public-asset-base.mjs",
+      "bytes": 2327,
+      "sha256": "10ba9f643c2561928a042d890e8723b96752052aad7b6c5361469ad22b02a396"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "bytes": 929,
+      "sha256": "ea9607fc930480682c64adf6a322af9d5d11b289285a0e7da61476813fe2eb1d"
+    }
+  ],
+  "verification": {
+    "checks": 359,
+    "profiles": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "cases": 47
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "cases": 9
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "cases": 9
+      }
+    ],
+    "errors": [],
+    "unprefixedLocalRequests": [],
+    "httpErrors": [],
+    "purePathChecks": 10,
+    "files": 563,
+    "bytes": 258770905,
+    "script": {
+      "file": ".impeccable/review/github-pages/qa.mjs",
+      "bytes": 5559,
+      "sha256": "3464fbd857e0f0851497f41e58681063b4bba6d8fb6425e50ac251cfc32c34b5"
+    },
+    "report": {
+      "file": ".impeccable/review/github-pages/qa.json",
+      "bytes": 314,
+      "sha256": "d3a5e1720f2b6458cae5e06cc3badf288728133b65f2ef8196f6fd5d1499399e"
+    },
+    "captures": [
+      {
+        "file": ".impeccable/review/github-pages/knowledge-1366.png",
+        "bytes": 567896,
+        "sha256": "615f1bef42951b3e44fea952e6819c80ee6586922d3e4f1094681a2c3603a0b4"
+      },
+      {
+        "file": ".impeccable/review/github-pages/knowledge-1920.png",
+        "bytes": 908801,
+        "sha256": "ac85c9a8fe132b58212815f04fe7aa33689e40cad55ecd63ce73d9fae36a41ae"
+      },
+      {
+        "file": ".impeccable/review/github-pages/knowledge-390.png",
+        "bytes": 143968,
+        "sha256": "c7e4dbf37c1783f77d102d37ad0c74a5ecc0b02793cc5e0b2883e5d5c871a427"
+      },
+      {
+        "file": ".impeccable/review/github-pages/mockup-knowledge.png",
+        "bytes": 178410,
+        "sha256": "c3d37bdba6463044d21c5f73dfac01294803473f2953cc19937aaf01640c894b"
+      },
+      {
+        "file": ".impeccable/review/github-pages/mockup-marketplace.png",
+        "bytes": 162331,
+        "sha256": "a9dfc797effd363fee116d383bbbfb84124777ad7305cabe60b21f482898a465"
+      },
+      {
+        "file": ".impeccable/review/github-pages/mockup-mentions.png",
+        "bytes": 118456,
+        "sha256": "9aaa24222389dc89f2766fd9d355a3bf24b0e8c557ba54a14d2b0c976698a20d"
+      },
+      {
+        "file": ".impeccable/review/github-pages/mockup-payments.png",
+        "bytes": 111584,
+        "sha256": "0e4634d28d093ec52d682c82d0c61fd6b1fc70016cfb111ad4ccf902f4446add"
+      }
+    ]
+  },
+  "pagesSettings": {
+    "buildType": "workflow",
+    "httpsEnforced": true
+  }
+}
