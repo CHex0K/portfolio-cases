@@ -3,7 +3,7 @@
   "timezone": "Europe/Moscow",
   "repository": "https://github.com/CHex0K/portfolio-cases",
   "branch": "main",
-  "state": "publishing",
+  "state": "published",
   "siteUrl": "https://chex0k.github.io/portfolio-cases/",
   "expectedBase": "/portfolio-cases/",
   "workflow": ".github/workflows/pages.yml",
@@ -22,8 +22,8 @@
   "sourceFiles": [
     {
       "file": "vite.config.js",
-      "bytes": 214,
-      "sha256": "66955e0181b46d8b4c16f2c8cbb66deaab08765445977ec426965d26e823f73f"
+      "bytes": 311,
+      "sha256": "92b8234a0d805719152c5fb42199acd7c14dc7b181837589bae1dfe5c4593bb3"
     },
     {
       "file": "tools/public-asset-base.mjs",
@@ -31,12 +31,76 @@
       "sha256": "10ba9f643c2561928a042d890e8723b96752052aad7b6c5361469ad22b02a396"
     },
     {
+      "file": "tools/hosted-video-build.mjs",
+      "bytes": 1935,
+      "sha256": "72cb49ec871c2b3f4f3aeb57c866930a53e7b9c5f6140662f1ce56d788b59174"
+    },
+    {
       "file": ".github/workflows/pages.yml",
-      "bytes": 929,
-      "sha256": "ea9607fc930480682c64adf6a322af9d5d11b289285a0e7da61476813fe2eb1d"
+      "bytes": 904,
+      "sha256": "bb365758379e70da3ec020da7a1e8bd548ad43860e7619a002690e1bc7e92889"
     }
   ],
   "verification": {
+    "provenance": "assets/drive-video-players.json",
+    "applicationChecks": 128,
+    "responsiveProfiles": 3,
+    "anonymousVideoSources": 10,
+    "localVideoRequests": 0,
+    "errors": []
+  },
+  "pagesSettings": {
+    "buildType": "workflow",
+    "httpsEnforced": true
+  },
+  "deployment": {
+    "commit": "576a2020e387a9c7c2ec39f68210286562d46f26",
+    "runId": 46591488153,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46591488153",
+    "conclusion": "success",
+    "completedAt": "2026-12-01T06:34:49Z"
+  },
+  "liveVerification": {
+    "report": {
+      "file": ".impeccable/review/drive-players/live.json",
+      "bytes": 750,
+      "sha256": "9de29a20079050a2927e6c41e528919f3c69c71102a7c610dd154fddc7c31880"
+    },
+    "checks": [
+      "All 47 cases render on the public site",
+      "The public application has no native video elements",
+      "Drive playback surface is ready before clicking",
+      "Anonymous Drive playback works from GitHub Pages",
+      "Public mobile layout has no horizontal overflow",
+      "Public mobile Drive player is visible",
+      "GitHub Pages serves no video requests during the cases",
+      "No missing local resources",
+      "No JavaScript errors"
+    ],
+    "playback": {
+      "readyState": 4,
+      "duration": 118.9558276643991,
+      "currentTime": 0.971861,
+      "paused": false
+    },
+    "errors": [],
+    "publicBuild": {
+      "httpStatus": 200,
+      "script": "/portfolio-cases/assets/index-Dx9zcNA2.js",
+      "sameAsLocalBuild": true,
+      "checkedAt": "2026-12-01T06:40:46.663245+00:00"
+    }
+  },
+  "previousDeployments": [
+    {
+      "commit": "d41f9966797352090761e20a372d29da75079f1a",
+      "runId": 46580554826,
+      "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46580554826",
+      "conclusion": "success",
+      "completedAt": "2026-12-01T05:07:20Z"
+    }
+  ],
+  "basePathVerificationBeforeDriveMigration": {
     "checks": 359,
     "profiles": [
       {
@@ -109,18 +173,7 @@
       }
     ]
   },
-  "pagesSettings": {
-    "buildType": "workflow",
-    "httpsEnforced": true
-  },
-  "deployment": {
-    "commit": "d41f9966797352090761e20a372d29da75079f1a",
-    "runId": 46580554826,
-    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46580554826",
-    "conclusion": "success",
-    "completedAt": "2026-12-01T05:07:20Z"
-  },
-  "liveVerification": {
+  "liveVerificationBeforeDriveMigration": {
     "homeHttpStatus": 200,
     "casesRendered": 47,
     "directCase": "https://chex0k.github.io/portfolio-cases/#knowledge",
@@ -170,6 +223,5 @@
     "limitations": [
       "Full application video metadata did not arrive within 60 seconds on a cold browser load; isolated player metadata loaded successfully."
     ]
-  },
-  "pendingChange": "Replace native media delivery with Drive players; verification in assets/drive-video-players.json"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "delivery": "Google Drive preview iframe",
-  "state": "validated_locally",
+  "state": "published",
   "folderUrl": "https://drive.google.com/drive/folders/132EfyW-wVjaHhKHr5DBvfQ0BVoQg1mx4",
   "folderAccess": "Anyone with the link, reader; enabled by the user and verified through Drive metadata",
   "sources": [
@@ -132,7 +132,7 @@
   },
   "publication": {
     "files": 549,
-    "bytes": 39315510,
+    "bytes": 39316110,
     "localVideos": 0,
     "previousBytes": 258770905
   },
@@ -140,28 +140,63 @@
     "application": {
       "file": ".impeccable/review/drive-players/qa.json",
       "bytes": 262,
-      "sha256": "ff710e9dc906c7842a3c4d28591c3e161b1019540946e99f9bd6defcfd59a8b8"
+      "sha256": "e814a11beb4cdc68ab3cb0fd02608a637d90297fc5aeaee78ff4849b1d51cce5"
     },
     "script": {
       "file": ".impeccable/review/drive-players/qa.mjs",
-      "bytes": 7917,
-      "sha256": "070def7e2b31fd32cb295df31f81c28f956a69a4b43e9d42fc5e5a44aea59308"
+      "bytes": 8394,
+      "sha256": "ff5b4de6ecde7cef45f6a113d86ebed9861c710c87f84dc90819e5b10fcb8cbd"
     },
     "sourceFiles": [
       {
         "file": "src/drive-player.js",
-        "bytes": 3326,
-        "sha256": "be53f6c9a17cb962999832c7124a70809df00aa9cb4260dd013042a99ad74fbd"
+        "bytes": 3466,
+        "sha256": "161207732483a29b7607a4e3fa130f7c384f7845a5ab106542cd89c55b4b035d"
       },
       {
         "file": "src/drive-player.css",
-        "bytes": 1960,
-        "sha256": "601bbfabe95019ff09d5017990c6e31f5225f703a283d8e4a2ecf9c3bcae7bd7"
+        "bytes": 2311,
+        "sha256": "0debd43e5f5cd59d857a46dd9fc5dddb1f7e8b5da5dddc6c4f4c2c9bf3f14618"
       },
       {
         "file": "src/data/drive-videos.json",
         "bytes": 517,
         "sha256": "a6a26c0ab05a88e89b32ff2bc89aac2f6f759b10a6f421446a71f4213485512e"
+      },
+      {
+        "file": "src/video-demo.js",
+        "bytes": 14432,
+        "sha256": "42169c1769366c117c95a841039f04113c9e8c768bf2945973d6d986157d2a7e"
+      },
+      {
+        "file": "src/video-tagging.js",
+        "bytes": 14848,
+        "sha256": "4e1723bcbc8b2233d8fb841b2dcbdf19f4c481d1507f2a2dfde384da635d8444"
+      },
+      {
+        "file": "src/feedback-video.js",
+        "bytes": 1253,
+        "sha256": "44887179eb783d35bd4af6e11476569129b8f817c7cd5cf0e223fd3a1dd825c2"
+      },
+      {
+        "file": "src/creative-trends.js",
+        "bytes": 12908,
+        "sha256": "f82daf19ec9c1ddd3ccd5552d818066b4105124214db646e0a186cdc0f6001e7"
+      },
+      {
+        "file": "src/trend-feed.js",
+        "bytes": 6797,
+        "sha256": "94485698b2fed6ef3e595ba01a77f50b42f208afe9efa220ac59df7992172297"
+      },
+      {
+        "file": "src/unauthorized-trade.js",
+        "bytes": 9420,
+        "sha256": "df1ff43f1240c84cac08d4bed234ac849b6eabe5ba2401ae150eed02e53511a4"
+      },
+      {
+        "file": "src/youtube-monitor.js",
+        "bytes": 4887,
+        "sha256": "472781a44e8835ffcc33e9a263713a628e541d3bf322d59cf2170fb3be71b396"
       },
       {
         "file": "tools/hosted-video-build.mjs",
@@ -178,11 +213,49 @@
         "bytes": 904,
         "sha256": "bb365758379e70da3ec020da7a1e8bd548ad43860e7619a002690e1bc7e92889"
       }
+    ],
+    "realProviders": {
+      "file": ".impeccable/review/drive-players/provider-summary.json",
+      "bytes": 2698,
+      "sha256": "84b2230d7bef6b8dcd9a683346835c35b1e4bf74313e2ccf205c3a8be5129ce1"
+    },
+    "live": {
+      "file": ".impeccable/review/drive-players/live.json",
+      "bytes": 750,
+      "sha256": "9de29a20079050a2927e6c41e528919f3c69c71102a7c610dd154fddc7c31880"
+    },
+    "liveScript": {
+      "file": ".impeccable/review/drive-players/live.mjs",
+      "bytes": 4759,
+      "sha256": "9e0c0e932722f888e2b83d0c38cc72dc4fe1d88d5ce381589aea5cc383b39df6"
+    },
+    "liveChecksCodeCommit": "27d5b1a5555c3d6dd4647594f044f5e1cc38a566",
+    "anonymousPlayedSources": 10,
+    "applicationChecks": 128,
+    "captures": [
+      {
+        "file": ".impeccable/review/drive-players/trade-final-desktop.png",
+        "bytes": 1700403,
+        "sha256": "b71e313478b19bbd39e9826ca94546adc219fb5c26ecb1cbac1c6eff0463620e"
+      }
     ]
   },
   "originalCases": {
     "file": "src/data/cases.json",
     "bytes": 80335,
     "sha256": "91e097d5446c94a52eaf63f35356916813ddcf8798eaac07a621d1402e4ead1d"
+  },
+  "deployment": {
+    "commit": "576a2020e387a9c7c2ec39f68210286562d46f26",
+    "runId": 46591488153,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46591488153",
+    "conclusion": "success",
+    "completedAt": "2026-12-01T06:34:49Z"
+  },
+  "publicBuildVerification": {
+    "httpStatus": 200,
+    "script": "/portfolio-cases/assets/index-Dx9zcNA2.js",
+    "sameAsLocalBuild": true,
+    "checkedAt": "2026-12-01T06:40:46.663245+00:00"
   }
 }

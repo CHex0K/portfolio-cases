@@ -5776,10 +5776,11 @@
       "brief": ".impeccable/surface-briefs/drive-video-players.md",
       "layout": "Existing case compositions with visible-only Google Drive frames",
       "validation": {
-        "checks": 123,
+        "checks": 128,
         "profiles": 3,
         "localVideoRequests": 0,
-        "errors": 0
+        "errors": 0,
+        "anonymousPlayedSources": 10
       }
     }
   },
