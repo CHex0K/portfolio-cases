@@ -1,0 +1,16 @@
+{
+  "origin": "Native Chrome browser screenshot of the authored local Mentions product interface. Not AI-generated UI or a screenshot of a real social account.",
+  "source": "artifacts/mentions/all-mobile.png",
+  "url": "http://127.0.0.1:5173/mockups/mentions/index.html?capture=mobile-all#all",
+  "viewport": [
+    390,
+    1506
+  ],
+  "dpr": 2,
+  "encoding": "Lossless WebP, exact decoded PNG source pixels",
+  "dimensions": [
+    780,
+    3012
+  ],
+  "sourceSha256": "0a3b20210637e5619e1a09fbef26cc7554ada9ab281c3d4ccc5383898ceaa7d6"
+}

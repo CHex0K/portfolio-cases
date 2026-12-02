@@ -50,10 +50,17 @@ from pathlib import Path
 from PIL import Image
 items=json.load(sys.stdin)
 for item in items:
-    target=Path('public/images/mentions-'+item['state']+'-'+item['profile']+'.webp')
+    previous=Path('public/images/mentions-'+item['state']+'-'+item['profile']+'.webp')
+    target=Path('public/images/mentions-'+item['state']+'-'+item['profile']+'-lossless.webp')
     with Image.open(item['file']) as source:
-        source.convert('RGB').save(target,'WEBP',quality=95,method=6)
+        source.convert('RGB').save(previous,'WEBP',quality=95,method=6)
+        source.save(target,'WEBP',lossless=True,quality=100,method=6,exact=True)
+        with Image.open(target) as decoded:
+            if source.convert('RGBA').tobytes()!=decoded.convert('RGBA').tobytes():
+                raise ValueError('Lossless screenshot pixels differ: '+str(target))
         item['pixelWidth'],item['pixelHeight']=source.size
+    item['lossyOutput']=previous.as_posix()
+    item['encoding']='Lossless WebP, exact decoded source PNG pixels'
     item['output']=target.as_posix()
     item['bytes']=target.stat().st_size
     item['outputSha256']=hashlib.sha256(target.read_bytes()).hexdigest()

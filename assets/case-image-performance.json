@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-02",
+  "state": "verified locally",
+  "commands": {
+    "performance": "npm run test:performance",
+    "pixelEquality": "npm run test:images",
+    "dimensions": "npm run test:performance:unit"
+  },
+  "conditions": {
+    "networkMbps": 4,
+    "latencyMs": 100,
+    "cpuSlowdown": 4,
+    "timeoutMs": 15000,
+    "maxReadyMs": 6500,
+    "maxVisibleImageBytes": 2000000,
+    "warnImageBytes": 400000,
+    "warnReadyMs": 2500,
+    "cases": {},
+    "cache": "empty isolated context, then retained-page revisit",
+    "externalPlayers": "blocked with CDP; not measured",
+    "timing": "first viewport, full vertical case scan, warm revisit; active gallery tab only"
+  },
+  "coverage": {
+    "cases": 47,
+    "profiles": 2,
+    "results": 94,
+    "measuredImageScenarios": 38,
+    "textOnlyScenarios": 56,
+    "failures": 0,
+    "exactPixelComparisons": 16,
+    "encodedDimensionTests": 17,
+    "allCaseNavigationChecks": 394,
+    "imageInteractionChecks": 14
+  },
+  "rootCause": "ScrollTrigger crossed-marker events initialized every intervening case on long navigation jumps. The loader now verifies viewport proximity; explicit destinations still load immediately.",
+  "comparisons": [
+    {
+      "case": "knowledge",
+      "profile": "desktop",
+      "beforeMs": 3796,
+      "afterMs": 2099,
+      "warmReturnMs": 151,
+      "beforeImageBytes": 922770,
+      "afterImageBytes": 922770
+    },
+    {
+      "case": "semantic-video-search",
+      "profile": "desktop",
+      "beforeMs": 4560,
+      "afterMs": 2320,
+      "warmReturnMs": 179,
+      "beforeImageBytes": 686105,
+      "afterImageBytes": 686105
+    },
+    {
+      "case": "wildlife",
+      "profile": "desktop",
+      "beforeMs": 6612,
+      "afterMs": 3349,
+      "warmReturnMs": 147,
+      "beforeImageBytes": 661118,
+      "afterImageBytes": 535606
+    },
+    {
+      "case": "payments",
+      "profile": "desktop",
+      "beforeMs": 4153,
+      "afterMs": 951,
+      "warmReturnMs": 147,
+      "beforeImageBytes": 353984,
+      "afterImageBytes": 353984
+    },
+    {
+      "case": "brand-mentions",
+      "profile": "desktop",
+      "beforeMs": 3065,
+      "afterMs": 1204,
+      "warmReturnMs": 180,
+      "beforeImageBytes": 299181,
+      "afterImageBytes": 162727
+    },
+    {
+      "case": "knowledge",
+      "profile": "mobile",
+      "beforeMs": 2728,
+      "afterMs": 1738,
+      "warmReturnMs": 144,
+      "beforeImageBytes": 859490,
+      "afterImageBytes": 859490
+    },
+    {
+      "case": "semantic-video-search",
+      "profile": "mobile",
+      "beforeMs": 5340,
+      "afterMs": 2287,
+      "warmReturnMs": 174,
+      "beforeImageBytes": 686105,
+      "afterImageBytes": 686105
+    },
+    {
+      "case": "wildlife",
+      "profile": "mobile",
+      "beforeMs": 7413,
+      "afterMs": 3298,
+      "warmReturnMs": 145,
+      "beforeImageBytes": 661118,
+      "afterImageBytes": 535606
+    },
+    {
+      "case": "payments",
+      "profile": "mobile",
+      "beforeMs": 4144,
+      "afterMs": 970,
+      "warmReturnMs": 145,
+      "beforeImageBytes": 365246,
+      "afterImageBytes": 365246
+    }
+  ],
+  "negativeControl": {
+    "site": "https://chex0k.github.io/portfolio-cases/",
+    "expectedFailure": true,
+    "unexpectedCases": [
+      "video",
+      "banner-ab-tests",
+      "banner-colors",
+      "marketing-llm",
+      "feedback",
+      "marketplace-analytics",
+      "youtube-brand-ads",
+      "brand-mentions",
+      "creative-trends",
+      "outdoor-locations",
+      "knowledge",
+      "semantic-video-search",
+      "video-tagging",
+      "unauthorized-trade",
+      "wildlife",
+      "agro",
+      "tender-price-justification"
+    ],
+    "note": "Captured against the previous public version before deploying this fix. Remote timing is not used in local before/after comparisons."
+  },
+  "quality": {
+    "encoding": "Lossless WebP; exact RGBA equality checked after decode",
+    "mentionsBeforeBytes": 2193320,
+    "mentionsAfterBytes": 1010054,
+    "wildlife": "Only the selected 768x512 atlas tile is loaded; tile pixels match the original atlas exactly"
+  },
+  "measurementLimitations": [
+    "Image timing only, Google Drive is excluded.",
+    "The active gallery tab and full vertical case are scanned; hidden gallery tabs are not included.",
+    "Warm revisit retains the document; it is not a full page reload.",
+    "Baseline mobile brand-mentions and creative-trends full-scan instrumentation timeouts are excluded from comparisons; ancestor clipping is handled by the final probe.",
+    "The complete report combines the full run with the two CSS-only video-entities measurements; original per-run reports are retained."
+  ],
+  "evidence": [
+    {
+      "file": "artifacts/performance/cold-baseline/report.json",
+      "bytes": 122809,
+      "sha256": "096acdeae96c14ae8d033303a61a0fd43b3f5286bc744d1fede39be9af4855a5"
+    },
+    {
+      "file": "artifacts/performance/final/report.json",
+      "bytes": 142213,
+      "sha256": "d9b58d201ac6fefb0f72eb39f3bf5058eaac54437f77cc72e942217ced903f34"
+    },
+    {
+      "file": "artifacts/performance/negative-control/report.json",
+      "bytes": 2993,
+      "sha256": "d0be55377890f28011559773b4e932f62e082c3502d5825c63f2180471ae339a"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/quality-ui.json",
+      "bytes": 52,
+      "sha256": "cae4a0bd670aabdd68a368cd5f073a9803fe34a0151424fad8fa247de3f0cef7"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/regression.json",
+      "bytes": 181,
+      "sha256": "ab3ae5f1d44170ecd527aa621be03b04c2708a057785def9d9fe9d25bffc74ed"
+    },
+    {
+      "file": "artifacts/performance/css-only/report.json",
+      "bytes": 2422,
+      "sha256": "2e123983d052d5ceb98088545669a37c1208fd1bc11b0abbec3748528c7d8e01"
+    },
+    {
+      "file": "artifacts/performance/complete/report.json",
+      "bytes": 143244,
+      "sha256": "0c11654235c93b7b733bf65f86ad3900e51922ded51f69b17f1843fdce8f2acd"
+    },
+    {
+      "file": "artifacts/performance/repeat-check/report.json",
+      "bytes": 12631,
+      "sha256": "149b46e7a48584b92cf40f0be50f2d4b747fe2163cf08710cb2b62d930af7bde"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceResourceTiming",
+      "use": "Same-origin resource timing and payload bytes"
+    },
+    {
+      "url": "https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#webp",
+      "use": "Lossless WebP and exact alpha preservation"
+    }
+  ],
+  "report": "artifacts/performance/latest/report.html"
+}

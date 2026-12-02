@@ -10,5 +10,6 @@ dist/
 artifacts/youtube-brand-ads/source.*
 artifacts/youtube-brand-ads/prime-context.mp4
 artifacts/youtube-brand-ads/*.jpg
+artifacts/performance/
 public/media/video-tagging/mrbeast-laser-maze.mp4
 public/media/video-tagging/*.part

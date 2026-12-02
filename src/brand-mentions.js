@@ -47,7 +47,7 @@ function feedWindow(platform, duplicate = false) {
 
 function screenPicture(state) {
   const desktop = layouts.desktop[state];
-  return `<picture><source media="(max-width:640px)" srcset="/images/mentions-${state}-mobile.webp" /><source media="(max-width:1100px), (max-aspect-ratio:4/3), (max-height:650px)" srcset="/images/mentions-${state}-tablet.webp" /><img src="/images/mentions-${state}-desktop.webp" width="${desktop.width}" height="${desktop.height}" alt="" decoding="async" loading="lazy" /></picture>`;
+  return `<picture><source media="(max-width:640px)" srcset="/images/mentions-${state}-mobile-lossless.webp" /><source media="(max-width:1100px), (max-aspect-ratio:4/3), (max-height:650px)" srcset="/images/mentions-${state}-tablet-lossless.webp" /><img src="/images/mentions-${state}-desktop-lossless.webp" width="${desktop.width}" height="${desktop.height}" alt="" decoding="async" loading="lazy" /></picture>`;
 }
 
 export function renderBrandMentions(project) {
@@ -110,7 +110,7 @@ export function initBrandMentions() {
     if (state !== nextState) {
       // Decode before swapping so a row selection never flashes a blank screen.
       const preload = new Image();
-      preload.src = `/images/mentions-${nextState}-${profile()}.webp`;
+      preload.src = `/images/mentions-${nextState}-${profile()}-lossless.webp`;
       try { await preload.decode(); }
       catch { status.textContent = 'Не удалось загрузить снимок интерфейса. Попробуйте выбрать вкладку ещё раз.'; return; }
       if (revision !== imageRevision) return;

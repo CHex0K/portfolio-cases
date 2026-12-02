@@ -125,7 +125,7 @@
 .camera-layout { display: grid; grid-template-columns: 1.7fr 1fr; flex: 1; min-width: 0; }
 .camera-view { padding: 18px; min-width: 0; }
 .camera-still { position: relative; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 6px; background: #112319; }
-.camera-atlas { position: absolute; width: 200%; max-width: none; height: 200%; object-fit: fill; }
+.camera-frame { position: absolute; width: 100%; max-width: none; height: 100%; object-fit: fill; }
 .camera-timestamp { position: absolute; top: 12px; left: 12px; padding: 3px 7px; background: rgb(16 30 20 / 85%); color: #f4f5e8; font-size: 10px; display: flex; gap: 12px; font-variant-numeric: tabular-nums; }
 .camera-detection { position: absolute; border: 1px solid #e6edaf; pointer-events: none; }
 .camera-detection > span { position: absolute; left: 0; top: 0; background: #d5dfad; color: #20321f; padding: 2px 7px; font-size: 11px; }

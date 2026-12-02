@@ -1,0 +1,365 @@
+{
+  "method": "Lossless WebP, every RGBA pixel compared after decoding",
+  "images": [
+    {
+      "source": {
+        "file": "artifacts/mentions/all-desktop.png",
+        "bytes": 264501,
+        "sha256": "f81d375d308bccac41e45c758c64d93eec0fa5d47a5414ca138f92df47da056f"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-all-desktop.webp",
+        "bytes": 225364,
+        "sha256": "7620744601b2fd060b68f04de33647e36d7b47c7842aa6f8a6f9cfabb604fded"
+      },
+      "delivery": {
+        "file": "public/images/mentions-all-desktop-lossless.webp",
+        "bytes": 88910,
+        "sha256": "5b68a12c3d14d5cd7413102c9470e88b82417aa4e1225ec4e1d59eaaf44bb3e5"
+      },
+      "dimensions": [
+        2360,
+        1474
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m4-desktop.png",
+        "bytes": 207705,
+        "sha256": "611eb38528f3127adaa99110f28ef7d9f0dd491e86ab3fe1af004fbd85379044"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m4-desktop.webp",
+        "bytes": 175132,
+        "sha256": "de60322944f49e3fdd282e832c9197c2f5ddd4c00249c736d0ab9b4bc6f2283d"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m4-desktop-lossless.webp",
+        "bytes": 90100,
+        "sha256": "47af5f53eef7e723e7f94b053fc434c0ee533e7c6fbe45d49515e09cacef2c55"
+      },
+      "dimensions": [
+        2360,
+        1440
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m5-desktop.png",
+        "bytes": 210685,
+        "sha256": "314bad956fe2a35e86a313e50ec1c89f58f72aa1acb8fa9eb2ca8c4a04a42b9a"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m5-desktop.webp",
+        "bytes": 177954,
+        "sha256": "6e1bb288291997a12e63f56ff6abbc4643024a9d549d450b318c9bf237742a3a"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m5-desktop-lossless.webp",
+        "bytes": 90386,
+        "sha256": "3aabe88abfe7ee854c4c863ba39ffe6da1437f607ed67c6ea0961bd087e1123b"
+      },
+      "dimensions": [
+        2360,
+        1440
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m6-desktop.png",
+        "bytes": 209243,
+        "sha256": "0a10c5502c8d2b0e39d20cb40b9787774a05635df54e515c8474ef0861ad4129"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m6-desktop.webp",
+        "bytes": 174120,
+        "sha256": "705aaca60513691cf3bd4440b8bfba92f21b36bb11f3f82c4ada41e0b62a153e"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m6-desktop-lossless.webp",
+        "bytes": 89380,
+        "sha256": "79cb4d76777c91a11c78a45fd9bd2789671ff27ce7689ec29ef87136fab73f32"
+      },
+      "dimensions": [
+        2360,
+        1440
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/all-tablet.png",
+        "bytes": 246370,
+        "sha256": "191b2af8493183fc841babf58efb0463d4b504b3d562783d4fb5df0f29b9bc03"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-all-tablet.webp",
+        "bytes": 207656,
+        "sha256": "d7f7e9fb81c4cd3f4b45c7d75878b6aeab78d1473a7ef151cecf9b3852f3f859"
+      },
+      "delivery": {
+        "file": "public/images/mentions-all-tablet-lossless.webp",
+        "bytes": 81046,
+        "sha256": "dd6f5eb8da874bcf320c65cb3a9681f034003bf456c638df96eab7038a9ce216"
+      },
+      "dimensions": [
+        1536,
+        1640
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m4-tablet.png",
+        "bytes": 193101,
+        "sha256": "5e78c03b19f422a80692406dcea1302bfe0b04411dfc4b542208357ee8d5b39e"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m4-tablet.webp",
+        "bytes": 167536,
+        "sha256": "199056baa6d6bd56b79a62d1d1def9292b5ad6614cc0ef4ae75761e766d38f27"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m4-tablet-lossless.webp",
+        "bytes": 82222,
+        "sha256": "20702084c2961f056e613d819eecc81897c68b81df225c05dd88bc9be079e772"
+      },
+      "dimensions": [
+        1536,
+        1640
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m5-tablet.png",
+        "bytes": 196135,
+        "sha256": "877884e50ccbd8aba74fc0b796c2cbe30cd0d160370ddafa4d9a6f463fbaa56c"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m5-tablet.webp",
+        "bytes": 170124,
+        "sha256": "e8eb6c5bd6fec45c77139cfe226d047031f46119e5bf4c12a79019a66a98dee7"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m5-tablet-lossless.webp",
+        "bytes": 83034,
+        "sha256": "52837172e683f10a87e3df42a04540c076f1d7fd5d164272c56adde1b7133ff2"
+      },
+      "dimensions": [
+        1536,
+        1640
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m6-tablet.png",
+        "bytes": 193508,
+        "sha256": "c5cc18c029c1aa5a067e5d16c80d73820c0b873e4be957ad980c64f3f2a43cbc"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m6-tablet.webp",
+        "bytes": 166122,
+        "sha256": "e1d6fd9bffb329dfba15390f174e8cca0006d80b1692a7f08a85d94e00cc538a"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m6-tablet-lossless.webp",
+        "bytes": 82248,
+        "sha256": "7b54f8836e57a05f6132bd41b5198545243b2ae7bbf9ae3db2b5dafcea6c54fc"
+      },
+      "dimensions": [
+        1536,
+        1640
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/all-mobile.png",
+        "bytes": 263886,
+        "sha256": "0a3b20210637e5619e1a09fbef26cc7554ada9ab281c3d4ccc5383898ceaa7d6"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-all-mobile.webp",
+        "bytes": 219872,
+        "sha256": "df5ed16838634acf1d1e5c8065ae9b2303356aef4fa219a765d0f1678f76c769"
+      },
+      "delivery": {
+        "file": "public/images/mentions-all-mobile-lossless.webp",
+        "bytes": 78030,
+        "sha256": "d310bd8d1e3a42322d1a5ce6e9df2855841f0b3940b5b4526a27b3e92eb488ab"
+      },
+      "dimensions": [
+        780,
+        3012
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m4-mobile.png",
+        "bytes": 200808,
+        "sha256": "9dbeae8f0d5e5f62b4846f7f29a7ab9cab42fda61640b8138aab3dac7b3f3b63"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m4-mobile.webp",
+        "bytes": 169544,
+        "sha256": "0e986a6cd68f9bb2beed5773b938985f7537d6caa3d09d47ce710aa7087898ab"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m4-mobile-lossless.webp",
+        "bytes": 81596,
+        "sha256": "4b553797c0e8219ca50e3ca95bf34f35bf655cc31bb8c5205be21972b0a0bd96"
+      },
+      "dimensions": [
+        780,
+        2420
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m5-mobile.png",
+        "bytes": 205211,
+        "sha256": "7deb0a512df2efc0e73678e04a725f08947c80fcfcb1f640342878815ac0297c"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m5-mobile.webp",
+        "bytes": 171634,
+        "sha256": "3cda28beab313b562111826bc25f3bbfd557e50ca5cc47f3b9767fdf7158886e"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m5-mobile-lossless.webp",
+        "bytes": 82352,
+        "sha256": "6b730fbfce935eeaad9f625968606d9cd957de20f9b95082cf9911c9c8147af7"
+      },
+      "dimensions": [
+        780,
+        2420
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "artifacts/mentions/comments-m6-mobile.png",
+        "bytes": 200198,
+        "sha256": "006e043852ca55334ceeb328c1e74d3369ef1a67946208b9f87235b34cb8697b"
+      },
+      "previousDelivery": {
+        "file": "public/images/mentions-comments-m6-mobile.webp",
+        "bytes": 168262,
+        "sha256": "ec92163d23e6ced12b4bc5a61646dc3d7071665d044a7c1523fb59a3c301441e"
+      },
+      "delivery": {
+        "file": "public/images/mentions-comments-m6-mobile-lossless.webp",
+        "bytes": 80750,
+        "sha256": "7e095c164cd86dadf4e87b0ef3e23949e7933b18cca54b4012278b2bf4d4c86c"
+      },
+      "dimensions": [
+        780,
+        2420
+      ],
+      "decodedPixelsEqual": true
+    },
+    {
+      "source": {
+        "file": "public/images/wildlife-samples.webp",
+        "bytes": 661118,
+        "sha256": "d04e328e09ec2ed74178d7b6a4deda05a3c8f4e82d5214f0d20c865a9b9de83d"
+      },
+      "delivery": {
+        "file": "public/images/wildlife-frame-deer.webp",
+        "bytes": 535606,
+        "sha256": "c2e58d26021be2bb288ea0425e5166072b74e26fa6e68094394c3a3aae40c118"
+      },
+      "crop": [
+        0,
+        0,
+        768,
+        512
+      ],
+      "dimensions": [
+        768,
+        512
+      ],
+      "decodedPixelsEqual": true,
+      "note": "Exact tile pixels, no resize or lossy re-encoding; other tiles are fetched on selection"
+    },
+    {
+      "source": {
+        "file": "public/images/wildlife-samples.webp",
+        "bytes": 661118,
+        "sha256": "d04e328e09ec2ed74178d7b6a4deda05a3c8f4e82d5214f0d20c865a9b9de83d"
+      },
+      "delivery": {
+        "file": "public/images/wildlife-frame-fox.webp",
+        "bytes": 525440,
+        "sha256": "fee9060c2728896261075dd00dd9861ba33ee799398b284f348576b85ae98148"
+      },
+      "crop": [
+        768,
+        0,
+        1536,
+        512
+      ],
+      "dimensions": [
+        768,
+        512
+      ],
+      "decodedPixelsEqual": true,
+      "note": "Exact tile pixels, no resize or lossy re-encoding; other tiles are fetched on selection"
+    },
+    {
+      "source": {
+        "file": "public/images/wildlife-samples.webp",
+        "bytes": 661118,
+        "sha256": "d04e328e09ec2ed74178d7b6a4deda05a3c8f4e82d5214f0d20c865a9b9de83d"
+      },
+      "delivery": {
+        "file": "public/images/wildlife-frame-empty.webp",
+        "bytes": 537758,
+        "sha256": "672866d97c5f906bab2a2215cc826efb5528d38e9525dad67af895a2f3e50721"
+      },
+      "crop": [
+        0,
+        512,
+        768,
+        1024
+      ],
+      "dimensions": [
+        768,
+        512
+      ],
+      "decodedPixelsEqual": true,
+      "note": "Exact tile pixels, no resize or lossy re-encoding; other tiles are fetched on selection"
+    },
+    {
+      "source": {
+        "file": "public/images/wildlife-samples.webp",
+        "bytes": 661118,
+        "sha256": "d04e328e09ec2ed74178d7b6a4deda05a3c8f4e82d5214f0d20c865a9b9de83d"
+      },
+      "delivery": {
+        "file": "public/images/wildlife-frame-boar.webp",
+        "bytes": 528116,
+        "sha256": "8e5a7f2dd1db121a6b3944dddecdc8bc194c61d5dbd6cd5ed033551bc8f2d155"
+      },
+      "crop": [
+        768,
+        512,
+        1536,
+        1024
+      ],
+      "dimensions": [
+        768,
+        512
+      ],
+      "decodedPixelsEqual": true,
+      "note": "Exact tile pixels, no resize or lossy re-encoding; other tiles are fetched on selection"
+    }
+  ]
+}

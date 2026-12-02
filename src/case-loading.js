@@ -72,6 +72,12 @@ export function initCaseLoading(initializers) {
   }, { capture: true });
   window.addEventListener('popstate', () => prepareDestination(location.hash));
   document.addEventListener('portfolio:chapterchange', event => {
-    activate(document.getElementById(event.detail.id)?.closest('[data-project-id]'));
+    const chapter = document.getElementById(event.detail.id)?.closest('[data-project-id]');
+    if (!chapter) return;
+    // ScrollTrigger emits crossed markers during a long jump. Only prepare the
+    // destination and its visible neighbours, not every case along the route.
+    const bounds = chapter.getBoundingClientRect();
+    const margin = innerHeight * .75;
+    if (bounds.bottom > -margin && bounds.top < innerHeight + margin) activate(chapter);
   });
 }

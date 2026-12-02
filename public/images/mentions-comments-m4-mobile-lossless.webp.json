@@ -1,0 +1,16 @@
+{
+  "origin": "Native Chrome browser screenshot of the authored local Mentions product interface. Not AI-generated UI or a screenshot of a real social account.",
+  "source": "artifacts/mentions/comments-m4-mobile.png",
+  "url": "http://127.0.0.1:5173/mockups/mentions/index.html?capture=mobile-comments-m4#comments?id=m4",
+  "viewport": [
+    390,
+    1210
+  ],
+  "dpr": 2,
+  "encoding": "Lossless WebP, exact decoded PNG source pixels",
+  "dimensions": [
+    780,
+    2420
+  ],
+  "sourceSha256": "9dbeae8f0d5e5f62b4846f7f29a7ab9cab42fda61640b8138aab3dac7b3f3b63"
+}

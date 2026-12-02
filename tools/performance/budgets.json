@@ -1,0 +1,11 @@
+{
+  "networkMbps": 4,
+  "latencyMs": 100,
+  "cpuSlowdown": 4,
+  "timeoutMs": 15000,
+  "maxReadyMs": 6500,
+  "maxVisibleImageBytes": 2000000,
+  "warnImageBytes": 400000,
+  "warnReadyMs": 2500,
+  "cases": {}
+}
