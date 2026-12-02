@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "state": "verified locally",
+  "state": "published",
   "baselineCommit": "18bb6a2",
   "conditions": {
     "networkMbps": 4,
@@ -84,7 +84,16 @@
     "javascriptErrors": 0,
     "missingResources": 0,
     "productionBasePath": "verified",
-    "heroIntroAndWheelPaging": "verified with full motion enabled"
+    "heroIntroAndWheelPaging": "verified with full motion enabled",
+    "liveSite": {
+      "base": "https://chex0k.github.io/portfolio-cases/",
+      "directLinks": 3,
+      "introReplay": true,
+      "animatedNavigation": true,
+      "wheelPaging": true,
+      "errors": [],
+      "missing": []
+    }
   },
   "evidence": [
     {
@@ -121,6 +130,21 @@
       "file": ".impeccable/review/loading-performance/base-check.json",
       "bytes": 184,
       "sha256": "d8292609022523fd92aa83fa120de341cdc6f5344556cbf07bcb408bf8fda2cf"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/live-check.mjs",
+      "bytes": 3106,
+      "sha256": "fbe5ae4414b60961fe7cd46ef83c0b7775622c9a2fe489c669dbde6aaea61e40"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/live-check.json",
+      "bytes": 187,
+      "sha256": "be4514803ba5d992eb3834ff6d01f94d111223272dcce0d8faf2f37a004884ce"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/public-build.json",
+      "bytes": 222,
+      "sha256": "6e94fffd4611d9ae5696d6592689dd527499995bc011595993f4ff684ccafb79"
     }
   ],
   "sources": [
@@ -131,6 +155,68 @@
     {
       "title": "Optimize resource loading with the Fetch Priority API",
       "url": "https://web.dev/articles/fetch-priority"
+    }
+  ],
+  "siteUrl": "https://chex0k.github.io/portfolio-cases/",
+  "deployment": {
+    "commit": "3e9603db056f409d688be0ed8a20fadce5f9fb29",
+    "runId": 46813064140,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46813064140",
+    "conclusion": "success",
+    "completedAt": "2026-12-02T04:53:44Z"
+  },
+  "publicBuild": {
+    "site": "https://chex0k.github.io/portfolio-cases/",
+    "httpStatus": 200,
+    "script": "/portfolio-cases/assets/index-CO1jD0_7.js",
+    "sameAsLocalBuild": true,
+    "checkedAt": "2026-12-02T04:54:26.002489+00:00"
+  },
+  "sourceFiles": [
+    {
+      "file": "src/case-loading.js",
+      "bytes": 3287,
+      "sha256": "8fda5154ab8e4f372a10e574a76eeb13e9e5fd72b317ed138cdbc33ce7ac846d"
+    },
+    {
+      "file": "src/case-loading.css",
+      "bytes": 361,
+      "sha256": "6947550709c5df113c965994c585654654a30b5753672ae25a93827dc323c7a0"
+    },
+    {
+      "file": "src/render.js",
+      "bytes": 6911,
+      "sha256": "bf347724e8d7b454b9d199c5b58dc0bd24ca537bc80de7a8ef7ab88a8e1b7fe7"
+    },
+    {
+      "file": "src/main.js",
+      "bytes": 3509,
+      "sha256": "93d191b791709ee4fd5ffa509e1ce0017b92cb8f2339ab6695707253213c8256"
+    },
+    {
+      "file": "src/demos.js",
+      "bytes": 18368,
+      "sha256": "2196634f58a74ee611208cec4dfdd5b76c5034b778a991fc760e0cbd50a1548e"
+    },
+    {
+      "file": "src/motion.js",
+      "bytes": 6273,
+      "sha256": "8c8153fc217fe4fa25a9e0eff0152301975c859fcb71dee66a1c32e65d89dbcb"
+    },
+    {
+      "file": "src/video-demo.js",
+      "bytes": 14655,
+      "sha256": "437b6622ba9ce49803e94935650bd8288426e0c31b09932fccc4121a86e999ca"
+    },
+    {
+      "file": "src/video-demo.css",
+      "bytes": 21010,
+      "sha256": "02d1e784d3b76558b5e49231f3636c83f4ded977b749166126e70d111aeae814"
+    },
+    {
+      "file": "tools/optimize_decorative_images.py",
+      "bytes": 1650,
+      "sha256": "f42f8c2c77c6de0066b639c45ee3d4d526f2399d535ce30b97b10bac2de6720c"
     }
   ]
 }

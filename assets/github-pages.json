@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Europe/Moscow",
   "repository": "https://github.com/CHex0K/portfolio-cases",
   "branch": "main",
@@ -12,7 +12,8 @@
     "rewriting": "Build-time public asset prefixes in source module literals and copied prototype HTML/CSS/JS/JSON/SVG, original source files unchanged",
     "media": "Public Google Drive preview iframes, visible case only; no MP4 download at build time and no local video copies in the published artifact",
     "directLinks": "Existing hash anchors and copied links retain the repository prefix",
-    "deployment": "Only compiled dist is uploaded"
+    "deployment": "Only compiled dist is uploaded",
+    "images": "Case images, SVG references, CSS textures and initialization are deferred until near the viewport; decorative PNGs use smaller WebP delivery copies"
   },
   "sourceCases": {
     "file": "src/data/cases.json",
@@ -47,49 +48,40 @@
     "responsiveProfiles": 3,
     "anonymousVideoSources": 10,
     "localVideoRequests": 0,
-    "errors": []
+    "errors": [],
+    "loadingPerformance": "assets/loading-performance.json"
   },
   "pagesSettings": {
     "buildType": "workflow",
     "httpsEnforced": true
   },
   "deployment": {
-    "commit": "576a2020e387a9c7c2ec39f68210286562d46f26",
-    "runId": 46591488153,
-    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46591488153",
+    "commit": "3e9603db056f409d688be0ed8a20fadce5f9fb29",
+    "runId": 46813064140,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46813064140",
     "conclusion": "success",
-    "completedAt": "2026-12-01T06:34:49Z"
+    "completedAt": "2026-12-02T04:53:44Z"
   },
   "liveVerification": {
     "report": {
-      "file": ".impeccable/review/drive-players/live.json",
-      "bytes": 750,
-      "sha256": "9de29a20079050a2927e6c41e528919f3c69c71102a7c610dd154fddc7c31880"
+      "file": ".impeccable/review/loading-performance/live-check.json",
+      "bytes": 187,
+      "sha256": "be4514803ba5d992eb3834ff6d01f94d111223272dcce0d8faf2f37a004884ce"
     },
-    "checks": [
-      "All 47 cases render on the public site",
-      "The public application has no native video elements",
-      "Drive playback surface is ready before clicking",
-      "Anonymous Drive playback works from GitHub Pages",
-      "Public mobile layout has no horizontal overflow",
-      "Public mobile Drive player is visible",
-      "GitHub Pages serves no video requests during the cases",
-      "No missing local resources",
-      "No JavaScript errors"
-    ],
-    "playback": {
-      "readyState": 4,
-      "duration": 118.9558276643991,
-      "currentTime": 0.971861,
-      "paused": false
-    },
+    "directLinks": 3,
+    "introReplay": true,
+    "animatedNavigation": true,
+    "wheelPaging": true,
     "errors": [],
+    "missing": [],
     "publicBuild": {
+      "site": "https://chex0k.github.io/portfolio-cases/",
       "httpStatus": 200,
-      "script": "/portfolio-cases/assets/index-Dx9zcNA2.js",
+      "script": "/portfolio-cases/assets/index-CO1jD0_7.js",
       "sameAsLocalBuild": true,
-      "checkedAt": "2026-12-01T06:40:46.663245+00:00"
-    }
+      "checkedAt": "2026-12-02T04:54:26.002489+00:00"
+    },
+    "videoPlaybackPreviousVerification": "assets/drive-video-players.json"
   },
   "previousDeployments": [
     {
@@ -98,6 +90,13 @@
       "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46580554826",
       "conclusion": "success",
       "completedAt": "2026-12-01T05:07:20Z"
+    },
+    {
+      "commit": "576a2020e387a9c7c2ec39f68210286562d46f26",
+      "runId": 46591488153,
+      "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46591488153",
+      "conclusion": "success",
+      "completedAt": "2026-12-01T06:34:49Z"
     }
   ],
   "basePathVerificationBeforeDriveMigration": {
@@ -223,5 +222,36 @@
     "limitations": [
       "Full application video metadata did not arrive within 60 seconds on a cold browser load; isolated player metadata loaded successfully."
     ]
+  },
+  "liveVerificationBeforeLoadingOptimization": {
+    "report": {
+      "file": ".impeccable/review/drive-players/live.json",
+      "bytes": 750,
+      "sha256": "9de29a20079050a2927e6c41e528919f3c69c71102a7c610dd154fddc7c31880"
+    },
+    "checks": [
+      "All 47 cases render on the public site",
+      "The public application has no native video elements",
+      "Drive playback surface is ready before clicking",
+      "Anonymous Drive playback works from GitHub Pages",
+      "Public mobile layout has no horizontal overflow",
+      "Public mobile Drive player is visible",
+      "GitHub Pages serves no video requests during the cases",
+      "No missing local resources",
+      "No JavaScript errors"
+    ],
+    "playback": {
+      "readyState": 4,
+      "duration": 118.9558276643991,
+      "currentTime": 0.971861,
+      "paused": false
+    },
+    "errors": [],
+    "publicBuild": {
+      "httpStatus": 200,
+      "script": "/portfolio-cases/assets/index-Dx9zcNA2.js",
+      "sameAsLocalBuild": true,
+      "checkedAt": "2026-12-01T06:40:46.663245+00:00"
+    }
   }
 }
