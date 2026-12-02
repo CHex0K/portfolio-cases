@@ -54,4 +54,3 @@ export function collectVisibleAssets(input) {
   }
   return [...assets.values()];
 }
-

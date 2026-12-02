@@ -98,7 +98,7 @@ try {
       page.on('pageerror', error => failures.push(error.message));
       page.on('response', response => { if (response.url().startsWith(base) && response.status() >= 400) failures.push(`HTTP ${response.status()}: ${response.url()}`); });
       const selector = `[data-project-id="${item.caseId}"]`;
-      let assets = [], readyMs = config.timeoutMs, allImagesReadyMs = null, warmReadyMs = null, unexpectedInitializedCases = [], start;
+      let assets = [], readyMs = config.timeoutMs, allImagesReadyMs = null, warmReadyMs = null, unexpectedInitializedCases = [], failureDetails = null, start;
       async function inspectViewport() {
         const broken = await bounded(page.evaluate(collectVisibleAssets, { selector, decode: true }), config.timeoutMs);
         if (broken.length) failures.push(...broken.map(url => `Image decode failed: ${url}`));
@@ -108,7 +108,7 @@ try {
         return visible;
       }
       try {
-        await page.goto(base, { waitUntil: 'load', timeout: 45000 });
+        await page.goto(base, { waitUntil: 'domcontentloaded', timeout: 45000 });
         await page.waitForFunction(() => document.querySelector('.hero-person-image')?.complete && document.querySelector('[data-nav-case]'));
         // The benchmark starts from a ready shell; throttle the measured transition only.
         await session.send('Network.emulateNetworkConditions', { offline: false, latency: config.latencyMs, downloadThroughput: config.networkMbps * 1000000 / 8, uploadThroughput: 125000 });
@@ -148,7 +148,28 @@ try {
         await page.waitForTimeout(100);
         await inspectViewport();
         warmReadyMs = Math.round(await page.evaluate(() => performance.now()) - warmStart);
-      } catch (error) { failures.push(error.message.split('\n')[0]); }
+      } catch (error) {
+        failures.push((start === undefined ? 'Setup failed before image timing: ' : '') + error.message.split('\n')[0]);
+        if (start === undefined) readyMs = null;
+        else {
+          readyMs = Math.round(await page.evaluate(() => performance.now()) - start);
+          assets = await page.evaluate(collectVisibleAssets, selector);
+        }
+        failureDetails = await page.evaluate(selector => {
+          const root = document.querySelector(selector);
+          const ancestors = [];
+          for (let element = root; element; element = element.parentElement) {
+            const style = getComputedStyle(element);
+            ancestors.push({ id: element.id, tag: element.tagName, display: style.display,
+              visibility: style.visibility, opacity: style.opacity, overflowX: style.overflowX,
+              overflowY: style.overflowY, rect: element.getBoundingClientRect().toJSON() });
+          }
+          return { hash: location.hash, scrollY, rootRect: root?.getBoundingClientRect().toJSON(),
+            ancestors,
+            images: [...(root?.querySelectorAll('img') || [])].map(image => ({ source: image.currentSrc || image.src,
+              complete: image.complete, naturalWidth: image.naturalWidth, rect: image.getBoundingClientRect().toJSON() })) };
+        }, selector);
+      }
       const entries = await page.evaluate(() => performance.getEntriesByType('resource').map(entry => ({ url: entry.name, bytes: entry.encodedBodySize, start: entry.startTime, duration: entry.duration, end: entry.responseEnd })));
       assets = assets.map(asset => {
         const timing = entries.find(entry => entry.url === asset.url);
@@ -172,8 +193,8 @@ try {
       if (imageBytes > budget.maxVisibleImageBytes) failures.push(`Изображения ${(imageBytes / 1000000).toFixed(2)} МБ, лимит ${budget.maxVisibleImageBytes / 1000000} МБ`);
       if (readyMs > budget.warnReadyMs) warnings.push('Долгая загрузка');
       for (const asset of assets) if (asset.bytes > budget.warnImageBytes) warnings.push(`Тяжёлый файл: ${new URL(asset.url).pathname}`);
-      report.results.push({ ...item, profile, readyMs, allImagesReadyMs, warmReadyMs, unexpectedInitializedCases, imageBytes, assets, failures, warnings });
-      console.log(`${profile.padEnd(7)} ${item.id.padEnd(27)} cold ${(readyMs / 1000).toFixed(2)}s warm ${warmReadyMs === null ? '-' : (warmReadyMs / 1000).toFixed(2)}s ${(imageBytes / 1000000).toFixed(2)}MB ${failures.length ? 'FAIL' : 'OK'}`);
+      report.results.push({ ...item, profile, readyMs, allImagesReadyMs, warmReadyMs, unexpectedInitializedCases, failureDetails, imageBytes, assets, failures, warnings });
+      console.log(`${profile.padEnd(7)} ${item.id.padEnd(27)} cold ${readyMs === null ? 'setup failed' : (readyMs / 1000).toFixed(2) + 's'} warm ${warmReadyMs === null ? '-' : (warmReadyMs / 1000).toFixed(2) + 's'} ${(imageBytes / 1000000).toFixed(2)}MB ${failures.length ? 'FAIL' : 'OK'}`);
       await context.close();
       // Preserve completed measurements even if a later browser process fails.
       await writeReport(output, report);

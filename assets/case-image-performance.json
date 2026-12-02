@@ -30,7 +30,8 @@
     "exactPixelComparisons": 16,
     "encodedDimensionTests": 17,
     "allCaseNavigationChecks": 394,
-    "imageInteractionChecks": 14
+    "imageInteractionChecks": 14,
+    "drivePlayerRegressionChecks": 128
   },
   "rootCause": "ScrollTrigger crossed-marker events initialized every intervening case on long navigation jumps. The loader now verifies viewport proximity; explicit destinations still load immediately.",
   "comparisons": [
@@ -38,8 +39,8 @@
       "case": "knowledge",
       "profile": "desktop",
       "beforeMs": 3796,
-      "afterMs": 2099,
-      "warmReturnMs": 151,
+      "afterMs": 2084,
+      "warmReturnMs": 149,
       "beforeImageBytes": 922770,
       "afterImageBytes": 922770
     },
@@ -47,8 +48,8 @@
       "case": "semantic-video-search",
       "profile": "desktop",
       "beforeMs": 4560,
-      "afterMs": 2320,
-      "warmReturnMs": 179,
+      "afterMs": 2311,
+      "warmReturnMs": 175,
       "beforeImageBytes": 686105,
       "afterImageBytes": 686105
     },
@@ -56,8 +57,8 @@
       "case": "wildlife",
       "profile": "desktop",
       "beforeMs": 6612,
-      "afterMs": 3349,
-      "warmReturnMs": 147,
+      "afterMs": 3300,
+      "warmReturnMs": 149,
       "beforeImageBytes": 661118,
       "afterImageBytes": 535606
     },
@@ -65,8 +66,8 @@
       "case": "payments",
       "profile": "desktop",
       "beforeMs": 4153,
-      "afterMs": 951,
-      "warmReturnMs": 147,
+      "afterMs": 938,
+      "warmReturnMs": 144,
       "beforeImageBytes": 353984,
       "afterImageBytes": 353984
     },
@@ -74,8 +75,8 @@
       "case": "brand-mentions",
       "profile": "desktop",
       "beforeMs": 3065,
-      "afterMs": 1204,
-      "warmReturnMs": 180,
+      "afterMs": 1161,
+      "warmReturnMs": 188,
       "beforeImageBytes": 299181,
       "afterImageBytes": 162727
     },
@@ -83,8 +84,8 @@
       "case": "knowledge",
       "profile": "mobile",
       "beforeMs": 2728,
-      "afterMs": 1738,
-      "warmReturnMs": 144,
+      "afterMs": 1756,
+      "warmReturnMs": 145,
       "beforeImageBytes": 859490,
       "afterImageBytes": 859490
     },
@@ -92,8 +93,8 @@
       "case": "semantic-video-search",
       "profile": "mobile",
       "beforeMs": 5340,
-      "afterMs": 2287,
-      "warmReturnMs": 174,
+      "afterMs": 2279,
+      "warmReturnMs": 181,
       "beforeImageBytes": 686105,
       "afterImageBytes": 686105
     },
@@ -101,8 +102,8 @@
       "case": "wildlife",
       "profile": "mobile",
       "beforeMs": 7413,
-      "afterMs": 3298,
-      "warmReturnMs": 145,
+      "afterMs": 3301,
+      "warmReturnMs": 159,
       "beforeImageBytes": 661118,
       "afterImageBytes": 535606
     },
@@ -110,8 +111,8 @@
       "case": "payments",
       "profile": "mobile",
       "beforeMs": 4144,
-      "afterMs": 970,
-      "warmReturnMs": 145,
+      "afterMs": 967,
+      "warmReturnMs": 146,
       "beforeImageBytes": 365246,
       "afterImageBytes": 365246
     }
@@ -151,7 +152,8 @@
     "The active gallery tab and full vertical case are scanned; hidden gallery tabs are not included.",
     "Warm revisit retains the document; it is not a full page reload.",
     "Baseline mobile brand-mentions and creative-trends full-scan instrumentation timeouts are excluded from comparisons; ancestor clipping is handled by the final probe.",
-    "The complete report combines the full run with the two CSS-only video-entities measurements; original per-run reports are retained."
+    "The complete report combines the full run with the two CSS-only video-entities measurements; original per-run reports are retained.",
+    "Final canonical report is the complete 94-result eager-validation run. Public Chrome probes in this environment timed out while loading images; these are not substituted for controlled timing results."
   ],
   "evidence": [
     {
@@ -193,6 +195,21 @@
       "file": "artifacts/performance/repeat-check/report.json",
       "bytes": 12631,
       "sha256": "149b46e7a48584b92cf40f0be50f2d4b747fe2163cf08710cb2b62d930af7bde"
+    },
+    {
+      "file": "artifacts/performance/eager-validation/report.json",
+      "bytes": 145783,
+      "sha256": "5bd4c88e0093384e78ac9beaa4d158aac24cfa066cbb4f0d56e38fc478b09dea"
+    },
+    {
+      "file": "artifacts/performance/harness-recheck/report.json",
+      "bytes": 9207,
+      "sha256": "7918a36271ee3921130252e4fdd1f333072c865551df8f4e34f2347b688a3ad8"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/case-suite-player-regression.json",
+      "bytes": 262,
+      "sha256": "e814a11beb4cdc68ab3cb0fd02608a637d90297fc5aeaee78ff4849b1d51cce5"
     }
   ],
   "sources": [
@@ -205,5 +222,19 @@
       "use": "Lossless WebP and exact alpha preservation"
     }
   ],
-  "report": "artifacts/performance/latest/report.html"
+  "report": "artifacts/performance/latest/report.html",
+  "ci": {
+    "id": 46821522673,
+    "name": "Check image loading",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/CHex0K/portfolio-cases/actions/runs/46821522673",
+    "commit": "8755951b90d38564002b4a308f9a0fc90791359b",
+    "updatedAt": "2026-12-02T06:04:44Z"
+  },
+  "implementationDetails": [
+    "Do not activate distant crossed markers during long jumps.",
+    "Once a scene is prepared, renderable images use eager native loading; offscreen cases and closed dialogs remain deferred.",
+    "Failed setup and failed image decode are reported separately, with image URLs and viewport diagnostics."
+  ]
 }

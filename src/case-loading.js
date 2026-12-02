@@ -30,7 +30,13 @@ export function initCaseLoading(initializers) {
     initialized.add(chapter);
     // Restore picture sources first, so mobile never requests the desktop fallback.
     chapter.querySelectorAll('picture source, img').forEach(image => {
-      if (image.tagName === 'IMG') image.decoding = 'async';
+      if (image.tagName === 'IMG') {
+        image.decoding = 'async';
+        // The case gate already deferred these URLs. Do not make the selected
+        // scene wait for the browser's second lazy-loading queue as well.
+        if (!image.closest('dialog:not([open]), [hidden]') && image.getClientRects().length
+          && getComputedStyle(image).visibility !== 'hidden') image.loading = 'eager';
+      }
       for (const attribute of imageAttributes) {
         const deferred = `data-case-${attribute}`;
         if (!image.hasAttribute(deferred)) continue;
