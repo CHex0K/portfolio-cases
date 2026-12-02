@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "state": "verified locally",
+  "state": "published",
   "commands": {
     "performance": "npm run test:performance",
     "pixelEquality": "npm run test:images",
@@ -236,5 +236,20 @@
     "Do not activate distant crossed markers during long jumps.",
     "Once a scene is prepared, renderable images use eager native loading; offscreen cases and closed dialogs remain deferred.",
     "Failed setup and failed image decode are reported separately, with image URLs and viewport diagnostics."
-  ]
+  ],
+  "siteUrl": "https://chex0k.github.io/portfolio-cases/",
+  "deployment": {
+    "commit": "db8b4ad35eefb07607dc78d311be5e6d15d5c31c",
+    "runId": 46825560039,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46825560039",
+    "conclusion": "success",
+    "completedAt": "2026-12-02T06:33:49Z"
+  },
+  "publicBuild": {
+    "httpStatus": 200,
+    "script": "/portfolio-cases/assets/index-DhXnK5Ps.js",
+    "sameAsLocalBuild": true,
+    "checkedAt": "2026-12-02T06:36:29.197053+00:00"
+  },
+  "deploymentReliability": "Each run attempt has a unique Pages artifact name. The workflow polls for the exact uploaded artifact ID before deployment; prior artifacts are preserved."
 }

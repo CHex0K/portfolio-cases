@@ -13,7 +13,7 @@
     "media": "Public Google Drive preview iframes, visible case only; no MP4 download at build time and no local video copies in the published artifact",
     "directLinks": "Existing hash anchors and copied links retain the repository prefix",
     "deployment": "Only compiled dist is uploaded",
-    "images": "Case images, SVG references, CSS textures and initialization are deferred until near the viewport; decorative PNGs use smaller WebP delivery copies"
+    "images": "Only nearby or explicitly selected cases prepare media. Crossed markers from long jumps are ignored; renderable images in a prepared case load immediately."
   },
   "sourceCases": {
     "file": "src/data/cases.json",
@@ -38,8 +38,8 @@
     },
     {
       "file": ".github/workflows/pages.yml",
-      "bytes": 904,
-      "sha256": "bb365758379e70da3ec020da7a1e8bd548ad43860e7619a002690e1bc7e92889"
+      "bytes": 2196,
+      "sha256": "036af0b81b4d320d4d0bcc13eab1bca99d638fb503acbcbddd660173f86e7f28"
     }
   ],
   "verification": {
@@ -49,39 +49,29 @@
     "anonymousVideoSources": 10,
     "localVideoRequests": 0,
     "errors": [],
-    "loadingPerformance": "assets/loading-performance.json"
+    "loadingPerformance": "assets/loading-performance.json",
+    "caseImagePerformance": "assets/case-image-performance.json",
+    "imagePixelEquality": 16
   },
   "pagesSettings": {
     "buildType": "workflow",
     "httpsEnforced": true
   },
   "deployment": {
-    "commit": "3e9603db056f409d688be0ed8a20fadce5f9fb29",
-    "runId": 46813064140,
-    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46813064140",
+    "commit": "db8b4ad35eefb07607dc78d311be5e6d15d5c31c",
+    "runId": 46825560039,
+    "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46825560039",
     "conclusion": "success",
-    "completedAt": "2026-12-02T04:53:44Z"
+    "completedAt": "2026-12-02T06:33:49Z"
   },
   "liveVerification": {
-    "report": {
-      "file": ".impeccable/review/loading-performance/live-check.json",
-      "bytes": 187,
-      "sha256": "be4514803ba5d992eb3834ff6d01f94d111223272dcce0d8faf2f37a004884ce"
-    },
-    "directLinks": 3,
-    "introReplay": true,
-    "animatedNavigation": true,
-    "wheelPaging": true,
-    "errors": [],
-    "missing": [],
     "publicBuild": {
-      "site": "https://chex0k.github.io/portfolio-cases/",
       "httpStatus": 200,
-      "script": "/portfolio-cases/assets/index-CO1jD0_7.js",
+      "script": "/portfolio-cases/assets/index-DhXnK5Ps.js",
       "sameAsLocalBuild": true,
-      "checkedAt": "2026-12-02T04:54:26.002489+00:00"
+      "checkedAt": "2026-12-02T06:36:29.197053+00:00"
     },
-    "videoPlaybackPreviousVerification": "assets/drive-video-players.json"
+    "limitation": "Public Chrome image probes timed out in this environment; complete controlled local and GitHub Actions runs succeeded. See the case image performance report."
   },
   "previousDeployments": [
     {
@@ -97,6 +87,13 @@
       "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46591488153",
       "conclusion": "success",
       "completedAt": "2026-12-01T06:34:49Z"
+    },
+    {
+      "commit": "3e9603db056f409d688be0ed8a20fadce5f9fb29",
+      "runId": 46813064140,
+      "runUrl": "https://github.com/CHex0K/portfolio-cases/actions/runs/46813064140",
+      "conclusion": "success",
+      "completedAt": "2026-12-02T04:53:44Z"
     }
   ],
   "basePathVerificationBeforeDriveMigration": {
@@ -253,5 +250,26 @@
       "sameAsLocalBuild": true,
       "checkedAt": "2026-12-01T06:40:46.663245+00:00"
     }
+  },
+  "liveVerificationBeforeCaseImageSuite": {
+    "report": {
+      "file": ".impeccable/review/loading-performance/live-check.json",
+      "bytes": 187,
+      "sha256": "be4514803ba5d992eb3834ff6d01f94d111223272dcce0d8faf2f37a004884ce"
+    },
+    "directLinks": 3,
+    "introReplay": true,
+    "animatedNavigation": true,
+    "wheelPaging": true,
+    "errors": [],
+    "missing": [],
+    "publicBuild": {
+      "site": "https://chex0k.github.io/portfolio-cases/",
+      "httpStatus": 200,
+      "script": "/portfolio-cases/assets/index-CO1jD0_7.js",
+      "sameAsLocalBuild": true,
+      "checkedAt": "2026-12-02T04:54:26.002489+00:00"
+    },
+    "videoPlaybackPreviousVerification": "assets/drive-video-players.json"
   }
 }
