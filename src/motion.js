@@ -126,6 +126,7 @@ export function initMotion() {
     });
   });
   window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
+  document.addEventListener('portfolio:caseready', () => ScrollTrigger.refresh(true));
   // A viewport can become too short for a chapter without crossing a width breakpoint.
   const handleResize = () => {
     paging.cancel();

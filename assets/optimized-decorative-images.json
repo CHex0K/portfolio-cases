@@ -1,0 +1,132 @@
+{
+  "images": [
+    {
+      "original": {
+        "file": "public/images/video-film-ribbon.png",
+        "bytes": 398374,
+        "sha256": "fc4e5e2883e62b8d71fa155e6bb5a919514caf44234e87c8d06ff60078a827a2"
+      },
+      "delivery": {
+        "file": "public/images/video-film-ribbon.webp",
+        "bytes": 108892,
+        "sha256": "c5f64cb92db30f24d5691d7cd69163380e00c6b526e2b4b55729b19ae92ae680"
+      },
+      "dimensions": [
+        1717,
+        916
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-graphite-hardware-open.png",
+        "bytes": 453156,
+        "sha256": "d3a835089fbc9cfc579f4dbacc69a44b928d34bb32312cf2d482f33e0dbd665e"
+      },
+      "delivery": {
+        "file": "public/images/video-graphite-hardware-open.webp",
+        "bytes": 119158,
+        "sha256": "9146872ca8fd3ae109b466d1b189346add0bf835844d28f4c478525cd624ee20"
+      },
+      "dimensions": [
+        1732,
+        908
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-graphite-helper-left.png",
+        "bytes": 133924,
+        "sha256": "81b704ca194b106425bc85c188a9f7411a824b86bb67ed969b6ed6e0ddd295c1"
+      },
+      "delivery": {
+        "file": "public/images/video-graphite-helper-left.webp",
+        "bytes": 25176,
+        "sha256": "15d75edbbd9ca0f3f97284fbe3870b0a66446b0e3f41382821c326d1a1b66d35"
+      },
+      "dimensions": [
+        279,
+        322
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-graphite-helper-right.png",
+        "bytes": 134020,
+        "sha256": "c3d153cc3f7cafe2ab729bd30746320e139fa52a79ea2720e6730499309fdc01"
+      },
+      "delivery": {
+        "file": "public/images/video-graphite-helper-right.webp",
+        "bytes": 25116,
+        "sha256": "f79b08f96d28f7f345b08969b580db1eba9ba4d60e968628986b41dfd993afa2"
+      },
+      "dimensions": [
+        279,
+        324
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-graphite-note.png",
+        "bytes": 161053,
+        "sha256": "100316387258ede41cead832d8ccc5511f22d4b4b6d185a178495540dd455a1e"
+      },
+      "delivery": {
+        "file": "public/images/video-graphite-note.webp",
+        "bytes": 28100,
+        "sha256": "6f4509c45de4ec4d6260d864dc444e2ec5fd848c403189d79a7b0542b9e85ac6"
+      },
+      "dimensions": [
+        316,
+        346
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-graphite-tablet.png",
+        "bytes": 198783,
+        "sha256": "96382248e9c3ea506d7c3891c5b7ad4afcc16b5fbe1ca7b649cd695f6e465d11"
+      },
+      "delivery": {
+        "file": "public/images/video-graphite-tablet.webp",
+        "bytes": 16170,
+        "sha256": "8494e4e1c10a0f59d344b94858b390c5c725db357a7e52d83302b2f7c2602f2f"
+      },
+      "dimensions": [
+        360,
+        506
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-graphite-tv.png",
+        "bytes": 372646,
+        "sha256": "cc668bcab0c99862cc5292c55ca02a09f2c3e6b21c9c919b1483147e34985fea"
+      },
+      "delivery": {
+        "file": "public/images/video-graphite-tv.webp",
+        "bytes": 30052,
+        "sha256": "b3e1a632b25b2872748738b7efd548807e87ec0a1d12c97f8bc4704f96fc8f69"
+      },
+      "dimensions": [
+        764,
+        514
+      ]
+    },
+    {
+      "original": {
+        "file": "public/images/video-studio-ground.png",
+        "bytes": 1739444,
+        "sha256": "05c29bde05cb793122cd3c3a00dabcc38c68dfe9dbf1746b751bbe28bb231c55"
+      },
+      "delivery": {
+        "file": "public/images/video-studio-ground.webp",
+        "bytes": 13344,
+        "sha256": "ba301b1acf8529e7b274121595e944e689825b6256a814ea76cd51c9bb74c4b5"
+      },
+      "dimensions": [
+        1716,
+        916
+      ]
+    }
+  ]
+}

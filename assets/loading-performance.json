@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-02",
+  "state": "verified locally",
+  "baselineCommit": "18bb6a2",
+  "conditions": {
+    "networkMbps": 4,
+    "roundTripLatencyMs": 100,
+    "cpuSlowdown": 4,
+    "cache": "disabled",
+    "motion": "reduced for repeatable measurements",
+    "observation": "10 seconds after DOMContentLoaded",
+    "scope": "Requests from the production site origin; Google Drive traffic is outside these image totals"
+  },
+  "measurements": [
+    {
+      "profile": "desktop",
+      "before": {
+        "imageRequests": 33,
+        "imageBytes": 5955738,
+        "transferredBytes": 6272240,
+        "domReady": 3594,
+        "fcp": 1328,
+        "lcp": 1548
+      },
+      "after": {
+        "imageRequests": 4,
+        "imageBytes": 517996,
+        "transferredBytes": 835348,
+        "domReady": 3036.9000000059605,
+        "fcp": 1348,
+        "lcp": 1532
+      }
+    },
+    {
+      "profile": "mobile",
+      "before": {
+        "imageRequests": 33,
+        "imageBytes": 5478882,
+        "transferredBytes": 5795384,
+        "domReady": 3222.5,
+        "fcp": 1196,
+        "lcp": 1196
+      },
+      "after": {
+        "imageRequests": 4,
+        "imageBytes": 447352,
+        "transferredBytes": 764704,
+        "domReady": 2809.800000011921,
+        "fcp": 1156,
+        "lcp": 1156
+      }
+    },
+    {
+      "profile": "case-link",
+      "before": {
+        "imageRequests": 44,
+        "imageBytes": 5137851,
+        "transferredBytes": 5453841,
+        "domReady": 3725.5,
+        "fcp": 4636,
+        "lcp": 5020
+      },
+      "after": {
+        "imageRequests": 16,
+        "imageBytes": 1180676,
+        "transferredBytes": 1498028,
+        "domReady": 3199.4000000059605,
+        "fcp": 3920,
+        "lcp": 4208
+      }
+    }
+  ],
+  "implementation": [
+    "Images and SVG image references remain inert in a template until their case approaches the viewport",
+    "CSS background, border and mask images are deferred with their case",
+    "Case interaction initialization is deferred and runs once per case",
+    "Direct links, navigation and chapter changes prepare their destination immediately",
+    "Eight decorative PNGs have smaller WebP delivery copies; the original PNGs are preserved"
+  ],
+  "checks": {
+    "allCases": 47,
+    "assetAndNavigationChecks": 394,
+    "drivePlayerRegressionChecks": 128,
+    "javascriptErrors": 0,
+    "missingResources": 0,
+    "productionBasePath": "verified",
+    "heroIntroAndWheelPaging": "verified with full motion enabled"
+  },
+  "evidence": [
+    {
+      "file": ".impeccable/review/loading-performance/audit.mjs",
+      "bytes": 3902,
+      "sha256": "2ebcd4b1c359bfe2dcd916f932d958f843feb6e18da6f9356497e04af1b55b08"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/before.json",
+      "bytes": 20610,
+      "sha256": "85be8094ae63759fcfaa09708ad2b3959afc209cdcd2621159fb67512f6ee1a6"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/after.json",
+      "bytes": 8158,
+      "sha256": "619e79e9036e46d8c812cb7eda94e0555b810a1b413c8d12606b1e17aaf91576"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/regression.mjs",
+      "bytes": 5121,
+      "sha256": "4d6cfc5227d40be7f3ffd89fd51576cb9fa5097c84a09197dfa715f9f5ff893b"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/regression.json",
+      "bytes": 181,
+      "sha256": "ab3ae5f1d44170ecd527aa621be03b04c2708a057785def9d9fe9d25bffc74ed"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/player-regression.json",
+      "bytes": 262,
+      "sha256": "e814a11beb4cdc68ab3cb0fd02608a637d90297fc5aeaee78ff4849b1d51cce5"
+    },
+    {
+      "file": ".impeccable/review/loading-performance/base-check.json",
+      "bytes": 184,
+      "sha256": "d8292609022523fd92aa83fa120de341cdc6f5344556cbf07bcb408bf8fda2cf"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Browser-level image lazy loading",
+      "url": "https://web.dev/articles/browser-level-image-lazy-loading"
+    },
+    {
+      "title": "Optimize resource loading with the Fetch Priority API",
+      "url": "https://web.dev/articles/fetch-priority"
+    }
+  ]
+}

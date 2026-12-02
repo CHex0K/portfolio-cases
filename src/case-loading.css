@@ -1,0 +1,11 @@
+/* Native lazy loading does not defer CSS backgrounds, masks or border images. */
+.case-assets-pending,
+.case-assets-pending::before,
+.case-assets-pending::after,
+.case-assets-pending *,
+.case-assets-pending *::before,
+.case-assets-pending *::after {
+  background-image: none !important;
+  border-image-source: none !important;
+  mask-image: none !important;
+}

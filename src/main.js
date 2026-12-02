@@ -25,6 +25,7 @@ import './tender-grounded.css';
 import './case-paging.css';
 import './project-topics.css';
 import './project-navigation.css';
+import './case-loading.css';
 import { renderChapters } from './render.js';
 import { initMotion } from './motion.js';
 import { initProjectNavigation } from './project-navigation.js';
@@ -46,27 +47,30 @@ import { initSemanticVideoSearch } from './semantic-video-search.js';
 import { initVideoTagging } from './video-tagging.js';
 import { initUnauthorizedTrade } from './unauthorized-trade.js';
 import { initTenderPricing } from './tender-pricing.js';
+import { initCaseLoading } from './case-loading.js';
 
 const projectTopics = renderChapters();
 const motion = initMotion();
 initPersonalHero();
 initCaseDialog(motion);
 initCatalog();
-initDemos(motion);
-initVideoDemo();
-initBannerCity();
-initPaletteFan();
-initLlmEditor();
-initMarketplace(motion);
-initYoutubeMonitor();
-initBrandMentions();
-initCreativeTrends();
-initOutdoorLocations();
-initVideoEntities();
-initSemanticVideoSearch();
-initVideoTagging();
-initUnauthorizedTrade();
-initTenderPricing(motion);
+initCaseLoading([
+  ...['knowledge', 'agro', 'feedback', 'wildlife', 'payments'].map(slug => [`.chapter-${slug}`, () => initDemos(motion, slug)]),
+  ['.chapter-video', initVideoDemo],
+  ['.banner-city', initBannerCity],
+  ['.palette-fan', initPaletteFan],
+  ['.llm-editor', initLlmEditor],
+  ['.marketplace', () => initMarketplace(motion)],
+  ['.youtube-monitor', initYoutubeMonitor],
+  ['.brand-mentions', initBrandMentions],
+  ['.creative-trends', initCreativeTrends],
+  ['.outdoor-locations', initOutdoorLocations],
+  ['.entity-extraction', initVideoEntities],
+  ['.semantic-video-search', initSemanticVideoSearch],
+  ['.video-tagging', initVideoTagging],
+  ['.trade-detection', initUnauthorizedTrade],
+  ['.tender-pricing', () => initTenderPricing(motion)],
+]);
 initProjectNavigation(projectTopics, motion);
 document.querySelector('#year').textContent = new Date().getFullYear();
 

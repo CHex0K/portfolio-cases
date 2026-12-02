@@ -8,6 +8,7 @@ import { renderPaymentGallery } from './payment-gallery.js';
 import { renderFeedbackRain } from './feedback-rain.js';
 import { marketingSlots, renderMarketingCase } from './case-slots.js';
 import { renderAdditionalCase } from './additional-cases.js';
+import { prepareCaseMarkup } from './case-loading.js';
 
 function renderVisual(project) {
   const artwork = project.image && !['wildlife', 'knowledge', 'agro'].includes(project.slug) ? `<img class="case-scene-art" src="${project.image}" srcset="${project.image.replace('.webp', '-640.webp')} 640w, ${project.image.replace('.webp', '-1024.webp')} 1024w, ${project.image} 1536w" sizes="(max-width: 640px) 100vw, 65vw" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async" />` : '';
@@ -74,7 +75,7 @@ export function renderChapters() {
   }
 
   const showcase = document.querySelector('#showcase');
-  showcase.innerHTML = renderTopic(projectTopics[0]) + `<div id="additional-cases">${projectTopics.slice(1).map(renderTopic).join('')}</div>`;
+  showcase.replaceChildren(prepareCaseMarkup(renderTopic(projectTopics[0]) + `<div id="additional-cases">${projectTopics.slice(1).map(renderTopic).join('')}</div>`));
   for (const topic of projectTopics) {
     for (const id of topic.cases) {
       const element = document.getElementById(byId.get(id).project.slug);

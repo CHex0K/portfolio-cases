@@ -163,7 +163,15 @@ function initPayments() {
   });
 }
 
-export function initDemos(motion) {
-  initKnowledgeGallery(motion); initAgro(); initFeedbackVideo(); initWildlife(); initPayments(); initPaymentGallery(motion);
+export function initDemos(motion, slug) {
+  const initializers = {
+    knowledge: () => initKnowledgeGallery(motion),
+    agro: initAgro,
+    feedback: initFeedbackVideo,
+    wildlife: initWildlife,
+    payments: () => { initPayments(); initPaymentGallery(motion); },
+  };
+  if (slug) initializers[slug]?.();
+  else Object.values(initializers).forEach(initialize => initialize());
 }
 

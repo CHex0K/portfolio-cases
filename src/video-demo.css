@@ -1,4 +1,4 @@
-.chapter.chapter-video { --scene-ground: #a13d27; --video-copy-width: clamp(220px, 15.4vw, 265px); --video-scene-offset: calc((var(--video-copy-width) + 20px) / 2); padding-block: 88px 28px; background-image: url('/images/video-studio-ground.png'); background-size: auto 200%; background-position: center top; background-repeat: no-repeat; }
+.chapter.chapter-video { --scene-ground: #a13d27; --video-copy-width: clamp(220px, 15.4vw, 265px); --video-scene-offset: calc((var(--video-copy-width) + 20px) / 2); padding-block: 88px 28px; background-image: url('/images/video-studio-ground.webp'); background-size: auto 200%; background-position: center top; background-repeat: no-repeat; }
 .chapter.chapter-video .chapter-inner {
   width: min(1800px, calc(100% - 96px));
   min-height: calc(100dvh - 116px);
@@ -24,7 +24,7 @@
 }
 .analysis-stage { position: relative; isolation: isolate; }
 /* Center full-bleed scenery on the viewport rather than the narrower device column. */
-.analysis-stage::before { content: ''; position: absolute; z-index: -2; width: calc(100vw + 4px); height: clamp(180px, 18vw, 330px); left: calc(50% - var(--video-scene-offset)); top: 78%; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 24%), transparent 42%), url('/images/video-studio-ground.png') center top / auto 400%; mask-image: linear-gradient(transparent, #000 5%, #000 65%, transparent); pointer-events: none; }
+.analysis-stage::before { content: ''; position: absolute; z-index: -2; width: calc(100vw + 4px); height: clamp(180px, 18vw, 330px); left: calc(50% - var(--video-scene-offset)); top: 78%; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 24%), transparent 42%), url('/images/video-studio-ground.webp') center top / auto 400%; mask-image: linear-gradient(transparent, #000 5%, #000 65%, transparent); pointer-events: none; }
 .analysis-film-ribbon { position: absolute; z-index: -1; width: calc(100vw + 4px); height: 128%; max-width: none; left: calc(50% - var(--video-scene-offset)); top: -12%; transform: translateX(-50%); object-fit: fill; pointer-events: none; }
 .video-workspace {
   --analysis-ground: #f8e9db;
@@ -69,7 +69,7 @@
   position: absolute;
   inset: 0;
   background: #220d08;
-  mask-image: url('/images/video-graphite-hardware-open.png');
+  mask-image: url('/images/video-graphite-hardware-open.webp');
   mask-repeat: no-repeat;
   mask-size: calc(1732 / var(--foot-width) * 100%) calc(908 / var(--foot-height) * 100%);
   mask-position: calc(var(--foot-x) / (1732 - var(--foot-width)) * 100%) calc(var(--foot-y) / (908 - var(--foot-height)) * 100%);
@@ -202,7 +202,7 @@
   .video-apparatus { display: none; }
   .mobile-device { display: block; position: absolute; z-index: -1; left: 0; top: 0; width: 100%; max-width: none; object-fit: fill; pointer-events: none; }
   .analysis-tv { position: relative; grid-row: 1; grid-column: 1; z-index: 1; left: auto; top: auto; width: 100%; height: auto; padding: 16px 14px 150px; isolation: isolate; }
-  .analysis-tv::after, .analysis-results::after { content: ''; position: absolute; z-index: -2; left: 50%; top: calc(100% - 120px); width: calc(100vw + 4px); height: 170px; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 22%), transparent 50%), url('/images/video-studio-ground.png') center top / auto 400%; mask-image: linear-gradient(transparent, #000 10%, #000 60%, transparent); pointer-events: none; }
+  .analysis-tv::after, .analysis-results::after { content: ''; position: absolute; z-index: -2; left: 50%; top: calc(100% - 120px); width: calc(100vw + 4px); height: 170px; transform: translateX(-50%); background: linear-gradient(rgb(57 19 11 / 22%), transparent 50%), url('/images/video-studio-ground.webp') center top / auto 400%; mask-image: linear-gradient(transparent, #000 10%, #000 60%, transparent); pointer-events: none; }
   .analysis-tv::before { content: ''; position: absolute; z-index: -1; left: -3%; top: calc(-4px + (100% - 166px) * 1.15855); width: 106%; height: 40px; background: radial-gradient(ellipse, rgb(34 13 8 / 36%) 8%, rgb(34 13 8 / 14%) 42%, transparent 72%); pointer-events: none; }
   .analysis-results::before { content: ''; position: absolute; z-index: -1; left: -3%; bottom: -3px; width: 106%; height: 32px; background: radial-gradient(ellipse, rgb(34 13 8 / 32%) 8%, rgb(34 13 8 / 13%) 42%, transparent 72%); pointer-events: none; }
   .tv-device { left: calc(14px - (100% - 28px) * .03506); top: calc(16px - (100% - 166px) * .06098); width: calc((100% - 28px) * 1.07153); height: calc((100% - 166px) * 1.25366); }

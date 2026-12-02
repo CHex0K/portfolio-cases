@@ -41,7 +41,7 @@ function renderExample(example) {
         <div class="tv-keyframes"><span>Ключевые кадры</span><div class="keyframes" role="group" aria-label="Ключевые кадры: выберите описание фрагмента">
           ${example.frames.map(frame => `<button class="keyframe" type="button" data-seek="${frame.time}" aria-label="${escapeHtml(frame.label)}, ${formatTime(frame.time)}"><img src="/media/${frame.file}" width="320" height="180" alt="${escapeHtml(frame.label)}" loading="lazy" /><span>${formatTime(frame.time)}</span></button>`).join('')}
         </div></div>
-      </div><img class="mobile-device tv-device" src="/images/video-graphite-tv.png" width="764" height="514" alt="" aria-hidden="true" loading="lazy" /></div>
+      </div><img class="mobile-device tv-device" src="/images/video-graphite-tv.webp" width="764" height="514" alt="" aria-hidden="true" loading="lazy" /></div>
       <aside class="analysis-results" aria-label="Результаты разбора"><div class="tablet-ui">
         <div class="analysis-tabs" role="tablist" aria-label="Вид результата">
           <button type="button" role="tab" id="transcript-tab" aria-controls="transcript-panel" aria-selected="true" tabindex="0" data-analysis-tab="transcript">${scenes ? 'Описание сцен' : 'Транскрипт'}</button>
@@ -57,22 +57,22 @@ function renderExample(example) {
           <div class="summary-heading"><h4 class="visually-hidden">Извлечённые признаки</h4><button class="more-features" type="button" data-more-features aria-controls="features-panel" aria-label="Ещё признаки: показать полный список" title="Показать остальные признаки"><span aria-hidden="true">…</span><span class="more-label visually-hidden">Ещё</span></button></div>
           <dl>${summary.map(feature => `<div class="summary-${feature.id}"><dt>${escapeHtml(feature.label)}</dt><dd>${escapeHtml(feature.value)}</dd></div>`).join('')}</dl>
         </div>
-      </div><img class="mobile-device tablet-device" src="/images/video-graphite-tablet.png" width="360" height="506" alt="" aria-hidden="true" loading="lazy" /></aside>
+      </div><img class="mobile-device tablet-device" src="/images/video-graphite-tablet.webp" width="360" height="506" alt="" aria-hidden="true" loading="lazy" /></aside>
   `;
 }
 
 export function renderVideoDemo() {
   return `
     <div class="analysis-stage">
-      <img class="analysis-film-ribbon" src="/images/video-film-ribbon.png" alt="" loading="lazy" decoding="async" aria-hidden="true" />
+      <img class="analysis-film-ribbon" src="/images/video-film-ribbon.webp" alt="" loading="lazy" decoding="async" aria-hidden="true" />
       <section class="video-workspace" id="video-workspace" aria-label="Демонстрационный интерфейс видеоаналитики">
         <div class="analysis-contact-shadows" aria-hidden="true"><span class="analysis-contact-shadow analysis-contact-shadow--tv"></span><span class="analysis-contact-shadow analysis-contact-shadow--tablet"></span><span class="analysis-contact-shadow analysis-contact-shadow--tv-left"></span><span class="analysis-contact-shadow analysis-contact-shadow--tv-right"></span><span class="analysis-contact-shadow analysis-contact-shadow--cable"></span></div>
         <div class="analysis-native" data-video-content>${renderExample(examples[0])}</div>
-        <img class="video-apparatus" src="/images/video-graphite-hardware-open.png" width="1732" height="908" alt="" loading="lazy" decoding="async" aria-hidden="true" />
+        <img class="video-apparatus" src="/images/video-graphite-hardware-open.webp" width="1732" height="908" alt="" loading="lazy" decoding="async" aria-hidden="true" />
         <div class="robot-cast" id="robot-cast" aria-hidden="true">
-          <div class="video-robot video-robot--scribe"><img class="mobile-robot" src="/images/video-graphite-note.png" width="316" height="346" alt="" loading="lazy" /><span class="robot-face" data-robot-face="scribe" data-emotion="attentive">(・_・)</span></div>
-          <div class="video-robot video-robot--left"><img class="mobile-robot" src="/images/video-graphite-helper-left.png" width="279" height="322" alt="" loading="lazy" /><span class="robot-face" data-robot-face="left" data-emotion="calm">(^_^)</span></div>
-          <div class="video-robot video-robot--right"><img class="mobile-robot" src="/images/video-graphite-helper-right.png" width="279" height="324" alt="" loading="lazy" /><span class="robot-face" data-robot-face="right" data-emotion="calm">(•‿•)</span></div>
+          <div class="video-robot video-robot--scribe"><img class="mobile-robot" src="/images/video-graphite-note.webp" width="316" height="346" alt="" loading="lazy" /><span class="robot-face" data-robot-face="scribe" data-emotion="attentive">(・_・)</span></div>
+          <div class="video-robot video-robot--left"><img class="mobile-robot" src="/images/video-graphite-helper-left.webp" width="279" height="322" alt="" loading="lazy" /><span class="robot-face" data-robot-face="left" data-emotion="calm">(^_^)</span></div>
+          <div class="video-robot video-robot--right"><img class="mobile-robot" src="/images/video-graphite-helper-right.webp" width="279" height="324" alt="" loading="lazy" /><span class="robot-face" data-robot-face="right" data-emotion="calm">(•‿•)</span></div>
         </div>
         <button class="robot-motion-control" data-robot-motion type="button" aria-controls="robot-cast" aria-pressed="false" disabled>Включить эмоции</button>
       </section>
