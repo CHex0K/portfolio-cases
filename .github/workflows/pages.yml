@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -17,6 +18,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -35,8 +38,34 @@ jobs:
           PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
         run: npm run build
       - uses: actions/upload-pages-artifact@v4
+        id: pages-artifact
         with:
           path: dist
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
+      - name: Wait for uploaded artifact metadata
+        uses: actions/github-script@v8
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.pages-artifact.outputs.artifact_id }}
+        with:
+          script: |
+            const expectedId = Number(process.env.PAGES_ARTIFACT_ID);
+            for (let attempt = 0; attempt < 30; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId,
+              });
+              const artifact = data.artifacts.find(item =>
+                item.id === expectedId && item.name === process.env.PAGES_ARTIFACT_NAME);
+              if (artifact) {
+                core.info(`Pages artifact ${artifact.id} is available.`);
+                return;
+              }
+              await new Promise(resolve => setTimeout(resolve, 2000));
+            }
+            throw new Error('Uploaded Pages artifact is not yet available in the API.');
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
